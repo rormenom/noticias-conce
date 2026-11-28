@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28T19:00:31.600Z",
+ "generado": "2026-11-28T19:40:20.050Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
+    "enlaces": 150,
     "leidas": 62,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/28/corte-ordena-a-municipalidad-de-lota-devolver-al-fisco-410-millones-por-fondos-no-justificados.shtml",
+   "titulo": "Corte ordena a municipio de Lota devolver al fisco $410 millones por fondos no justificados",
+   "resumen": "La Corte de Apelaciones de Santiago confirmó que la Municipalidad de Lota debe devolver al fisco 410 millones de pesos...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7035940-municipalidad-lota-fondos-fisco.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-11-28T19:35:35.000Z",
+   "visto": "2026-11-28T19:40:20.050Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/28/paes-regular-2026-inscritos-biobio-recomendaciones.html",
    "titulo": "PAES Regular: cerca de 27 mil estudiantes darán importante prueba en Biobío",
@@ -1669,20 +1684,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/26/parte-estudio-de-prefactibilidad-para-reemplazar-el-puente-juan-pablo-ii-en-el-gran-concepcion.shtml",
-   "titulo": "Parte estudio de prefactibilidad para reemplazar el puente Juan Pablo II en el Gran Concepción",
-   "resumen": "Se inició el estudio de prefactibilidad para reemplazar el puente Juan Pablo II que une a Concepción y San Pedro...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7033385-puente-juan-pablo.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-26T16:30:30.000Z",
-   "visto": "2026-11-26T16:40:20.713Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/11/26/panoramas-cilturales-proximos-dias-gran-concepcion-miscelanea-agenda.html",
    "titulo": "Estos son los principales panoramas culturales para los próximos días en el Gran Concepción",
    "resumen": "Teatro, cine, música y más es lo que trae la agenda cultural penquista para cerrar noviembre y partir diciembre con interesantes propuestas artísticas.",
@@ -2646,20 +2647,6 @@
    "visto": "2026-11-23T20:20:21.619Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/23/la-nona-munoz-me-duele-porque-se-el-esfuerzo-que-se-hizo-para-subir-a-primera.html",
-   "titulo": "La “Nona” Muñoz: “Me duele porque sé el esfuerzo que se hizo para subir a Primera”",
-   "resumen": "Técnico de la UdeC comentó este difícil momento donde perdieron 2-3 en casa ante Ñublense y quedaron últimos en la tabla. Restan solo 2 juegos y están obligados a ganar en La Calera.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/08/Fotos-para-web-5.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-23T19:40:19.546Z",
-   "visto": "2026-11-23T19:40:19.546Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
