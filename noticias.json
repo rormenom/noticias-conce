@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28T22:00:29.095Z",
+ "generado": "2026-11-28T23:30:26.421Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 148,
-    "leidas": 60,
+    "enlaces": 150,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,42 @@
    "diag": {
     "paginas": 3,
     "enlaces": 28,
-    "leidas": 10,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/28/detienen-a-hombre-acusado-de-iniciar-incendio-forestal-que-afecto-predio-de-forestal-arauco-en-lebu.html",
+   "titulo": "Detienen a hombre acusado de iniciar incendio forestal que afectó predio de Forestal Arauco en Lebu",
+   "resumen": "El fuego afectó una superficie de cerca de 300 metros cuadrados.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Incendio-forestal-en-Lebu-PDI-Biob%C3%ADo.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-28T23:30:26.421Z",
+   "visto": "2026-11-28T23:30:26.421Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/28/subdere-junto-al-alcalde-de-canete-entregan-nuevo-cementerio-indigena-en-canete.html",
+   "titulo": "Subdere junto al alcalde de Cañete entregan nuevo cementerio indígena en Cañete",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/cementerio-ind%C3%ADgena.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-28T23:30:26.421Z",
+   "visto": "2026-11-28T23:30:26.421Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/28/rescatan-a-madre-e-hijo-que-habian-caido-al-rio-laja-en-san-rosendo.shtml",
    "titulo": "Rescatan a madre e hijo que habían caído al Río Laja en San Rosendo",
@@ -384,20 +413,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/28/impulso-lector-prueba-lectura-segundo-basico-biobio.html",
-   "titulo": "Biobío: por primera vez realizan prueba de lectura para estudiantes de 2º básico",
-   "resumen": "En la Región, algunos establecimientos ya se encuentran trabajando con innovaciones en la enseñanza y esperan los resultados de este análisis para detectar las dificultades que deben mejorar.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-8-procursores-de-la-lectura-foto-mineduc.jpg-e1795826851206.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-28T08:40:20.542Z",
-   "visto": "2026-11-28T08:40:20.542Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/28/cambio-plan-regulador-carcel-los-angeles.html",
    "titulo": "Cambio al Plan Regulador para reconstruir cárcel en Los Ángeles avanza en medio de rechazo vecinal y municipal",
    "resumen": "El recinto quedó fuera de operaciones a consecuencia del terremoto de 2010. Se encuentra en un sector residencial que incluye supermercados y establecimientos educacionales.",
@@ -422,6 +437,20 @@
    "visto": "2026-11-28T08:40:20.542Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/28/impulso-lector-prueba-lectura-segundo-basico-biobio.html",
+   "titulo": "Biobío: por primera vez realizan prueba de lectura para estudiantes de 2º básico",
+   "resumen": "En la Región, algunos establecimientos ya se encuentran trabajando con innovaciones en la enseñanza y esperan los resultados de este análisis para detectar las dificultades que deben mejorar.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-8-procursores-de-la-lectura-foto-mineduc.jpg-e1795826851206.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-28T08:40:20.542Z",
+   "visto": "2026-11-28T08:40:20.542Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -867,20 +896,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/11/27/aprueban-equipamiento-brigadas-incendios-santa-juana.html",
-   "titulo": "Aprueban $334 millones para equipar a brigadas comunitarias ante incendios forestales en Santa Juana",
-   "resumen": "La iniciativa contempla 28 carros de arrastre con herramientas forestales y 10 estanques de 45 mil litros de agua para reforzar el control temprano del fuego en sectores rurales ubicados hasta a 50 kilómetros del radio urbano.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/aprueban-equipamiento-brigadas-incendios-santa-juana-e1795825005400.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-27T15:00:00.000Z",
-   "visto": "2026-11-28T00:20:22.089Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/27/actividad-gratuita-en-laguna-chica-regata-de-bote-dragon-visibilizara-el-riesgo-de-recurrencia-del-cancer-de-mama.html",
    "titulo": "Actividad gratuita en Laguna Chica: regata de bote dragón visibilizará el riesgo de recurrencia del cáncer de mama",
    "resumen": "La jornada gratuita, impulsada por la Fundación Mujeres por un Lazo y Novartis, se realizará este sábado 28 de noviembre en la Laguna Chica y reunirá a agrupaciones de sobrevivientes para destacar el deporte como herramienta de prevención y promover el…",
@@ -891,6 +906,20 @@
    "visto": "2026-11-28T00:10:19.563Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/11/27/aprueban-equipamiento-brigadas-incendios-santa-juana.html",
+   "titulo": "Aprueban $334 millones para equipar a brigadas comunitarias ante incendios forestales en Santa Juana",
+   "resumen": "La iniciativa contempla 28 carros de arrastre con herramientas forestales y 10 estanques de 45 mil litros de agua para reforzar el control temprano del fuego en sectores rurales ubicados hasta a 50 kilómetros del radio urbano.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/aprueban-equipamiento-brigadas-incendios-santa-juana-e1795825005400.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-27T15:00:00.000Z",
+   "visto": "2026-11-28T00:20:22.089Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
@@ -909,20 +938,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/27/avenida-21-de-mayo-transito-suspendido-concepcion.html",
-   "titulo": "Concepción: suspenden tránsito en corredor de transporte público de Av. 21 de Mayo por este fin de semana",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/05/pag-6-micro-sector-avenida-21-de-mayo-foto-carolina.jpg-e1779910230769.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-27T14:40:27.142Z",
-   "visto": "2026-11-27T14:40:27.142Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/11/27/concepcion-funcionarios-se-manifiestan-por-no-renovacion-de-contratas-en-la-seremi-de-educacion",
    "titulo": "Concepción: funcionarios se manifiestan por no renovación de contratas en la Seremi de Educación",
    "resumen": "Una manifestación se registró este viernes en calle San Martín, en el centro de Concepción, justo en las afueras de la Secretaría Regional Ministerial (Seremi) de Educación del Biobío. La protesta fue convocada en rechazo a las desvinculaciones que ya…",
@@ -934,6 +949,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/27/avenida-21-de-mayo-transito-suspendido-concepcion.html",
+   "titulo": "Concepción: suspenden tránsito en corredor de transporte público de Av. 21 de Mayo por este fin de semana",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/05/pag-6-micro-sector-avenida-21-de-mayo-foto-carolina.jpg-e1779910230769.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-27T14:40:27.142Z",
+   "visto": "2026-11-27T14:40:27.142Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1628,20 +1657,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/26/prision-preventiva-para-dueno-de-automotora-que-habria-estafado-a-30-discapacitados-en-el-bio-bio.shtml",
-   "titulo": "Prisión preventiva para dueño de automotora que habría estafado a 30 discapacitados en el Bío Bío",
-   "resumen": "En prisión preventiva quedó Reinaldo Lara Jara, dueño de la automotora HDR, imputado por estafas reiteradas relacionadas con la...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7033509-prision-preventiva-para-dueno-de-automotora-que-habria-estafado-a-30-discapacitados-en-el-bio-bio-1.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-26T17:56:36.000Z",
-   "visto": "2026-11-26T18:00:28.371Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/artes-y-cultura/actualidad-cultural/2026/11/26/cantera-nomade-ii-encuentro-latinoamericano-de-ceramistas-se-realizara-en-concepcion.shtml",
    "titulo": "Cantera Nómade: II Encuentro Latinoamericano de Ceramistas se realizará en Concepción",
    "resumen": "Del 5 al 8 de diciembre 2026 se realizará la segunda edición de <strong>Cantera Nómade</strong> en la <strong>Escuela Lagos de Chile</strong>, barrio Collao, y otros espacios de este sector de <strong>Concepción</strong>.",
@@ -1666,20 +1681,6 @@
    "visto": "2026-11-26T17:20:21.049Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/26/decretan-prision-preventiva-para-dueno-de-automotora-hdr-tras-ser-formalizado-por-26-casos-de-estafa",
-   "titulo": "Decretan prisión preventiva para dueño de automotora HDR tras ser formalizado por 26 casos de estafa",
-   "resumen": "El Juzgado de Garantía decretó la prisión preventiva de Reinaldo Larajara, propietario de la automotora HDR, tras ser formalizado por el delito de estafa reiterada. Los afectados corresponden a personas que pagaron por vehículos adaptados para personas con…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/WhatsApp-Image-2026-11-26-at-12.57.16-PM-e1795711350959.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-26T16:50:21.753Z",
-   "visto": "2026-11-26T16:50:21.753Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
