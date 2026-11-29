@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T03:10:19.441Z",
+ "generado": "2026-11-29T05:20:21.931Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
+    "enlaces": 152,
     "leidas": 62,
     "errores": 0,
     "robots": 0
@@ -398,6 +398,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/11/28/biobio-gremios-no-renovacion-contratas-sector-publico.html",
+   "titulo": "Tensión en el sector público: Gremios del Biobío acusan falta de garantías ante no renovación de contratas",
+   "resumen": "Funcionarios se manifestaron en Concepción y alertaron por desvinculaciones en distintos servicios.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/manifestacion-gremios-e1795826197455.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-28T08:40:20.542Z",
+   "visto": "2026-11-28T08:40:20.542Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/11/28/apuestas-online-aportes-talcahuano-biobio.html",
    "titulo": "Regulación de apuestas online abre dudas por eventual baja de aportes de casino a Talcahuano y Gore",
    "resumen": "La Municipalidad del puerto recibió $3.753 millones por impuesto al juego durante 2025.",
@@ -408,20 +422,6 @@
    "visto": "2026-11-28T08:40:20.542Z",
    "cats": [
     "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/11/28/biobio-gremios-no-renovacion-contratas-sector-publico.html",
-   "titulo": "Tensión en el sector público: Gremios del Biobío acusan falta de garantías ante no renovación de contratas",
-   "resumen": "Funcionarios se manifestaron en Concepción y alertaron por desvinculaciones en distintos servicios.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/manifestacion-gremios-e1795826197455.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-28T08:40:20.542Z",
-   "visto": "2026-11-28T08:40:20.542Z",
-   "cats": [
     "politica"
    ],
    "local": true
