@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T19:00:31.104Z",
+ "generado": "2026-11-29T19:30:25.057Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
+    "enlaces": 152,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -153,20 +153,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/29/los-problemas-de-salud-mental-en-jovenes-no-son-algo-nuevo-pero-son-mas-visibles-que-antes.html",
-   "titulo": "“Los problemas de salud mental en jóvenes no son algo nuevo, pero son más visibles que antes”",
-   "resumen": "El referente internacional en salud mental juvenil visitó la UdeC para participar en actividades en torno a la vulnerabilidad emocional de la niñez y adolescencia y la crisis por la alta prevalencia de trastornos, relevando que este fenómeno global se puede…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/DOCTOR-OLE-JACOB-MADSEN-p%C3%A1ginas-11-12.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-29T08:40:20.386Z",
-   "visto": "2026-11-29T08:40:20.386Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/11/29/la-udec-se-juega-la-vida-contra-union-la-calera.html",
    "titulo": "La UdeC se juega la vida contra Unión La Calera",
    "resumen": "El cuadro forero y los cementeros se miden en un partido en el que incluso ambos pueden descender.",
@@ -177,6 +163,20 @@
    "visto": "2026-11-29T08:40:20.386Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/29/los-problemas-de-salud-mental-en-jovenes-no-son-algo-nuevo-pero-son-mas-visibles-que-antes.html",
+   "titulo": "“Los problemas de salud mental en jóvenes no son algo nuevo, pero son más visibles que antes”",
+   "resumen": "El referente internacional en salud mental juvenil visitó la UdeC para participar en actividades en torno a la vulnerabilidad emocional de la niñez y adolescencia y la crisis por la alta prevalencia de trastornos, relevando que este fenómeno global se puede…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/DOCTOR-OLE-JACOB-MADSEN-p%C3%A1ginas-11-12.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-29T08:40:20.386Z",
+   "visto": "2026-11-29T08:40:20.386Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
