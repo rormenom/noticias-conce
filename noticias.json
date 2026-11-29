@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T23:20:23.625Z",
+ "generado": "2026-11-29T23:30:22.790Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
+    "enlaces": 152,
     "leidas": 59,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 11,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/29/el-leon-fue-goleado-y-saca-cuentas-tras-ultimo-juego-de-larrivey-en-collao.html",
+   "titulo": "El “León” fue goleado y saca cuentas tras último juego de Larrivey en Collao",
+   "resumen": "Universidad de Chile fue una tromba en el primer tiempo marcando cuatro veces, \"Nano\" Díaz intentó con tempraneros cambios y el \"Bati\" descontó en la parte final. Ahora habrá que definir todo en Limache.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/joaquin-montecinos.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-29T23:30:22.790Z",
+   "visto": "2026-11-29T23:30:22.790Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/universidad-catolica/2026/11/29/catolica-vencio-a-huachipato-pero-tendra-que-pelear-por-el-chile-3-cruzados-aseguraron-tercer-lugar.shtml",
+   "titulo": "Católica venció a Huachipato, pero tendrá que pelear por el Chile 3: cruzados aseguraron tercer lugar",
+   "resumen": "Universidad Católica se impuso este domingo por 2-1 ante Huachipato en la penúltima fecha de la Liga de Primera 2026,...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7036636-catolica-vs-huachipato-foto-de-contexto.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-11-29T23:26:56.000Z",
+   "visto": "2026-11-29T23:30:22.790Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/11/29/un-tiempo-le-basto-la-u-goleo-a-deportes-concepcion-y-se-quedo-con-chile-2-de-copa-libertadores-2027",
    "titulo": "La U venció con goleada a Deportes Concepción y aseguró el cupo Chile 2 para la Libertadores 2027",
@@ -836,20 +864,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/11/28/machuca-gufi-y-los-tetas-encabezan-la-cuarta-edicion-del-festival-feriosa.html",
-   "titulo": "Machuca, Gufi y Los Tetas encabezan la cuarta edición del Festival Feriosa",
-   "resumen": "El evento familiar se desplegará durante tres jornadas en el Parque Bicentenario, con 17 artistas y bandas que recorrerán distintos estilos y generaciones. La propuesta también contempla cervecerías, gastronomía y emprendimientos locales, con entrada…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Principal-cr%C3%A9dito-@prensarockchile-e1795826629227.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-28T08:40:20.542Z",
-   "visto": "2026-11-28T08:40:20.542Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/28/cambio-plan-regulador-carcel-los-angeles.html",
    "titulo": "Cambio al Plan Regulador para reconstruir cárcel en Los Ángeles avanza en medio de rechazo vecinal y municipal",
    "resumen": "El recinto quedó fuera de operaciones a consecuencia del terremoto de 2010. Se encuentra en un sector residencial que incluye supermercados y establecimientos educacionales.",
@@ -916,6 +930,20 @@
    "visto": "2026-11-28T08:40:20.542Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/11/28/machuca-gufi-y-los-tetas-encabezan-la-cuarta-edicion-del-festival-feriosa.html",
+   "titulo": "Machuca, Gufi y Los Tetas encabezan la cuarta edición del Festival Feriosa",
+   "resumen": "El evento familiar se desplegará durante tres jornadas en el Parque Bicentenario, con 17 artistas y bandas que recorrerán distintos estilos y generaciones. La propuesta también contempla cervecerías, gastronomía y emprendimientos locales, con entrada…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Principal-cr%C3%A9dito-@prensarockchile-e1795826629227.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-28T08:40:20.542Z",
+   "visto": "2026-11-28T08:40:20.542Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
