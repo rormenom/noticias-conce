@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T09:20:21.351Z",
+ "generado": "2026-11-29T09:50:19.779Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
+    "enlaces": 151,
     "leidas": 62,
     "errores": 0,
     "robots": 0
@@ -82,20 +82,6 @@
  ],
  "items": [
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/11/29/gonzalo-rojas-y-el-instante-de-la-mas-absoluta-belleza.html",
-   "titulo": "Gonzalo Rojas y el instante de la más absoluta belleza",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Carlos-Baier-Foto-Jesu%C3%ACs-Arencibia-2.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-29T08:40:20.386Z",
-   "visto": "2026-11-29T08:40:20.386Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/29/los-problemas-de-salud-mental-en-jovenes-no-son-algo-nuevo-pero-son-mas-visibles-que-antes.html",
    "titulo": "“Los problemas de salud mental en jóvenes no son algo nuevo, pero son más visibles que antes”",
    "resumen": "El referente internacional en salud mental juvenil visitó la UdeC para participar en actividades en torno a la vulnerabilidad emocional de la niñez y adolescencia y la crisis por la alta prevalencia de trastornos, relevando que este fenómeno global se puede…",
@@ -110,16 +96,16 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/29/plaza-lomacura-hualpen-mejora-seguridad-televigilancia.html",
-   "titulo": "Plaza Lomacura de Hualpén recuperó espacio público con luminarias y televigilancia",
-   "resumen": "El proyecto contó con una inversión de casi $32 millones y busca mejorar la seguridad vecinal.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-10-plaza-segura-en-hualpen-foto-isidoro.JPG.jpeg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/11/29/gonzalo-rojas-y-el-instante-de-la-mas-absoluta-belleza.html",
+   "titulo": "Gonzalo Rojas y el instante de la más absoluta belleza",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Carlos-Baier-Foto-Jesu%C3%ACs-Arencibia-2.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-29T08:40:20.386Z",
    "visto": "2026-11-29T08:40:20.386Z",
    "cats": [
-    "regional"
+    "cultura"
    ],
    "local": true
   },
@@ -134,6 +120,20 @@
    "visto": "2026-11-29T08:40:20.386Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/29/plaza-lomacura-hualpen-mejora-seguridad-televigilancia.html",
+   "titulo": "Plaza Lomacura de Hualpén recuperó espacio público con luminarias y televigilancia",
+   "resumen": "El proyecto contó con una inversión de casi $32 millones y busca mejorar la seguridad vecinal.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-10-plaza-segura-en-hualpen-foto-isidoro.JPG.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-29T08:40:20.386Z",
+   "visto": "2026-11-29T08:40:20.386Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
