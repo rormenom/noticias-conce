@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T00:10:21.142Z",
+ "generado": "2026-11-29T00:20:21.936Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 149,
-    "leidas": 63,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -73,8 +73,8 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 28,
-    "leidas": 7,
+    "enlaces": 29,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
@@ -293,6 +293,20 @@
    "fuenteId": "canal9",
    "fecha": "2026-11-28T15:00:00.000Z",
    "visto": "2026-11-29T00:10:21.142Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/11/28/rescatan-a-madre-e-hijo-que-habian-caido-al-rio-laja-en-san-rosendo",
+   "titulo": "Madre e hijo son rescatados tras caer al Río Laja, en San Rosendo",
+   "resumen": "Una mujer de 32 años y su hijo, de 9, fueron rescatados del río Laja, en la comuna de San Rosendo, cuando estaban en una situación crítica y a punto de ahogarse, informó Radio Bío Bío. Funcionarios de Carabineros del retén San Rosendo ingresaron al agua y…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/rio-laja-rescate.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-11-28T15:00:00.000Z",
+   "visto": "2026-11-29T00:20:21.936Z",
    "cats": [
     "regional"
    ],
@@ -1636,20 +1650,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-26T18:30:27.445Z",
    "visto": "2026-11-26T18:30:27.445Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/11/26/empleo-360-biobio-sistema-inversion.html",
-   "titulo": "Empleo 360: nuevo sistema conectará inversión del Biobío con oportunidades reales de trabajo",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/10/pag-12-Desempleo-regional-llega-del-bio-bio-foto-contexto.jpg-e1793407690686.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-26T18:20:20.930Z",
-   "visto": "2026-11-26T18:20:20.930Z",
    "cats": [
     "regional"
    ],
