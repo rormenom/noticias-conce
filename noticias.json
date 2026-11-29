@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T23:30:22.790Z",
+ "generado": "2026-11-29T23:40:19.676Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 59,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -321,20 +321,6 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/11/29/paes-regular-cerca-de-27-mil-estudiantes-daran-prueba-en-la-region.html",
-   "titulo": "PAES Regular: cerca de 27 mil estudiantes darán prueba en la Región",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/pag-6-rindiendo-la-Paes-foto-carolina.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-11-29T19:50:22.950Z",
-   "visto": "2026-11-29T19:50:22.950Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.tvu.cl/prensa/2026/11/29/gustavo-meza-y-su-huella-en-el-teatro-de-la-universidad-de-concepcion-el-legado-de-un-maestro-de-las-tablas.html",
    "titulo": "Gustavo Meza y su huella en el Teatro de la Universidad de Concepción: el legado de un maestro de las tablas",
    "resumen": "",
@@ -346,6 +332,20 @@
    "cats": [
     "regional",
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/11/29/paes-regular-cerca-de-27-mil-estudiantes-daran-prueba-en-la-region.html",
+   "titulo": "PAES Regular: cerca de 27 mil estudiantes darán prueba en la Región",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/11/pag-6-rindiendo-la-Paes-foto-carolina.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-11-29T19:50:22.950Z",
+   "visto": "2026-11-29T19:50:22.950Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
