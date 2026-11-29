@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T19:40:25.783Z",
+ "generado": "2026-11-29T19:50:22.950Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 20,
-    "leidas": 0,
+    "enlaces": 21,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 58,
+    "leidas": 53,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,77 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/11/29/gustavo-meza-y-su-huella-en-el-teatro-de-la-universidad-de-concepcion-el-legado-de-un-maestro-de-las-tablas.html",
+   "titulo": "Gustavo Meza y su huella en el Teatro de la Universidad de Concepción: el legado de un maestro de las tablas",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/11/Gustavo-Meza-Teatro-a-Mil.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-11-29T19:50:22.950Z",
+   "visto": "2026-11-29T19:50:22.950Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/11/29/paes-regular-cerca-de-27-mil-estudiantes-daran-prueba-en-la-region.html",
+   "titulo": "PAES Regular: cerca de 27 mil estudiantes darán prueba en la Región",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/11/pag-6-rindiendo-la-Paes-foto-carolina.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-11-29T19:50:22.950Z",
+   "visto": "2026-11-29T19:50:22.950Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/11/29/gonzalo-rojas-y-el-instante-de-la-mas-absoluta-belleza.html",
+   "titulo": "Gonzalo Rojas y el instante de la más absoluta belleza",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/11/pag-17-gonzalo-rajas-foto-jesus-arancibia.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-11-29T19:50:22.950Z",
+   "visto": "2026-11-29T19:50:22.950Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/11/29/los-problemas-de-salud-mental-en-jovenes-no-son-algo-nuevo-pero-son-mas-visibles-que-antes.html",
+   "titulo": "“Los problemas de salud mental en jóvenes no son algo nuevo, pero son más visibles que antes”",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/11/pag-12-ciencia-foto-breve-foto-natalia-quiroz.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-11-29T19:50:22.950Z",
+   "visto": "2026-11-29T19:50:22.950Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/11/29/investigacion-forestal-y-coordinacion-ante-incendios.html",
+   "titulo": "Investigación forestal y coordinación ante incendios",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/11/pag-1-foto-portada-chica-abajo-bernardo-larrain-matte-foto-isidoro..jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-11-29T19:50:22.950Z",
+   "visto": "2026-11-29T19:50:22.950Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/29/cierran-ultima-causa-por-el-estallido-social-en-la-region-del-bio-bio-4-condenas-de-265-denuncias.shtml",
    "titulo": "Cierran última causa por el estallido social en la región del Bío Bío: 4 condenas de 265 denuncias",
@@ -195,20 +266,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/29/margot-duhalde-legado-aviacion-biobio-nuble.html",
-   "titulo": "El legado de la chilena Margot Duhalde y el impulso de la aviación en el Biobío y Ñuble, habla la mejor amiga",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-8-foto-princiapl-Orietta-Rodriguez-y-Margot-Duhalde-foto-cedida-2.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-29T08:40:20.386Z",
-   "visto": "2026-11-29T08:40:20.386Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/11/29/el-leon-y-el-acero-aun-suenan-con-la-sudamericana.html",
    "titulo": "El León y el Acero aún sueñan con la Sudamericana",
    "resumen": "Deportes Concepción juega con Universidad de Chile y Huachipato con Católica, ambos a las 18 horas de hoy.",
@@ -219,6 +276,20 @@
    "visto": "2026-11-29T08:40:20.386Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/29/margot-duhalde-legado-aviacion-biobio-nuble.html",
+   "titulo": "El legado de la chilena Margot Duhalde y el impulso de la aviación en el Biobío y Ñuble, habla la mejor amiga",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-8-foto-princiapl-Orietta-Rodriguez-y-Margot-Duhalde-foto-cedida-2.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-29T08:40:20.386Z",
+   "visto": "2026-11-29T08:40:20.386Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1679,76 +1750,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-26T19:50:20.528Z",
    "visto": "2026-11-26T19:50:20.528Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/26/pelea-entre-dos-apoderadas-en-liceo-de-negrete-deja-a-una-de-ellas-herida-con-arma-blanca.shtml",
-   "titulo": "Pelea entre dos apoderadas en liceo de Negrete deja a una de ellas herida con arma blanca",
-   "resumen": "Una pelea entre dos apoderadas en el acceso de un establecimiento educacional terminó con una de ellas herida con arma...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7033765-liceo-polivalente-la-frontera-redes-sociales.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-26T19:49:16.000Z",
-   "visto": "2026-11-26T19:50:20.528Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/11/26/navidad-consumo-presupuesto-2026.html",
-   "titulo": "Navidad más austera: 43% de los consumidores gastará menos en regalos este año",
-   "resumen": "El presupuesto promedio para regalos bajó a $117.300, según encuesta de la CNC.",
-   "imagen": "https://assets.diarioconcepcion.cl/2025/12/Compras-navide%C3%B1as-Navidad-comercio-Concepci%C3%B3n-e1766521517983.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-26T19:40:19.540Z",
-   "visto": "2026-11-26T19:40:19.540Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/26/nueva-costanera-a-chiguayante-alcanza-un-90-de-avance-y-proyectan-habilitarla-en-diciembre",
-   "titulo": "Nueva Costanera a Chiguayante alcanza un 90% de avance y proyectan habilitarla en diciembre",
-   "resumen": "Desde el Ministerio de Obras Públicas señalaron que las obras se encuentran en su etapa final, con trabajos de demarcación, alumbrado público y la construcción de un mirador frente al río Bío Bío. Cerca de un 90% de avance registran las obras de la nueva…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/COSTANERA-CHIGUAYANTE.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-26T19:40:19.540Z",
-   "visto": "2026-11-26T19:40:19.540Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/26/prevencion-de-incendios-trabajos-de-cortafuegos-alcanzan-un-75-de-avance-en-el-bio-bio",
-   "titulo": "Prevención de incendios: trabajos de cortafuegos alcanzan un 75% de avance en el Bío Bío",
-   "resumen": "El Ministerio de Obras Públicas comprometió la intervención de 800 kilómetros de carreteras y caminos rurales en la región, mientras que Conaf mantiene cerca de 16 comunas priorizadas por la recurrencia de incendios forestales. En el marco de los preparativos…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/G7FzLiUXgAAip4n.jpg__1200x630_q85_ALIAS-og_image_crop_subsampling-2.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-26T19:30:25.436Z",
-   "visto": "2026-11-26T19:30:25.436Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/conaf-y-mop-proyectan-mas-de-1-200-kilometros-de-cortafuegos-en-biobio/",
-   "titulo": "CONAF y MOP proyectan más de 1.200 kilómetros de cortafuegos en Biobío",
-   "resumen": "Un total de 1.262,9 kilómetros de Obras de Eliminación de […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-2.53.18-PM-768x432.jpeg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-11-26T19:28:00.000Z",
-   "visto": "2026-11-26T19:30:25.436Z",
    "cats": [
     "regional"
    ],
