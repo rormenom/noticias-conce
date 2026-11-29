@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T19:50:22.950Z",
+ "generado": "2026-11-29T20:00:28.472Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 5,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 53,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/11/29/investigacion-forestal-y-coordinacion-ante-incendios.html",
+   "titulo": "Investigación forestal y coordinación ante incendios",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/11/pag-1-foto-portada-chica-abajo-bernardo-larrain-matte-foto-isidoro..jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-11-29T19:50:22.950Z",
+   "visto": "2026-11-29T19:50:22.950Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/11/29/gustavo-meza-y-su-huella-en-el-teatro-de-la-universidad-de-concepcion-el-legado-de-un-maestro-de-las-tablas.html",
    "titulo": "Gustavo Meza y su huella en el Teatro de la Universidad de Concepción: el legado de un maestro de las tablas",
@@ -111,20 +125,6 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/11/29/gonzalo-rojas-y-el-instante-de-la-mas-absoluta-belleza.html",
-   "titulo": "Gonzalo Rojas y el instante de la más absoluta belleza",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/pag-17-gonzalo-rajas-foto-jesus-arancibia.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-11-29T19:50:22.950Z",
-   "visto": "2026-11-29T19:50:22.950Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.tvu.cl/prensa/2026/11/29/los-problemas-de-salud-mental-en-jovenes-no-son-algo-nuevo-pero-son-mas-visibles-que-antes.html",
    "titulo": "“Los problemas de salud mental en jóvenes no son algo nuevo, pero son más visibles que antes”",
    "resumen": "",
@@ -139,10 +139,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/11/29/investigacion-forestal-y-coordinacion-ante-incendios.html",
-   "titulo": "Investigación forestal y coordinación ante incendios",
+   "url": "https://www.tvu.cl/prensa/2026/11/29/gonzalo-rojas-y-el-instante-de-la-mas-absoluta-belleza.html",
+   "titulo": "Gonzalo Rojas y el instante de la más absoluta belleza",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/pag-1-foto-portada-chica-abajo-bernardo-larrain-matte-foto-isidoro..jpg",
+   "imagen": "https://assets.tvu.cl/2026/11/pag-17-gonzalo-rajas-foto-jesus-arancibia.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-11-29T19:50:22.950Z",
@@ -266,20 +266,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/29/el-leon-y-el-acero-aun-suenan-con-la-sudamericana.html",
-   "titulo": "El León y el Acero aún sueñan con la Sudamericana",
-   "resumen": "Deportes Concepción juega con Universidad de Chile y Huachipato con Católica, ambos a las 18 horas de hoy.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-18-foto-secundaria-u-de-chile-vs-deportes-concepcion-foto-comunicaciones-deportes-concepcion-1.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-29T08:40:20.386Z",
-   "visto": "2026-11-29T08:40:20.386Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/29/margot-duhalde-legado-aviacion-biobio-nuble.html",
    "titulo": "El legado de la chilena Margot Duhalde y el impulso de la aviación en el Biobío y Ñuble, habla la mejor amiga",
    "resumen": "",
@@ -290,6 +276,20 @@
    "visto": "2026-11-29T08:40:20.386Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/29/el-leon-y-el-acero-aun-suenan-con-la-sudamericana.html",
+   "titulo": "El León y el Acero aún sueñan con la Sudamericana",
+   "resumen": "Deportes Concepción juega con Universidad de Chile y Huachipato con Católica, ambos a las 18 horas de hoy.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-18-foto-secundaria-u-de-chile-vs-deportes-concepcion-foto-comunicaciones-deportes-concepcion-1.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-29T08:40:20.386Z",
+   "visto": "2026-11-29T08:40:20.386Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
