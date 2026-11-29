@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T18:30:25.528Z",
+ "generado": "2026-11-29T19:00:31.104Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
+    "enlaces": 151,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/29/cierran-ultima-causa-por-el-estallido-social-en-la-region-del-bio-bio-4-condenas-de-265-denuncias.shtml",
+   "titulo": "Cierran última causa por el estallido social en la región del Bío Bío: 4 condenas de 265 denuncias",
+   "resumen": "El Tribunal Oral de Concepción absolvió al sargento segundo Felipe Molina, acusado de apremios ilegítimos y lesiones graves contra un...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7036399-cierran-ultima-causa-por-el-estallido-social-en-la-region-del-bio-bio_-4-condenas-de-265-denuncias.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-11-29T18:59:30.000Z",
+   "visto": "2026-11-29T19:00:31.104Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/29/posible-pago-de-doble-sueldo-mantiene-en-el-centro-de-la-polemica-a-seremi-del-trabajo-del-bio-bio.shtml",
    "titulo": "Posible pago de doble sueldo mantiene en el centro de la polémica a seremi del Trabajo del Bío Bío",
@@ -1735,20 +1749,6 @@
    "fuenteId": "radioudec",
    "fecha": "2026-11-26T19:28:00.000Z",
    "visto": "2026-11-26T19:30:25.436Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/11/26/biobio-duplica-la-incautacion-de-marihuana-elaborada-en-2026/",
-   "titulo": "Biobío duplica la incautación de marihuana elaborada en 2026",
-   "resumen": "Durante su visita a la región, la subsecretaria de Seguridad Pública, Pilar Giannini, destacó que las incautaciones de esta sustancia aumentaron un 109% respecto del mismo período de 2025.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/11/incautacion-canabiss-autoridades-biobio--768x432.jpg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-11-26T19:18:34.000Z",
-   "visto": "2026-11-26T20:20:25.885Z",
    "cats": [
     "regional"
    ],
