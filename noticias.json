@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T08:40:20.386Z",
+ "generado": "2026-11-29T09:20:21.351Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 7,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 55,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -82,20 +82,6 @@
  ],
  "items": [
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/29/los-problemas-de-salud-mental-en-jovenes-no-son-algo-nuevo-pero-son-mas-visibles-que-antes.html",
-   "titulo": "“Los problemas de salud mental en jóvenes no son algo nuevo, pero son más visibles que antes”",
-   "resumen": "El referente internacional en salud mental juvenil visitó la UdeC para participar en actividades en torno a la vulnerabilidad emocional de la niñez y adolescencia y la crisis por la alta prevalencia de trastornos, relevando que este fenómeno global se puede…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/DOCTOR-OLE-JACOB-MADSEN-p%C3%A1ginas-11-12.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-29T08:40:20.386Z",
-   "visto": "2026-11-29T08:40:20.386Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/11/29/gonzalo-rojas-y-el-instante-de-la-mas-absoluta-belleza.html",
    "titulo": "Gonzalo Rojas y el instante de la más absoluta belleza",
    "resumen": "",
@@ -106,6 +92,20 @@
    "visto": "2026-11-29T08:40:20.386Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/29/los-problemas-de-salud-mental-en-jovenes-no-son-algo-nuevo-pero-son-mas-visibles-que-antes.html",
+   "titulo": "“Los problemas de salud mental en jóvenes no son algo nuevo, pero son más visibles que antes”",
+   "resumen": "El referente internacional en salud mental juvenil visitó la UdeC para participar en actividades en torno a la vulnerabilidad emocional de la niñez y adolescencia y la crisis por la alta prevalencia de trastornos, relevando que este fenómeno global se puede…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/DOCTOR-OLE-JACOB-MADSEN-p%C3%A1ginas-11-12.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-29T08:40:20.386Z",
+   "visto": "2026-11-29T08:40:20.386Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
@@ -2599,21 +2599,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-11-24T10:30:26.117Z",
    "visto": "2026-11-24T10:30:26.117Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/24/gobierno-da-por-superado-el-problema-de-las-renuncias-con-elastico-en-el-bio-bio-y-niega-presiones",
-   "titulo": "Gobierno da por superado el problema de las renuncias con elástico en el Bío Bío y niega presiones",
-   "resumen": "El Gobierno reconoció que hubo un impasse por las llamadas «renuncias con elástico» de la seremi de Salud, Isabel Rojas, y de la directora del Servicio Nacional del Adulto Mayor (Senama), Antaris Varela, ambas en la región del Bío Bío. Sin embargo, aseguró…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/SEREMI-SALUD-Y-SENAMA-.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-24T09:20:20.786Z",
-   "visto": "2026-11-24T09:20:20.786Z",
    "cats": [
     "regional",
     "politica"
