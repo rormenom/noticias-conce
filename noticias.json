@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T00:40:21.508Z",
+ "generado": "2026-11-29T01:20:20.058Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 149,
+    "enlaces": 150,
     "leidas": 62,
     "errores": 0,
     "robots": 0
@@ -398,20 +398,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/28/udec-inaugura-laboratorio-analisis-sensorial-alimentos.html",
-   "titulo": "Sabor, aroma y textura: UdeC inaugura laboratorio para evaluar nuevos alimentos",
-   "resumen": "El recinto permitirá estudiar la aceptabilidad de productos entre consumidores y apoyar procesos de innovación alimentaria, con posibilidades de colaboración con empresas y emprendedores.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-9-laboratorio-foto-cedida-e1795808400788.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-28T08:40:20.542Z",
-   "visto": "2026-11-28T08:40:20.542Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/11/28/biobio-gremios-no-renovacion-contratas-sector-publico.html",
    "titulo": "Tensión en el sector público: Gremios del Biobío acusan falta de garantías ante no renovación de contratas",
    "resumen": "Funcionarios se manifestaron en Concepción y alertaron por desvinculaciones en distintos servicios.",
@@ -422,6 +408,20 @@
    "visto": "2026-11-28T08:40:20.542Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/28/udec-inaugura-laboratorio-analisis-sensorial-alimentos.html",
+   "titulo": "Sabor, aroma y textura: UdeC inaugura laboratorio para evaluar nuevos alimentos",
+   "resumen": "El recinto permitirá estudiar la aceptabilidad de productos entre consumidores y apoyar procesos de innovación alimentaria, con posibilidades de colaboración con empresas y emprendedores.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-9-laboratorio-foto-cedida-e1795808400788.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-28T08:40:20.542Z",
+   "visto": "2026-11-28T08:40:20.542Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
