@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T12:00:31.011Z",
+ "generado": "2026-11-29T12:50:20.037Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 59,
+    "enlaces": 153,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 29,
-    "leidas": 11,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
@@ -124,6 +124,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/29/la-udec-se-juega-la-vida-contra-union-la-calera.html",
+   "titulo": "La UdeC se juega la vida contra Unión La Calera",
+   "resumen": "El cuadro forero y los cementeros se miden en un partido en el que incluso ambos pueden descender.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-18-foto-principal-u-de-chile-vs-deportes-concepcion-foto-comunicaciones-deportes-concepcion.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-29T08:40:20.386Z",
+   "visto": "2026-11-29T08:40:20.386Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/29/plaza-lomacura-hualpen-mejora-seguridad-televigilancia.html",
    "titulo": "Plaza Lomacura de Hualpén recuperó espacio público con luminarias y televigilancia",
    "resumen": "El proyecto contó con una inversión de casi $32 millones y busca mejorar la seguridad vecinal.",
@@ -148,20 +162,6 @@
    "visto": "2026-11-29T08:40:20.386Z",
    "cats": [
     "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/29/la-udec-se-juega-la-vida-contra-union-la-calera.html",
-   "titulo": "La UdeC se juega la vida contra Unión La Calera",
-   "resumen": "El cuadro forero y los cementeros se miden en un partido en el que incluso ambos pueden descender.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-18-foto-principal-u-de-chile-vs-deportes-concepcion-foto-comunicaciones-deportes-concepcion.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-29T08:40:20.386Z",
-   "visto": "2026-11-29T08:40:20.386Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   },
@@ -468,20 +468,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/28/udec-inaugura-laboratorio-analisis-sensorial-alimentos.html",
-   "titulo": "Sabor, aroma y textura: UdeC inaugura laboratorio para evaluar nuevos alimentos",
-   "resumen": "El recinto permitirá estudiar la aceptabilidad de productos entre consumidores y apoyar procesos de innovación alimentaria, con posibilidades de colaboración con empresas y emprendedores.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-9-laboratorio-foto-cedida-e1795808400788.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-28T08:40:20.542Z",
-   "visto": "2026-11-28T08:40:20.542Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/11/28/apuestas-online-aportes-talcahuano-biobio.html",
    "titulo": "Regulación de apuestas online abre dudas por eventual baja de aportes de casino a Talcahuano y Gore",
    "resumen": "La Municipalidad del puerto recibió $3.753 millones por impuesto al juego durante 2025.",
@@ -493,6 +479,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/11/28/machuca-gufi-y-los-tetas-encabezan-la-cuarta-edicion-del-festival-feriosa.html",
+   "titulo": "Machuca, Gufi y Los Tetas encabezan la cuarta edición del Festival Feriosa",
+   "resumen": "El evento familiar se desplegará durante tres jornadas en el Parque Bicentenario, con 17 artistas y bandas que recorrerán distintos estilos y generaciones. La propuesta también contempla cervecerías, gastronomía y emprendimientos locales, con entrada…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Principal-cr%C3%A9dito-@prensarockchile-e1795826629227.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-28T08:40:20.542Z",
+   "visto": "2026-11-28T08:40:20.542Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
@@ -567,16 +567,16 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/11/28/machuca-gufi-y-los-tetas-encabezan-la-cuarta-edicion-del-festival-feriosa.html",
-   "titulo": "Machuca, Gufi y Los Tetas encabezan la cuarta edición del Festival Feriosa",
-   "resumen": "El evento familiar se desplegará durante tres jornadas en el Parque Bicentenario, con 17 artistas y bandas que recorrerán distintos estilos y generaciones. La propuesta también contempla cervecerías, gastronomía y emprendimientos locales, con entrada…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Principal-cr%C3%A9dito-@prensarockchile-e1795826629227.jpg",
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/28/udec-inaugura-laboratorio-analisis-sensorial-alimentos.html",
+   "titulo": "Sabor, aroma y textura: UdeC inaugura laboratorio para evaluar nuevos alimentos",
+   "resumen": "El recinto permitirá estudiar la aceptabilidad de productos entre consumidores y apoyar procesos de innovación alimentaria, con posibilidades de colaboración con empresas y emprendedores.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-9-laboratorio-foto-cedida-e1795808400788.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-28T08:40:20.542Z",
    "visto": "2026-11-28T08:40:20.542Z",
    "cats": [
-    "cultura"
+    "tecnologia"
    ],
    "local": true
   },
