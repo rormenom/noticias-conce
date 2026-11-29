@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T14:20:19.953Z",
+ "generado": "2026-11-29T15:30:28.348Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 58,
+    "enlaces": 152,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/11/29/gustavo-meza-y-su-huella-en-el-teatro-de-la-universidad-de-concepcion-el-legado-de-un-maestro-de-las-tablas.html",
+   "titulo": "Gustavo Meza y su huella en el Teatro de la Universidad de Concepción: el legado de un maestro de las tablas",
+   "resumen": "El actor falleció la noche del viernes 27 de diciembre",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Gustavo-Meza-Teatro-a-Mil.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-29T15:30:28.348Z",
+   "visto": "2026-11-29T15:30:28.348Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/11/29/alcalde-de-tome-anulo-4-partes-cursados-durante-grabacion-de-comercial-contraloria-ordeno-sumario",
    "titulo": "Alcalde de Tomé anuló 4 partes cursados durante grabación de comercial: Contraloría ordenó sumario",
@@ -384,10 +398,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/11/28/funcionarios-publicos-de-la-region-accederan-a-bonos-de-hasta-180-mil-y-reajuste-de-46-tras-pacto-con-el-ejecutivo.html",
-   "titulo": "Funcionarios públicos de la Región accederán a bonos de hasta $180 mil y reajuste de 4,6% tras pacto con el Ejecutivo",
+   "url": "https://www.tvu.cl/prensa/2026/11/28/plazo-vence-el-miercoles-9-de-diciembre-llaman-a-familias-de-la-region-a-postular-a-subsidios-para-arreglos-del-hogar.html",
+   "titulo": "Plazo vence el miércoles 9 de diciembre: llaman a familias de la Región a postular a subsidios para arreglos del hogar",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/Vista-a%C3%A9rea-de-Concepci%C3%B3n-850x500.jpg",
+   "imagen": "https://assets.tvu.cl/2026/11/postulaciones-tarjeta-banco-materiales-biobio-850x500.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-11-28T16:10:20.379Z",
@@ -398,10 +412,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/11/28/plazo-vence-el-miercoles-9-de-diciembre-llaman-a-familias-de-la-region-a-postular-a-subsidios-para-arreglos-del-hogar.html",
-   "titulo": "Plazo vence el miércoles 9 de diciembre: llaman a familias de la Región a postular a subsidios para arreglos del hogar",
+   "url": "https://www.tvu.cl/prensa/2026/11/28/funcionarios-publicos-de-la-region-accederan-a-bonos-de-hasta-180-mil-y-reajuste-de-46-tras-pacto-con-el-ejecutivo.html",
+   "titulo": "Funcionarios públicos de la Región accederán a bonos de hasta $180 mil y reajuste de 4,6% tras pacto con el Ejecutivo",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/postulaciones-tarjeta-banco-materiales-biobio-850x500.jpg",
+   "imagen": "https://assets.tvu.cl/2026/11/Vista-a%C3%A9rea-de-Concepci%C3%B3n-850x500.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-11-28T16:10:20.379Z",
