@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T21:30:25.734Z",
+ "generado": "2026-11-29T21:50:20.405Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
+    "enlaces": 153,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -266,20 +266,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/11/29/cmpc-investigacion-forestal-y-prevencion-de-incendios.html",
-   "titulo": "Investigación forestal y coordinación ante incendios",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-4-bernardo-larrain-matte-foto-isidoro..JPG.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-29T08:40:20.386Z",
-   "visto": "2026-11-29T08:40:20.386Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/29/margot-duhalde-legado-aviacion-biobio-nuble.html",
    "titulo": "El legado de la chilena Margot Duhalde y el impulso de la aviación en el Biobío y Ñuble, habla la mejor amiga",
    "resumen": "",
@@ -290,6 +276,20 @@
    "visto": "2026-11-29T08:40:20.386Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/11/29/cmpc-investigacion-forestal-y-prevencion-de-incendios.html",
+   "titulo": "Investigación forestal y coordinación ante incendios",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-4-bernardo-larrain-matte-foto-isidoro..JPG.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-29T08:40:20.386Z",
+   "visto": "2026-11-29T08:40:20.386Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
