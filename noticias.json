@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T14:10:20.622Z",
+ "generado": "2026-11-29T14:20:19.953Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 151,
-    "leidas": 57,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 29,
-    "leidas": 13,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
@@ -125,20 +125,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/11/29/cmpc-investigacion-forestal-y-prevencion-de-incendios.html",
-   "titulo": "Investigación forestal y coordinación ante incendios",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-4-bernardo-larrain-matte-foto-isidoro..JPG.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-29T08:40:20.386Z",
-   "visto": "2026-11-29T08:40:20.386Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/11/29/la-udec-se-juega-la-vida-contra-union-la-calera.html",
    "titulo": "La UdeC se juega la vida contra Unión La Calera",
    "resumen": "El cuadro forero y los cementeros se miden en un partido en el que incluso ambos pueden descender.",
@@ -149,6 +135,20 @@
    "visto": "2026-11-29T08:40:20.386Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/11/29/cmpc-investigacion-forestal-y-prevencion-de-incendios.html",
+   "titulo": "Investigación forestal y coordinación ante incendios",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-4-bernardo-larrain-matte-foto-isidoro..JPG.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-29T08:40:20.386Z",
+   "visto": "2026-11-29T08:40:20.386Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
@@ -2545,20 +2545,6 @@
    "visto": "2026-11-24T16:30:26.468Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/11/24/con-tres-bajas-azules-y-mas-de-12-mil-hinchas-lilas-el-favorable-escenario-de-deportes-concepcion-ante-la-u/",
-   "titulo": "Con tres bajas azules y más de 12 mil hinchas lilas: el favorable escenario de Deportes Concepción ante la “U”",
-   "resumen": "Por Camilo Bravo Ortiz.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/11/D.-Concepcion-bajas-U-de-Chile-768x432.jpg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-11-24T14:17:20.000Z",
-   "visto": "2026-11-24T15:20:24.118Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
