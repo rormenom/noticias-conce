@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T20:00:28.472Z",
+ "generado": "2026-11-29T20:10:24.627Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
+    "enlaces": 151,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -82,20 +82,6 @@
  ],
  "items": [
   {
-   "url": "https://www.tvu.cl/prensa/2026/11/29/investigacion-forestal-y-coordinacion-ante-incendios.html",
-   "titulo": "Investigación forestal y coordinación ante incendios",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/pag-1-foto-portada-chica-abajo-bernardo-larrain-matte-foto-isidoro..jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-11-29T19:50:22.950Z",
-   "visto": "2026-11-29T19:50:22.950Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.tvu.cl/prensa/2026/11/29/gustavo-meza-y-su-huella-en-el-teatro-de-la-universidad-de-concepcion-el-legado-de-un-maestro-de-las-tablas.html",
    "titulo": "Gustavo Meza y su huella en el Teatro de la Universidad de Concepción: el legado de un maestro de las tablas",
    "resumen": "",
@@ -107,6 +93,20 @@
    "cats": [
     "regional",
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/11/29/investigacion-forestal-y-coordinacion-ante-incendios.html",
+   "titulo": "Investigación forestal y coordinación ante incendios",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/11/pag-1-foto-portada-chica-abajo-bernardo-larrain-matte-foto-isidoro..jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-11-29T19:50:22.950Z",
+   "visto": "2026-11-29T19:50:22.950Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
