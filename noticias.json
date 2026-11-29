@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T13:50:19.425Z",
+ "generado": "2026-11-29T14:10:20.622Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
-    "leidas": 58,
+    "enlaces": 151,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 29,
-    "leidas": 12,
+    "leidas": 13,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/11/29/alcalde-de-tome-anulo-4-partes-cursados-durante-grabacion-de-comercial-contraloria-ordeno-sumario",
+   "titulo": "Alcalde de Tomé anuló 4 partes cursados durante grabación de comercial: Contraloría ordenó sumario",
+   "resumen": "El alcalde de Tomé, Ítalo Cáceres Lizama, será objeto de una investigación de la Contraloría, después de que el organismo verificara que el jefe comunal dejó sin efecto cuatro multas por infracciones de tránsito cursadas por inspectores municipales, pese a no…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/alcalde-tome.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-11-29T14:10:20.622Z",
+   "visto": "2026-11-29T14:10:20.622Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/29/alcalde-de-tome-anulo-4-partes-cursados-durante-grabacion-de-comercial-contraloria-ordeno-sumario.shtml",
    "titulo": "Alcalde de Tomé anuló 4 partes cursados durante grabación de comercial: Contraloría ordenó sumario",
@@ -1706,20 +1721,6 @@
    "fuenteId": "conquistador",
    "fecha": "2026-11-26T19:18:34.000Z",
    "visto": "2026-11-26T20:20:25.885Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/26/remolacheros-lamentan-fin-de-produccion-de-azucar-de-remolacha-en-iansa-y-alertan-por-impacto-laboral",
-   "titulo": "Remolacheros lamentan el cierre de la producción de azúcar de remolacha de Iansa y advierten sobre su impacto laboral",
-   "resumen": "Los productores de remolacha de Bío Bío lamentaron que Empresas Iansa comunicara al mercado financiero el cierre de sus procesos de producción de azúcar de remolacha, una medida que pone término a más de 70 años de actividad agrícola en Chile. El presidente…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/bbcl-116.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-26T19:00:29.918Z",
-   "visto": "2026-11-26T19:00:29.918Z",
    "cats": [
     "regional"
    ],
