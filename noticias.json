@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T14:30:28.090Z",
+ "generado": "2026-11-30T14:40:27.501Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 150,
-    "leidas": 60,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,51 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/huachipato-terminal-portuario-contrato-cementos-biobio.html",
+   "titulo": "Huachipato Terminal Portuario se adjudica contrato con Cementos Bío Bío para movilizar 200 mil toneladas anuales de clínker",
+   "resumen": "El acuerdo tendrá una duración de cinco años y contempla nuevas inversiones en el terminal, fortaleciendo sus capacidades operacionales y su oferta de servicios para distintos sectores productivos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/HTP1-e1796049487101.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T14:40:27.501Z",
+   "visto": "2026-11-30T14:40:27.501Z",
+   "cats": [
+    "regional",
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/11/30/el-manto-de-mis-estrellas-tatiana-kutz-transforma-el-dolor-de-la-perdida-en-un-libro-de-esperanza-sanacion-y-crecimiento-personal",
+   "titulo": "“El manto de mis estrellas”: Tatiana Kutz transforma el dolor de la pérdida en un libro de esperanza, sanación y crecimiento personal",
+   "resumen": "Los sábados y domingos, entre las seis de la mañana y el mediodía, Tatiana Kutz se sentaba a escribir. Esa rutina, sostenida durante meses, terminó en julio de 2025 con el texto completo de «El manto de mis estrellas», un libro sobre el duelo que presentó el…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/libro.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-11-30T14:40:27.501Z",
+   "visto": "2026-11-30T14:40:27.501Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/30/concejales-de-tome-cuestionan-a-alcalde-por-anular-cuatro-multas-contraloria-inicio-sumario.shtml",
+   "titulo": "Concejales de Tomé cuestionan a alcalde por anular cuatro multas: Contraloría inició sumario",
+   "resumen": "Los concejales de Tomé calificaron como grave que el alcalde Ítalo Cáceres haya dejado sin efecto cuatro multas cursadas por...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7037180-foto-contexto-nota-bbcl-2.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-11-30T14:39:56.000Z",
+   "visto": "2026-11-30T14:40:27.501Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/11/30/gran-concepcion-este-1-de-diciembre-inicia-marcha-blanca-del-pago-electronico-en-micros-parte-este-1-de-diciembre",
    "titulo": "Pago electrónico en Gran Concepción: este 1 de diciembre inicia marcha blanca",
@@ -1806,20 +1851,6 @@
    "visto": "2026-11-27T18:00:28.844Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/27/fiscalia-pedira-aumentar-cautelar-para-dueno-de-empresas-talcamo-imputado-por-estafa.shtml",
-   "titulo": "Fiscalía pedirá aumentar cautelar para dueño de empresas Talcamo imputado por estafa",
-   "resumen": "La fiscal que investiga una millonaria estafa en Florida, región del Bío Bío, en relación a casi...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7035148-fiscalia.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-27T17:55:14.000Z",
-   "visto": "2026-11-27T18:00:28.844Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
