@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T22:50:26.842Z",
+ "generado": "2026-11-30T23:00:33.385Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 66,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/11/30/incendio-afecta-a-instituto-gea-de-la-universidad-de-concepcion",
+   "titulo": "Un incendio causa daños en instalaciones del Instituto Gea de la Universidad de Concepción",
+   "resumen": "Un incendio afecta durante la tarde de este lunes al Instituto de Geología Económica Aplicada (GEA) de la Universidad de Concepción, en la región del Bío Bío. Según antecedentes reunidos por Radio Bío Bío, al menos 10 compañías de Bomberos están desplegadas…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/incendio-gea-udec-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-11-30T23:00:33.385Z",
+   "visto": "2026-11-30T23:00:33.385Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/30/incendio-afecta-a-instituto-gea-de-la-universidad-de-concepcion.shtml",
    "titulo": "Incendio afecta a dependencias del Instituto Gea de la Universidad de Concepción",
