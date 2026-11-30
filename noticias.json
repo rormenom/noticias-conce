@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T16:50:25.361Z",
+ "generado": "2026-11-30T17:00:32.581Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 62,
+    "enlaces": 153,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/nano-diaz-nos-queda-una-posibilidad-para-cumplir-el-sueno.html",
+   "titulo": "“Nano” Díaz: “Nos queda una posibilidad para cumplir el sueño”",
+   "resumen": "Técnico lila fue tajante en asegurar que fueron \"un desastre\" ante Universidad de Chile, alabó a Larrivey en su último juego en Collao y aseguró que contra Limache buscarán el boleto a una Sudamericana.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Fernando-D%C3%ADaz-e1796057468328.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T17:00:32.581Z",
+   "visto": "2026-11-30T17:00:32.581Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/vial-denuncia-fiscalia-anfa-senado.html",
    "titulo": "Vial presenta denuncia en Fiscalía, va a Anfa y expone caso en el Senado",
@@ -1756,20 +1770,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/28/cinco-atletas-del-biobio-viajaron-para-buscar-medallas-en-guayaquil.html",
-   "titulo": "Cinco atletas del Biobío viajaron para buscar medallas en Guayaquil",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-16-atletismo-de-Biob%C3%ADo-competira-en-Sudamericano-Escolar-foto-ind-e1795826815394.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-28T08:40:20.542Z",
-   "visto": "2026-11-28T08:40:20.542Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/11/28/machuca-gufi-y-los-tetas-encabezan-la-cuarta-edicion-del-festival-feriosa.html",
    "titulo": "Machuca, Gufi y Los Tetas encabezan la cuarta edición del Festival Feriosa",
    "resumen": "El evento familiar se desplegará durante tres jornadas en el Parque Bicentenario, con 17 artistas y bandas que recorrerán distintos estilos y generaciones. La propuesta también contempla cervecerías, gastronomía y emprendimientos locales, con entrada…",
@@ -1794,6 +1794,20 @@
    "visto": "2026-11-28T08:40:20.542Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/28/cinco-atletas-del-biobio-viajaron-para-buscar-medallas-en-guayaquil.html",
+   "titulo": "Cinco atletas del Biobío viajaron para buscar medallas en Guayaquil",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-16-atletismo-de-Biob%C3%ADo-competira-en-Sudamericano-Escolar-foto-ind-e1795826815394.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-28T08:40:20.542Z",
+   "visto": "2026-11-28T08:40:20.542Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
