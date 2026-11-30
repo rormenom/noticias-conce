@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T19:10:21.446Z",
+ "generado": "2026-11-30T19:30:26.655Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 65,
+    "enlaces": 152,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,70 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 5,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/11/30/alcalde-de-tome-italo-caceres-agradece-inicio-de-sumario-de-contraloria-por-cuatro-multas-anuladas",
+   "titulo": "Ítalo Cáceres valora que Contraloría iniciara un sumario por la anulación de cuatro multas en Tomé",
+   "resumen": "Continúan las reacciones al sumario dispuesto por la Contraloría contra el alcalde de Tomé, Italo Cáceres, luego de que anulara cuatro multas por estacionar indebidamente e impidiera que los partes fueran remitidos al Juzgado de Policía Local. La…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/redes-sociales-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-11-30T19:30:26.655Z",
+   "visto": "2026-11-30T19:30:26.655Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/11/30/cinco-tecnicos-y-refuerzos-al-debe-un-desglose-al-fugaz-descenso-de-udec-en-liga-de-primera",
+   "titulo": "Cinco técnicos y refuerzos insuficientes: las claves del breve paso de UdeC por la Liga de Primera",
+   "resumen": "Tras perder 2-1 frente a Unión La Calera en la penúltima jornada de la Liga de Primera 2026, la Universidad de Concepción (UdeC) selló su doloroso regreso a la Primera B, cerrando así una breve etapa en la máxima categoría del fútbol chileno. Solo un año…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/udec-foto-de-contexto-por-descenso.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-11-30T19:30:26.655Z",
+   "visto": "2026-11-30T19:30:26.655Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/11/30/ataque-de-dos-dogos-argentinos-en-laguna-redonda-deja-a-un-hombre-y-dos-mascotas-lesionadas",
+   "titulo": "Ataque de dos dogos argentinos en Laguna Redonda deja a un hombre y dos mascotas lesionadas",
+   "resumen": "Desde la agrupación Huellitas Conce aseguraron que existen reportes de ataques protagonizados por los mismos perros desde 2025, por lo que solicitaron la intervención de las autoridades. Momentos de angustia vivieron transeúntes durante la tarde de este…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/Diseno-sin-titulo-8.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-11-30T19:30:26.655Z",
+   "visto": "2026-11-30T19:30:26.655Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/30/ana-narvaez-dinamarca-rompe-barrera-historica-y-se-convierte-en-la-primera-rectora-de-la-ucsc.shtml",
+   "titulo": "Ana Narváez Dinamarca rompe barrera histórica y se convierte en la primera rectora de la UCSC",
+   "resumen": "La Universidad Católica de la Santísima Concepción (UCSC) tendrá por primera vez a una mujer en su rectoría. Se trata...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7037649-foto-contexto-nota-bbcl-5.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-11-30T19:21:31.000Z",
+   "visto": "2026-11-30T19:30:26.655Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/30/cinco-tecnicos-y-refuerzos-al-debe-un-desglose-al-fugaz-descenso-de-udec-en-liga-de-primera.shtml",
    "titulo": "Cinco técnicos y refuerzos al ’debe’: un desglose al fugaz descenso de UdeC en Liga de Primera",
@@ -1726,20 +1783,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/28/conductor-de-micro-ebrio-choco-en-talcahuano-marco-157-en-alcotest-y-llevaba-mas-de-10-pasajeros.shtml",
-   "titulo": "Conductor de micro ebrio chocó en Talcahuano: marcó 1,57 en alcotest y llevaba más de 10 pasajeros",
-   "resumen": "Un conductor de un taxibús de la línea Ruta del Mar fue detenido tras protagonizar un accidente de tránsito mientras...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7035819-foto-contexto-nota-bbcl-2026-11-28t113656-355.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-28T14:38:44.000Z",
-   "visto": "2026-11-28T14:40:21.055Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.elconquistadorconcepcion.cl/2026/11/28/programa-de-apoyo-al-emprendimiento-de-colbun-celebro-15-anos-con-mas-de-900-graduados/",
    "titulo": "Programa de apoyo al emprendimiento de Colbún celebró 15 años con más de 900 graduados",
    "resumen": "En Concepción.",
@@ -1751,20 +1794,6 @@
    "cats": [
     "regional",
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/11/28/apicultores-de-santa-barbara-forman-cooperativa-para-potenciar-la-produccion-de-miel/",
-   "titulo": "Apicultores de Santa Bárbara forman cooperativa para potenciar la producción de miel",
-   "resumen": "Con apoyo de CMPC",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/11/STABARBARA2-300x225.jpg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-11-28T13:42:38.000Z",
-   "visto": "2026-11-30T08:50:22.085Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -2739,20 +2768,6 @@
    "visto": "2026-11-25T20:20:19.987Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/25/olimpiadas-educacion-especial-biobio.html",
-   "titulo": "Inclusión y deporte: realizan Olimpiadas de Centros Laborales de Educación Especial en el Biobío",
-   "resumen": "La instancia, realizada en el Estadio Ester Roa Rebolledo de Concepción, buscó promover el deporte, la vida sana y la inclusión entre las comunidades educativas de centros laborales y establecimientos especiales.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/WhatsApp-Image-2026-11-24-at-12.03.45-PM-1.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-25T19:30:25.446Z",
-   "visto": "2026-11-25T19:30:25.446Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
