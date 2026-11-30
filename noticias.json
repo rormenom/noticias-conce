@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T13:50:23.834Z",
+ "generado": "2026-11-30T14:00:32.948Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
-    "leidas": 61,
+    "enlaces": 148,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 6,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/11/30/comite-ministros-revisa-tierras-raras-penco.html",
+   "titulo": "Comité de Ministros revisa este lunes reclamaciones contra proyecto de tierras raras de Aclara en Penco",
+   "resumen": "A partir de las 16:00 horas de este lunes 30 de noviembre, la instancia analizará tres recursos vinculados a la participación ciudadana del denominado Módulo Penco, iniciativa de US$240 millones que obtuvo su Resolución de Calificación Ambiental favorable en…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-11-concentrado-de-tierras-raras-foto-Aclara.jpg-e1796046463330.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T14:00:32.948Z",
+   "visto": "2026-11-30T14:00:32.948Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/11/30/bailar-es-para-todos-fiesta-inclusiva-reunira-a-jovenes-en-concepcion-para-celebrar-la-diversidad-y-la-inclusion",
+   "titulo": "“Bailar es para todos”: fiesta inclusiva reunirá a jóvenes en Concepción para celebrar la diversidad y la inclusión",
+   "resumen": "El jueves 10 de diciembre se realizará una nueva versión de Bailar es para todos, actividad dirigida a jóvenes en situación de discapacidad desde los 15 años. Sobre la iniciativa conversaron la directora del Centro Integral Los Aromos de Fundación Coanil,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/WhatsApp-Image-2026-11-27-at-10.45.07-AM-2.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-11-30T14:00:32.948Z",
+   "visto": "2026-11-30T14:00:32.948Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/altas-temperaturas-biobio-calor.html",
    "titulo": "Calor en Biobío: temperaturas alcanzarían los 32° este jueves",
@@ -1819,20 +1847,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-11-27T17:04:33.000Z",
    "visto": "2026-11-27T17:10:21.910Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/11/27/emprendedora-angelina-gana-revolucion-maderera.html",
-   "titulo": "Emprendedora de Los Ángeles gana concurso con muebles fabricados de cartón",
-   "resumen": "La iniciativa utiliza cartón corrugado e impresión 3D para fabricar muebles modulares.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Fernanda-Cid-1.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-27T16:20:21.508Z",
-   "visto": "2026-11-27T16:20:21.508Z",
    "cats": [
     "regional"
    ],
