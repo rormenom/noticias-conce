@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T19:40:23.133Z",
+ "generado": "2026-11-30T19:50:22.941Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
+    "enlaces": 153,
     "leidas": 66,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,35 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/30/perros-dogos-argentinos-atacan-a-hombre-y-sus-dos-mascotas-en-laguna-redonda-en-concepcion.shtml",
+   "titulo": "Perros dogos argentinos atacan a hombre y sus dos mascotas en Laguna Redonda en Concepción",
+   "resumen": "Dos perros dogos argentinos atacaron a transeúntes y sus mascotas en el sector de Laguna Redonda en Concepción, en la...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7037501-ataque-perros-perros-dogos-argentinos-.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-11-30T19:48:37.000Z",
+   "visto": "2026-11-30T19:50:22.941Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.radioudec.cl/mawida-el-juego-de-mesa-penquista-que-ensena-a-reforestar-y-recuperar-ecosistemas/",
+   "titulo": "Mawida: el juego de mesa penquista que enseña a reforestar y recuperar ecosistemas",
+   "resumen": "Con enfoque educativo, la editorial local Pudú Juegos presentó un […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/11/DSC4307-768x512.jpg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-11-30T19:45:50.000Z",
+   "visto": "2026-11-30T19:50:22.941Z",
+   "cats": [
+    "cultura",
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/11/30/alcalde-de-tome-italo-caceres-agradece-inicio-de-sumario-de-contraloria-por-cuatro-multas-anuladas",
    "titulo": "Ítalo Cáceres valora que Contraloría iniciara un sumario por la anulación de cuatro multas en Tomé",
@@ -1749,34 +1778,6 @@
    "fuenteId": "tvu",
    "fecha": "2026-11-28T16:10:20.379Z",
    "visto": "2026-11-28T16:10:20.379Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/28/corte-ordena-a-municipalidad-de-lota-devolver-al-fisco-410-millones-por-fondos-no-justificados",
-   "titulo": "La Corte exige a Municipalidad de Lota reintegrar al fisco $410 millones por recursos cuyo uso no fue acreditado",
-   "resumen": "La Corte de Apelaciones de Santiago ratificó la obligación de la Municipalidad de Lota de reintegrar al fisco 410 millones de pesos correspondientes a fondos del Fondo de Apoyo a la Educación Pública, asignados en 2016 y cuya utilización no fue acreditada. El…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/municipalidad-lota-fondos-fisco.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-28T15:00:00.000Z",
-   "visto": "2026-11-29T00:10:21.142Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/28/rescatan-a-madre-e-hijo-que-habian-caido-al-rio-laja-en-san-rosendo",
-   "titulo": "Madre e hijo son rescatados tras caer al Río Laja, en San Rosendo",
-   "resumen": "Una mujer de 32 años y su hijo, de 9, fueron rescatados del río Laja, en la comuna de San Rosendo, cuando estaban en una situación crítica y a punto de ahogarse, informó Radio Bío Bío. Funcionarios de Carabineros del retén San Rosendo ingresaron al agua y…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/rio-laja-rescate.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-28T15:00:00.000Z",
-   "visto": "2026-11-29T00:20:21.936Z",
    "cats": [
     "regional"
    ],
