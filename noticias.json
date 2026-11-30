@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T08:40:21.021Z",
+ "generado": "2026-11-30T08:50:22.085Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 10,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 50,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -110,6 +110,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/trenes-biobio-carga-pasajeros.html",
+   "titulo": "Trenes del Biobío: gremios advierten brechas ante el aumento de pasajeros",
+   "resumen": "El aumento de usuarios abre dudas sobre la capacidad ferroviaria para mantener el permanente traslado de carga.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-14-ESPECIAL-tren-de-carga-foto-Fepasa.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T08:40:21.021Z",
+   "visto": "2026-11-30T08:40:21.021Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/11/30/republicanos-del-biobio-aseguran-tener-buena-relacion-con-el-resto-de-la-derecha-en-la-zona.html",
    "titulo": "Republicanos del Biobío aseguran tener buena relación con el resto de la derecha en la zona",
    "resumen": "La base regional de la principal colectividad de Gobierno abordó las diferencias surgidas en el oficialismo, rechazando los dichos de Agustín Romero y recalcando la colaboración entre las tiendas del sector.",
@@ -128,20 +142,6 @@
    "titulo": "7 destinos cerca de Concepción para aprovechar las vacaciones",
    "resumen": "Playas, parques, caletas y recorridos patrimoniales son parte de las opciones para escapar de la rutina sin alejarse mucho de casa y a valores 100% accesibles. Se encuentran a un máximo aproximado de menos de una hora y media en vehículo desde la capital…",
    "imagen": "https://assets.diarioconcepcion.cl/2026/09/mejoran-camino-acceso-desembocadura-rio-biobio-e1790115860449.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T08:40:21.021Z",
-   "visto": "2026-11-30T08:40:21.021Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/trenes-biobio-carga-pasajeros.html",
-   "titulo": "Trenes del Biobío: gremios advierten brechas ante el aumento de pasajeros",
-   "resumen": "El aumento de usuarios abre dudas sobre la capacidad ferroviaria para mantener el permanente traslado de carga.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-14-ESPECIAL-tren-de-carga-foto-Fepasa.jpg.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T08:40:21.021Z",
@@ -645,6 +645,20 @@
    "local": true
   },
   {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/11/29/cmpc-fortalece-la-gestion-del-riesgo-y-prevencion-de-incendios/",
+   "titulo": "CMPC fortalece la gestión del riesgo y prevención de incendios",
+   "resumen": "Capacitando a equipos de 20 municipios del Biobío y La Araucanía.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/11/CMPC-capacita-municipios--300x200.jpg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-11-29T13:38:12.000Z",
+   "visto": "2026-11-30T08:50:22.085Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/29/alcalde-de-tome-anulo-4-partes-cursados-durante-grabacion-de-comercial-contraloria-ordeno-sumario.shtml",
    "titulo": "Alcalde de Tomé anuló 4 partes cursados durante grabación de comercial: Contraloría ordenó sumario",
    "resumen": "El alcalde de Tomé, Ítalo Cáceres Lizama, será investigado por la Contraloría, luego de que el organismo constatara que cuatro...",
@@ -996,6 +1010,35 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-11-28T14:38:44.000Z",
    "visto": "2026-11-28T14:40:21.055Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/11/28/programa-de-apoyo-al-emprendimiento-de-colbun-celebro-15-anos-con-mas-de-900-graduados/",
+   "titulo": "Programa de apoyo al emprendimiento de Colbún celebró 15 años con más de 900 graduados",
+   "resumen": "En Concepción.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/11/gss-3402-300x200.jpg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-11-28T13:46:06.000Z",
+   "visto": "2026-11-30T08:50:22.085Z",
+   "cats": [
+    "regional",
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/11/28/apicultores-de-santa-barbara-forman-cooperativa-para-potenciar-la-produccion-de-miel/",
+   "titulo": "Apicultores de Santa Bárbara forman cooperativa para potenciar la producción de miel",
+   "resumen": "Con apoyo de CMPC",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/11/STABARBARA2-300x225.jpg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-11-28T13:42:38.000Z",
+   "visto": "2026-11-30T08:50:22.085Z",
    "cats": [
     "regional"
    ],
@@ -1778,20 +1821,6 @@
    "visto": "2026-11-27T11:30:24.825Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/27/un-75-de-avance-lleva-el-plan-regional-de-cortafuegos-en-el-bio-bio.shtml",
-   "titulo": "Un 75% de avance lleva el Plan Regional de Cortafuegos en el Bío Bío",
-   "resumen": "Un 75% de avance lleva el Plan Regional de Cortafuegos, el cual pretende realizar cortafuegos en 800 kilómetros de carreteras...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7034330-cortafuegos.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-27T11:06:13.000Z",
-   "visto": "2026-11-27T11:10:22.104Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -2610,21 +2639,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-11-25T09:10:21.025Z",
    "visto": "2026-11-25T09:10:21.025Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/25/robo-a-bci-fiscal-jefe-del-bio-bio-desmiente-a-seremi-y-niega-haber-informado-avances-en-indagatoria",
-   "titulo": "Robo a BCI: Fiscal jefe del Biobío rechaza dichos de la Seremi sobre avances de la investigación",
-   "resumen": "Una nueva controversia se instaló en el Bío Bío, esta vez entre el Ministerio de Seguridad y la Fiscalía Regional. El fiscal jefe del Ministerio Público en la zona negó tajantemente lo señalado por el seremi de Seguridad, quien el día anterior afirmó que…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/capturas-cedidos-por-robo-a-bci-fiscal-jefe-del-bio-bio-desmiente-a-seremi-y-niega-haber-informado-avances-en-indagatoria.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-25T08:50:21.305Z",
-   "visto": "2026-11-25T08:50:21.305Z",
    "cats": [
     "regional",
     "politica"
