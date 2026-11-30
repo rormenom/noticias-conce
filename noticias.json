@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T17:40:25.690Z",
+ "generado": "2026-11-30T18:20:24.320Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 3,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -47,7 +47,7 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 21,
+    "enlaces": 20,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
-    "leidas": 62,
+    "enlaces": 151,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/mujeres-en-la-mineria-charla.html",
+   "titulo": "Mujeres en la Minería: encuentro aborda desafíos y oportunidades de desarrollo en la industria",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/WhatsApp-Image-2026-11-30-at-1.39.26-PM.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T18:20:24.320Z",
+   "visto": "2026-11-30T18:20:24.320Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/30/carreras-alta-empleabilidad-udec.html",
    "titulo": "Vocaciones con futuro: las carreras menos conocidas de la UdeC con alta empleabilidad",
@@ -1755,20 +1769,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/28/bio-bio-supera-el-10-de-desempleo-y-sigue-entre-las-regiones-con-peores-cifras-del-pais.shtml",
-   "titulo": "Bío Bío supera el 10% de desempleo y sigue entre las regiones con peores cifras del país",
-   "resumen": "La región del Bío Bío registró una tasa de desempleo de 10,6% durante el trimestre agosto-octubre, manteniéndose por sobre el...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7035757-foto-contexto-nota-bbcl-2026-11-28t095740-691.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-28T12:59:05.000Z",
-   "visto": "2026-11-28T13:00:28.181Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/11/28/oficio-de-la-armada-fija-remuneracion-desde-octubre-a-seremi-del-trabajo-autoridad-niega-doble-sueldo.html",
    "titulo": "Oficio de la Armada fija remuneración desde octubre a seremi del Trabajo: autoridad niega doble sueldo",
    "resumen": "Documentos oficiales y declaraciones mantienen abiertas dudas sobre relación de la secretaria ministerial con la entidad castrense.",
@@ -2185,21 +2185,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/11/27/ley-sala-cuna-universal-impacto-empleo-femenino-biobio.html",
-   "titulo": "Gobierno prevé que Sala Cuna facilitará ingreso laboral de 11 mil cuidadoras en el Biobío",
-   "resumen": "La iniciativa beneficiará inicialmente a cerca de 15 mil mujeres en la región y tendrá una implementación gradual de cuatro años. Mientras el Observatorio Laboral proyecta un aumento del 13,5 % en la fuerza de trabajo, vecinas y sindicatos valoran el fin de…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-12-sala-cuna-foto-cedida.jpg-e1795741648470.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-27T08:40:20.233Z",
-   "visto": "2026-11-27T08:40:20.233Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/11/27/escenika-cumple-19-anos-y-reunira-cuatro-propuestas-de-danza-y-teatro-en-el-biobio.html",
    "titulo": "Escénika cumple 19 años y reunirá cuatro propuestas de danza y teatro en el Biobío",
    "resumen": "El encuentro organizado por Balmaceda Arte Joven contempla funciones para estudiantes y presentaciones abiertas a la comunidad, con obras que abordan desde las experiencias personales hasta la memoria de figuras y colectivos de relevancia social. Con entrada…",
@@ -2252,6 +2237,21 @@
    "visto": "2026-11-27T08:40:20.233Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/11/27/ley-sala-cuna-universal-impacto-empleo-femenino-biobio.html",
+   "titulo": "Gobierno prevé que Sala Cuna facilitará ingreso laboral de 11 mil cuidadoras en el Biobío",
+   "resumen": "La iniciativa beneficiará inicialmente a cerca de 15 mil mujeres en la región y tendrá una implementación gradual de cuatro años. Mientras el Observatorio Laboral proyecta un aumento del 13,5 % en la fuerza de trabajo, vecinas y sindicatos valoran el fin de…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-12-sala-cuna-foto-cedida.jpg-e1795741648470.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-27T08:40:20.233Z",
+   "visto": "2026-11-27T08:40:20.233Z",
+   "cats": [
+    "regional",
+    "politica"
    ],
    "local": true
   },
