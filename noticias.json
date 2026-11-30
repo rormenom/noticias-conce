@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T09:30:25.032Z",
+ "generado": "2026-11-30T09:40:23.138Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
@@ -167,10 +167,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/particulares-construyen-zona-enfermeria-y-salvavidas-en-ramuntcho-municipalidad-solicito-su-demolicion.html",
-   "titulo": "Particulares construyen zona enfermería y salvavidas en Ramuntcho: Municipalidad solicitó su demolición",
-   "resumen": "Desde la casa edilicia otorgaron 10 días para deshacer la estructura. En caso contrario, procederán con acciones legales.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-5-ramuncho-fiscalizacion-foto-municipalidad-de-hualpen.jpg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/de-residuo-forestal-a-panel-aislante-como-nacio-aislacor-desde-el-biobio.html",
+   "titulo": "De residuo forestal a panel aislante: cómo nació Aislacor desde el Biobío",
+   "resumen": "El proyecto surgió de la corteza de eucalipto y avanzó mediante transferencia tecnológica con la UDT de la Universidad de Concepción.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-12-aislacor-foto-udt-udec.png",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T08:40:21.021Z",
@@ -181,10 +181,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/de-residuo-forestal-a-panel-aislante-como-nacio-aislacor-desde-el-biobio.html",
-   "titulo": "De residuo forestal a panel aislante: cómo nació Aislacor desde el Biobío",
-   "resumen": "El proyecto surgió de la corteza de eucalipto y avanzó mediante transferencia tecnológica con la UDT de la Universidad de Concepción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-12-aislacor-foto-udt-udec.png",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/particulares-construyen-zona-enfermeria-y-salvavidas-en-ramuntcho-municipalidad-solicito-su-demolicion.html",
+   "titulo": "Particulares construyen zona enfermería y salvavidas en Ramuntcho: Municipalidad solicitó su demolición",
+   "resumen": "Desde la casa edilicia otorgaron 10 días para deshacer la estructura. En caso contrario, procederán con acciones legales.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-5-ramuncho-fiscalizacion-foto-municipalidad-de-hualpen.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T08:40:21.021Z",
@@ -1727,6 +1727,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/11/27/desocupacion-biobio-trimestre-agosto-octubre.html",
+   "titulo": "Desocupación en Biobío alcanzó el 10,6% en el trimestre agosto-octubre",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/06/pag-12-foto-secundaria-cesantia-foto-raphael.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-27T15:00:00.000Z",
+   "visto": "2026-11-30T09:40:23.138Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/27/postulaciones-tarjeta-banco-materiales-biobio.html",
    "titulo": "Plazo vence el miércoles 9 de diciembre: llaman a familias del Biobío a postular a subsidios para arreglos del hogar",
    "resumen": "La convocatoria nacional dispone de 20 mil cupos y permite financiar materiales para reparaciones de baja complejidad en techumbres, baños, pisos y cierres perimetrales. El trámite se realiza en línea en minvu.cl con RUT y Clave Única.",
@@ -1822,20 +1836,6 @@
    "visto": "2026-11-27T13:00:29.846Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/27/talcahuano-vecinos-de-leonor-mascayano-se-manifiestan-por-riesgo-sanitario-ante-rebalses-de-aguas-servidas",
-   "titulo": "\"Vivimos con excrementos en nuestro alrededor\": vecinos de Leonor Mascayano se manifiestan por riesgo sanitario ante rebalses",
-   "resumen": "Residentes de la población Leonor Mascayano, en la comuna de Talcahuano, volvieron a movilizarse para exigir soluciones estructurales frente a los recurrentes rebalses de aguas servidas que afectan al sector, una problemática que los habitantes denuncian…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/WhatsApp-Image-2026-11-27-at-08.56.24-e1795780671845.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-27T12:50:19.610Z",
-   "visto": "2026-11-27T12:50:19.610Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
