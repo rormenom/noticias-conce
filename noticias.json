@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T22:40:21.516Z",
+ "generado": "2026-11-30T22:50:26.842Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
+    "enlaces": 154,
     "leidas": 66,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/30/incendio-afecta-a-instituto-gea-de-la-universidad-de-concepcion.shtml",
+   "titulo": "Incendio afecta a dependencias del Instituto Gea de la Universidad de Concepción",
+   "resumen": "Un incendio se registra la tarde de este lunes en las instalaciones del Instituto de Geología Económica Aplicada (GEA) de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7038009-ahora-288.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-11-30T22:42:24.000Z",
+   "visto": "2026-11-30T22:50:26.842Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/medio-ambiente-cyt/2026/11/30/el-mar-frente-al-bio-bio-marca-record-de-calor-hasta-3-c-sobre-lo-normal-desde-agosto.shtml",
    "titulo": "El mar frente al Bío Bío marca récord de calor: hasta 3 °C sobre lo normal desde agosto",
