@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T15:30:26.149Z",
+ "generado": "2026-11-30T15:40:24.152Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 4,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
-    "leidas": 60,
+    "enlaces": 151,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 35,
+    "enlaces": 34,
     "leidas": 6,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/11/30/tierras-raras-en-nacimiento-mineria-descarta-explotacion-en-curso-y-comunidades-indigenas-acusan-ocultamiento-de-informacion",
+   "titulo": "Tierras raras en Nacimiento: Minería descarta explotación en curso y comunidades indígenas acusan ocultamiento de información",
+   "resumen": "La preocupación por los proyectos de tierras raras en Nacimiento continúa generando cuestionamientos entre las comunidades indígenas y habitantes de la comuna, quienes advierten sobre eventuales consecuencias medioambientales y para la salud de la población.…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/17161D524C434D6D15150F55504944731F161F18524240771311-1024x576-1.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-11-30T15:40:24.152Z",
+   "visto": "2026-11-30T15:40:24.152Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/ruta-itata-restricciones-desmontaje-pasarela-roa.html",
    "titulo": "Corte total y restricciones de tránsito nocturnas por desmontaje de pasarela Roa en la Ruta del Itata",
@@ -986,20 +1000,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/11/29/cierran-ultima-causa-por-el-estallido-social-en-la-region-del-bio-bio-4-condenas-de-265-denuncias",
-   "titulo": "La justicia cierra la última causa del estallido social en el Bío Bío, con cuatro condenas entre 265 denuncias",
-   "resumen": "El Tribunal Oral de Concepción absolvió al sargento segundo Felipe Molina, quien enfrentaba cargos por apremios ilegítimos y lesiones graves contra un joven que tenía 17 años cuando ocurrieron los hechos, el 21 de octubre de 2019, durante el estallido social…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/cierran-ultima-causa-por-el-estallido-social-en-la-region-del-bio-bio_-4-condenas-de-265-denuncias.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-29T22:10:20.763Z",
-   "visto": "2026-11-29T22:10:20.763Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/11/29/hinchas-de-la-u-se-infiltraron-en-partido-ante-concepcion-duelo-se-autorizo-solo-con-publico-local",
    "titulo": "Aficionados de La U ingresaron al duelo ante Concepción, autorizado únicamente para hinchas locales",
    "resumen": "Más de dos mil seguidores de La U llegaron este domingo al partido frente a Deportes Concepción, correspondiente a la fecha 29 de la Liga de Primera y disputado en el Estadio Ester Roa Rebolledo. Los hinchas azules ocuparon el sector Galería Norte del recinto…",
@@ -1010,6 +1010,20 @@
    "visto": "2026-11-29T22:10:20.763Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/11/29/cierran-ultima-causa-por-el-estallido-social-en-la-region-del-bio-bio-4-condenas-de-265-denuncias",
+   "titulo": "La justicia cierra la última causa del estallido social en el Bío Bío, con cuatro condenas entre 265 denuncias",
+   "resumen": "El Tribunal Oral de Concepción absolvió al sargento segundo Felipe Molina, quien enfrentaba cargos por apremios ilegítimos y lesiones graves contra un joven que tenía 17 años cuando ocurrieron los hechos, el 21 de octubre de 2019, durante el estallido social…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/cierran-ultima-causa-por-el-estallido-social-en-la-region-del-bio-bio_-4-condenas-de-265-denuncias.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-11-29T22:10:20.763Z",
+   "visto": "2026-11-29T22:10:20.763Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1807,20 +1821,6 @@
    "visto": "2026-11-27T22:50:21.359Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/27/filas-confusion-tarjetas-electronicas-concepcion.html",
-   "titulo": "Largas filas y confusión por horarios marcan apertura de punto de venta de tarjetas electrónicas en Concepción",
-   "resumen": "Personas de la tercera edad indicaron estar desde las 7:00 horas en la fila. Desde las autoridades hicieron un llamado a la calma, puesto que el proceso de adquisición durará tres meses.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/WEB-fila-para-tarjeta-electronica-de-microbuses-foto-Manuel-Mena.jpg-e1795815157882.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-27T21:50:20.764Z",
-   "visto": "2026-11-27T21:50:20.764Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -2710,20 +2710,6 @@
    "fuenteId": "conquistador",
    "fecha": "2026-11-25T15:48:49.000Z",
    "visto": "2026-11-25T16:00:35.070Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/25/siete-de-la-zona-entre-los-mejores-del-ano-que-posibilidades-tienen-de-ganar.html",
-   "titulo": "Siete de la zona entre los mejores del año: ¿Qué posibilidades tienen de ganar?",
-   "resumen": "Nominación al \"Once Ideal\" de la temporada futbolera incluye 2 figuras de Huachipato y 5 de D. Concepción. Tres de ellos son delanteros y en el arco habrá pelea entre el \"1\" lila y su vecino acerero.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Fotos-para-web-37-1.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-25T15:40:22.292Z",
-   "visto": "2026-11-25T15:40:22.292Z",
    "cats": [
     "deportes"
    ],
