@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T12:00:30.672Z",
+ "generado": "2026-11-30T12:10:24.112Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
+    "enlaces": 152,
     "leidas": 62,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,35 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/30/jinete-y-su-caballo-mueren-atropellados-por-conductor-que-estaba-bajo-efectos-del-alcohol-en-quilleco.shtml",
+   "titulo": "Jinete y su caballo mueren atropellados por conductor que estaba bajo efectos del alcohol en Quilleco",
+   "resumen": "Un jinete y su caballo murieron atropellados por un conductor que transitaba bajo los efectos del alcohol en la comuna...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7036935-contexto-pexels-4.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-11-30T12:04:06.000Z",
+   "visto": "2026-11-30T12:10:24.112Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/30/sindicato-de-trabajadores-de-huachipato-pide-nulidad-de-arriendos-suscritos-por-exdirigentes.shtml",
+   "titulo": "Sindicato de Trabajadores de Huachipato pide nulidad de arriendos suscritos por exdirigentes",
+   "resumen": "Dos nuevas acciones legales presentó el Sindicato Número 1 de Huachipato, pidiendo dejar sin efecto contratos de arriendos de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7036917-huachipato.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-11-30T12:01:26.000Z",
+   "visto": "2026-11-30T12:10:24.112Z",
+   "cats": [
+    "regional",
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/11/30/ohiggins-cobresal-y-la-calera-pelearan-descenso-a-la-b-en-ultima-fecha-que-resultados-necesitan",
    "titulo": "O’Higgins, Cobresal y La Calera definirán su permanencia en Primera División en la última fecha",
@@ -293,10 +322,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/de-residuo-forestal-a-panel-aislante-como-nacio-aislacor-desde-el-biobio.html",
-   "titulo": "De residuo forestal a panel aislante: cómo nació Aislacor desde el Biobío",
-   "resumen": "El proyecto surgió de la corteza de eucalipto y avanzó mediante transferencia tecnológica con la UDT de la Universidad de Concepción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-12-aislacor-foto-udt-udec.png",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/trenes-biobio-carga-pasajeros.html",
+   "titulo": "Trenes del Biobío: gremios advierten brechas ante el aumento de pasajeros",
+   "resumen": "El aumento de usuarios abre dudas sobre la capacidad ferroviaria para mantener el permanente traslado de carga.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-14-ESPECIAL-tren-de-carga-foto-Fepasa.jpg.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T08:40:21.021Z",
@@ -307,10 +336,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/trenes-biobio-carga-pasajeros.html",
-   "titulo": "Trenes del Biobío: gremios advierten brechas ante el aumento de pasajeros",
-   "resumen": "El aumento de usuarios abre dudas sobre la capacidad ferroviaria para mantener el permanente traslado de carga.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-14-ESPECIAL-tren-de-carga-foto-Fepasa.jpg.jpeg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/de-residuo-forestal-a-panel-aislante-como-nacio-aislacor-desde-el-biobio.html",
+   "titulo": "De residuo forestal a panel aislante: cómo nació Aislacor desde el Biobío",
+   "resumen": "El proyecto surgió de la corteza de eucalipto y avanzó mediante transferencia tecnológica con la UDT de la Universidad de Concepción.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-12-aislacor-foto-udt-udec.png",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T08:40:21.021Z",
@@ -1810,20 +1839,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/11/27/pago-electronico-en-micros-con-extensas-filas-abrio-centro-de-atencion-en-concepcion-para-obtener-tarjeta",
-   "titulo": "Pago electrónico en micros: con extensas filas abrió centro de atención en Concepción para obtener tarjeta",
-   "resumen": "Con extensas filas, compuestas principalmente por adultos mayores, inició su funcionamiento este viernes en el centro de Concepción uno de los centros de atención a usuarios del nuevo sistema de recaudo electrónico del transporte público del Gran Concepción.…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/WhatsApp-Image-2026-11-27-at-12.02.19-e1795791953781.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-27T15:10:23.777Z",
-   "visto": "2026-11-27T15:10:23.777Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/11/27/organizacion-de-ddhh-acusa-al-gobierno-de-facilitar-libertad-de-cinco-exagentes-del-dictador-pinochet",
    "titulo": "Organización de derechos humanos denuncia que el gobierno permitió liberar a cinco exagentes de Pinochet",
    "resumen": "En los últimos meses, al menos cinco antiguos agentes de la dictadura cívico-militar de Augusto Pinochet han accedido a la libertad anticipada. La situación ha generado críticas de organizaciones de derechos humanos al gobierno de José Antonio Kast, por no…",
@@ -2638,35 +2653,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/11/25/presupuesto-2027-reforestacion-sustentable.html",
-   "titulo": "Presupuesto 2027: acuerdan destinar $40 mil millones a la reforestación sustentable del Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/04/Lanzan-concurso-para-fortalecer-la-conservaci%C3%B3n-y-manejo-del-bosque-nativo.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-25T12:10:24.715Z",
-   "visto": "2026-11-25T12:10:24.715Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/25/disparos-en-galeria-ohiggins-en-concepcion-prision-preventiva-para-pistolero-y-otros-dos-implicados.shtml",
-   "titulo": "Disparos en Galería O’Higgins en Concepción: prisión preventiva para pistolero y otros dos implicados",
-   "resumen": "Con la medida cautelar de prisión preventiva quedaron tres sujetos por su participación en los disparos efectuados al interior de...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7031497-disparos-galeria-ohiggins.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-25T12:08:22.000Z",
-   "visto": "2026-11-25T12:10:24.715Z",
-   "cats": [
-    "regional",
-    "cultura"
    ],
    "local": true
   }
