@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T13:20:21.673Z",
+ "generado": "2026-11-30T13:50:23.834Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 62,
+    "enlaces": 150,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,35 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/altas-temperaturas-biobio-calor.html",
+   "titulo": "Calor en Biobío: temperaturas alcanzarían los 32° este jueves",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/WhatsApp-Image-2026-11-30-at-10.39.11-AM.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T13:50:23.834Z",
+   "visto": "2026-11-30T13:50:23.834Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/30/embotelladora-llacolen-en-diciembre-se-conoceran-cautelares-del-alcalde-de-coronel-y-otros-imputados.shtml",
+   "titulo": "Embotelladora Llacolén: en diciembre se conocerán cautelares del alcalde de Coronel y otros imputados",
+   "resumen": "El viernes 11 de diciembre a las 09:00 horas quedó fijada la audiencia donde se conocerán las medidas cautelares para...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7037105-agenciauno-74.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-11-30T13:40:53.000Z",
+   "visto": "2026-11-30T13:50:23.834Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/11/30/legado-tuc-teatro-concepcion.html",
    "titulo": "Patricia Henríquez tras la muerte de Delfina Guzmán y Gustavo Meza: “Concepción tenía un movimiento teatral muy bullente”",
@@ -828,10 +857,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/11/29/investigacion-forestal-y-coordinacion-ante-incendios.html",
-   "titulo": "Investigación forestal y coordinación ante incendios",
+   "url": "https://www.tvu.cl/prensa/2026/11/29/los-problemas-de-salud-mental-en-jovenes-no-son-algo-nuevo-pero-son-mas-visibles-que-antes.html",
+   "titulo": "“Los problemas de salud mental en jóvenes no son algo nuevo, pero son más visibles que antes”",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/pag-1-foto-portada-chica-abajo-bernardo-larrain-matte-foto-isidoro..jpg",
+   "imagen": "https://assets.tvu.cl/2026/11/pag-12-ciencia-foto-breve-foto-natalia-quiroz.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-11-29T19:50:22.950Z",
@@ -842,10 +871,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/11/29/los-problemas-de-salud-mental-en-jovenes-no-son-algo-nuevo-pero-son-mas-visibles-que-antes.html",
-   "titulo": "“Los problemas de salud mental en jóvenes no son algo nuevo, pero son más visibles que antes”",
+   "url": "https://www.tvu.cl/prensa/2026/11/29/investigacion-forestal-y-coordinacion-ante-incendios.html",
+   "titulo": "Investigación forestal y coordinación ante incendios",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/pag-12-ciencia-foto-breve-foto-natalia-quiroz.jpg",
+   "imagen": "https://assets.tvu.cl/2026/11/pag-1-foto-portada-chica-abajo-bernardo-larrain-matte-foto-isidoro..jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-11-29T19:50:22.950Z",
@@ -1412,20 +1441,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/28/cambio-plan-regulador-carcel-los-angeles.html",
-   "titulo": "Cambio al Plan Regulador para reconstruir cárcel en Los Ángeles avanza en medio de rechazo vecinal y municipal",
-   "resumen": "El recinto quedó fuera de operaciones a consecuencia del terremoto de 2010. Se encuentra en un sector residencial que incluye supermercados y establecimientos educacionales.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-6-carcel-de-los-angeles-foto-captura-de-imagen-e1795827083917.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-28T08:40:20.542Z",
-   "visto": "2026-11-28T08:40:20.542Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/11/28/biobio-gremios-no-renovacion-contratas-sector-publico.html",
    "titulo": "Tensión en el sector público: Gremios del Biobío acusan falta de garantías ante no renovación de contratas",
    "resumen": "Funcionarios se manifestaron en Concepción y alertaron por desvinculaciones en distintos servicios.",
@@ -1493,6 +1508,20 @@
    "visto": "2026-11-28T08:40:20.542Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/28/cambio-plan-regulador-carcel-los-angeles.html",
+   "titulo": "Cambio al Plan Regulador para reconstruir cárcel en Los Ángeles avanza en medio de rechazo vecinal y municipal",
+   "resumen": "El recinto quedó fuera de operaciones a consecuencia del terremoto de 2010. Se encuentra en un sector residencial que incluye supermercados y establecimientos educacionales.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-6-carcel-de-los-angeles-foto-captura-de-imagen-e1795827083917.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-28T08:40:20.542Z",
+   "visto": "2026-11-28T08:40:20.542Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1804,20 +1833,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-27T16:20:21.508Z",
    "visto": "2026-11-27T16:20:21.508Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/27/retrasan-vacaciones-de-invierno-por-modificacion-de-calendario-escolar-2027-revisa-los-detalles.html",
-   "titulo": "Retrasan vacaciones de invierno por modificación de Calendario Escolar 2027: revisa los detalles",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2025/04/pag-4-jovenes-alumnos-colegio-contexto-estudiantes-foto-raphael.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-27T16:00:30.190Z",
-   "visto": "2026-11-27T16:00:30.190Z",
    "cats": [
     "regional"
    ],
