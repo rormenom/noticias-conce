@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T11:00:31.441Z",
+ "generado": "2026-11-30T11:10:22.390Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 61,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 9,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.radioudec.cl/sala-cuna-universal-que-beneficiara-a-mas-de-15-mil-mujeres-en-el-biobio/",
+   "titulo": "Sala Cuna Universal beneficiará a más de 15 mil mujeres en el Biobío",
+   "resumen": "La nueva iniciativa de Sala Cuna Universal, eliminará la exigencia […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-08.29.52-768x512.jpeg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-11-30T11:03:31.000Z",
+   "visto": "2026-11-30T11:10:22.390Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/11/30/contratar-temporeros-extranjeros-lo-que-deben-saber-los-agricultores-del-biobio-antes-de-la-cosecha",
    "titulo": "Contratar temporeros extranjeros: lo que deben saber los agricultores del Bío Bío antes de la cosecha",
@@ -265,20 +279,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/7-destinos-cerca-de-concepcion-para-aprovechar-las-vacaciones.html",
-   "titulo": "7 destinos cerca de Concepción para aprovechar las vacaciones",
-   "resumen": "Playas, parques, caletas y recorridos patrimoniales son parte de las opciones para escapar de la rutina sin alejarse mucho de casa y a valores 100% accesibles. Se encuentran a un máximo aproximado de menos de una hora y media en vehículo desde la capital…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/09/mejoran-camino-acceso-desembocadura-rio-biobio-e1790115860449.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T08:40:21.021Z",
-   "visto": "2026-11-30T08:40:21.021Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/de-residuo-forestal-a-panel-aislante-como-nacio-aislacor-desde-el-biobio.html",
    "titulo": "De residuo forestal a panel aislante: cómo nació Aislacor desde el Biobío",
    "resumen": "El proyecto surgió de la corteza de eucalipto y avanzó mediante transferencia tecnológica con la UDT de la Universidad de Concepción.",
@@ -293,10 +293,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/particulares-construyen-zona-enfermeria-y-salvavidas-en-ramuntcho-municipalidad-solicito-su-demolicion.html",
-   "titulo": "Particulares construyen zona enfermería y salvavidas en Ramuntcho: Municipalidad solicitó su demolición",
-   "resumen": "Desde la casa edilicia otorgaron 10 días para deshacer la estructura. En caso contrario, procederán con acciones legales.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-5-ramuncho-fiscalizacion-foto-municipalidad-de-hualpen.jpg",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/7-destinos-cerca-de-concepcion-para-aprovechar-las-vacaciones.html",
+   "titulo": "7 destinos cerca de Concepción para aprovechar las vacaciones",
+   "resumen": "Playas, parques, caletas y recorridos patrimoniales son parte de las opciones para escapar de la rutina sin alejarse mucho de casa y a valores 100% accesibles. Se encuentran a un máximo aproximado de menos de una hora y media en vehículo desde la capital…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/09/mejoran-camino-acceso-desembocadura-rio-biobio-e1790115860449.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T08:40:21.021Z",
@@ -311,6 +311,20 @@
    "titulo": "Trenes del Biobío: gremios advierten brechas ante el aumento de pasajeros",
    "resumen": "El aumento de usuarios abre dudas sobre la capacidad ferroviaria para mantener el permanente traslado de carga.",
    "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-14-ESPECIAL-tren-de-carga-foto-Fepasa.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T08:40:21.021Z",
+   "visto": "2026-11-30T08:40:21.021Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/particulares-construyen-zona-enfermeria-y-salvavidas-en-ramuntcho-municipalidad-solicito-su-demolicion.html",
+   "titulo": "Particulares construyen zona enfermería y salvavidas en Ramuntcho: Municipalidad solicitó su demolición",
+   "resumen": "Desde la casa edilicia otorgaron 10 días para deshacer la estructura. En caso contrario, procederán con acciones legales.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-5-ramuncho-fiscalizacion-foto-municipalidad-de-hualpen.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T08:40:21.021Z",
@@ -1807,20 +1821,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/11/27/conaf-empleo-prevencion-incendios-concepcion.html",
-   "titulo": "Programa de Emergencia de Empleo de CONAF refuerza prevención de incendios forestales en sectores rurales de la provincia de Concepción",
-   "resumen": "A través de cupos adicionales del Programa para el período octubre - diciembre, las comunas de Santa Juana y Tomé desarrollan labores de silvicultura preventiva para proteger sus comunidades.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Foto-1.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-27T15:00:28.666Z",
-   "visto": "2026-11-27T15:00:28.666Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
