@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T10:30:26.317Z",
+ "generado": "2026-11-30T10:40:22.146Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 61,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 9,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/11/30/fijan-para-el-11-de-diciembre-la-audiencia-de-cautelares-por-el-caso-llacolen-en-coronel",
+   "titulo": "Fijan para el 11 de diciembre la audiencia de cautelares por el caso Llacolén en Coronel",
+   "resumen": "El tribunal de Coronel resolverá el viernes 11 de diciembre, a las 09:00 horas, qué medidas cautelares corresponden para los imputados del caso Embotelladora Llacolén. Las cautelares son restricciones que un juez puede imponer a una persona mientras dura una…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/JUEZ-JUICIO.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-11-30T10:40:22.146Z",
+   "visto": "2026-11-30T10:40:22.146Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/11/30/mas-de-26-mil-estudiantes-del-bio-bio-rendiran-la-paes-desde-este-lunes-hasta-el-miercoles",
    "titulo": "Más de 26 mil estudiantes del Bío Bío rendirán la PAES desde este lunes hasta el miércoles",
@@ -1819,20 +1833,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-27T15:00:00.000Z",
    "visto": "2026-11-28T00:10:19.563Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/after-office-finco-reunio-a-mas-de-400-personas-interesadas-en-comprar-vivienda-en-el-gran-concepcion/",
-   "titulo": "After Office Finco reunió a más de 400 personas interesadas en comprar vivienda en el Gran Concepción",
-   "resumen": "Más de 400 personas llegaron al Hotel MDS para participar […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/11/6658aa46-7c51-4f28-a5a6-c0c311ad43b1-768x432.jpg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-11-27T14:48:25.000Z",
-   "visto": "2026-11-27T14:50:22.930Z",
    "cats": [
     "regional"
    ],
