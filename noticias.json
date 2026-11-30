@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T15:10:20.736Z",
+ "generado": "2026-11-30T15:20:24.236Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 151,
-    "leidas": 61,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,35 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/paciente-ela-matrimonio-hospital-regional.html",
+   "titulo": "Concepción: paciente con ELA adelantó su matrimonio y se casó en capilla del Hospital Regional",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/MATRIMONIO-16.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T15:20:24.236Z",
+   "visto": "2026-11-30T15:20:24.236Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.radioudec.cl/core-biobio-aprueba-equipamiento-para-brigadas-comunitarias-en-santa-juana/",
+   "titulo": "Core Biobío aprueba equipamiento para brigadas comunitarias en Santa Juana",
+   "resumen": "Las consecuencias de los diversos incendios forestales que han azotado […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/11/913810743_3002266306779503_387129816998113556_n-1-768x576.jpg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-11-30T15:20:14.000Z",
+   "visto": "2026-11-30T15:20:24.236Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/deportes/futbol/universidad-catolica/2026/11/30/el-toro-no-frena-zampedri-reescribe-su-historia-en-el-futbol-chileno-con-nuevo-record-goleador.shtml",
    "titulo": "El ’Toro’ no frena: Zampedri reescribe su historia en el fútbol chileno con nuevo récord goleador",
@@ -1794,20 +1823,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/27/gamecon-fest-concepcion-feria-videojuegos-anime-horarios.html",
-   "titulo": "Diario Concepción. El Valor de la Opinión.",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/SaveClip.App_902592051_18145651390606975_4221467011568655191_n-e1795805517939-420x290.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-27T19:00:30.519Z",
-   "visto": "2026-11-27T19:00:30.519Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
