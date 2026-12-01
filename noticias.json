@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T21:50:21.090Z",
+ "generado": "2026-12-01T22:10:20.799Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
-    "leidas": 65,
+    "enlaces": 155,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 5,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.radioudec.cl/avion-hercules-c-130-aterrizo-en-biobio-para-fortalecer-el-combate-de-incendios-forestales/",
+   "titulo": "Avión Hércules C-130 aterrizó en Biobío para fortalecer el combate de incendios forestales",
+   "resumen": "El avión tanquero pesado Hércules C-130, dispuesto por la Corporación […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/IMG_6764-768x576.jpeg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-01T22:01:19.000Z",
+   "visto": "2026-12-01T22:10:20.799Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/01/director-del-servicio-de-proteccion-a-la-ninez-presenta-su-renuncia-al-cargo.html",
    "titulo": "Director del Servicio de Protección a la Niñez presenta su renuncia al cargo",
@@ -1592,20 +1606,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/apertura-seria-en-los-proximos-dias-plaza-peru-formara-parte-de-conce-a-mil-en-enero.html",
-   "titulo": "Apertura sería en los próximos días: Plaza Perú formará parte de Conce a Mil en enero",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-9-destrozos-en-Plaza-Peru-foto-carolina.jpg-420x290.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T15:00:00.000Z",
-   "visto": "2026-12-01T00:00:35.241Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/udec-proyecto-microsimulacion-transporte-concepcion.html",
    "titulo": "Investigadores CATLEC inician proyecto que busca desarrollar herramienta para simular la movilidad urbana en Concepción",
    "resumen": "",
@@ -2880,20 +2880,6 @@
    "visto": "2026-11-26T22:30:24.020Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/11/26/consultas-documentos-patrimoniales-biobio-santiago-despidos-serpat.html",
-   "titulo": "Consultas y acceso a documentos patrimoniales del Biobío se atenderán en Santiago tras despido de equipo local",
-   "resumen": "Desde la Seremi de las Culturas del Biobío confirmaron a Diario Concepción que cinco trabajadores de la zona forman parte de los 38 despidos notificados a nivel nacional por el Serpat.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Servicio-Nacional-del-Patrimonio-Cultural-foto-captura-de-imagen.jpg-e1795730400860.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-26T22:10:21.241Z",
-   "visto": "2026-11-26T22:10:21.241Z",
-   "cats": [
-    "politica"
    ],
    "local": true
   }
