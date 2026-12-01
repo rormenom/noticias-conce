@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T15:10:27.548Z",
+ "generado": "2026-12-01T15:20:27.953Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
+    "enlaces": 57,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/01/de-munecas-de-tela-a-galletas-navidenas-biobio-crea-2026-invita-a-despertar-la-creatividad-con-talleres-en-concepcion",
+   "titulo": "De muñecas de tela a galletas navideñas: Biobío Crea 2026 invita a despertar la creatividad con talleres en Concepción",
+   "resumen": "Una aguja, un trozo de tela y un poco de paciencia bastan para que nazca una muñeca. Esa es la idea de uno de los talleres de Biobío Crea 2026, una actividad de arte y oficios que se realiza en Concepción y que invita a aprender haciendo. La propuesta incluye…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/hola.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-01T15:20:27.953Z",
+   "visto": "2026-12-01T15:20:27.953Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/01/avion-hercules-c-130-con-capacidad-de-15-mil-litros-reforzara-combate-de-incendios-forestales-en-el-bio-bio",
    "titulo": "Avión Hércules C-130 con capacidad de 15 mil litros reforzará combate de incendios forestales en el Bío Bío",
@@ -296,6 +310,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/udec-estudiantes-ingenieria-carrera-autos-control-remoto.html",
+   "titulo": "Estudiantes fabrican autos a control remoto y los evalúan en carrera con obstáculos",
+   "resumen": "Ocho equipos participaron en una competencia que marcó el cierre de una asignatura de tercer año de Ingeniería Civil Aeroespacial y Mecánica. La iniciativa contempló el diseño, manufactura y operación de los vehículos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-11-carreras-de-autos-ingenier%C3%ADa-UdeC-foto-carolina-e1796071127482.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T11:50:21.243Z",
+   "visto": "2026-12-01T11:50:21.243Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/01/explicando-el-desastre-auricielo-7-puntos-en-una-rueda-y-7-tecnicos.html",
    "titulo": "Explicando el desastre auricielo: 7 puntos en una rueda y 7 técnicos",
    "resumen": "Los números que dejó este descenso de la UdeC, que terminó último en la tabla con un segundo semestre horrible y finalizó con el ataque menos efectivo y también el arco más batido del torneo.",
@@ -363,20 +391,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/udec-estudiantes-ingenieria-carrera-autos-control-remoto.html",
-   "titulo": "Estudiantes fabrican autos a control remoto y los evalúan en carrera con obstáculos",
-   "resumen": "Ocho equipos participaron en una competencia que marcó el cierre de una asignatura de tercer año de Ingeniería Civil Aeroespacial y Mecánica. La iniciativa contempló el diseño, manufactura y operación de los vehículos.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-11-carreras-de-autos-ingenier%C3%ADa-UdeC-foto-carolina-e1796071127482.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T11:50:21.243Z",
-   "visto": "2026-12-01T11:50:21.243Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -1498,20 +1512,6 @@
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-11-30T10:30:26.317Z",
-   "visto": "2026-11-30T10:30:26.317Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/30/este-martes-inicia-marcha-blanca-del-pago-electronico-en-micros-del-gran-concepcion-durara-tres-meses.shtml",
-   "titulo": "Este martes inicia marcha blanca del pago electrónico en micros del Gran Concepción: durará tres meses",
-   "resumen": "Este martes 1 de diciembre comienza la marcha blanca del nuevo sistema de pago electrónico en el transporte público del...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7036832-agenciauno-73.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-30T10:25:03.000Z",
    "visto": "2026-11-30T10:30:26.317Z",
    "cats": [
     "regional"
