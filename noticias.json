@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T15:30:32.422Z",
+ "generado": "2026-12-01T15:40:25.562Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 19,
-    "leidas": 2,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 61,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,35 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/01/cae-el-el-lagrima-ultimo-integrante-de-banda-vinculada-al-robo-de-60-vehiculos-en-el-gran-concepcion",
+   "titulo": "Cae el “El Lágrima”: último integrante de banda vinculada al robo de 60 vehículos en el Gran Concepción",
+   "resumen": "La agrupación delictual, de tipo clan familiar, operaba principalmente en estacionamientos de centros comerciales y supermercados, desde donde sustraía vehículos para posteriormente comercializarlos en Bolivia. El último detenido quedó en prisión preventiva.…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/images-2.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-01T15:40:25.562Z",
+   "visto": "2026-12-01T15:40:25.562Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/01/renuncia-director-s-de-mejor-ninez-en-el-bio-bio-que-habria-participado-en-acto-estando-con-licencia.shtml",
+   "titulo": "Renuncia director (s) de Mejor Niñez en el Bío Bío que habría participado en acto estando con licencia",
+   "resumen": "El director regional subrogante del Servicio de Protección Especializada a la Niñez y Adolescencia (Mejor Niñez) en Bío Bío,...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7038728-renuncia-director-s-de-mejor-ninez-en-el-bio-bio-que-habria-participado-en-acto-estando-con-licencia.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-01T15:31:40.000Z",
+   "visto": "2026-12-01T15:40:25.562Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/01/juegos-deportivos-del-liceo-particular-los-andes-cumplen-20-anos-reuniendo-a-mas-de-800-participantes",
    "titulo": "Juegos Deportivos del Liceo Particular Los Andes cumplen 20 años reuniendo a más de 800 participantes",
@@ -1491,34 +1520,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/11/30/fijan-para-el-11-de-diciembre-la-audiencia-de-cautelares-por-el-caso-llacolen-en-coronel",
-   "titulo": "Fijan para el 11 de diciembre la audiencia de cautelares por el caso Llacolén en Coronel",
-   "resumen": "El tribunal de Coronel resolverá el viernes 11 de diciembre, a las 09:00 horas, qué medidas cautelares corresponden para los imputados del caso Embotelladora Llacolén. Las cautelares son restricciones que un juez puede imponer a una persona mientras dura una…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/JUEZ-JUICIO.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-30T10:40:22.146Z",
-   "visto": "2026-11-30T10:40:22.146Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/30/mas-de-26-mil-estudiantes-del-bio-bio-rendiran-la-paes-desde-este-lunes-hasta-el-miercoles",
-   "titulo": "Más de 26 mil estudiantes del Bío Bío rendirán la PAES desde este lunes hasta el miércoles",
-   "resumen": "Un total de 26.588 estudiantes de la región están inscritos para rendir la PAES, la prueba de acceso a la educación superior, en el proceso de admisión 2027. Las pruebas se extienden hasta el miércoles 2 de diciembre, según informó la Seremi de Educación de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2023/11/PAES.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-30T10:30:26.317Z",
-   "visto": "2026-11-30T10:30:26.317Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/11/30/sindicato-de-huachipato-pide-anular-dos-arriendos-en-concepcion-y-quillon-firmados-por-ex-dirigentes",
    "titulo": "Sindicato de Huachipato pide anular dos arriendos en Concepción y Quillón firmados por ex dirigentes",
    "resumen": "El Sindicato Número 1 de Huachipato presentó dos demandas civiles para anular contratos de arriendo de inmuebles del gremio en Concepción y en Quillón. Según informó La Radio, la directiva actual acusa que los acuerdos los cerró la antigua dirigencia por…",
@@ -2731,20 +2732,6 @@
    "visto": "2026-11-26T15:50:20.749Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/26/larrivey-38-goles-en-el-leon-114-en-chile-y-283-en-una-carrera-sonada.html",
-   "titulo": "Larrivey: 38 goles en el “León”, 114 en Chile y 283 en una carrera soñada",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/08/Deportes-Concepci%C3%B3n-X-Deportes-Concepci%C3%B3n.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-26T15:40:15.051Z",
-   "visto": "2026-11-26T15:40:15.051Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
