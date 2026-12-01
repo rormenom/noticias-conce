@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T23:30:24.906Z",
+ "generado": "2026-12-01T00:00:35.241Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,10 +34,11 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
+    "enlaces": 62,
     "leidas": 0,
-    "errores": 0,
-    "robots": 0
+    "errores": 6,
+    "robots": 0,
+    "ultimoError": "HTTP 404 (https://www.diarioconcepcion.cl/ciudad/2026/11/30/apertura-seria-en-los-proximos-dias-plaza-peru-formara-parte-de-conce-a-mil-en-enero.html)"
    }
   },
   {
@@ -47,10 +48,11 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 20,
+    "enlaces": 21,
     "leidas": 0,
-    "errores": 0,
-    "robots": 0
+    "errores": 2,
+    "robots": 0,
+    "ultimoError": "HTTP 404 (https://www.tvu.cl/prensa/2026/11/30/envis-biobio-2027.html)"
    }
   },
   {
@@ -61,7 +63,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 66,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -475,6 +477,121 @@
    "visto": "2026-11-30T15:10:20.736Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/entregan-nuevo-cementerio-indigena-canete.html",
+   "titulo": "Entregan nuevo cementerio indígena en Cañete tras inversión superior a los $114 millones",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/entregan-nuevo-cementerio-indigena-canete-560x330.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "visto": "2026-12-01T00:00:35.241Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/instituto-humanidades-coronel-huelga-legal.html",
+   "titulo": "Trabajadores del Instituto de Humanidades de Coronel anuncian huelga legal para mejorar sus condiciones",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/WhatsApp-Image-2026-11-30-at-3.20.45-PM-560x330.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "visto": "2026-12-01T00:00:35.241Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/plataforma-bloqus-construccion-de-viviendas.html",
+   "titulo": "Innovación para acceder a la casa propia: impulsan plataforma BLOQUS para construcción de viviendas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/image1-560x330.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "visto": "2026-12-01T00:00:35.241Z",
+   "cats": [
+    "regional",
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/11/30/dia-cine-chileno-biobio-homenaje-sebastian-lelio.html",
+   "titulo": "Con homenaje a Sebastián Lelio y funciones gratuitas: Biobío celebra el Día del Cine Chileno en cinco comunas",
+   "resumen": "",
+   "imagen": "",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "visto": "2026-12-01T00:00:35.241Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/udec-proyecto-microsimulacion-transporte-concepcion.html",
+   "titulo": "Investigadores CATLEC inician proyecto que busca desarrollar herramienta para simular la movilidad urbana en Concepción",
+   "resumen": "",
+   "imagen": "",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "visto": "2026-12-01T00:00:35.241Z",
+   "cats": [
+    "regional",
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/apertura-seria-en-los-proximos-dias-plaza-peru-formara-parte-de-conce-a-mil-en-enero.html",
+   "titulo": "Apertura sería en los próximos días: Plaza Perú formará parte de Conce a Mil en enero",
+   "resumen": "",
+   "imagen": "",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "visto": "2026-12-01T00:00:35.241Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/11/30/apertura-ocurriria-en-los-proximos-dias-plaza-peru-formara-parte-de-conce-a-mil-en-enero.html",
+   "titulo": "Apertura ocurriría en los próximos días: Plaza Perú formará parte de Conce a Mil en enero",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/11/obras-mitigacion-plaza-peru-concepcion-reapertura-3-1024x683-300x160.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "visto": "2026-12-01T00:00:35.241Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/11/30/envis-biobio-2027.html",
+   "titulo": "ENVIS Biobío activó a la comunidad de Cañete de cara al encuentro de vinculación social de enero 2027",
+   "resumen": "",
+   "imagen": "",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "visto": "2026-12-01T00:00:35.241Z",
+   "cats": [
+    "regional",
+    "cultura"
    ],
    "local": true
   },
@@ -1383,10 +1500,38 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/11/29/paes-regular-cerca-de-27-mil-estudiantes-daran-prueba-en-la-region.html",
-   "titulo": "PAES Regular: cerca de 27 mil estudiantes darán prueba en la Región",
+   "url": "https://www.tvu.cl/prensa/2026/11/29/investigacion-forestal-y-coordinacion-ante-incendios.html",
+   "titulo": "Investigación forestal y coordinación ante incendios",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/pag-6-rindiendo-la-Paes-foto-carolina.jpg",
+   "imagen": "https://assets.tvu.cl/2026/11/pag-1-foto-portada-chica-abajo-bernardo-larrain-matte-foto-isidoro..jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-11-29T19:50:22.950Z",
+   "visto": "2026-11-29T19:50:22.950Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/11/29/gonzalo-rojas-y-el-instante-de-la-mas-absoluta-belleza.html",
+   "titulo": "Gonzalo Rojas y el instante de la más absoluta belleza",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/11/pag-17-gonzalo-rajas-foto-jesus-arancibia.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-11-29T19:50:22.950Z",
+   "visto": "2026-11-29T19:50:22.950Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/11/29/los-problemas-de-salud-mental-en-jovenes-no-son-algo-nuevo-pero-son-mas-visibles-que-antes.html",
+   "titulo": "“Los problemas de salud mental en jóvenes no son algo nuevo, pero son más visibles que antes”",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/11/pag-12-ciencia-foto-breve-foto-natalia-quiroz.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-11-29T19:50:22.950Z",
@@ -1412,38 +1557,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/11/29/los-problemas-de-salud-mental-en-jovenes-no-son-algo-nuevo-pero-son-mas-visibles-que-antes.html",
-   "titulo": "“Los problemas de salud mental en jóvenes no son algo nuevo, pero son más visibles que antes”",
+   "url": "https://www.tvu.cl/prensa/2026/11/29/paes-regular-cerca-de-27-mil-estudiantes-daran-prueba-en-la-region.html",
+   "titulo": "PAES Regular: cerca de 27 mil estudiantes darán prueba en la Región",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/pag-12-ciencia-foto-breve-foto-natalia-quiroz.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-11-29T19:50:22.950Z",
-   "visto": "2026-11-29T19:50:22.950Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/11/29/investigacion-forestal-y-coordinacion-ante-incendios.html",
-   "titulo": "Investigación forestal y coordinación ante incendios",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/pag-1-foto-portada-chica-abajo-bernardo-larrain-matte-foto-isidoro..jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-11-29T19:50:22.950Z",
-   "visto": "2026-11-29T19:50:22.950Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/11/29/gonzalo-rojas-y-el-instante-de-la-mas-absoluta-belleza.html",
-   "titulo": "Gonzalo Rojas y el instante de la más absoluta belleza",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/pag-17-gonzalo-rajas-foto-jesus-arancibia.jpg",
+   "imagen": "https://assets.tvu.cl/2026/11/pag-6-rindiendo-la-Paes-foto-carolina.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-11-29T19:50:22.950Z",
@@ -1680,34 +1797,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/28/detienen-a-hombre-acusado-de-iniciar-incendio-forestal-que-afecto-predio-de-forestal-arauco-en-lebu.html",
-   "titulo": "Detienen a hombre acusado de iniciar incendio forestal que afectó predio de Forestal Arauco en Lebu",
-   "resumen": "El fuego afectó una superficie de cerca de 300 metros cuadrados.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Incendio-forestal-en-Lebu-PDI-Biob%C3%ADo.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-28T23:30:26.421Z",
-   "visto": "2026-11-28T23:30:26.421Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/28/rescatan-a-madre-e-hijo-que-habian-caido-al-rio-laja-en-san-rosendo.shtml",
-   "titulo": "Rescatan a madre e hijo que habían caído al Río Laja en San Rosendo",
-   "resumen": "Una madre de 32 años y su hijo de 9 años fueron rescatados desde las aguas del río Laja, en...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7035991-ahora-288.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-28T21:07:52.000Z",
-   "visto": "2026-11-28T21:10:19.041Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/28/corte-ordena-a-municipalidad-de-lota-devolver-al-fisco-410-millones-por-fondos-no-justificados.shtml",
    "titulo": "Corte ordena a municipio de Lota devolver al fisco $410 millones por fondos no justificados",
    "resumen": "La Corte de Apelaciones de Santiago confirmó que la Municipalidad de Lota debe devolver al fisco 410 millones de pesos...",
@@ -1723,20 +1812,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/28/paes-regular-2026-inscritos-biobio-recomendaciones.html",
-   "titulo": "PAES Regular: cerca de 27 mil estudiantes darán importante prueba en Biobío",
-   "resumen": "A días de la aplicación, que se realizará entre el 30 de noviembre y el 2 de diciembre, especialistas recomiendan cuidar el sueño, la alimentación y el bienestar emocional.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-8-rindiendo-la-Paes-foto-carolina.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-28T18:20:24.258Z",
-   "visto": "2026-11-28T18:20:24.258Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/11/28/festival-santiago-wild-desplegara-inedita-version-udec-exhibiciones-films-reflexion-cientifica.html",
    "titulo": "Festival Santiago Wild desplegará inédita versión en la UdeC con exhibiciones de films y reflexión científica",
    "resumen": "La cita, que fusiona proyecciones de documentales y cortos con conversatorios con expertos científicos, se realizará por primera vez en Concepción este 30 de noviembre desde las 14.00 horas en el Auditorio de Humanidades y Arte de la Universidad de…",
@@ -1748,48 +1823,6 @@
    "cats": [
     "cultura",
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/28/conductor-de-micro-ebrio-choco-en-talcahuano-marco-157-en-alcotest-y-llevaba-mas-de-10-pasajeros",
-   "titulo": "Chofer de micro protagonizó choque en Talcahuano con 1,57 en el alcotest y más de 10 pasajeros a bordo",
-   "resumen": "Un chofer de un taxibús de la línea Ruta del Mar fue arrestado luego de verse involucrado en un choque en Talcahuano mientras manejaba ebrio y fuera de su recorrido regular. El conductor, de 29 años, impactó a un automóvil y causó lesiones a dos de sus…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/foto-contexto-nota-bbcl-2026-11-28t113656-355.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-28T18:00:31.372Z",
-   "visto": "2026-11-28T18:00:31.372Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/28/detienen-a-hombre-por-provocar-incendio-forestal-que-afecto-terreno-de-forestal-arauco-en-lebu",
-   "titulo": "Arrestan a hombre acusado de iniciar incendio forestal en predio de Forestal Arauco, en Lebu",
-   "resumen": "Un hombre fue arrestado tras originar un incendio forestal en el sector Millongue de Lebu, en la provincia de Arauco. Una quema de pastizales se salió de control por acción del viento y dañó 0,03 hectáreas de regeneración natural de eucaliptos, propiedad de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/foto-contexto-nota-bbcl-2026-11-28t140047-410.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-28T18:00:31.372Z",
-   "visto": "2026-11-28T18:00:31.372Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/28/detienen-a-hombre-por-provocar-incendio-forestal-que-afecto-terreno-de-forestal-arauco-en-lebu.shtml",
-   "titulo": "Detienen a hombre por provocar incendio forestal que afectó terreno de Forestal Arauco en Lebu",
-   "resumen": "Un hombre fue detenido por provocar un incendio forestal en el sector Millongue de Lebu, provincia de Arauco, luego de...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7035871-foto-contexto-nota-bbcl-2026-11-28t140047-410.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-28T17:01:17.000Z",
-   "visto": "2026-11-28T17:10:21.535Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
