@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T13:10:20.541Z",
+ "generado": "2026-12-01T13:20:27.113Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 151,
-    "leidas": 62,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,49 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/01/cine-ciencia-naturaleza-festival-santiago-wild-udec.html",
+   "titulo": "Cine, ciencia y naturaleza: Festival Santiago Wild desarrolló su primera versión en la UdeC",
+   "resumen": "El evento nacional de cine de naturaleza y vida salvaje llegó a la casa de estudios con una selección de ocho cintas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-Santiago-Wild-of-Tour-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T13:20:27.113Z",
+   "visto": "2026-12-01T13:20:27.113Z",
+   "cats": [
+    "tecnologia",
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/comite-ministros-tierras-raras-penco-aprobacion.html",
+   "titulo": "Penco recurrirá al Tribunal Ambiental para impugnar aprobación del proyecto de tierras raras",
+   "resumen": "Tras la decisión del Comité de Ministros de rechazar las reclamaciones y mantener la Resolución de Calificación Ambiental favorable, el alcalde Rodrigo Vera anunció que el municipio entregará apoyo jurídico y administrativo a las organizaciones que recurran…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/06/arcillas-tierras-raras-proyecto-tierras-raras-en-Penco-Fotos-cedidas-por-Aclara_4.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T13:20:27.113Z",
+   "visto": "2026-12-01T13:20:27.113Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/01/durara-hasta-marzo-partio-marcha-blanca-de-pago-con-tarjeta-en-transporte-publico-del-gran-concepcion.shtml",
+   "titulo": "Marcha blanca durará hasta marzo: partió pago con tarjeta en transporte público del Gran Concepción",
+   "resumen": "El cambio será paulatino y el seremi de Transportes, Henry Campos, llamó a denunciar a quienes vendan la tarjeta del sistema a un mayor costo.",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7038339-pago-tarjeta-transporte-publico.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-01T13:14:24.000Z",
+   "visto": "2026-12-01T13:20:27.113Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/paro-conductores-rengo-lientur-flota-centauro-las-lilas.html",
    "titulo": "Por incumplimientos de pagos: conductores de micros Rengo Lientur, Flota Centauro y Flota Las Lilas paralizan sus funciones",
@@ -132,20 +175,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-01T12:10:20.933Z",
    "visto": "2026-12-01T12:10:20.933Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/mop-debera-responder-observaciones-ambientales-para-avanzar-con-el-proyecto-puente-amdel.html",
-   "titulo": "MOP deberá responder observaciones ambientales para avanzar con el proyecto Puente Amdel",
-   "resumen": "El SEA emitió el primer Informe Consolidado de Solicitud de Aclaraciones, Rectificaciones y/o Ampliaciones (Icsara), que reúne los requerimientos que tendrá que subsanar el Ministerio de Obras Públicas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-5-Puente-Amdel-render-Municipalidad-de-Hualqui-e1796069967834.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T11:50:21.243Z",
-   "visto": "2026-12-01T11:50:21.243Z",
    "cats": [
     "regional"
    ],
@@ -227,6 +256,20 @@
    "titulo": "Estudiantes fabrican autos a control remoto y los evalúan en carrera con obstáculos",
    "resumen": "Ocho equipos participaron en una competencia que marcó el cierre de una asignatura de tercer año de Ingeniería Civil Aeroespacial y Mecánica. La iniciativa contempló el diseño, manufactura y operación de los vehículos.",
    "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-11-carreras-de-autos-ingenier%C3%ADa-UdeC-foto-carolina-e1796071127482.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T11:50:21.243Z",
+   "visto": "2026-12-01T11:50:21.243Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/mop-debera-responder-observaciones-ambientales-para-avanzar-con-el-proyecto-puente-amdel.html",
+   "titulo": "MOP deberá responder observaciones ambientales para avanzar con el proyecto Puente Amdel",
+   "resumen": "El SEA emitió el primer Informe Consolidado de Solicitud de Aclaraciones, Rectificaciones y/o Ampliaciones (Icsara), que reúne los requerimientos que tendrá que subsanar el Ministerio de Obras Públicas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-5-Puente-Amdel-render-Municipalidad-de-Hualqui-e1796069967834.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-01T11:50:21.243Z",
@@ -1502,10 +1545,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/30/crema-experimental-de-hongo-bovistella-utriformis-mostro-efecto-cicatrizante-y-regenerativo.html",
-   "titulo": "Crema experimental de hongo Bovistella utriformis mostró efecto cicatrizante y regenerativo",
-   "resumen": "Conocido con nombres comunes como como polvera del diablo o pedo de lobo, esta especie presenta actividad antioxidante, regenerativa y antitumoral y uno de sus componentes ha mostrado efectividad en el tratamiento de heridas en modelos animales.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-11-hongo-foto-cedida.jpg",
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/30/tech-horizon-nuble-conecto-ciencia-tecnologia-e-innovacion-con-los-desafios-productivos-de-la-region.html",
+   "titulo": "Tech Horizon Ñuble conectó ciencia, tecnología e innovación con los desafíos productivos de la región",
+   "resumen": "El encuentro contribuyó a fortalecer las capacidades regionales en I+D+i y transferencia tecnológica, con foco en gestión tecnológica, agroindustria, biotecnología, bioeconomía, seguridad alimentaria y gestión hídrica.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/26112026tech-horizon-Chillan-UDEC-111-1-2048x1365.png",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T08:40:21.021Z",
@@ -1516,10 +1559,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/30/tech-horizon-nuble-conecto-ciencia-tecnologia-e-innovacion-con-los-desafios-productivos-de-la-region.html",
-   "titulo": "Tech Horizon Ñuble conectó ciencia, tecnología e innovación con los desafíos productivos de la región",
-   "resumen": "El encuentro contribuyó a fortalecer las capacidades regionales en I+D+i y transferencia tecnológica, con foco en gestión tecnológica, agroindustria, biotecnología, bioeconomía, seguridad alimentaria y gestión hídrica.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/26112026tech-horizon-Chillan-UDEC-111-1-2048x1365.png",
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/30/crema-experimental-de-hongo-bovistella-utriformis-mostro-efecto-cicatrizante-y-regenerativo.html",
+   "titulo": "Crema experimental de hongo Bovistella utriformis mostró efecto cicatrizante y regenerativo",
+   "resumen": "Conocido con nombres comunes como como polvera del diablo o pedo de lobo, esta especie presenta actividad antioxidante, regenerativa y antitumoral y uno de sus componentes ha mostrado efectividad en el tratamiento de heridas en modelos animales.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-11-hongo-foto-cedida.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T08:40:21.021Z",
@@ -1656,20 +1699,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/11/29/cuarta-comisaria-de-hualpen-crea-oficina-de-prevencion-del-consumo-y-microtrafico-de-drogas",
-   "titulo": "Cuarta Comisaría de Hualpén crea oficina de prevención del consumo y microtráfico de drogas",
-   "resumen": "La Cuarta Comisaría de Hualpén impulsó una nueva oficina de Prevención, Consumo y Microtráfico de drogas, que cuenta con la colaboración de Seguridad Municipal, juntas de vecinos y Bomberos. La intención fundamental es abordar la sensación de seguridad y…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/carabineros-detenidos-rancagua.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-29T23:10:21.312Z",
-   "visto": "2026-11-29T23:10:21.312Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/deportes/futbol/universidad-de-chile/2026/11/29/un-tiempo-le-basto-la-u-goleo-a-deportes-concepcion-y-se-quedo-con-chile-2-de-copa-libertadores-2027.shtml",
    "titulo": "Un tiempo le bastó: La U goleó a Deportes Concepción y se quedó con Chile 2 de Copa Libertadores 2027",
    "resumen": "En cuarenta y cinco minutos firmó una contundente victoria La U, que fue hasta el Ester Roa Rebolledo para golear...",
@@ -1680,20 +1709,6 @@
    "visto": "2026-11-29T23:10:21.312Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/29/estero-la-higuera-en-penco-recibe-210-millones-para-intervenir-1-160-metros-de-cauce",
-   "titulo": "Estero La Higuera, en Penco, recibe $210 millones para intervenir 1.160 metros de cauce",
-   "resumen": "Tras los incendios del verano y las inundaciones por las lluvias del último invierno, el estero La Higuera, en el sector de Lirquén, en Penco, recibió una inversión cercana a los $210 millones para intervenir más de 1.160 metros de cauce. El Ministerio de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/Captura-de-pantalla-2026-11-29-a-las-7.54.13%E2%80%AFp.-m.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-29T23:00:35.049Z",
-   "visto": "2026-11-29T23:00:35.049Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
