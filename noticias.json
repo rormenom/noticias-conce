@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T18:20:21.735Z",
+ "generado": "2026-12-01T18:40:21.043Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 66,
+    "leidas": 67,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/artes-y-cultura/actualidad-cultural/2026/12/01/chile-llega-a-ventana-sur-2026-con-mas-de-35-proyectos-y-una-comision-de-cinco-representantes-de-nuble.shtml",
+   "titulo": "Chile llega a Ventana Sur 2026 con más de 35 proyectos y una comisión de cinco representantes de Ñuble",
+   "resumen": "Desde este 30 de noviembre y hasta el 4 de diciembre, Montevideo, en Uruguay, es el punto de encuentro de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7039095-ventana_sur_2026.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-01T18:35:03.000Z",
+   "visto": "2026-12-01T18:40:21.043Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/01/derecho-udec-big-band-celebra-aniversario-dieciocho-concierto-teatro-udec.html",
    "titulo": "Derecho UdeC Big Band celebra sus 18 años de trayectoria con especial concierto",
@@ -2704,20 +2718,6 @@
    "visto": "2026-11-26T21:20:19.719Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/11/26/sala-cuna-universal-beneficiara-15-mil-mujeres-biobio.html",
-   "titulo": "Sala Cuna Universal beneficiará a más de 15 mil mujeres en el Biobío tras despacho del Congreso",
-   "resumen": "En la región 11.057 mujeres actualmente no buscan empleo por labores de cuidado y 3.949 trabajan sin contar con este derecho legal.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/sala-cuna-universal-beneficiara-15-mil-mujeres-biobio-1-e1795717521838.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-26T18:40:19.422Z",
-   "visto": "2026-11-26T18:40:19.422Z",
-   "cats": [
-    "politica"
    ],
    "local": true
   }
