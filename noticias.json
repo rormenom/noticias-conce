@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T14:00:38.447Z",
+ "generado": "2026-12-01T14:10:23.057Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
+    "enlaces": 154,
     "leidas": 60,
     "errores": 0,
     "robots": 0
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
@@ -1035,6 +1035,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/trenes-biobio-carga-pasajeros.html",
+   "titulo": "Trenes del Biobío: gremios advierten brechas ante el aumento de pasajeros",
+   "resumen": "El aumento de usuarios abre dudas sobre la capacidad ferroviaria para mantener el permanente traslado de carga.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-14-ESPECIAL-tren-de-carga-foto-Fepasa.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "visto": "2026-12-01T14:10:23.057Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/udec-proyecto-microsimulacion-transporte-concepcion.html",
    "titulo": "Investigadores CATLEC inician proyecto que busca desarrollar herramienta para simular la movilidad urbana en Concepción",
    "resumen": "",
@@ -1547,24 +1561,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/de-residuo-forestal-a-panel-aislante-como-nacio-aislacor-desde-el-biobio.html",
-   "titulo": "De residuo forestal a panel aislante: cómo nació Aislacor desde el Biobío",
-   "resumen": "El proyecto surgió de la corteza de eucalipto y avanzó mediante transferencia tecnológica con la UDT de la Universidad de Concepción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-12-aislacor-foto-udt-udec.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T08:40:21.021Z",
-   "visto": "2026-11-30T08:40:21.021Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/la-gente-gritando-barry-el-orgullo-de-hacer-lo-que-amas.html",
-   "titulo": "La gente gritando “Barry”: el orgullo de hacer lo que amas",
-   "resumen": "Voleibolista de la UdeC intentó con otros deportes, pero la red y los remaches eran el lugar donde siempre debió estar. A veces le faltó apoyo, tuvo que cambiar de ciudad y hoy brilla en el equipo de la UdeC.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-17-francisco-barry-udec-foto-cedida.jpg",
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/renato-ramos-al-final-daba-gusto-ver-jugar-a-este-equipo.html",
+   "titulo": "Renato Ramos: “Al final daba gusto ver jugar a este equipo”",
+   "resumen": "Técnico de Lota Schwager analizó esta campaña minera que cerró con un 5-0 sobre San Joaquín y la gente aplaudiendo al equipo. Se fue emocionado tras la conferencia. ¿Será su último partido?",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-16-foto-secundario-lota-schwager-vs-real-san-joaquin-foto-deportes-lota-schwager.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T08:40:21.021Z",
@@ -1575,10 +1575,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/renato-ramos-al-final-daba-gusto-ver-jugar-a-este-equipo.html",
-   "titulo": "Renato Ramos: “Al final daba gusto ver jugar a este equipo”",
-   "resumen": "Técnico de Lota Schwager analizó esta campaña minera que cerró con un 5-0 sobre San Joaquín y la gente aplaudiendo al equipo. Se fue emocionado tras la conferencia. ¿Será su último partido?",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-16-foto-secundario-lota-schwager-vs-real-san-joaquin-foto-deportes-lota-schwager.jpg",
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/la-gente-gritando-barry-el-orgullo-de-hacer-lo-que-amas.html",
+   "titulo": "La gente gritando “Barry”: el orgullo de hacer lo que amas",
+   "resumen": "Voleibolista de la UdeC intentó con otros deportes, pero la red y los remaches eran el lugar donde siempre debió estar. A veces le faltó apoyo, tuvo que cambiar de ciudad y hoy brilla en el equipo de la UdeC.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-17-francisco-barry-udec-foto-cedida.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T08:40:21.021Z",
@@ -2730,20 +2730,6 @@
    "visto": "2026-11-26T20:50:22.228Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/11/26/un-cardumen-de-colores-muestra-talcahuano.html",
-   "titulo": "FOTOS | Muestra “Un Cardumen de Colores” promueve a artistas visuales de Talcahuano",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Fotos-para-web-39.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-26T14:10:20.755Z",
-   "visto": "2026-11-26T14:10:20.755Z",
-   "cats": [
-    "cultura"
    ],
    "local": true
   }
