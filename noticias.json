@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T02:40:21.351Z",
+ "generado": "2026-12-01T02:45:56.946Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -36,9 +36,8 @@
     "paginas": 7,
     "enlaces": 59,
     "leidas": 0,
-    "errores": 2,
-    "robots": 0,
-    "ultimoError": "HTTP 404 (https://www.diarioconcepcion.cl/ciudad/2026/11/30/sin-personas-lesionadas-controlan-incendio-en-laboratorio-gea-de-la-udec.html)"
+    "errores": 0,
+    "robots": 0
    }
   },
   {
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 64,
+    "enlaces": 158,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -495,6 +494,21 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/sin-personas-lesionadas-controlan-incendio-en-laboratorio-gea-de-la-udec.html",
+   "titulo": "Sin personas lesionadas: controlan incendio en laboratorio GEA de la UdeC",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/incendio-en-laboratorio-GEA-en-campus-UdeC-e1796082391529-850x500.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "visto": "2026-12-01T02:40:21.351Z",
+   "cats": [
+    "regional",
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/instituto-humanidades-coronel-huelga-legal.html",
    "titulo": "Trabajadores del Instituto de Humanidades de Coronel anuncian huelga legal para mejorar sus condiciones",
    "resumen": "",
@@ -534,6 +548,20 @@
    "cats": [
     "regional",
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/primer-congreso-futbolero-la-cancha-en-disputa-tendra-previa-penquista.html",
+   "titulo": "Primer Congreso Futbolero \"La cancha en disputa\" tendrá previa penquista",
+   "resumen": "",
+   "imagen": "",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "visto": "2026-12-01T02:40:21.351Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -606,35 +634,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/primer-congreso-futbolero-la-cancha-en-disputa-tendra-previa-penquista.html",
-   "titulo": "Primer Congreso Futbolero \"La cancha en disputa\" tendrá previa penquista",
-   "resumen": "",
-   "imagen": "",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T15:00:00.000Z",
-   "visto": "2026-12-01T02:40:21.351Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/sin-personas-lesionadas-controlan-incendio-en-laboratorio-gea-de-la-udec.html",
-   "titulo": "Sin personas lesionadas: controlan incendio en laboratorio GEA de la UdeC",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/incendio-en-laboratorio-GEA-en-campus-UdeC-e1796082391529-850x500.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T15:00:00.000Z",
-   "visto": "2026-12-01T02:40:21.351Z",
-   "cats": [
-    "regional",
-    "tecnologia"
    ],
    "local": true
   },
