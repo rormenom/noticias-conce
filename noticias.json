@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T14:50:22.179Z",
+ "generado": "2026-12-01T15:10:27.548Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 61,
+    "enlaces": 154,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,42 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 6,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/01/avion-hercules-c-130-con-capacidad-de-15-mil-litros-reforzara-combate-de-incendios-forestales-en-el-bio-bio",
+   "titulo": "Avión Hércules C-130 con capacidad de 15 mil litros reforzará combate de incendios forestales en el Bío Bío",
+   "resumen": "La aeronave fue presentada oficialmente en el aeródromo María Dolores, donde permanecerá durante la temporada de incendios forestales 2026-2027, prestando apoyo tanto en el Bío Bío como en otras regiones del país. En el aeródromo María Dolores de Los Ángeles…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-01-at-11.32.07-AM-e1796137241883.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-01T15:10:27.548Z",
+   "visto": "2026-12-01T15:10:27.548Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/01/comite-de-ministros-rechaza-reclamaciones-a-tierras-raras-en-penco-y-confirma-calificacion-favorable.shtml",
+   "titulo": "Comité de Ministros rechaza reclamaciones a tierras raras en Penco y confirma calificación favorable",
+   "resumen": "El Comité de Ministros rechazó diversas reclamaciones de organizaciones sociales contra el proyecto de tierras raras ubicado en la comuna...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7038616-archiv-aclara-por-proyecto-de-tierras-raras-penco.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-01T15:07:57.000Z",
+   "visto": "2026-12-01T15:10:27.548Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/01/udec-esquiva-sancion-por-minutos-sub-21-en-liga-de-primera-podran-cumplir-con-regla-ante-catolica.shtml",
    "titulo": "UdeC esquiva sanción por minutos Sub 21 en Liga de Primera: podrán cumplir con regla ante Católica",
@@ -1501,20 +1530,6 @@
    "cats": [
     "regional",
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/30/aviso-por-altas-temperaturas-en-el-bio-bio-podrian-superar-los-32-grados-el-miercoles-y-jueves",
-   "titulo": "Aviso por altas temperaturas en el Bío Bío: podrían superar los 32 grados el miércoles y jueves",
-   "resumen": "El organismo que vigila el clima en el país, la Dirección Meteorológica de Chile, advirtió de un episodio de calor en la región del Bío Bío que se sentirá en la cordillera, la costa, el valle y la precordillera. Los días más complicados serían el miércoles 2…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2025/02/altas-temperaturas-calor-hot-img-stock.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-30T09:20:24.414Z",
-   "visto": "2026-11-30T09:20:24.414Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
