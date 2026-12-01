@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T20:40:19.837Z",
+ "generado": "2026-12-01T20:50:21.564Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
-    "leidas": 63,
+    "enlaces": 154,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/ultima-navidad-ciudad-del-nino-hualpen-campana-solidaria.html",
+   "titulo": "Última Navidad en la Ciudad del Niño de Hualpén: lanzan campaña solidaria para 12 menores",
+   "resumen": "La Ciudad del Niño de Hualpén vivirá su última Navidad antes de reubicar a sus 12 residentes. Conoce la campaña solidaria que busca acompañarlos y cómo puedes aportar.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/BASES.01_14_42_20.Imagen-fija001.jpg-e1796157432982.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T20:50:21.564Z",
+   "visto": "2026-12-01T20:50:21.564Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/contienen-incendio-galeria-lido.html",
    "titulo": "VIDEO | Bomberos contienen incendio en subterráneo de Galería Lido en Concepción",
@@ -111,6 +125,20 @@
    "local": true
   },
   {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/01/de-la-ranita-de-darwin-al-pudu-expertos-presentaron-libro-que-recorre-la-biodiversidad-de-nahuelbuta/",
+   "titulo": "De la ranita de Darwin al pudú: expertos presentaron libro que recorre la biodiversidad de Nahuelbuta",
+   "resumen": "Cerca de 700 especies de plantas vasculares, 108 aves, más de 20 mamíferos, 17 anfibios y siete reptiles forman parte de la biodiversidad de Nahuelbuta. Esa riqueza natural es protagonista de una publicación impulsada por la UCSC junto a ARAUCO, que busca…",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/guia-biodiversidad-Nahuelbuta-246x300.jpg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-01T20:33:56.000Z",
+   "visto": "2026-12-01T20:50:21.564Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/bono-formalizacion-laboral-beneficiarios-biobio.html",
    "titulo": "393 beneficiarios en la región, al mes de octubre, han recibido el pago del Bono por Formalización Laboral",
    "resumen": "",
@@ -119,6 +147,20 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-01T20:10:24.600Z",
    "visto": "2026-12-01T20:10:24.600Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/01/cerca-de-2-mil-buses-iniciaron-marcha-blanca-del-pago-electronico-en-gran-concepcion/",
+   "titulo": "Cerca de 2 mil buses iniciaron marcha blanca del pago electrónico en Gran Concepción",
+   "resumen": "Desde este 1 de diciembre, los usuarios del transporte público podrán pagar su pasaje con tarjetas de transporte, bancarias, celular, reloj inteligente o código QR, en un sistema que mantendrá la convivencia con el pago en efectivo hasta marzo.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/tarjetas-buses-gran-ccp-768x431.webp",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-01T20:00:55.000Z",
+   "visto": "2026-12-01T20:50:21.564Z",
    "cats": [
     "regional"
    ],
@@ -1407,21 +1449,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/sin-personas-lesionadas-controlan-incendio-en-laboratorio-gea-de-la-udec.html",
-   "titulo": "Sin personas lesionadas: controlan incendio en laboratorio GEA de la UdeC",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/incendio-en-laboratorio-GEA-en-campus-UdeC-e1796082391529-850x500.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T15:00:00.000Z",
-   "visto": "2026-12-01T02:40:21.351Z",
-   "cats": [
-    "regional",
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/primer-congreso-futbolero-la-cancha-en-disputa-tendra-previa-penquista.html",
    "titulo": "Primer Congreso Futbolero \"La cancha en disputa\" tendrá previa penquista",
    "resumen": "",
@@ -1475,6 +1502,21 @@
    "visto": "2026-12-01T00:00:35.241Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/sin-personas-lesionadas-controlan-incendio-en-laboratorio-gea-de-la-udec.html",
+   "titulo": "Sin personas lesionadas: controlan incendio en laboratorio GEA de la UdeC",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/incendio-en-laboratorio-GEA-en-campus-UdeC-e1796082391529-850x500.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "visto": "2026-12-01T02:40:21.351Z",
+   "cats": [
+    "regional",
+    "tecnologia"
    ],
    "local": true
   },
@@ -1540,20 +1582,6 @@
    "titulo": "Apertura sería en los próximos días: Plaza Perú formará parte de Conce a Mil en enero",
    "resumen": "",
    "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-9-destrozos-en-Plaza-Peru-foto-carolina.jpg-420x290.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T15:00:00.000Z",
-   "visto": "2026-12-01T00:00:35.241Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/instituto-humanidades-coronel-huelga-legal.html",
-   "titulo": "Trabajadores del Instituto de Humanidades de Coronel anuncian huelga legal para mejorar sus condiciones",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/WhatsApp-Image-2026-11-30-at-3.20.45-PM-560x330.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T15:00:00.000Z",
