@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T21:40:27.766Z",
+ "generado": "2026-12-01T21:50:21.090Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,22 +61,20 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 69,
-    "errores": 1,
-    "robots": 0,
-    "ultimoError": "This operation was aborted (https://www.biobiochile.cl/noticias/deportes/futbol-internacional/chilenos-en-el-exterior/2026/11/30/duelo-de-chilenos-por-final-de-clausura-argentino-rosario-de-pizarro-y-boca-de-palacios-jugaran-semis.shtml)"
+    "leidas": 65,
+    "errores": 0,
+    "robots": 0
    }
   },
   {
    "id": "canal9",
    "nombre": "Canal 9",
    "url": "https://www.canal9.cl/",
-   "ok": false,
-   "error": "no se pudo leer ninguna página",
+   "ok": true,
    "diag": {
-    "paginas": 0,
-    "enlaces": 0,
-    "leidas": 0,
+    "paginas": 3,
+    "enlaces": 30,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
