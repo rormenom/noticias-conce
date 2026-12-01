@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T14:20:21.154Z",
+ "generado": "2026-12-01T14:30:25.676Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 60,
+    "enlaces": 154,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 32,
+    "enlaces": 31,
     "leidas": 6,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/01/udec-esquiva-sancion-por-minutos-sub-21-en-liga-de-primera-podran-cumplir-con-regla-ante-catolica.shtml",
+   "titulo": "UdeC esquiva sanción por minutos Sub 21 en Liga de Primera: podrán cumplir con regla ante Católica",
+   "resumen": "Universidad de Concepción (UdeC) selló su descenso a la B al caer frente a Unión La Calera en la fecha...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7038591-udec-en-liga-de-primera-foto-de-contexto.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-01T14:26:35.000Z",
+   "visto": "2026-12-01T14:30:25.676Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/01/marina-del-sol-acusa-competencia-desleal-de-apuestas-online-y-advierte-caida-de-aportes-a-municipios-y-gobiernos-regionales",
    "titulo": "Marina del Sol acusa competencia desleal de apuestas online y advierte caída de aportes a municipios y gobiernos regionales",
@@ -992,6 +1006,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/de-residuo-forestal-a-panel-aislante-como-nacio-aislacor-desde-el-biobio.html",
+   "titulo": "De residuo forestal a panel aislante: cómo nació Aislacor desde el Biobío",
+   "resumen": "El proyecto surgió de la corteza de eucalipto y avanzó mediante transferencia tecnológica con la UDT de la Universidad de Concepción.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-12-aislacor-foto-udt-udec.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "visto": "2026-12-01T14:20:21.154Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/trenes-biobio-carga-pasajeros.html",
    "titulo": "Trenes del Biobío: gremios advierten brechas ante el aumento de pasajeros",
    "resumen": "El aumento de usuarios abre dudas sobre la capacidad ferroviaria para mantener el permanente traslado de carga.",
@@ -1043,20 +1071,6 @@
    "fuenteId": "tvu",
    "fecha": "2026-11-30T15:00:00.000Z",
    "visto": "2026-12-01T00:00:35.241Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/de-residuo-forestal-a-panel-aislante-como-nacio-aislacor-desde-el-biobio.html",
-   "titulo": "De residuo forestal a panel aislante: cómo nació Aislacor desde el Biobío",
-   "resumen": "El proyecto surgió de la corteza de eucalipto y avanzó mediante transferencia tecnológica con la UDT de la Universidad de Concepción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-12-aislacor-foto-udt-udec.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T15:00:00.000Z",
-   "visto": "2026-12-01T14:20:21.154Z",
    "cats": [
     "regional"
    ],
