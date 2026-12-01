@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T16:30:28.515Z",
+ "generado": "2026-12-01T16:40:23.459Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 19,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
-    "leidas": 61,
+    "enlaces": 154,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/concepcion-encendido-arbol-navideno.html",
+   "titulo": "Con conciertos y sorpresas: Concepción encenderá su árbol de navidad este viernes",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/hermoso-arbol-navidad_53876-144456-e1796073310426.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T16:40:23.459Z",
+   "visto": "2026-12-01T16:40:23.459Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/01/nuevo-fiscal-jefe-de-los-angeles-busca-recuperar-la-confianza-de-la-comunidad-tras-casos-de-corrupcion",
    "titulo": "Nuevo fiscal jefe de Los Ángeles busca recuperar la confianza de la comunidad tras casos de corrupción",
@@ -1134,20 +1148,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/entregan-nuevo-cementerio-indigena-canete.html",
-   "titulo": "Entregan nuevo cementerio indígena en Cañete tras inversión superior a los $114 millones",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/entregan-nuevo-cementerio-indigena-canete-560x330.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T15:00:00.000Z",
-   "visto": "2026-12-01T00:00:35.241Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/de-residuo-forestal-a-panel-aislante-como-nacio-aislacor-desde-el-biobio.html",
    "titulo": "De residuo forestal a panel aislante: cómo nació Aislacor desde el Biobío",
    "resumen": "El proyecto surgió de la corteza de eucalipto y avanzó mediante transferencia tecnológica con la UDT de la Universidad de Concepción.",
@@ -1211,6 +1211,20 @@
    "imagen": "https://assets.tvu.cl/2026/11/obras-mitigacion-plaza-peru-concepcion-reapertura-3-1024x683-300x160.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "visto": "2026-12-01T00:00:35.241Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/entregan-nuevo-cementerio-indigena-canete.html",
+   "titulo": "Entregan nuevo cementerio indígena en Cañete tras inversión superior a los $114 millones",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/entregan-nuevo-cementerio-indigena-canete-560x330.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T15:00:00.000Z",
    "visto": "2026-12-01T00:00:35.241Z",
    "cats": [
@@ -1499,20 +1513,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-11-30T12:19:03.739Z",
    "visto": "2026-11-30T12:19:03.739Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/30/jinete-y-su-caballo-mueren-atropellados-por-conductor-que-estaba-bajo-efectos-del-alcohol-en-quilleco.shtml",
-   "titulo": "Jinete y su caballo mueren atropellados por conductor que estaba bajo efectos del alcohol en Quilleco",
-   "resumen": "Un jinete y su caballo murieron atropellados por un conductor que transitaba bajo los efectos del alcohol en la comuna...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7036935-contexto-pexels-4.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-30T12:04:06.000Z",
-   "visto": "2026-11-30T12:10:24.112Z",
    "cats": [
     "regional"
    ],
