@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T20:50:21.564Z",
+ "generado": "2026-12-01T21:00:32.500Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 64,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -128,7 +128,7 @@
    "url": "https://www.elconquistadorconcepcion.cl/2026/12/01/de-la-ranita-de-darwin-al-pudu-expertos-presentaron-libro-que-recorre-la-biodiversidad-de-nahuelbuta/",
    "titulo": "De la ranita de Darwin al pudú: expertos presentaron libro que recorre la biodiversidad de Nahuelbuta",
    "resumen": "Cerca de 700 especies de plantas vasculares, 108 aves, más de 20 mamíferos, 17 anfibios y siete reptiles forman parte de la biodiversidad de Nahuelbuta. Esa riqueza natural es protagonista de una publicación impulsada por la UCSC junto a ARAUCO, que busca…",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/guia-biodiversidad-Nahuelbuta-246x300.jpg",
+   "imagen": "",
    "fuente": "El Conquistador",
    "fuenteId": "conquistador",
    "fecha": "2026-12-01T20:33:56.000Z",
@@ -1477,6 +1477,20 @@
    "local": true
   },
   {
+   "url": "https://www.tvu.cl/prensa/2026/11/30/apertura-ocurriria-en-los-proximos-dias-plaza-peru-formara-parte-de-conce-a-mil-en-enero.html",
+   "titulo": "Apertura ocurriría en los próximos días: Plaza Perú formará parte de Conce a Mil en enero",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/11/obras-mitigacion-plaza-peru-concepcion-reapertura-3-1024x683-300x160.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "visto": "2026-12-01T00:00:35.241Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.tvu.cl/prensa/2026/11/30/envis-biobio-2027.html",
    "titulo": "ENVIS Biobío activó a la comunidad de Cañete de cara al encuentro de vinculación social de enero 2027",
    "resumen": "",
@@ -1488,20 +1502,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/11/30/apertura-ocurriria-en-los-proximos-dias-plaza-peru-formara-parte-de-conce-a-mil-en-enero.html",
-   "titulo": "Apertura ocurriría en los próximos días: Plaza Perú formará parte de Conce a Mil en enero",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/obras-mitigacion-plaza-peru-concepcion-reapertura-3-1024x683-300x160.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-11-30T15:00:00.000Z",
-   "visto": "2026-12-01T00:00:35.241Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
