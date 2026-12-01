@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T13:40:24.858Z",
+ "generado": "2026-12-01T14:00:38.447Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
-    "leidas": 59,
+    "enlaces": 153,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/01/marina-del-sol-acusa-competencia-desleal-de-apuestas-online-y-advierte-caida-de-aportes-a-municipios-y-gobiernos-regionales",
+   "titulo": "Marina del Sol acusa competencia desleal de apuestas online y advierte caída de aportes a municipios y gobiernos regionales",
+   "resumen": "Desde la empresa cuestionaron el proyecto de ley que busca regular las plataformas de apuestas en línea, acusando que la iniciativa excluiría a los operadores tradicionales. Según sus cifras, los ingresos de los casinos presenciales han disminuido un 17,4%…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/diseno-sin-titulo-2026-11-26t212646-501.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-01T14:00:38.447Z",
+   "visto": "2026-12-01T14:00:38.447Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/01/bio-bio-publican-bases-de-licitacion-para-disenar-corredor-del-transporte-publico-en-la-ruta-160",
    "titulo": "Publican licitación para diseñar corredor de transporte público en la Ruta 160, en el Biobío",
@@ -225,6 +239,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/mop-debera-responder-observaciones-ambientales-para-avanzar-con-el-proyecto-puente-amdel.html",
+   "titulo": "MOP deberá responder observaciones ambientales para avanzar con el proyecto Puente Amdel",
+   "resumen": "El SEA emitió el primer Informe Consolidado de Solicitud de Aclaraciones, Rectificaciones y/o Ampliaciones (Icsara), que reúne los requerimientos que tendrá que subsanar el Ministerio de Obras Públicas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-5-Puente-Amdel-render-Municipalidad-de-Hualqui-e1796069967834.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T11:50:21.243Z",
+   "visto": "2026-12-01T11:50:21.243Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/01/explicando-el-desastre-auricielo-7-puntos-en-una-rueda-y-7-tecnicos.html",
    "titulo": "Explicando el desastre auricielo: 7 puntos en una rueda y 7 técnicos",
    "resumen": "Los números que dejó este descenso de la UdeC, que terminó último en la tabla con un segundo semestre horrible y finalizó con el ataque menos efectivo y también el arco más batido del torneo.",
@@ -300,20 +328,6 @@
    "titulo": "Estudiantes fabrican autos a control remoto y los evalúan en carrera con obstáculos",
    "resumen": "Ocho equipos participaron en una competencia que marcó el cierre de una asignatura de tercer año de Ingeniería Civil Aeroespacial y Mecánica. La iniciativa contempló el diseño, manufactura y operación de los vehículos.",
    "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-11-carreras-de-autos-ingenier%C3%ADa-UdeC-foto-carolina-e1796071127482.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T11:50:21.243Z",
-   "visto": "2026-12-01T11:50:21.243Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/mop-debera-responder-observaciones-ambientales-para-avanzar-con-el-proyecto-puente-amdel.html",
-   "titulo": "MOP deberá responder observaciones ambientales para avanzar con el proyecto Puente Amdel",
-   "resumen": "El SEA emitió el primer Informe Consolidado de Solicitud de Aclaraciones, Rectificaciones y/o Ampliaciones (Icsara), que reúne los requerimientos que tendrá que subsanar el Ministerio de Obras Públicas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-5-Puente-Amdel-render-Municipalidad-de-Hualqui-e1796069967834.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-01T11:50:21.243Z",
@@ -551,10 +565,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/11/30/carnaval-de-talcahuano-revisa-los-recorridos-y-cuando-se-presentara-zumbale-primo",
-   "titulo": "Carnaval de Talcahuano: revisa los recorridos y cuándo se presentará Zúmbale Primo",
-   "resumen": "Con cerca de 6 mil asistentes y más de 800 murgueros en el Estadio El Morro, Talcahuano dio inicio a las actividades de su tradicional Carnaval, en el marco de la conmemoración del aniversario 262 de la ciudad puerto. La celebración contempla una semana de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/AL6A5338-scaled-e1796069303721.jpg",
+   "url": "https://www.canal9.cl/episodios/2026/11/30/ana-narvaez-dinamarca-rompe-barrera-historica-y-se-convierte-en-la-primera-rectora-de-la-ucsc",
+   "titulo": "Ana Narváez Dinamarca asume como primera rectora de la UCSC y marca un hito histórico",
+   "resumen": "Por primera vez, la Universidad Católica de la Santísima Concepción (UCSC) tendrá a una mujer como rectora. La doctora Ana Narváez Dinamarca fue designada para liderar la institución durante el periodo 2027-2031 por el gran canciller, monseñor Sergio Pérez de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/foto-contexto-nota-bbcl-5.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-11-30T20:20:28.356Z",
@@ -565,10 +579,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/11/30/ana-narvaez-dinamarca-rompe-barrera-historica-y-se-convierte-en-la-primera-rectora-de-la-ucsc",
-   "titulo": "Ana Narváez Dinamarca asume como primera rectora de la UCSC y marca un hito histórico",
-   "resumen": "Por primera vez, la Universidad Católica de la Santísima Concepción (UCSC) tendrá a una mujer como rectora. La doctora Ana Narváez Dinamarca fue designada para liderar la institución durante el periodo 2027-2031 por el gran canciller, monseñor Sergio Pérez de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/foto-contexto-nota-bbcl-5.jpg",
+   "url": "https://www.canal9.cl/episodios/2026/11/30/carnaval-de-talcahuano-revisa-los-recorridos-y-cuando-se-presentara-zumbale-primo",
+   "titulo": "Carnaval de Talcahuano: revisa los recorridos y cuándo se presentará Zúmbale Primo",
+   "resumen": "Con cerca de 6 mil asistentes y más de 800 murgueros en el Estadio El Morro, Talcahuano dio inicio a las actividades de su tradicional Carnaval, en el marco de la conmemoración del aniversario 262 de la ciudad puerto. La celebración contempla una semana de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/AL6A5338-scaled-e1796069303721.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-11-30T20:20:28.356Z",
@@ -1547,24 +1561,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/trenes-biobio-carga-pasajeros.html",
-   "titulo": "Trenes del Biobío: gremios advierten brechas ante el aumento de pasajeros",
-   "resumen": "El aumento de usuarios abre dudas sobre la capacidad ferroviaria para mantener el permanente traslado de carga.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-14-ESPECIAL-tren-de-carga-foto-Fepasa.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T08:40:21.021Z",
-   "visto": "2026-11-30T08:40:21.021Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/renato-ramos-al-final-daba-gusto-ver-jugar-a-este-equipo.html",
-   "titulo": "Renato Ramos: “Al final daba gusto ver jugar a este equipo”",
-   "resumen": "Técnico de Lota Schwager analizó esta campaña minera que cerró con un 5-0 sobre San Joaquín y la gente aplaudiendo al equipo. Se fue emocionado tras la conferencia. ¿Será su último partido?",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-16-foto-secundario-lota-schwager-vs-real-san-joaquin-foto-deportes-lota-schwager.jpg",
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/la-gente-gritando-barry-el-orgullo-de-hacer-lo-que-amas.html",
+   "titulo": "La gente gritando “Barry”: el orgullo de hacer lo que amas",
+   "resumen": "Voleibolista de la UdeC intentó con otros deportes, pero la red y los remaches eran el lugar donde siempre debió estar. A veces le faltó apoyo, tuvo que cambiar de ciudad y hoy brilla en el equipo de la UdeC.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-17-francisco-barry-udec-foto-cedida.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T08:40:21.021Z",
@@ -1575,10 +1575,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/la-gente-gritando-barry-el-orgullo-de-hacer-lo-que-amas.html",
-   "titulo": "La gente gritando “Barry”: el orgullo de hacer lo que amas",
-   "resumen": "Voleibolista de la UdeC intentó con otros deportes, pero la red y los remaches eran el lugar donde siempre debió estar. A veces le faltó apoyo, tuvo que cambiar de ciudad y hoy brilla en el equipo de la UdeC.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-17-francisco-barry-udec-foto-cedida.jpg",
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/renato-ramos-al-final-daba-gusto-ver-jugar-a-este-equipo.html",
+   "titulo": "Renato Ramos: “Al final daba gusto ver jugar a este equipo”",
+   "resumen": "Técnico de Lota Schwager analizó esta campaña minera que cerró con un 5-0 sobre San Joaquín y la gente aplaudiendo al equipo. Se fue emocionado tras la conferencia. ¿Será su último partido?",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-16-foto-secundario-lota-schwager-vs-real-san-joaquin-foto-deportes-lota-schwager.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T08:40:21.021Z",
@@ -2744,21 +2744,6 @@
    "visto": "2026-11-26T14:10:20.755Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/26/aclara-incorpora-a-alta-funcionaria-del-gobierno-de-ee-uu-para-fortalecer-su-estrategia-de-tierras-raras",
-   "titulo": "Aclara incorpora a alta funcionaria del Gobierno de EE.UU. para fortalecer su estrategia de tierras raras",
-   "resumen": "Lisa Kenna, exembajadora estadounidense en Perú y quien se desempeñó como secretaria ejecutiva del Departamento de Estado bajo el mando de Marco Rubio, asumirá un cargo directivo en la minera que impulsa el proyecto de extracción de tierras raras en Penco. La…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/Diseno-sin-titulo-2-1-e1795701586802.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-26T14:00:30.861Z",
-   "visto": "2026-11-26T14:00:30.861Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
