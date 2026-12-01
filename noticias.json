@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T12:00:37.570Z",
+ "generado": "2026-12-01T12:10:20.933Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
-    "leidas": 62,
+    "enlaces": 153,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +82,20 @@
  ],
  "items": [
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/imacec-octubre-cae-17.html",
+   "titulo": "Imacec: actividad económica de octubre cae en 1,7%",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2025/07/Dinero-monedas-sueldo-m%C3%ADnimo-aumento.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T12:10:20.933Z",
+   "visto": "2026-12-01T12:10:20.933Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/jacqueline-sepulveda-nuestra-coincidencia-con-los-estudiantes-y-la-comunidad-en-el-rechazo-a-los-recortes-presupuestarios-del-gobierno-es-total.html",
    "titulo": "Jacqueline Sepúlveda: “Nuestra coincidencia con los estudiantes y la comunidad en el rechazo a los recortes presupuestarios del Gobierno es total”",
    "resumen": "",
@@ -93,20 +107,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/ley-sala-cuna-universal-gremios-biobio-empleo.html",
-   "titulo": "Sala Cuna Universal: sector productivo advierte desafíos en cobertura e implementación",
-   "resumen": "Mientras destacan que el nuevo aporte del 0,30% se compensa con la cotización al Seguro de Cesantía, representantes empresariales de la zona subrayan que la implementación será clave para no presionar a las empresas de menor tamaño.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-13-pyme-foto-dairio-concepci%C3%B3n.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T11:50:21.243Z",
-   "visto": "2026-12-01T11:50:21.243Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -163,6 +163,20 @@
    "visto": "2026-12-01T11:50:21.243Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/ley-sala-cuna-universal-gremios-biobio-empleo.html",
+   "titulo": "Sala Cuna Universal: sector productivo advierte desafíos en cobertura e implementación",
+   "resumen": "Mientras destacan que el nuevo aporte del 0,30% se compensa con la cotización al Seguro de Cesantía, representantes empresariales de la zona subrayan que la implementación será clave para no presionar a las empresas de menor tamaño.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-13-pyme-foto-dairio-concepci%C3%B3n.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T11:50:21.243Z",
+   "visto": "2026-12-01T11:50:21.243Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1674,20 +1688,6 @@
    "titulo": "Hualpén inaugura su primera plaza vigilada con cámaras de televigilancia en Lomacura",
    "resumen": "El sector de Lomacura, en la comuna de Hualpén, inauguró la Plaza Segura, la primera de la comuna que será monitoreada por equipos de Seguridad Pública. El proyecto incluyó mejoras en la iluminación, la pavimentación del sendero y la instalación de cámaras de…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/Captura-de-pantalla-2026-11-29-a-las-7.40.44%E2%80%AFp.-m.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-29T22:50:19.276Z",
-   "visto": "2026-11-29T22:50:19.276Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/29/playa-blanca-de-coronel-abrira-la-temporada-de-verano-de-toda-la-region-el-16-de-diciembre",
-   "titulo": "Playa Blanca de Coronel abrirá la temporada de verano de toda la región el 16 de diciembre",
-   "resumen": "La temporada estival en la región del Biobío comenzará oficialmente el 16 de diciembre en Playa Blanca, en Coronel. Así lo anunció el capitán de Corbeta Litoral Osvaldo Cuadra, capitán de Puerto de Coronel, a partir de las declaraciones de la autoridad…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/Captura-de-pantalla-2026-11-29-a-las-7.34.46%E2%80%AFp.-m.png",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-11-29T22:50:19.276Z",
