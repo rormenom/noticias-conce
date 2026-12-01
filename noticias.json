@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T00:00:35.241Z",
+ "generado": "2026-12-01T00:10:24.560Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -36,9 +36,8 @@
     "paginas": 7,
     "enlaces": 62,
     "leidas": 0,
-    "errores": 6,
-    "robots": 0,
-    "ultimoError": "HTTP 404 (https://www.diarioconcepcion.cl/ciudad/2026/11/30/apertura-seria-en-los-proximos-dias-plaza-peru-formara-parte-de-conce-a-mil-en-enero.html)"
+    "errores": 0,
+    "robots": 0
    }
   },
   {
@@ -50,9 +49,8 @@
     "paginas": 5,
     "enlaces": 21,
     "leidas": 0,
-    "errores": 2,
-    "robots": 0,
-    "ultimoError": "HTTP 404 (https://www.tvu.cl/prensa/2026/11/30/envis-biobio-2027.html)"
+    "errores": 0,
+    "robots": 0
    }
   },
   {
@@ -63,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 58,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -481,10 +479,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/entregan-nuevo-cementerio-indigena-canete.html",
-   "titulo": "Entregan nuevo cementerio indígena en Cañete tras inversión superior a los $114 millones",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/instituto-humanidades-coronel-huelga-legal.html",
+   "titulo": "Trabajadores del Instituto de Humanidades de Coronel anuncian huelga legal para mejorar sus condiciones",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/entregan-nuevo-cementerio-indigena-canete-560x330.jpeg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/WhatsApp-Image-2026-11-30-at-3.20.45-PM-560x330.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T15:00:00.000Z",
@@ -495,10 +493,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/instituto-humanidades-coronel-huelga-legal.html",
-   "titulo": "Trabajadores del Instituto de Humanidades de Coronel anuncian huelga legal para mejorar sus condiciones",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/entregan-nuevo-cementerio-indigena-canete.html",
+   "titulo": "Entregan nuevo cementerio indígena en Cañete tras inversión superior a los $114 millones",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/WhatsApp-Image-2026-11-30-at-3.20.45-PM-560x330.jpeg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/entregan-nuevo-cementerio-indigena-canete-560x330.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T15:00:00.000Z",
@@ -520,6 +518,20 @@
    "cats": [
     "regional",
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/apertura-seria-en-los-proximos-dias-plaza-peru-formara-parte-de-conce-a-mil-en-enero.html",
+   "titulo": "Apertura sería en los próximos días: Plaza Perú formará parte de Conce a Mil en enero",
+   "resumen": "",
+   "imagen": "",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "visto": "2026-12-01T00:00:35.241Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -549,20 +561,6 @@
    "cats": [
     "regional",
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/apertura-seria-en-los-proximos-dias-plaza-peru-formara-parte-de-conce-a-mil-en-enero.html",
-   "titulo": "Apertura sería en los próximos días: Plaza Perú formará parte de Conce a Mil en enero",
-   "resumen": "",
-   "imagen": "",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T15:00:00.000Z",
-   "visto": "2026-12-01T00:00:35.241Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -2772,20 +2770,6 @@
    "visto": "2026-11-26T08:30:26.183Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/25/joaquin-larrivey-anuncia-su-adios-a-deportes-concepcion-duelo-ante-la-u-sera-su-ultimo-de-local.shtml",
-   "titulo": "Joaquín Larrivey anuncia su adiós a Deportes Concepción: duelo ante La U será su último de local",
-   "resumen": "El experimentado delantero de Deportes Concepción, Joaquín Larrivey, anunció este miércoles su adiós al elenco penquista a través de una...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7032609-joaquin-larrivey-en-deportes-concepcion.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-26T00:04:15.000Z",
-   "visto": "2026-11-26T00:10:19.355Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
