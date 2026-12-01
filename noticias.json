@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T23:30:25.619Z",
+ "generado": "2026-12-01T23:40:21.902Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 63,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/01/carpintero-negro-pudu-y-mas-expertos-presentan-libro-que-recorre-la-biodiversidad-de-nahuelbuta.html",
+   "titulo": "Carpintero negro, pudú y más: expertos presentan libro que recorre la biodiversidad de Nahuelbuta",
+   "resumen": "Cerca de 700 especies de plantas vasculares, 108 aves, más de 20 mamíferos, 17 anfibios y siete reptiles forman parte de la biodiversidad de Nahuelbuta.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/biodiversidad-de-Nahuelbuta.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T23:40:21.902Z",
+   "visto": "2026-12-01T23:40:21.902Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/avion-hercules-c-130-llego-al-biobio-para-preparar-combate-de-incendios-forestales.html",
    "titulo": "Avión Hércules C-130 llegó al Biobío para preparar combate de incendios forestales",
@@ -2149,20 +2163,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/11/29/gonzalo-rojas-y-el-instante-de-la-mas-absoluta-belleza.html",
-   "titulo": "Gonzalo Rojas y el instante de la más absoluta belleza",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Carlos-Baier-Foto-Jesu%C3%ACs-Arencibia-2.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-29T08:40:20.386Z",
-   "visto": "2026-11-29T08:40:20.386Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/29/los-problemas-de-salud-mental-en-jovenes-no-son-algo-nuevo-pero-son-mas-visibles-que-antes.html",
    "titulo": "“Los problemas de salud mental en jóvenes no son algo nuevo, pero son más visibles que antes”",
    "resumen": "El referente internacional en salud mental juvenil visitó la UdeC para participar en actividades en torno a la vulnerabilidad emocional de la niñez y adolescencia y la crisis por la alta prevalencia de trastornos, relevando que este fenómeno global se puede…",
@@ -2173,6 +2173,20 @@
    "visto": "2026-11-29T08:40:20.386Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/11/29/gonzalo-rojas-y-el-instante-de-la-mas-absoluta-belleza.html",
+   "titulo": "Gonzalo Rojas y el instante de la más absoluta belleza",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Carlos-Baier-Foto-Jesu%C3%ACs-Arencibia-2.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-29T08:40:20.386Z",
+   "visto": "2026-11-29T08:40:20.386Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
