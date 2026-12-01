@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T14:10:23.057Z",
+ "generado": "2026-12-01T14:20:21.154Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
+    "enlaces": 155,
     "leidas": 60,
     "errores": 0,
     "robots": 0
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 34,
+    "enlaces": 32,
     "leidas": 6,
     "errores": 0,
     "robots": 0
@@ -992,6 +992,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/trenes-biobio-carga-pasajeros.html",
+   "titulo": "Trenes del Biobío: gremios advierten brechas ante el aumento de pasajeros",
+   "resumen": "El aumento de usuarios abre dudas sobre la capacidad ferroviaria para mantener el permanente traslado de carga.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-14-ESPECIAL-tren-de-carga-foto-Fepasa.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "visto": "2026-12-01T14:10:23.057Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/11/30/dia-cine-chileno-biobio-homenaje-sebastian-lelio.html",
    "titulo": "Con homenaje a Sebastián Lelio y funciones gratuitas: Biobío celebra el Día del Cine Chileno en cinco comunas",
    "resumen": "",
@@ -1035,14 +1049,14 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/trenes-biobio-carga-pasajeros.html",
-   "titulo": "Trenes del Biobío: gremios advierten brechas ante el aumento de pasajeros",
-   "resumen": "El aumento de usuarios abre dudas sobre la capacidad ferroviaria para mantener el permanente traslado de carga.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-14-ESPECIAL-tren-de-carga-foto-Fepasa.jpg.jpeg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/de-residuo-forestal-a-panel-aislante-como-nacio-aislacor-desde-el-biobio.html",
+   "titulo": "De residuo forestal a panel aislante: cómo nació Aislacor desde el Biobío",
+   "resumen": "El proyecto surgió de la corteza de eucalipto y avanzó mediante transferencia tecnológica con la UDT de la Universidad de Concepción.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-12-aislacor-foto-udt-udec.png",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T15:00:00.000Z",
-   "visto": "2026-12-01T14:10:23.057Z",
+   "visto": "2026-12-01T14:20:21.154Z",
    "cats": [
     "regional"
    ],
@@ -1481,20 +1495,6 @@
    "titulo": "Aviso por altas temperaturas en el Bío Bío: podrían superar los 32 grados el miércoles y jueves",
    "resumen": "El organismo que vigila el clima en el país, la Dirección Meteorológica de Chile, advirtió de un episodio de calor en la región del Bío Bío que se sentirá en la cordillera, la costa, el valle y la precordillera. Los días más complicados serían el miércoles 2…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2025/02/altas-temperaturas-calor-hot-img-stock.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-30T09:20:24.414Z",
-   "visto": "2026-11-30T09:20:24.414Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/30/gran-concepcion-inicia-el-1-de-diciembre-marcha-blanca-del-pago-electronico-en-buses-por-tres-meses",
-   "titulo": "Gran Concepción inicia el 1 de diciembre marcha blanca del pago electrónico en buses por tres meses",
-   "resumen": "Los pasajeros del transporte público del Gran Concepción empezarán a convivir desde este martes 1 de diciembre con el nuevo pago electrónico. Arranca una marcha blanca, que es una etapa de prueba antes de la puesta en marcha definitiva, y se extenderá durante…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/pago-electronico-tne-1000x528-1.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-11-30T09:20:24.414Z",
