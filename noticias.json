@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T02:45:56.946Z",
+ "generado": "2026-12-01T08:10:21.808Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
+    "enlaces": 154,
     "leidas": 66,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/01/conductores-de-al-menos-3-recorridos-de-micros-anuncian-paro-para-este-martes-en-el-gran-concepcion.shtml",
+   "titulo": "Conductores de al menos 3 recorridos de micros anuncian paro para este martes en el Gran Concepción",
+   "resumen": "Un paro anunciaron para este martes conductores de al menos 3 recorridos de micros en el Gran Concepción, ...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7038132-archiv-bbcl-por-conductores-de-al-menos-3-recorridos-de-micros-anuncian-paro-para-este-martes-en-el-gran-concepcion.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-01T08:05:38.000Z",
+   "visto": "2026-12-01T08:10:21.808Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/incendio-en-laboratorio-de-la-universidad-de-concepcion-fue-controlado-sin-personas-lesionadas/",
    "titulo": "Incendio en laboratorio de la Universidad de Concepción fue controlado sin personas lesionadas",
@@ -1792,20 +1806,6 @@
    "visto": "2026-11-29T08:40:20.386Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/29/plaza-lomacura-hualpen-mejora-seguridad-televigilancia.html",
-   "titulo": "Plaza Lomacura de Hualpén recuperó espacio público con luminarias y televigilancia",
-   "resumen": "El proyecto contó con una inversión de casi $32 millones y busca mejorar la seguridad vecinal.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-10-plaza-segura-en-hualpen-foto-isidoro.JPG.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-29T08:40:20.386Z",
-   "visto": "2026-11-29T08:40:20.386Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
