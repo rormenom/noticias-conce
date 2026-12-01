@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T16:40:23.459Z",
+ "generado": "2026-12-01T17:20:22.983Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 1,
+    "enlaces": 56,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 62,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 7,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/01/detienen-a-profugo-de-banda-acusada-de-robar-60-autos-en-malls-y-supermercados-del-bio-bio.shtml",
+   "titulo": "Detienen a prófugo de banda acusada de robar 60 autos en malls y supermercados del Bío Bío",
+   "resumen": "Cayó el último integrante de una banda dedicada al robo de autos en centros comerciales. El sujeto apodado “El Lágrima”...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7038928-foto-contexto-nota-bbcl-14.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-01T17:12:23.000Z",
+   "visto": "2026-12-01T17:20:22.983Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/concepcion-encendido-arbol-navideno.html",
    "titulo": "Con conciertos y sorpresas: Concepción encenderá su árbol de navidad este viernes",
@@ -465,6 +480,21 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/jacqueline-sepulveda-nuestra-coincidencia-con-los-estudiantes-y-la-comunidad-en-el-rechazo-a-los-recortes-presupuestarios-del-gobierno-es-total.html",
+   "titulo": "Jacqueline Sepúlveda: “Nuestra coincidencia con los estudiantes y la comunidad en el rechazo a los recortes presupuestarios del Gobierno es total”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-8-Jacqueline-Sepu%CC%81lveda-rectora-Universidad-de-Concepcio%CC%81n-foto-cedida-Dircom.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T11:50:21.243Z",
+   "visto": "2026-12-01T11:50:21.243Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/01/estallido-social-indh-condenas-causas-biobio.html",
    "titulo": "Estallido social: menos del 2% de causas patrocinadas por INDH obtuvieron sentencia condenatoria en Biobío",
    "resumen": "Tras siete años de investigaciones, el último caso en la región, donde el organismo fue parte, terminó con una absolución.",
@@ -489,21 +519,6 @@
    "visto": "2026-12-01T11:50:21.243Z",
    "cats": [
     "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/jacqueline-sepulveda-nuestra-coincidencia-con-los-estudiantes-y-la-comunidad-en-el-rechazo-a-los-recortes-presupuestarios-del-gobierno-es-total.html",
-   "titulo": "Jacqueline Sepúlveda: “Nuestra coincidencia con los estudiantes y la comunidad en el rechazo a los recortes presupuestarios del Gobierno es total”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-8-Jacqueline-Sepu%CC%81lveda-rectora-Universidad-de-Concepcio%CC%81n-foto-cedida-Dircom.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T11:50:21.243Z",
-   "visto": "2026-12-01T11:50:21.243Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   },
@@ -1497,20 +1512,6 @@
    "imagen": "https://assets.diarioconcepcion.cl/2026/11/Tarjeta-transporte-p%C3%BAblico.png",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T12:19:03.739Z",
-   "visto": "2026-11-30T12:19:03.739Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/30/ex-aduana-de-talcahuano-de-edificio-historico-a-basural",
-   "titulo": "Ex Aduana de Talcahuano: de edificio histórico a basural",
-   "resumen": "A una cuadra del mercado de Talcahuano y cerca del centro de la comuna puerto, el ex edificio de la Aduana permanece abandonado desde el terremoto y tsunami del 27 de febrero de 2010, acumulando maleza de hasta dos metros, residuos y denuncias vecinales por…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/WhatsApp-Image-2026-11-30-at-08.51.17.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
    "fecha": "2026-11-30T12:19:03.739Z",
    "visto": "2026-11-30T12:19:03.739Z",
    "cats": [
@@ -2732,20 +2733,6 @@
    "visto": "2026-11-26T17:30:29.933Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/26/fernandez-vial-balance-proyeccion-2027.html",
-   "titulo": "Vial jugará 2027 en El Morro y busca técnico para ascender",
-   "resumen": "César Torres, presidente de Fernández Vial, analizó esta temporada en lo deportivo y fuera de la cancha, además de proyectar un año que será complicado por el cierre del estadio Ester Roa.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Instagram-Fernandezvialcd.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-26T17:20:21.049Z",
-   "visto": "2026-11-26T17:20:21.049Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
