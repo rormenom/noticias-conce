@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T22:10:20.799Z",
+ "generado": "2026-12-01T22:20:22.446Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 0,
+    "enlaces": 57,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 64,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/avion-hercules-c-130-llego-al-biobio-para-preparar-combate-de-incendios-forestales.html",
+   "titulo": "Avión Hércules C-130 llegó al Biobío para preparar combate de incendios forestales",
+   "resumen": "La aeronave tendrá como base de operaciones el aeródromo María Dolores de Los Ángeles y cuenta con una capacidad de descarga de hasta 15 mil litros de agua o retardante.",
+   "imagen": "https://assets.diarioconcepcion.cl/2025/12/C130-Hercules-Conaf.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T22:20:22.446Z",
+   "visto": "2026-12-01T22:20:22.446Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/avion-hercules-c-130-aterrizo-en-biobio-para-fortalecer-el-combate-de-incendios-forestales/",
    "titulo": "Avión Hércules C-130 aterrizó en Biobío para fortalecer el combate de incendios forestales",
@@ -124,6 +138,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/01/seminario-literatura-udec-concepcion.html",
+   "titulo": "Posgrados literarios de la UdeC celebran aniversario con debate abierto",
+   "resumen": "Encuentro en la UdeC aborda memoria, dictadura y ecocrítica este miércoles en Concepción.",
+   "imagen": "https://assets.diarioconcepcion.cl/2020/09/Literatura-e1599776264178.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T20:40:19.837Z",
+   "visto": "2026-12-01T20:40:19.837Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/contienen-incendio-galeria-lido.html",
    "titulo": "VIDEO | Bomberos contienen incendio en subterráneo de Galería Lido en Concepción",
    "resumen": "",
@@ -134,20 +162,6 @@
    "visto": "2026-12-01T20:40:19.837Z",
    "cats": [
     "regional",
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/01/seminario-literatura-udec-concepcion.html",
-   "titulo": "Posgrados literarios de la UdeC celebran aniversario con debate abierto",
-   "resumen": "Encuentro en la UdeC aborda memoria, dictadura y ecocrítica este miércoles en Concepción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2020/09/Literatura-e1599776264178.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T20:40:19.837Z",
-   "visto": "2026-12-01T20:40:19.837Z",
-   "cats": [
     "cultura"
    ],
    "local": true
@@ -1586,20 +1600,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T15:00:00.000Z",
    "visto": "2026-12-01T14:10:23.057Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/entregan-nuevo-cementerio-indigena-canete.html",
-   "titulo": "Entregan nuevo cementerio indígena en Cañete tras inversión superior a los $114 millones",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/entregan-nuevo-cementerio-indigena-canete-560x330.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T15:00:00.000Z",
-   "visto": "2026-12-01T00:00:35.241Z",
    "cats": [
     "regional"
    ],
