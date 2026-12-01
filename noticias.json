@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T16:00:31.047Z",
+ "generado": "2026-12-01T16:30:28.515Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 19,
-    "leidas": 3,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
-    "leidas": 60,
+    "enlaces": 153,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,28 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 29,
-    "leidas": 6,
+    "enlaces": 30,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/01/nuevo-fiscal-jefe-de-los-angeles-busca-recuperar-la-confianza-de-la-comunidad-tras-casos-de-corrupcion",
+   "titulo": "Nuevo fiscal jefe de Los Ángeles busca recuperar la confianza de la comunidad tras casos de corrupción",
+   "resumen": "César Schibar Díaz asumió el cargo en medio de un proceso de intervención de la Fiscalía Local de Los Ángeles y ante el alto volumen de causas de complejidad que se investigan en la jurisdicción. El abogado destacó la importancia de fortalecer la relación con…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/images-3.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-01T16:30:28.515Z",
+   "visto": "2026-12-01T16:30:28.515Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/desafio-geotecnico-estudiantes-udec.html",
    "titulo": "145 estudiantes participaron en desafío de ingeniería geotécnica en la UdeC",
