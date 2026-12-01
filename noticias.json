@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T12:10:20.933Z",
+ "generado": "2026-12-01T12:20:22.899Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
-    "leidas": 61,
+    "enlaces": 152,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -2757,20 +2757,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/11/26/tras-dos-anos-y-un-historico-ascenso-joaquin-larrivey-anuncia-su-salida-de-deportes-concepcion/",
-   "titulo": "Tras dos años y un histórico ascenso: Joaquín Larrivey anuncia su salida de Deportes Concepción",
-   "resumen": "Por Camilo Bravo Ortiz.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/11/Foto-Larrivey-768x474.jpg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-11-26T12:13:48.000Z",
-   "visto": "2026-11-26T13:20:22.114Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
