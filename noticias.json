@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T20:10:24.600Z",
+ "generado": "2026-12-01T20:40:19.837Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
-    "leidas": 64,
+    "enlaces": 153,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,35 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/contienen-incendio-galeria-lido.html",
+   "titulo": "VIDEO | Bomberos contienen incendio en subterráneo de Galería Lido en Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/GALER%C3%8DA-LIDO-e1796157317985.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T20:40:19.837Z",
+   "visto": "2026-12-01T20:40:19.837Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/01/seminario-literatura-udec-concepcion.html",
+   "titulo": "Posgrados literarios de la UdeC celebran aniversario con debate abierto",
+   "resumen": "Encuentro en la UdeC aborda memoria, dictadura y ecocrítica este miércoles en Concepción.",
+   "imagen": "https://assets.diarioconcepcion.cl/2020/09/Literatura-e1599776264178.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T20:40:19.837Z",
+   "visto": "2026-12-01T20:40:19.837Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/bono-formalizacion-laboral-beneficiarios-biobio.html",
    "titulo": "393 beneficiarios en la región, al mes de octubre, han recibido el pago del Bono por Formalización Laboral",
@@ -139,6 +168,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/turismo-biobio-meta-pib-2030.html",
+   "titulo": "Biobío busca elevar aporte del turismo al PIB de 3% a 4% hacia 2030",
+   "resumen": "La iniciativa busca mejorar el acceso de emprendedores turísticos a instrumentos de financiamiento.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/07/Chile-consolida-liderazgo-mundial-en-turismo-aventura-y-Biob%C3%ADo-proyecta-auge-econ%C3%B3mico-en-el-sector2-e1784254461917.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T19:40:22.162Z",
+   "visto": "2026-12-01T19:40:22.162Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/01/fernandez-vial-punto-de-partida.html",
    "titulo": "Fernández Vial invita a función de “Punto de Partida”, película de cineasta aurinegro",
    "resumen": "",
@@ -150,20 +193,6 @@
    "cats": [
     "cultura",
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/turismo-biobio-meta-pib-2030.html",
-   "titulo": "Biobío busca elevar aporte del turismo al PIB de 3% a 4% hacia 2030",
-   "resumen": "La iniciativa busca mejorar el acceso de emprendedores turísticos a instrumentos de financiamiento.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/07/Chile-consolida-liderazgo-mundial-en-turismo-aventura-y-Biob%C3%ADo-proyecta-auge-econ%C3%B3mico-en-el-sector2-e1784254461917.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T19:40:22.162Z",
-   "visto": "2026-12-01T19:40:22.162Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -1393,21 +1422,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/plataforma-bloqus-construccion-de-viviendas.html",
-   "titulo": "Innovación para acceder a la casa propia: impulsan plataforma BLOQUS para construcción de viviendas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/image1-560x330.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T15:00:00.000Z",
-   "visto": "2026-12-01T00:00:35.241Z",
-   "cats": [
-    "regional",
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/primer-congreso-futbolero-la-cancha-en-disputa-tendra-previa-penquista.html",
    "titulo": "Primer Congreso Futbolero \"La cancha en disputa\" tendrá previa penquista",
    "resumen": "",
@@ -1461,6 +1475,21 @@
    "visto": "2026-12-01T00:00:35.241Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/plataforma-bloqus-construccion-de-viviendas.html",
+   "titulo": "Innovación para acceder a la casa propia: impulsan plataforma BLOQUS para construcción de viviendas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/image1-560x330.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "visto": "2026-12-01T00:00:35.241Z",
+   "cats": [
+    "regional",
+    "tecnologia"
    ],
    "local": true
   },
@@ -1560,20 +1589,6 @@
    "visto": "2026-11-30T14:50:24.332Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/30/condenados-por-caso-grollmus-11-comuneros-mapuche-mantienen-huelga-de-hambre-liquida-en-penal-bio-bio",
-   "titulo": "Once comuneros mapuche condenados por el caso Grollmus continúan en huelga de hambre líquida en el penal Bío Bío",
-   "resumen": "Once comuneros mapuche condenados por el ataque al molino Grollmus realizan una huelga de hambre líquida en el penal Bío Bío, en Concepción. Cinco comenzaron el ayuno hace una semana, mientras que otros cuatro se sumaron el jueves pasado. Debido a que la…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/penal-bio-bio.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-30T14:50:24.332Z",
-   "visto": "2026-11-30T14:50:24.332Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
