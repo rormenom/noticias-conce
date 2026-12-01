@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T10:50:19.728Z",
+ "generado": "2026-12-01T11:00:33.008Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 19,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 65,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/01/imputado-por-matar-a-carabinero-en-quilleco-acusa-agresiones-de-policias-y-la-pdi-investiga",
+   "titulo": "Imputado por matar a carabinero en Quilleco acusa agresiones de policías y la PDI investiga",
+   "resumen": "La Fiscalía investiga una denuncia por apremios ilegítimos hecha por el imputado del homicidio del carabinero en Quilleco, quien sostiene que fue agredido por funcionarios de Carabineros durante su detención. Los apremios ilegítimos son malos tratos o…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/jaime-urrea.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-01T11:00:33.008Z",
+   "visto": "2026-12-01T11:00:33.008Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/01/victimas-de-caso-grollmus-confian-en-que-huelga-de-comuneros-condenados-no-influya-en-la-justicia.shtml",
+   "titulo": "Víctimas de caso Grollmus confían en que huelga de comuneros condenados no influya en la justicia",
+   "resumen": "Tras conocerse la huelga de hambre iniciada por 11 comuneros condenados por el ataque a la familia Grollmus, esto en...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7038216-ataque-molino-grollmus.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-01T10:51:23.000Z",
+   "visto": "2026-12-01T11:00:33.008Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/01/comite-de-ministros-rechaza-reclamos-y-confirma-aprobacion-ambiental-de-proyecto-minero-en-penco",
    "titulo": "Comité de ministros rechaza reclamos y confirma aprobación ambiental de proyecto minero en Penco",
@@ -1638,34 +1666,6 @@
    "visto": "2026-11-29T21:30:25.734Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/11/29/investigacion-forestal-y-coordinacion-ante-incendios.html",
-   "titulo": "Investigación forestal y coordinación ante incendios",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/pag-1-foto-portada-chica-abajo-bernardo-larrain-matte-foto-isidoro..jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-11-29T19:50:22.950Z",
-   "visto": "2026-11-29T19:50:22.950Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/11/29/gonzalo-rojas-y-el-instante-de-la-mas-absoluta-belleza.html",
-   "titulo": "Gonzalo Rojas y el instante de la más absoluta belleza",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/pag-17-gonzalo-rajas-foto-jesus-arancibia.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-11-29T19:50:22.950Z",
-   "visto": "2026-11-29T19:50:22.950Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
