@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T11:50:21.243Z",
+ "generado": "2026-12-01T12:00:37.570Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 8,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 55,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
@@ -864,20 +864,6 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/11/30/apertura-ocurriria-en-los-proximos-dias-plaza-peru-formara-parte-de-conce-a-mil-en-enero.html",
-   "titulo": "Apertura ocurriría en los próximos días: Plaza Perú formará parte de Conce a Mil en enero",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/obras-mitigacion-plaza-peru-concepcion-reapertura-3-1024x683-300x160.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-11-30T15:00:00.000Z",
-   "visto": "2026-12-01T00:00:35.241Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.tvu.cl/prensa/2026/11/30/envis-biobio-2027.html",
    "titulo": "ENVIS Biobío activó a la comunidad de Cañete de cara al encuentro de vinculación social de enero 2027",
    "resumen": "",
@@ -889,6 +875,20 @@
    "cats": [
     "regional",
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/11/30/apertura-ocurriria-en-los-proximos-dias-plaza-peru-formara-parte-de-conce-a-mil-en-enero.html",
+   "titulo": "Apertura ocurriría en los próximos días: Plaza Perú formará parte de Conce a Mil en enero",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/11/obras-mitigacion-plaza-peru-concepcion-reapertura-3-1024x683-300x160.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "visto": "2026-12-01T00:00:35.241Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
