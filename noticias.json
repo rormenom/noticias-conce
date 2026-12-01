@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T11:00:33.008Z",
+ "generado": "2026-12-01T11:10:24.606Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 19,
-    "leidas": 1,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 64,
+    "enlaces": 154,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 33,
+    "enlaces": 34,
     "leidas": 5,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/01/victimas-de-caso-grollmus-confian-en-que-huelga-de-comuneros-condenados-no-influya-en-la-justicia",
+   "titulo": "Víctimas del caso Grollmus esperan que la huelga de comuneros condenados no afecte el proceso judicial",
+   "resumen": "Luego de hacerse pública la huelga de hambre que comenzaron 11 comuneros condenados por el ataque contra la familia Grollmus, en medio de los recursos de nulidad presentados contra el fallo y las penas impuestas, las víctimas esperan que la protesta no tenga…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ataque-molino-grollmus.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-01T11:10:24.606Z",
+   "visto": "2026-12-01T11:10:24.606Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/01/imputado-por-matar-a-carabinero-en-quilleco-acusa-agresiones-de-policias-y-la-pdi-investiga",
    "titulo": "Imputado por matar a carabinero en Quilleco acusa agresiones de policías y la PDI investiga",
