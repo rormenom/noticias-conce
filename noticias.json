@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T17:30:28.756Z",
+ "generado": "2026-12-01T17:40:22.844Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
-    "leidas": 63,
+    "enlaces": 154,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 7,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
@@ -495,6 +495,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/01/explicando-el-desastre-auricielo-7-puntos-en-una-rueda-y-7-tecnicos.html",
+   "titulo": "Explicando el desastre auricielo: 7 puntos en una rueda y 7 técnicos",
+   "resumen": "Los números que dejó este descenso de la UdeC, que terminó último en la tabla con un segundo semestre horrible y finalizó con el ataque menos efectivo y también el arco más batido del torneo.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/derrotado-UdeC.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T11:50:21.243Z",
+   "visto": "2026-12-01T11:50:21.243Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/01/estallido-social-indh-condenas-causas-biobio.html",
    "titulo": "Estallido social: menos del 2% de causas patrocinadas por INDH obtuvieron sentencia condenatoria en Biobío",
    "resumen": "Tras siete años de investigaciones, el último caso en la región, donde el organismo fue parte, terminó con una absolución.",
@@ -527,20 +541,6 @@
    "titulo": "Básquetbol femenino UdeC avanzó con comodidad y va en semis contra Leones",
    "resumen": "",
    "imagen": "https://assets.diarioconcepcion.cl/2026/11/basket-UdeC-Femenino.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T11:50:21.243Z",
-   "visto": "2026-12-01T11:50:21.243Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/01/explicando-el-desastre-auricielo-7-puntos-en-una-rueda-y-7-tecnicos.html",
-   "titulo": "Explicando el desastre auricielo: 7 puntos en una rueda y 7 técnicos",
-   "resumen": "Los números que dejó este descenso de la UdeC, que terminó último en la tabla con un segundo semestre horrible y finalizó con el ataque menos efectivo y también el arco más batido del torneo.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/derrotado-UdeC.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-01T11:50:21.243Z",
