@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T12:40:21.284Z",
+ "generado": "2026-12-01T12:50:20.883Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 62,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 5,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/paro-conductores-rengo-lientur-flota-centauro-las-lilas.html",
+   "titulo": "Por incumplimientos de pagos: conductores de micros Rengo Lientur, Flota Centauro y Flota Las Lilas paralizan sus funciones",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-locomocion-colectiva-foto-isidoro.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T12:50:20.883Z",
+   "visto": "2026-12-01T12:50:20.883Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/01/no-queremos-porcentaje-queremos-sueldo-fijo-choferes-de-tres-lineas-en-paro-por-pago-electronico-en-el-gran-concepcion",
+   "titulo": "\"No queremos porcentaje, queremos sueldo fijo\": Choferes de tres líneas en paro por pago electrónico en el Gran Concepción",
+   "resumen": "Los conductores de las líneas Rengo Lientur, Flota Centauro y Flota Las Lilas iniciaron una paralización de actividades este martes 1 de diciembre en el Gran Concepción. La movilización, impulsada desde las bases sindicales, responde a denuncias por…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/FOTO-PARO.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-01T12:50:20.883Z",
+   "visto": "2026-12-01T12:50:20.883Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/01/bio-bio-publican-bases-de-licitacion-para-disenar-corredor-del-transporte-publico-en-la-ruta-160.shtml",
    "titulo": "Bío Bío: Publican bases de licitación para diseñar corredor del transporte público en la Ruta 160",
@@ -106,21 +134,6 @@
    "visto": "2026-12-01T12:10:20.933Z",
    "cats": [
     "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/jacqueline-sepulveda-nuestra-coincidencia-con-los-estudiantes-y-la-comunidad-en-el-rechazo-a-los-recortes-presupuestarios-del-gobierno-es-total.html",
-   "titulo": "Jacqueline Sepúlveda: “Nuestra coincidencia con los estudiantes y la comunidad en el rechazo a los recortes presupuestarios del Gobierno es total”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-8-Jacqueline-Sepu%CC%81lveda-rectora-Universidad-de-Concepcio%CC%81n-foto-cedida-Dircom.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T11:50:21.243Z",
-   "visto": "2026-12-01T11:50:21.243Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   },
@@ -191,6 +204,21 @@
    "visto": "2026-12-01T11:50:21.243Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/jacqueline-sepulveda-nuestra-coincidencia-con-los-estudiantes-y-la-comunidad-en-el-rechazo-a-los-recortes-presupuestarios-del-gobierno-es-total.html",
+   "titulo": "Jacqueline Sepúlveda: “Nuestra coincidencia con los estudiantes y la comunidad en el rechazo a los recortes presupuestarios del Gobierno es total”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-8-Jacqueline-Sepu%CC%81lveda-rectora-Universidad-de-Concepcio%CC%81n-foto-cedida-Dircom.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T11:50:21.243Z",
+   "visto": "2026-12-01T11:50:21.243Z",
+   "cats": [
+    "regional",
+    "politica"
    ],
    "local": true
   },
@@ -508,20 +536,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/11/30/ataque-de-dos-dogos-argentinos-en-laguna-redonda-deja-a-un-hombre-y-dos-mascotas-lesionadas",
-   "titulo": "Ataque de dos dogos argentinos en Laguna Redonda deja a un hombre y dos mascotas lesionadas",
-   "resumen": "Desde la agrupación Huellitas Conce aseguraron que existen reportes de ataques protagonizados por los mismos perros desde 2025, por lo que solicitaron la intervención de las autoridades. Momentos de angustia vivieron transeúntes durante la tarde de este…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/Diseno-sin-titulo-8.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-30T19:30:26.655Z",
-   "visto": "2026-11-30T19:30:26.655Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/11/30/cinco-tecnicos-y-refuerzos-al-debe-un-desglose-al-fugaz-descenso-de-udec-en-liga-de-primera",
    "titulo": "Cinco técnicos y refuerzos insuficientes: las claves del breve paso de UdeC por la Liga de Primera",
    "resumen": "Tras perder 2-1 frente a Unión La Calera en la penúltima jornada de la Liga de Primera 2026, la Universidad de Concepción (UdeC) selló su doloroso regreso a la Primera B, cerrando así una breve etapa en la máxima categoría del fútbol chileno. Solo un año…",
@@ -532,6 +546,20 @@
    "visto": "2026-11-30T19:30:26.655Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/11/30/ataque-de-dos-dogos-argentinos-en-laguna-redonda-deja-a-un-hombre-y-dos-mascotas-lesionadas",
+   "titulo": "Ataque de dos dogos argentinos en Laguna Redonda deja a un hombre y dos mascotas lesionadas",
+   "resumen": "Desde la agrupación Huellitas Conce aseguraron que existen reportes de ataques protagonizados por los mismos perros desde 2025, por lo que solicitaron la intervención de las autoridades. Momentos de angustia vivieron transeúntes durante la tarde de este…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/Diseno-sin-titulo-8.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-11-30T19:30:26.655Z",
+   "visto": "2026-11-30T19:30:26.655Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -863,21 +891,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/udec-proyecto-microsimulacion-transporte-concepcion.html",
-   "titulo": "Investigadores CATLEC inician proyecto que busca desarrollar herramienta para simular la movilidad urbana en Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/WhatsApp-Image-2026-11-26-at-3.04.58-PM-420x290.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T15:00:00.000Z",
-   "visto": "2026-12-01T00:00:35.241Z",
-   "cats": [
-    "regional",
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/11/30/dia-cine-chileno-biobio-homenaje-sebastian-lelio.html",
    "titulo": "Con homenaje a Sebastián Lelio y funciones gratuitas: Biobío celebra el Día del Cine Chileno en cinco comunas",
    "resumen": "",
@@ -917,6 +930,21 @@
    "visto": "2026-12-01T00:00:35.241Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/udec-proyecto-microsimulacion-transporte-concepcion.html",
+   "titulo": "Investigadores CATLEC inician proyecto que busca desarrollar herramienta para simular la movilidad urbana en Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/WhatsApp-Image-2026-11-26-at-3.04.58-PM-420x290.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "visto": "2026-12-01T00:00:35.241Z",
+   "cats": [
+    "regional",
+    "tecnologia"
    ],
    "local": true
   },
@@ -1664,34 +1692,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-11-29T23:00:35.049Z",
    "visto": "2026-11-29T23:00:35.049Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/29/villa-futuro-104-familias-ya-recorrieron-sus-nuevos-departamentos-del-serviu-en-chiguayante",
-   "titulo": "Villa Futuro: 104 familias ya recorrieron sus nuevos departamentos del SERVIU en Chiguayante",
-   "resumen": "Ciento cuatro familias del sector Villa Futuro, en Chiguayante, recorrieron los departamentos que recibirán como parte del conjunto habitacional Manzana K, un proyecto del SERVIU (Servicio de Vivienda y Urbanización) de la Región del Biobío. Los beneficiarios…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/Captura-de-pantalla-2026-11-29-a-las-7.50.24%E2%80%AFp.-m.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-29T23:00:35.049Z",
-   "visto": "2026-11-29T23:00:35.049Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/29/carabineros-recupera-cuatro-vehiculos-robados-y-detiene-a-siete-personas-en-lota-y-coronel",
-   "titulo": "Carabineros recupera cuatro vehículos robados y detiene a siete personas en Lota y Coronel",
-   "resumen": "Carabineros recuperó cuatro vehículos robados en las comunas de Lota y Coronel, entre ellos un Audi Q3 avaluado en cerca de 40 millones de pesos, y detuvo a siete personas. Son cinco mayores de edad y dos menores, uno de los cuales tiene 14 años. Además del…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2021/11/Captura-de-Pantalla-2021-11-06-a-las-17.00.02.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-29T22:50:19.276Z",
-   "visto": "2026-11-29T22:50:19.276Z",
    "cats": [
     "regional"
    ],
