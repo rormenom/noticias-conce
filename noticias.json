@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T09:10:25.120Z",
+ "generado": "2026-12-01T09:30:25.175Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 65,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,42 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 5,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/01/rescatan-con-vida-a-joven-de-21-anos-que-se-lanzo-al-rio-bio-bio-en-chiguayante",
+   "titulo": "Rescatan con vida a joven de 21 años que se lanzó al río Bío Bío en Chiguayante",
+   "resumen": "Un joven de 21 años fue rescatado con vida tras lanzarse al río Bío Bío, en la comuna de Chiguayante. Según informó el municipio de Chiguayante, el afectado se encuentra bien de salud y recibió una primera atención de profesionales del área sanitaria de la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-01-a-las-6.10.06%E2%80%AFa.-m.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-01T09:30:25.175Z",
+   "visto": "2026-12-01T09:30:25.175Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/01/hinchas-de-la-u-burlaron-el-control-en-concepcion-y-llenaron-un-estadio-con-aforo-solo-para-locales",
+   "titulo": "Hinchas de la U burlaron el control en Concepción y llenaron un estadio con aforo sólo para locales",
+   "resumen": "Cuatro personas fueron detenidas tras el partido entre Deportes Concepción y la Universidad de Chile, jugado durante el fin de semana en el Estadio Ester Roa Rebolledo. El encuentro tenía autorización sólo para público local, pero cerca de dos mil hinchas…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2019/01/estadio-ester-roa.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-01T09:30:25.175Z",
+   "visto": "2026-12-01T09:30:25.175Z",
+   "cats": [
+    "regional",
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/01/gran-concepcion-mop-publica-bases-para-disenar-el-corredor-de-transporte-publico-de-ruta-160",
    "titulo": "Gran Concepción: MOP publica bases para diseñar el corredor de transporte público de ruta 160",
@@ -1637,34 +1666,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/11/29/paes-regular-cerca-de-27-mil-estudiantes-daran-prueba-en-la-region.html",
-   "titulo": "PAES Regular: cerca de 27 mil estudiantes darán prueba en la Región",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/pag-6-rindiendo-la-Paes-foto-carolina.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-11-29T19:50:22.950Z",
-   "visto": "2026-11-29T19:50:22.950Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/29/cierran-ultima-causa-por-el-estallido-social-en-la-region-del-bio-bio-4-condenas-de-265-denuncias.shtml",
-   "titulo": "Cierran última causa por el estallido social en la región del Bío Bío: 4 condenas de 265 denuncias",
-   "resumen": "El Tribunal Oral de Concepción absolvió al sargento segundo Felipe Molina, acusado de apremios ilegítimos y lesiones graves contra un...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7036399-cierran-ultima-causa-por-el-estallido-social-en-la-region-del-bio-bio_-4-condenas-de-265-denuncias.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-29T18:59:30.000Z",
-   "visto": "2026-11-29T19:00:31.104Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
