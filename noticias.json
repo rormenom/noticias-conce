@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T21:30:30.096Z",
+ "generado": "2026-12-01T21:40:27.766Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,20 +61,22 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 64,
-    "errores": 0,
-    "robots": 0
+    "leidas": 69,
+    "errores": 1,
+    "robots": 0,
+    "ultimoError": "This operation was aborted (https://www.biobiochile.cl/noticias/deportes/futbol-internacional/chilenos-en-el-exterior/2026/11/30/duelo-de-chilenos-por-final-de-clausura-argentino-rosario-de-pizarro-y-boca-de-palacios-jugaran-semis.shtml)"
    }
   },
   {
    "id": "canal9",
    "nombre": "Canal 9",
    "url": "https://www.canal9.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "no se pudo leer ninguna página",
    "diag": {
-    "paginas": 3,
-    "enlaces": 30,
-    "leidas": 5,
+    "paginas": 0,
+    "enlaces": 0,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -196,10 +198,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/pernoctaciones-biobio-octubre-2026.html",
-   "titulo": "Biobío registró más de 76 mil pernoctaciones turísticas durante octubre",
-   "resumen": "La ocupación de habitaciones alcanzó un 40% durante octubre de 2026.",
-   "imagen": "https://assets.diarioconcepcion.cl/2023/01/Imagen-Imagen-pag-6-hotel-terrano-e1673144125660.jpg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/odepa-sag-estadisticas-apicolas-polinizacion-2026.html",
+   "titulo": "Odepa y SAG publican cifras actualizadas de existencias y actividades apícolas 2026",
+   "resumen": "La actualización permite conocer la evolución de las existencias apícolas y el número de apicultores entre 2019 y 2026, con información desagregada a nivel nacional, regional y comunal.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/10/pag-14-apicultura-abejas-miel-foto-isidoro.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-01T19:50:21.292Z",
@@ -210,10 +212,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/odepa-sag-estadisticas-apicolas-polinizacion-2026.html",
-   "titulo": "Odepa y SAG publican cifras actualizadas de existencias y actividades apícolas 2026",
-   "resumen": "La actualización permite conocer la evolución de las existencias apícolas y el número de apicultores entre 2019 y 2026, con información desagregada a nivel nacional, regional y comunal.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/10/pag-14-apicultura-abejas-miel-foto-isidoro.jpg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/pernoctaciones-biobio-octubre-2026.html",
+   "titulo": "Biobío registró más de 76 mil pernoctaciones turísticas durante octubre",
+   "resumen": "La ocupación de habitaciones alcanzó un 40% durante octubre de 2026.",
+   "imagen": "https://assets.diarioconcepcion.cl/2023/01/Imagen-Imagen-pag-6-hotel-terrano-e1673144125660.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-01T19:50:21.292Z",
