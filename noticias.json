@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T19:00:31.294Z",
+ "generado": "2026-12-01T19:10:23.603Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
+    "enlaces": 152,
     "leidas": 65,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,72 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/aire-acondicionado-consumo-biobio.html",
+   "titulo": "Verano: llaman a revisar certificación SEC de ventiladores y aire acondicionado",
+   "resumen": "Recomiendan utilizar el aire acondicionado entre 24 y 26 grados para reducir el consumo.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/6.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T19:10:23.603Z",
+   "visto": "2026-12-01T19:10:23.603Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/01/incendio-afecta-a-galeria-ex-sala-dos-en-pleno-centro-de-concepcion.shtml",
+   "titulo": "Incendio afecta a galería ex Sala Dos en pleno centro de Concepción",
+   "resumen": "Bomberos trabaja en un incendio que se registra la tarde de este martes en la Galería ex Sala Dos en...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7039146-ahora-288.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-01T19:08:47.000Z",
+   "visto": "2026-12-01T19:10:23.603Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.radioudec.cl/penco-lirquen-vuelve-a-iluminar-el-bypass-municipio-repuso-alumbrado-danado-tras-los-incendios/",
+   "titulo": "Penco Lirquén vuelve a iluminar el Bypass: municipio repuso alumbrado dañado tras los incendios",
+   "resumen": "Los incendios forestales de enero de 2026 afectaron diferentes infraestructuras […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/11/83799b44-f385-4d6b-b802-02e5bd827f9b-768x452.jpeg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-01T19:06:12.000Z",
+   "visto": "2026-12-01T19:10:23.603Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.radioudec.cl/nueva-etiqueta-de-eficiencia-energetica-facilitara-la-eleccion-de-refrigeradores-mas-convenientes-para-las-familias/",
+   "titulo": "Nueva etiqueta de eficiencia energética facilitará la elección de refrigeradores más convenientes para las familias",
+   "resumen": "Con el objetivo de informar a la comunidad sobre los […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/11/1-768x576.jpeg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-01T19:02:09.000Z",
+   "visto": "2026-12-01T19:10:23.603Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/01/emergencia-en-pleno-centro-de-concepcion-bomberos-trabaja-por-emanacion-de-humo-desde-galeria-lido",
    "titulo": "Emergencia en pleno centro de Concepción: Bomberos trabaja por emanación de humo desde Galería Lido",
@@ -93,6 +152,20 @@
    "cats": [
     "regional",
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/adelantos/2026/12/01/estudiantes-chilenas-premiadas-en-mexico-tras-crear-bioplastico-que-detecta-contaminacion-en-alimentos.shtml",
+   "titulo": "Estudiantes chilenas premiadas en México tras crear bioplástico que detecta contaminación en alimentos",
+   "resumen": "Dos estudiantes de Concepción obtuvieron una medalla de oro en la ExpoCiencias México 2026 con Naturplast, un bioplástico que busca...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7039100-estudiantes-de-concepcion.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-01T19:00:14.000Z",
+   "visto": "2026-12-01T19:10:23.603Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
@@ -523,6 +596,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/01/explicando-el-desastre-auricielo-7-puntos-en-una-rueda-y-7-tecnicos.html",
+   "titulo": "Explicando el desastre auricielo: 7 puntos en una rueda y 7 técnicos",
+   "resumen": "Los números que dejó este descenso de la UdeC, que terminó último en la tabla con un segundo semestre horrible y finalizó con el ataque menos efectivo y también el arco más batido del torneo.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/derrotado-UdeC.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T11:50:21.243Z",
+   "visto": "2026-12-01T11:50:21.243Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/jacqueline-sepulveda-nuestra-coincidencia-con-los-estudiantes-y-la-comunidad-en-el-rechazo-a-los-recortes-presupuestarios-del-gobierno-es-total.html",
    "titulo": "Jacqueline Sepúlveda: “Nuestra coincidencia con los estudiantes y la comunidad en el rechazo a los recortes presupuestarios del Gobierno es total”",
    "resumen": "",
@@ -534,20 +621,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/01/explicando-el-desastre-auricielo-7-puntos-en-una-rueda-y-7-tecnicos.html",
-   "titulo": "Explicando el desastre auricielo: 7 puntos en una rueda y 7 técnicos",
-   "resumen": "Los números que dejó este descenso de la UdeC, que terminó último en la tabla con un segundo semestre horrible y finalizó con el ataque menos efectivo y también el arco más batido del torneo.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/derrotado-UdeC.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T11:50:21.243Z",
-   "visto": "2026-12-01T11:50:21.243Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   },
@@ -1478,34 +1551,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/11/30/bailar-es-para-todos-fiesta-inclusiva-reunira-a-jovenes-en-concepcion-para-celebrar-la-diversidad-y-la-inclusion",
-   "titulo": "“Bailar es para todos”: fiesta inclusiva reunirá a jóvenes en Concepción para celebrar la diversidad y la inclusión",
-   "resumen": "El jueves 10 de diciembre se realizará una nueva versión de Bailar es para todos, actividad dirigida a jóvenes en situación de discapacidad desde los 15 años. Sobre la iniciativa conversaron la directora del Centro Integral Los Aromos de Fundación Coanil,…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/WhatsApp-Image-2026-11-27-at-10.45.07-AM-2.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-30T14:00:32.948Z",
-   "visto": "2026-11-30T14:00:32.948Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/altas-temperaturas-biobio-calor.html",
-   "titulo": "Calor en Biobío: temperaturas alcanzarían los 32° este jueves",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/WhatsApp-Image-2026-11-30-at-10.39.11-AM.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T13:50:23.834Z",
-   "visto": "2026-11-30T13:50:23.834Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/30/embotelladora-llacolen-en-diciembre-se-conoceran-cautelares-del-alcalde-de-coronel-y-otros-imputados.shtml",
    "titulo": "Embotelladora Llacolén: en diciembre se conocerán cautelares del alcalde de Coronel y otros imputados",
    "resumen": "El viernes 11 de diciembre a las 09:00 horas quedó fijada la audiencia donde se conocerán las medidas cautelares para...",
@@ -1531,20 +1576,6 @@
    "visto": "2026-11-30T13:10:20.749Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/30/jinete-y-su-caballo-mueren-atropellados-por-conductor-que-estaba-bajo-efectos-del-alcohol-en-quilleco",
-   "titulo": "Un conductor ebrio atropella y mata a un jinete y su caballo en Quilleco",
-   "resumen": "",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/contexto-pexels-4.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-30T12:50:24.316Z",
-   "visto": "2026-11-30T12:50:24.316Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -2179,21 +2210,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/11/28/apuestas-online-aportes-talcahuano-biobio.html",
-   "titulo": "Regulación de apuestas online abre dudas por eventual baja de aportes de casino a Talcahuano y Gore",
-   "resumen": "La Municipalidad del puerto recibió $3.753 millones por impuesto al juego durante 2025.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-11-Casino-Marina-del-Sol-foto-archivo-diario-concepcion.JPG-e1795826158983.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-28T08:40:20.542Z",
-   "visto": "2026-11-28T08:40:20.542Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/11/28/machuca-gufi-y-los-tetas-encabezan-la-cuarta-edicion-del-festival-feriosa.html",
    "titulo": "Machuca, Gufi y Los Tetas encabezan la cuarta edición del Festival Feriosa",
    "resumen": "El evento familiar se desplegará durante tres jornadas en el Parque Bicentenario, con 17 artistas y bandas que recorrerán distintos estilos y generaciones. La propuesta también contempla cervecerías, gastronomía y emprendimientos locales, con entrada…",
@@ -2218,6 +2234,21 @@
    "visto": "2026-11-28T08:40:20.542Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/11/28/apuestas-online-aportes-talcahuano-biobio.html",
+   "titulo": "Regulación de apuestas online abre dudas por eventual baja de aportes de casino a Talcahuano y Gore",
+   "resumen": "La Municipalidad del puerto recibió $3.753 millones por impuesto al juego durante 2025.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-11-Casino-Marina-del-Sol-foto-archivo-diario-concepcion.JPG-e1795826158983.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-28T08:40:20.542Z",
+   "visto": "2026-11-28T08:40:20.542Z",
+   "cats": [
+    "regional",
+    "politica"
    ],
    "local": true
   },
