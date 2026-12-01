@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T10:30:24.972Z",
+ "generado": "2026-12-01T10:50:19.728Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
+    "enlaces": 155,
     "leidas": 65,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/01/comite-de-ministros-rechaza-reclamos-y-confirma-aprobacion-ambiental-de-proyecto-minero-en-penco",
+   "titulo": "Comité de ministros rechaza reclamos y confirma aprobación ambiental de proyecto minero en Penco",
+   "resumen": "El comité de ministros desestimó los reclamos de organizaciones sociales de Penco contra la iniciativa de tierras raras que impulsa Aclara y dejó firme la calificación ambiental favorable. Esa calificación es el permiso que autoriza el proyecto desde el punto…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/06/archiv-aclara-por-proyecto-de-tierras-raras-penco.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-01T10:50:19.728Z",
+   "visto": "2026-12-01T10:50:19.728Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/01/comienza-marcha-blanca-de-pago-con-tarjeta-en-micros-del-gran-concepcion-efectivo-seguira-sirviendo-por-3-meses",
    "titulo": "Comienza marcha blanca de pago con tarjeta en micros del Gran Concepción: efectivo seguirá sirviendo por 3 meses",
@@ -1655,20 +1670,6 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/11/29/los-problemas-de-salud-mental-en-jovenes-no-son-algo-nuevo-pero-son-mas-visibles-que-antes.html",
-   "titulo": "“Los problemas de salud mental en jóvenes no son algo nuevo, pero son más visibles que antes”",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/pag-12-ciencia-foto-breve-foto-natalia-quiroz.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-11-29T19:50:22.950Z",
-   "visto": "2026-11-29T19:50:22.950Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.tvu.cl/prensa/2026/11/29/gustavo-meza-y-su-huella-en-el-teatro-de-la-universidad-de-concepcion-el-legado-de-un-maestro-de-las-tablas.html",
    "titulo": "Gustavo Meza y su huella en el Teatro de la Universidad de Concepción: el legado de un maestro de las tablas",
    "resumen": "",
@@ -2728,21 +2729,6 @@
    "visto": "2026-11-26T11:50:20.008Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/26/seremi-de-justicia-defiende-que-la-polemica-carcel-de-los-angeles-se-inicio-en-el-gobierno-anterior",
-   "titulo": "Seremi de Justicia defiende que la polémica cárcel de Los Ángeles se inició en el gobierno anterior",
-   "resumen": "El seremi de Justicia y Derechos Humanos del Bío Bío, Robert Contreras, aclaró que el polémico proyecto de una nueva cárcel en Los Ángeles se inició y comenzó a tramitarse durante el gobierno de Gabriel Boric, a raíz de un requerimiento de seguridad de esa…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/Captura-de-pantalla-2026-11-26-a-las-7.40.11%E2%80%AFa.-m.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-26T10:50:21.584Z",
-   "visto": "2026-11-26T10:50:21.584Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
