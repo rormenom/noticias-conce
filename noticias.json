@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T09:10:23.100Z",
+ "generado": "2026-12-02T09:20:22.056Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 151,
-    "leidas": 62,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,43 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 30,
-    "leidas": 7,
+    "enlaces": 31,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/02/florida-juez-mantiene-arresto-domiciliario-a-dueno-de-talcamo-pese-a-seis-incumplimientos",
+   "titulo": "Florida: Juez mantiene arresto domiciliario a dueño de Talcamo pese a seis incumplimientos",
+   "resumen": "El juez de Garantía de Florida, Claudio Gálvez, rechazó enviar a prisión preventiva a Boris Bastidas, dueño de la empresa de casas prefabricadas Talcamo, y mantuvo el arresto domiciliario nocturno que cumple como medida cautelar. Con todo, advirtió que su…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/05/investigan-juez-pucon-dictar-resolucion-causa-abuso-sexual-infantil-pese-a-inhabilitacion.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-02T09:20:22.056Z",
+   "visto": "2026-12-02T09:20:22.056Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/02/rechazan-acusacion-contra-ministro-rabat-abstenciones-de-briones-y-perez-frenaron-el-juicio-politico",
+   "titulo": "Rechazan acusación contra ministro Rabat: abstenciones de Briones y Pérez frenaron el juicio político",
+   "resumen": "La Cámara de Diputados rechazó la acusación constitucional contra el ministro de Justicia, Fernando Rabat, por lo que el juicio político no pasará al Senado. Un día después de la sesión, los parlamentarios volvieron a revisar proyectos de ley que esperan…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/rabat-6.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-02T09:20:22.056Z",
+   "visto": "2026-12-02T09:20:22.056Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/02/confirma-hallazgo-de-nuevos-restos-oseos-en-caso-de-hernan-carrasco-desaparecido-hace-1-ano-en-tome",
    "titulo": "Encuentran nuevos restos óseos en la investigación por la desaparición de Hernán Carrasco en Tomé",
@@ -1601,34 +1630,6 @@
    "visto": "2026-11-30T15:30:26.149Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/ruta-itata-restricciones-desmontaje-pasarela-roa.html",
-   "titulo": "Corte total y restricciones de tránsito nocturnas por desmontaje de pasarela Roa en la Ruta del Itata",
-   "resumen": "El tránsito se interrumpirá en ambos sentidos entre las 23:00 horas del martes 1 y las 00:00 horas del miércoles 2 de diciembre. Ambas noches habrá pistas restringidas desde las 15:00 y circulación bidireccional por una sola calzada desde las 20:00. El furgón…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/3-3.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T15:30:26.149Z",
-   "visto": "2026-11-30T15:30:26.149Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/30/paciente-ela-matrimonio-hospital-regional.html",
-   "titulo": "Concepción: paciente con ELA adelantó su matrimonio y se casó en capilla del Hospital Regional",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/MATRIMONIO-16.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T15:20:24.236Z",
-   "visto": "2026-11-30T15:20:24.236Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
