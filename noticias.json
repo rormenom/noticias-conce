@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T11:40:20.338Z",
+ "generado": "2026-12-02T11:50:21.423Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 61,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 31,
+    "enlaces": 30,
     "leidas": 8,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/02/hallan-nuevos-restos-oseos-hernan-carrasco-tome.html",
+   "titulo": "Amplían rastreos en Punta de Parra y hallan nuevos restos óseos vinculados a Hernán Carrasco",
+   "resumen": "Desde 2025, el Ministerio Público mantiene abierta la investigación para esclarecer su causa de muerte.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/hallan-nuevos-restos-oseos-hernan-carrasco-tome.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T11:50:21.423Z",
+   "visto": "2026-12-02T11:50:21.423Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/02/en-huelga-trabajadores-del-instituto-de-humanidades-de-coronel-protestan-frente-a-sede-del-arzobispado-en-concepcion",
+   "titulo": "En huelga: trabajadores del Instituto de Humanidades de Coronel protestan frente a sede del Arzobispado en Concepción",
+   "resumen": "Trabajadores pertenecientes al sindicato del Instituto de Humanidades de Coronel se manifestaron en las afueras de la sede de los colegios del Arzobispado, en pleno centro de Concepción. La movilización se enmarca en una huelga legal iniciada tras no alcanzar…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Sin-titulo-1.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-02T11:50:21.423Z",
+   "visto": "2026-12-02T11:50:21.423Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/02/taco-kilometrico-y-molestia-de-vecinos-genera-paso-de-murgas-en-sector-brisas-del-sol-de-talcahuano",
    "titulo": "El paso de murgas por Brisas del Sol desata críticas vecinales por un taco kilométrico en Talcahuano",
@@ -300,20 +328,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/02/revista-pedagogica-cuadernos-a-la-mesa-libera-hoy-octavo-numero.html",
-   "titulo": "Revista pedagógica Cuadernos a la Mesa libera hoy su octavo número",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-Felipe-Roa.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-02T08:40:28.455Z",
-   "visto": "2026-12-02T08:40:28.455Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/02/banda-animales-exoticos-desamparados-nueva-gira-internacional-peru-mexico.html",
    "titulo": "Banda Animales Exóticos Desamparados harán su debut en tierras peruanas y aztecas",
    "resumen": "El grupo penquista emprende una nueva aventura internacional, la cual se extenderá del 4 al 13 de diciembre en diversos escenarios de Lima y Ciudad de México, oportunidad en que presentarán su nuevo material de estudio “Ucronías”.",
@@ -338,6 +352,20 @@
    "visto": "2026-12-02T08:40:28.455Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/02/revista-pedagogica-cuadernos-a-la-mesa-libera-hoy-octavo-numero.html",
+   "titulo": "Revista pedagógica Cuadernos a la Mesa libera hoy su octavo número",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-Felipe-Roa.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T08:40:28.455Z",
+   "visto": "2026-12-02T08:40:28.455Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
@@ -969,20 +997,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/01/bio-bio-publican-bases-de-licitacion-para-disenar-corredor-del-transporte-publico-en-la-ruta-160",
-   "titulo": "Publican licitación para diseñar corredor de transporte público en la Ruta 160, en el Biobío",
-   "resumen": "El Ministerio de Obras Públicas dio a conocer las bases de licitación para diseñar el corredor de transporte público de la Ruta 160. Desde el Gobierno señalaron que esperan publicar antes de que termine el año las bases para los corredores de la ruta hacia…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bio-bio_-publican-bases-de-licitacion-para-disenar-corredor-del-transporte-publico-en-la-ruta-160.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-01T13:40:24.858Z",
-   "visto": "2026-12-01T13:40:24.858Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/01/diputada-perez-fue-la-unica-parlamentaria-del-bio-bio-que-no-llego-al-congreso-a-votar-ac-contra-rabat",
    "titulo": "Diputada Marlene Pérez fue la única representante del Bío Bío ausente en la votación de la AC contra Rabat",
    "resumen": "De los seis representantes del distrito 20 y los cinco del distrito 21, diez viajaron presencialmente a Valparaíso para votar la acusación constitucional contra el ministro de Justicia, Fernando Rabat. La diputada Marlene Pérez fue la única que no asistió,…",
@@ -994,6 +1008,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/01/bio-bio-publican-bases-de-licitacion-para-disenar-corredor-del-transporte-publico-en-la-ruta-160",
+   "titulo": "Publican licitación para diseñar corredor de transporte público en la Ruta 160, en el Biobío",
+   "resumen": "El Ministerio de Obras Públicas dio a conocer las bases de licitación para diseñar el corredor de transporte público de la Ruta 160. Desde el Gobierno señalaron que esperan publicar antes de que termine el año las bases para los corredores de la ruta hacia…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bio-bio_-publican-bases-de-licitacion-para-disenar-corredor-del-transporte-publico-en-la-ruta-160.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-01T13:40:24.858Z",
+   "visto": "2026-12-01T13:40:24.858Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1169,20 +1197,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/udec-estudiantes-ingenieria-carrera-autos-control-remoto.html",
-   "titulo": "Estudiantes fabrican autos a control remoto y los evalúan en carrera con obstáculos",
-   "resumen": "Ocho equipos participaron en una competencia que marcó el cierre de una asignatura de tercer año de Ingeniería Civil Aeroespacial y Mecánica. La iniciativa contempló el diseño, manufactura y operación de los vehículos.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-11-carreras-de-autos-ingenier%C3%ADa-UdeC-foto-carolina-e1796071127482.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T11:50:21.243Z",
-   "visto": "2026-12-01T11:50:21.243Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/01/version-2027-conce-a-mil-traera-destacados-montajes-nacionales-e-internacionales.html",
    "titulo": "Versión 2027 de Conce a Mil traerá destacados montajes nacionales e internacionales",
    "resumen": "“Mi madre nada”, “Antígona del Pueblo Pez”, “Parque Nacional”, “31 Minutos: Romeo y Julieta” y el pasacalle “Mi amigo Ptero”, serán las propuestas escénicas de la extensión número 16 de Teatro a Mil en nuestra Región que llevará por nombre “Lo vas a vivir”,…",
@@ -1193,6 +1207,20 @@
    "visto": "2026-12-01T11:50:21.243Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/udec-estudiantes-ingenieria-carrera-autos-control-remoto.html",
+   "titulo": "Estudiantes fabrican autos a control remoto y los evalúan en carrera con obstáculos",
+   "resumen": "Ocho equipos participaron en una competencia que marcó el cierre de una asignatura de tercer año de Ingeniería Civil Aeroespacial y Mecánica. La iniciativa contempló el diseño, manufactura y operación de los vehículos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-11-carreras-de-autos-ingenier%C3%ADa-UdeC-foto-carolina-e1796071127482.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T11:50:21.243Z",
+   "visto": "2026-12-01T11:50:21.243Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1534,20 +1562,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/30/ataque-de-dos-dogos-argentinos-en-laguna-redonda-deja-a-un-hombre-y-dos-mascotas-lesionadas",
-   "titulo": "Ataque de dos dogos argentinos en Laguna Redonda deja a un hombre y dos mascotas lesionadas",
-   "resumen": "Desde la agrupación Huellitas Conce aseguraron que existen reportes de ataques protagonizados por los mismos perros desde 2025, por lo que solicitaron la intervención de las autoridades. Momentos de angustia vivieron transeúntes durante la tarde de este…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/Diseno-sin-titulo-8.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-30T19:30:26.655Z",
-   "visto": "2026-11-30T19:30:26.655Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
