@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T20:50:22.343Z",
+ "generado": "2026-12-02T21:10:22.515Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 4,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 64,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/02/reportan-masivo-corte-de-luz-en-diversos-puntos-del-gran-concepcion.shtml",
+   "titulo": "Reportan masivo corte de luz en diversos puntos del Gran Concepción",
+   "resumen": "Un masivo corte de luz se encuentra afectando la tarde de este miércoles a diversos puntos del Gran Concepción,...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7040775-ahora-288.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-02T21:03:55.000Z",
+   "visto": "2026-12-02T21:10:22.515Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/02/anef-biobio-catastra-92-desvinculaciones.html",
    "titulo": "ANEF Biobío catastra 92 desvinculaciones en 13 servicios públicos y advierte que cifra podría aumentar",
@@ -1546,20 +1560,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-01T15:31:40.000Z",
    "visto": "2026-12-01T15:40:25.562Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/01/juegos-deportivos-del-liceo-particular-los-andes-cumplen-20-anos-reuniendo-a-mas-de-800-participantes",
-   "titulo": "Juegos Deportivos del Liceo Particular Los Andes cumplen 20 años reuniendo a más de 800 participantes",
-   "resumen": "Con una ceremonia inaugural en el estadio Ester Roa Rebolledo comenzaron los Juegos Deportivos del Liceo Particular Los Andes de San Pedro de la Paz, iniciativa que este año cumple 20 años reuniendo a más de 10 establecimientos educacionales de la región del…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-01-at-12.09.38.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-01T15:30:32.422Z",
-   "visto": "2026-12-01T15:30:32.422Z",
    "cats": [
     "regional"
    ],
