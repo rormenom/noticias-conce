@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T12:10:23.706Z",
+ "generado": "2026-12-02T12:50:22.007Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 20,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 60,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,28 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 30,
-    "leidas": 7,
+    "enlaces": 31,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/02/arranca-en-concepcion-la-vuelta-ciclista-internacional-del-biobio-2026-revisa-el-recorrido-de-sus-cinco-etapas",
+   "titulo": "Arranca en Concepción la Vuelta Ciclista Internacional del Biobío 2026: revisa el recorrido de sus cinco etapas",
+   "resumen": "Desde la Plaza de la Independencia, en pleno centro de Concepción, se dio inicio este miércoles 2 de diciembre a la primera jornada de la Vuelta Ciclista Internacional del Biobío 2026. La competencia de categoría UCI 2.2 reúne a 14 equipos, siete nacionales y…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-02-at-09.04.37-e1796215404515.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-02T12:50:22.007Z",
+   "visto": "2026-12-02T12:50:22.007Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/02/transmision-en-vivo-vuelta-ciclista-biobio-2026-tvu.html",
    "titulo": "Costa, valle y cordillera: TVU transmitirá en directo las cinco etapas de la Vuelta Ciclista del Biobío 2026",
@@ -409,6 +423,20 @@
    "visto": "2026-12-02T08:40:28.455Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/02/393-beneficiarios-en-la-region-han-recibido-el-pago-del-bono-por-formalizacion-laboral/",
+   "titulo": "393 beneficiarios en la región han recibido el pago del Bono por Formalización Laboral",
+   "resumen": "Al mes de octubre: 6 de ellos son personas participantes del programa para personas en situación de calle.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/bono-biobio-2026-768x432.jpeg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-02T07:40:07.000Z",
+   "visto": "2026-12-02T12:50:22.007Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1517,34 +1545,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-11-30T21:20:21.729Z",
    "visto": "2026-11-30T21:20:21.729Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/30/ana-narvaez-dinamarca-rompe-barrera-historica-y-se-convierte-en-la-primera-rectora-de-la-ucsc",
-   "titulo": "Ana Narváez Dinamarca asume como primera rectora de la UCSC y marca un hito histórico",
-   "resumen": "Por primera vez, la Universidad Católica de la Santísima Concepción (UCSC) tendrá a una mujer como rectora. La doctora Ana Narváez Dinamarca fue designada para liderar la institución durante el periodo 2027-2031 por el gran canciller, monseñor Sergio Pérez de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/foto-contexto-nota-bbcl-5.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-30T20:20:28.356Z",
-   "visto": "2026-11-30T20:20:28.356Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/30/carnaval-de-talcahuano-revisa-los-recorridos-y-cuando-se-presentara-zumbale-primo",
-   "titulo": "Carnaval de Talcahuano: revisa los recorridos y cuándo se presentará Zúmbale Primo",
-   "resumen": "Con cerca de 6 mil asistentes y más de 800 murgueros en el Estadio El Morro, Talcahuano dio inicio a las actividades de su tradicional Carnaval, en el marco de la conmemoración del aniversario 262 de la ciudad puerto. La celebración contempla una semana de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/AL6A5338-scaled-e1796069303721.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-30T20:20:28.356Z",
-   "visto": "2026-11-30T20:20:28.356Z",
    "cats": [
     "regional"
    ],
