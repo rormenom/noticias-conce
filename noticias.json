@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T18:50:23.687Z",
+ "generado": "2026-12-02T19:20:24.105Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 150,
-    "leidas": 68,
+    "leidas": 67,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/02/entregan-bandera-odesur-juegos-suramericanos-biobio-2030.html",
+   "titulo": "Con foco en la descentralización y el legado deportivo: Biobío recibe bandera de los Juegos Suramericanos 2030",
+   "resumen": "La ceremonia marcó el primer hito oficial tras la adjudicación del evento continental, que por primera vez se disputará fuera de Santiago.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/entregan-bandera-odesur-juegos-suramericanos-biobio-2030-2-e1796239043370.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T19:20:24.105Z",
+   "visto": "2026-12-02T19:20:24.105Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/02/alto-biobio-cultura-pewenche.html",
    "titulo": "Alto Biobío: cultura pewenche, oficios tradicionales y biodiversidad en la cordillera",
@@ -177,6 +191,21 @@
    "visto": "2026-12-02T16:30:27.774Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/02/subsecretaria-de-la-mujer-visita-biobio-y-destaca-avances-en-corresponsabilidad-cuidados-y-prevencion-de-la-violencia-contra-las-mujeres/",
+   "titulo": "Subsecretaria de la Mujer visita Biobío y destaca avances en corresponsabilidad, cuidados y prevención de la violencia contra las mujeres",
+   "resumen": "La autoridad sostuvo encuentros con trabajadoras y representantes de organizaciones sociales, recorrió un jardín infantil JUNJI y conoció el trabajo de programas municipales dirigidos a mujeres y familias.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/visita-subse-mujer-ssp-768x458.jpeg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-02T16:27:04.000Z",
+   "visto": "2026-12-02T19:20:24.105Z",
+   "cats": [
+    "regional",
+    "politica"
    ],
    "local": true
   },
@@ -2720,20 +2749,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/11/28/biobio-gremios-no-renovacion-contratas-sector-publico.html",
-   "titulo": "Tensión en el sector público: Gremios del Biobío acusan falta de garantías ante no renovación de contratas",
-   "resumen": "Funcionarios se manifestaron en Concepción y alertaron por desvinculaciones en distintos servicios.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/manifestacion-gremios-e1795826197455.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-28T08:40:20.542Z",
-   "visto": "2026-11-28T08:40:20.542Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/28/udec-inaugura-laboratorio-analisis-sensorial-alimentos.html",
    "titulo": "Sabor, aroma y textura: UdeC inaugura laboratorio para evaluar nuevos alimentos",
    "resumen": "El recinto permitirá estudiar la aceptabilidad de productos entre consumidores y apoyar procesos de innovación alimentaria, con posibilidades de colaboración con empresas y emprendedores.",
@@ -2744,6 +2759,20 @@
    "visto": "2026-11-28T08:40:20.542Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/11/28/biobio-gremios-no-renovacion-contratas-sector-publico.html",
+   "titulo": "Tensión en el sector público: Gremios del Biobío acusan falta de garantías ante no renovación de contratas",
+   "resumen": "Funcionarios se manifestaron en Concepción y alertaron por desvinculaciones en distintos servicios.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/manifestacion-gremios-e1795826197455.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-28T08:40:20.542Z",
+   "visto": "2026-11-28T08:40:20.542Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
