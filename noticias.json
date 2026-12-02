@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T11:50:21.423Z",
+ "generado": "2026-12-02T12:00:32.133Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
-    "leidas": 60,
+    "enlaces": 151,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/02/imputado-por-fraude-fiscal-y-juez-alcalde-chamorro-designa-a-su-brazo-derecho-para-impartir-justicia",
+   "titulo": "Formalizado por fraude fiscal y juez: alcalde Chamorro designa a su coimputado para impartir justicia",
+   "resumen": "La Corte de Apelaciones de Concepción hizo llegar una advertencia inusual al alcalde de Coronel, Boris Chamorro. El Pleno del tribunal penquista le señaló que podría ser inconveniente que Cristian Pinto Garrido continúe como secretario del Juzgado de Policía…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/chamorro-coronel-abogado-corte-amigo.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-02T12:00:32.133Z",
+   "visto": "2026-12-02T12:00:32.133Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/02/hallan-nuevos-restos-oseos-hernan-carrasco-tome.html",
    "titulo": "Amplían rastreos en Punta de Parra y hallan nuevos restos óseos vinculados a Hernán Carrasco",
