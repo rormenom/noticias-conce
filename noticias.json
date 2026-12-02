@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T15:20:22.880Z",
+ "generado": "2026-12-02T15:30:29.461Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 64,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,42 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 34,
-    "leidas": 6,
+    "enlaces": 35,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/02/vecinos-lirquen-crean-murales-comunitarios-tras-incendios.html",
+   "titulo": "Vecinos de Lirquén crean circuito de murales comunitarios para resignificar sus barrios tras los incendios",
+   "resumen": "Más de 60 habitantes y dirigentes de las organizaciones Antonio Varas, Vista Hermosa y Villa Miramar participaron en el proyecto.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/vecinos-lirquen-crean-murales-comunitarios-tras-incendios-2-e1796225148821.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T15:30:29.461Z",
+   "visto": "2026-12-02T15:30:29.461Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/02/de-dichato-a-hualqui-revista-cuadernos-a-la-mesa-recorre-iniciativas-culturales-de-la-provincia",
+   "titulo": "De Dichato a Hualqui: revista Cuadernos a la Mesa recorre iniciativas culturales de la provincia",
+   "resumen": "Este miércoles 2 de diciembre, las redes sociales de Cuadernos a la Mesa abren las puertas de su octava edición. La revista digital de educación artística de la provincia de Concepción se lanza hoy y se puede descargar gratis desde la cuenta…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Cedida-CALM-2026-Ph.-Jose-Miguel-Cid-scaled.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-02T15:30:29.461Z",
+   "visto": "2026-12-02T15:30:29.461Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/02/versluys-lanza-su-concurso-de-fin-de-ano-y-sorteara-un-suzuki-swift-hibrido-por-compras-de-pan-de-pascua",
    "titulo": "Versluys lanza su concurso de fin de año y sorteará un Suzuki Swift híbrido por compras de pan de Pascua",
@@ -1519,34 +1547,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-01T11:50:21.243Z",
    "visto": "2026-12-01T11:50:21.243Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/01/victimas-de-caso-grollmus-confian-en-que-huelga-de-comuneros-condenados-no-influya-en-la-justicia",
-   "titulo": "Víctimas del caso Grollmus esperan que la huelga de comuneros condenados no afecte el proceso judicial",
-   "resumen": "Luego de hacerse pública la huelga de hambre que comenzaron 11 comuneros condenados por el ataque contra la familia Grollmus, en medio de los recursos de nulidad presentados contra el fallo y las penas impuestas, las víctimas esperan que la protesta no tenga…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ataque-molino-grollmus.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-01T11:10:24.606Z",
-   "visto": "2026-12-01T11:10:24.606Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/01/imputado-por-matar-a-carabinero-en-quilleco-acusa-agresiones-de-policias-y-la-pdi-investiga",
-   "titulo": "Imputado por matar a carabinero en Quilleco acusa agresiones de policías y la PDI investiga",
-   "resumen": "La Fiscalía investiga una denuncia por apremios ilegítimos hecha por el imputado del homicidio del carabinero en Quilleco, quien sostiene que fue agredido por funcionarios de Carabineros durante su detención. Los apremios ilegítimos son malos tratos o…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/jaime-urrea.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-01T11:00:33.008Z",
-   "visto": "2026-12-01T11:00:33.008Z",
    "cats": [
     "regional"
    ],
