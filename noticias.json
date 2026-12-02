@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T16:10:24.380Z",
+ "generado": "2026-12-02T16:20:24.488Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 63,
+    "enlaces": 153,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 6,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -1368,6 +1368,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/imacec-octubre-cae-17.html",
+   "titulo": "Imacec: actividad económica de octubre cae en 1,7%",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2025/07/Dinero-monedas-sueldo-m%C3%ADnimo-aumento.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T15:00:00.000Z",
+   "visto": "2026-12-02T16:20:24.488Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/01/udec-esquiva-sancion-por-minutos-sub-21-en-liga-de-primera-podran-cumplir-con-regla-ante-catolica.shtml",
    "titulo": "UdeC esquiva sanción por minutos Sub 21 en Liga de Primera: podrán cumplir con regla ante Católica",
    "resumen": "Universidad de Concepción (UdeC) selló su descenso a la B al caer frente a Unión La Calera en la fecha...",
@@ -1505,20 +1519,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-01T12:50:20.883Z",
    "visto": "2026-12-01T12:50:20.883Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/01/bio-bio-publican-bases-de-licitacion-para-disenar-corredor-del-transporte-publico-en-la-ruta-160.shtml",
-   "titulo": "Bío Bío: Publican bases de licitación para diseñar corredor del transporte público en la Ruta 160",
-   "resumen": "El Ministerio de Obras Públicas publicó las bases de licitación para el desarrollo del diseño del corredor de transporte...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7038342-bio-bio_-publican-bases-de-licitacion-para-disenar-corredor-del-transporte-publico-en-la-ruta-160.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-01T12:37:47.000Z",
-   "visto": "2026-12-01T12:40:21.284Z",
    "cats": [
     "regional"
    ],
