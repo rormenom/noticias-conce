@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T15:10:24.032Z",
+ "generado": "2026-12-02T15:20:22.880Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 66,
+    "enlaces": 152,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,28 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 33,
-    "leidas": 3,
+    "enlaces": 34,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/02/versluys-lanza-su-concurso-de-fin-de-ano-y-sorteara-un-suzuki-swift-hibrido-por-compras-de-pan-de-pascua",
+   "titulo": "Versluys lanza su concurso de fin de año y sorteará un Suzuki Swift híbrido por compras de pan de Pascua",
+   "resumen": "La centro comercial Versluys ya se prepara para la Navidad en su local de Brisa del Sol donde, además de instalar un árbol navideño y un sillón para el Viejito Pascuero, exhibe el Suzuki Swift híbrido cero kilómetro que sorteará el próximo lunes 28 de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-02-at-10.26.50.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-02T15:20:22.880Z",
+   "visto": "2026-12-02T15:20:22.880Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/02/gaston-saavedra-y-fernandez-vial-se-debe-sancionar-a-quienes-causaron-el-dano.html",
    "titulo": "Gastón Saavedra y Fernández Vial: “Se debe sancionar a quienes causaron el daño”",
@@ -1532,20 +1546,6 @@
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-01T11:00:33.008Z",
-   "visto": "2026-12-01T11:00:33.008Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/01/victimas-de-caso-grollmus-confian-en-que-huelga-de-comuneros-condenados-no-influya-en-la-justicia.shtml",
-   "titulo": "Víctimas de caso Grollmus confían en que huelga de comuneros condenados no influya en la justicia",
-   "resumen": "Tras conocerse la huelga de hambre iniciada por 11 comuneros condenados por el ataque a la familia Grollmus, esto en...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7038216-ataque-molino-grollmus.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-01T10:51:23.000Z",
    "visto": "2026-12-01T11:00:33.008Z",
    "cats": [
     "regional"
