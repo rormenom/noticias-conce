@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T19:20:24.105Z",
+ "generado": "2026-12-02T19:30:27.017Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
-    "leidas": 67,
+    "enlaces": 149,
+    "leidas": 68,
     "errores": 0,
     "robots": 0
    }
@@ -104,6 +104,20 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-02T18:30:29.945Z",
    "visto": "2026-12-02T18:30:29.945Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/02/55632/",
+   "titulo": "Ñuble supera el promedio nacional en avance de la encuesta Casen 2026",
+   "resumen": "Y alcanza un 39,5% de cobertura.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/gore-ñuble-avance-casen-2026-768x512.jpeg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-02T18:29:09.000Z",
+   "visto": "2026-12-02T19:30:27.017Z",
    "cats": [
     "regional"
    ],
@@ -1538,20 +1552,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/01/marina-del-sol-acusa-competencia-desleal-de-apuestas-online-y-advierte-caida-de-aportes-a-municipios-y-gobiernos-regionales",
-   "titulo": "Marina del Sol acusa competencia desleal de apuestas online y advierte caída de aportes a municipios y gobiernos regionales",
-   "resumen": "Desde la empresa cuestionaron el proyecto de ley que busca regular las plataformas de apuestas en línea, acusando que la iniciativa excluiría a los operadores tradicionales. Según sus cifras, los ingresos de los casinos presenciales han disminuido un 17,4%…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/diseno-sin-titulo-2026-11-26t212646-501.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-01T14:00:38.447Z",
-   "visto": "2026-12-01T14:00:38.447Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/01/diputada-perez-fue-la-unica-parlamentaria-del-bio-bio-que-no-llego-al-congreso-a-votar-ac-contra-rabat",
    "titulo": "Diputada Marlene Pérez fue la única representante del Bío Bío ausente en la votación de la AC contra Rabat",
    "resumen": "De los seis representantes del distrito 20 y los cinco del distrito 21, diez viajaron presencialmente a Valparaíso para votar la acusación constitucional contra el ministro de Justicia, Fernando Rabat. La diputada Marlene Pérez fue la única que no asistió,…",
@@ -2858,36 +2858,6 @@
    "visto": "2026-11-27T22:50:21.359Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/27/diputados-cuestionan-nombramiento-de-exdiplomatica-de-ee-uu-en-aclara-y-advierten-posible-injerencia-extranjera",
-   "titulo": "Diputados del Biobío cuestionan nombramiento de exdiplomática de EE.UU. en Aclara y advierten posible injerencia extranjera",
-   "resumen": "El nombramiento de una exembajadora de Estados Unidos en Perú en un alto cargo ejecutivo de Aclara, empresa que impulsa el proyecto de tierras raras en Penco, generó cuestionamientos entre parlamentarios de oposición, quienes advierten sobre los intereses…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/images-1-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-27T19:30:25.310Z",
-   "visto": "2026-11-27T19:30:25.310Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/27/alcaldes-del-bio-bio-enfrentan-diferencias-por-falta-de-delegado-presidencial-titular-tras-reeleccion-de-ricardo-fuentes",
-   "titulo": "Alcaldes del Bío Bío enfrentan diferencias por falta de delegado presidencial titular tras reelección de Ricardo Fuentes",
-   "resumen": "Por siete votos contra cinco, el alcalde de Hualqui, Ricardo Fuentes, fue reelecto como presidente de la Asociación de Municipios de la Región del Bío Bío, mientras que su principal contendiente, el jefe comunal de Santa Juana, Ángel Castro, asumirá la…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/B0UFkqt7OYSzfPdNB218cm6MDPOnDPty2deq_z9ACuGOMwa0bdx11m0pznMbWrAugA7-taPOOPTsfnfIarj7D47xd11rMc7GeomsiHHQlo-nsLrndHkFUpFXnxkXDj5I0BbRp-K4qDWYa1Z38nuLZHEoB3duJQhzxnPD5TRUPg1iwg6yj63WMqv8G52pi4ow.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-27T19:30:25.310Z",
-   "visto": "2026-11-27T19:30:25.310Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
