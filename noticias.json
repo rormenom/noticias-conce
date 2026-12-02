@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T21:20:23.841Z",
+ "generado": "2026-12-02T21:30:26.535Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
+    "enlaces": 154,
     "leidas": 64,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/02/regata-de-botes-dragon-san-pedro-de-la-paz-alerta-sobre-el-riesgo-de-recurrencia-de-cancer-mamario",
+   "titulo": "Regata de Botes Dragón en San Pedro de la Paz busca visibilizar la recurrencia del cáncer de mama",
+   "resumen": "La actividad reunió a numerosos integrantes de la comunidad en una charla para crear conciencia sobre la posibilidad de que el cáncer de mama reaparezca. También convocó, por primera vez, a Dragonas por un Lazo, de Santiago; Remadoras Rosas, de San Pedro de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/remo-novartis.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-02T21:30:26.535Z",
+   "visto": "2026-12-02T21:30:26.535Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/02/reportan-masivo-corte-de-luz-en-diversos-puntos-del-gran-concepcion",
    "titulo": "Informan una interrupción eléctrica masiva en varios sectores del Gran Concepción",
@@ -982,20 +996,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/02/cierre-prodemu-subsecretaria-mujer-deuda.html",
-   "titulo": "“Tienen un endeudamiento muy alto”: subsecretaria de la Mujer explica el cierre de Prodemu",
-   "resumen": "La autoridad sostuvo que las deudas hacían insostenible la continuidad de la fundación y aseguró que sus usuarias podrán acceder a otros programas. También abordó la ejecución de Sala Cuna Universal.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/subsecretaria-mujer-e1796170596640.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-02T08:40:28.455Z",
-   "visto": "2026-12-02T08:40:28.455Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/02/cmpc-construccion-madera-inversion-forestal-biobio.html",
    "titulo": "CMPC proyecta el auge de la construcción en madera y llama a fortalecer la masa forestal del Biobío",
    "resumen": "En conversación con Diario Concepción, el vicepresidente de Operaciones Forestales de la compañía, Fernando Hasenberg, destacó las oportunidades del sector para los Juegos Panamericanos y Sudamericanos de 2030, además de la urgencia de aprobar las leyes de…",
@@ -1006,6 +1006,20 @@
    "visto": "2026-12-02T08:40:28.455Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/02/cierre-prodemu-subsecretaria-mujer-deuda.html",
+   "titulo": "“Tienen un endeudamiento muy alto”: subsecretaria de la Mujer explica el cierre de Prodemu",
+   "resumen": "La autoridad sostuvo que las deudas hacían insostenible la continuidad de la fundación y aseguró que sus usuarias podrán acceder a otros programas. También abordó la ejecución de Sala Cuna Universal.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/subsecretaria-mujer-e1796170596640.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T08:40:28.455Z",
+   "visto": "2026-12-02T08:40:28.455Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
