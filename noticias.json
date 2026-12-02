@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T21:10:22.515Z",
+ "generado": "2026-12-02T21:20:23.841Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 66,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 2,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/02/reportan-masivo-corte-de-luz-en-diversos-puntos-del-gran-concepcion",
+   "titulo": "Informan una interrupción eléctrica masiva en varios sectores del Gran Concepción",
+   "resumen": "Un extenso corte de suministro eléctrico afecta durante la tarde de este miércoles a distintos sectores del Gran Concepción, en la región del Bío Bío. De acuerdo con los primeros antecedentes, entre las zonas afectadas figuran el centro de la capital…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/ahora-c9.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-02T21:20:23.841Z",
+   "visto": "2026-12-02T21:20:23.841Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/02/reportan-masivo-corte-de-luz-en-diversos-puntos-del-gran-concepcion.shtml",
    "titulo": "Reportan masivo corte de luz en diversos puntos del Gran Concepción",
@@ -361,6 +375,20 @@
    "visto": "2026-12-02T16:10:24.380Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/02/vuelve-el-ciclismo-internacional-al-biobio-con-historica-competencia-de-ruta/",
+   "titulo": "Vuelve el ciclismo internacional al Biobío con histórica competencia de ruta",
+   "resumen": "La competencia comenzó este miércoles en Concepción y reunirá a equipos nacionales y extranjeros en cinco etapas que recorrerán las provincias de Concepción, Arauco y Biobío. El evento contempla más de 660 kilómetros de recorrido y se extenderá hasta el…",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/largada-oficial-vuelta-ciclismo-biobio-2026-768x511.jpg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-02T16:09:07.000Z",
+   "visto": "2026-12-02T21:20:23.841Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -1481,20 +1509,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/01/renuncia-director-s-de-mejor-ninez-en-el-bio-bio-que-habria-participado-en-acto-estando-con-licencia",
-   "titulo": "Deja su cargo el director subrogante de Mejor Niñez en el Bío Bío tras asistir a un acto con licencia médica",
-   "resumen": "Elías Ramos, director regional subrogante del Servicio de Protección Especializada a la Niñez y Adolescencia (Mejor Niñez) en Bío Bío, renunció a su cargo, días después de que funcionarios del organismo lo acusaran de una posible falta a la probidad…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/renuncia-director-s-de-mejor-ninez-en-el-bio-bio-que-habria-participado-en-acto-estando-con-licencia.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-01T15:50:24.370Z",
-   "visto": "2026-12-01T15:50:24.370Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/01/udec-esquiva-sancion-por-minutos-sub-21-en-liga-de-primera-podran-cumplir-con-regla-ante-catolica",
    "titulo": "UdeC evita castigo por minutos Sub 21 y podrá completar la exigencia ante Universidad Católica",
    "resumen": "Universidad de Concepción confirmó su descenso a la B tras perder ante Unión La Calera en la jornada 29 de la Liga de Primera. No obstante, el Campanil aún tiene una obligación pendiente: alcanzar los minutos sub-21 exigidos por el torneo. Lee también… Cinco…",
@@ -1505,6 +1519,20 @@
    "visto": "2026-12-01T15:50:24.370Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/01/renuncia-director-s-de-mejor-ninez-en-el-bio-bio-que-habria-participado-en-acto-estando-con-licencia",
+   "titulo": "Deja su cargo el director subrogante de Mejor Niñez en el Bío Bío tras asistir a un acto con licencia médica",
+   "resumen": "Elías Ramos, director regional subrogante del Servicio de Protección Especializada a la Niñez y Adolescencia (Mejor Niñez) en Bío Bío, renunció a su cargo, días después de que funcionarios del organismo lo acusaran de una posible falta a la probidad…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/renuncia-director-s-de-mejor-ninez-en-el-bio-bio-que-habria-participado-en-acto-estando-con-licencia.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-01T15:50:24.370Z",
+   "visto": "2026-12-01T15:50:24.370Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1548,20 +1576,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/01/renuncia-director-s-de-mejor-ninez-en-el-bio-bio-que-habria-participado-en-acto-estando-con-licencia.shtml",
-   "titulo": "Renuncia director (s) de Mejor Niñez en el Bío Bío que habría participado en acto estando con licencia",
-   "resumen": "El director regional subrogante del Servicio de Protección Especializada a la Niñez y Adolescencia (Mejor Niñez) en Bío Bío,...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7038728-renuncia-director-s-de-mejor-ninez-en-el-bio-bio-que-habria-participado-en-acto-estando-con-licencia.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-01T15:31:40.000Z",
-   "visto": "2026-12-01T15:40:25.562Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
