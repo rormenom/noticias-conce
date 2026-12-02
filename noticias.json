@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T18:20:29.037Z",
+ "generado": "2026-12-02T18:30:29.945Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 3,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/02/alto-biobio-cultura-pewenche.html",
+   "titulo": "Alto Biobío: cultura pewenche, oficios tradicionales y biodiversidad en la cordillera",
+   "resumen": "El segundo capítulo de Biobiodiversidad 5 presenta historias de habitantes de la comuna, emprendimientos locales, investigaciones científicas y los desafíos ambientales de esta zona cordillerana.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ABB.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T18:30:29.945Z",
+   "visto": "2026-12-02T18:30:29.945Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/02/pronostican-altas-temperaturas-desde-la-region-del-maule-al-bio-bio-revisa-las-zonas-afectadas",
    "titulo": "Alertan por altas temperaturas entre Maule y Bío Bío: conoce las zonas bajo aviso",
@@ -1524,20 +1538,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/comite-ministros-tierras-raras-penco-aprobacion.html",
-   "titulo": "Penco recurrirá al Tribunal Ambiental para impugnar aprobación del proyecto de tierras raras",
-   "resumen": "Tras la decisión del Comité de Ministros de rechazar las reclamaciones y mantener la Resolución de Calificación Ambiental favorable, el alcalde Rodrigo Vera anunció que el municipio entregará apoyo jurídico y administrativo a las organizaciones que recurran…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/06/arcillas-tierras-raras-proyecto-tierras-raras-en-Penco-Fotos-cedidas-por-Aclara_4.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T13:20:27.113Z",
-   "visto": "2026-12-01T13:20:27.113Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/01/cine-ciencia-naturaleza-festival-santiago-wild-udec.html",
    "titulo": "Cine, ciencia y naturaleza: Festival Santiago Wild desarrolló su primera versión en la UdeC",
    "resumen": "El evento nacional de cine de naturaleza y vida salvaje llegó a la casa de estudios con una selección de ocho cintas.",
@@ -2859,34 +2859,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/27/red-promocion-salud-universidades.html",
-   "titulo": "Con 15 casas de estudios superiores: formalizan red colaborativa por promoción de la salud",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Fotos-para-web-40.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-27T18:30:23.847Z",
-   "visto": "2026-11-27T18:30:23.847Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/27/es-totalmente-desmedido-fernandez-vial-busca-revertir-historica-sancion-de-anfa-y-alista-apelacion",
-   "titulo": "Fernández Vial apelará para revertir la histórica sanción de ANFA, que considera «totalmente desmedida»",
-   "resumen": "Fernández Vial recurrirá el castigo de dos años sin competir impuesto por la ANFA luego de los incidentes frente a Municipal Puente Alto. El partido por el ascenso a Tercera División tuvo que ser suspendido antes de tiempo después de que se lanzara pirotecnia…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/fernandez-vial-hinchas-foto-de-contexto.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-27T18:30:23.847Z",
-   "visto": "2026-11-27T18:30:23.847Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
