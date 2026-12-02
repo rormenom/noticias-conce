@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T13:00:29.123Z",
+ "generado": "2026-12-02T13:20:21.204Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 62,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 7,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/02/briones-pdg-dice-que-se-abstuvo-en-ac-contra-rabat-para-no-entrar-en-pelea-entre-izquierda-y-derecha",
+   "titulo": "Diputado Briones (PDG) explica que se abstuvo en la AC contra Rabat para no alinearse en la disputa política",
+   "resumen": "El diputado del Partido de la Gente, Patricio Briones, explicó por qué se abstuvo en la acusación constitucional contra el ministro de Justicia, Fernando Rabat: dijo que no quiso participar en una disputa entre la izquierda y la derecha. Por su parte, la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-17.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-02T13:20:21.204Z",
+   "visto": "2026-12-02T13:20:21.204Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/02/briones-pdg-dice-que-se-abstuvo-en-ac-contra-rabat-para-no-entrar-en-pelea-entre-izquierda-y-derecha.shtml",
    "titulo": "Briones (PDG) dice que se abstuvo en AC contra Rabat para no entrar en pelea entre izquierda y derecha",
@@ -1517,20 +1532,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-11-30T23:00:33.385Z",
    "visto": "2026-11-30T23:00:33.385Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/30/incendio-afecta-a-instituto-gea-de-la-universidad-de-concepcion.shtml",
-   "titulo": "Incendio afecta a dependencias del Instituto Gea de la Universidad de Concepción",
-   "resumen": "Un incendio se registra la tarde de este lunes en las instalaciones del Instituto de Geología Económica Aplicada (GEA) de...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7038009-ahora-288.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-30T22:42:24.000Z",
-   "visto": "2026-11-30T22:50:26.842Z",
    "cats": [
     "regional"
    ],
