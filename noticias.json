@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T03:30:26.110Z",
+ "generado": "2026-12-02T04:10:20.832Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
+    "enlaces": 153,
     "leidas": 63,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/02/confirma-hallazgo-de-nuevos-restos-oseos-en-caso-de-hernan-carrasco-desaparecido-hace-1-ano-en-tome.shtml",
+   "titulo": "Confirman hallazgo de nuevos restos óseos en caso de Hernán Carrasco, desaparecido hace 1 año en Tomé",
+   "resumen": "La Fiscalía Regional del Bío Bío confirmó el hallazgo de nuevos restos óseos en el marco...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7039605-capturas-por-confirma-hallazgo-de-nuevos-restos-oseos-en-caso-de-hernan-carrasco-desaparecido-hace-1-ano-en-tome.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-02T04:01:32.000Z",
+   "visto": "2026-12-02T04:10:20.832Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/biobio-se-suma-a-la-meta-de-llevar-el-turismo-al-4-del-pib-al-2030/",
    "titulo": "Biobío se suma a la meta de llevar el turismo al 4% del PIB al 2030",
@@ -1602,20 +1616,6 @@
    "cats": [
     "regional",
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/11/30/de-residuo-forestal-a-panel-aislante-como-nacio-aislacor-desde-el-biobio.html",
-   "titulo": "De residuo forestal a panel aislante: cómo nació Aislacor desde el Biobío",
-   "resumen": "El proyecto surgió de la corteza de eucalipto y avanzó mediante transferencia tecnológica con la UDT de la Universidad de Concepción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-12-aislacor-foto-udt-udec.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T15:00:00.000Z",
-   "visto": "2026-12-01T14:20:21.154Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
