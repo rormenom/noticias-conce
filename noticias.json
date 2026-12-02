@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T21:30:26.535Z",
+ "generado": "2026-12-02T21:40:24.654Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
+    "enlaces": 155,
     "leidas": 64,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 4,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/02/corte-suministro-electrico-biobio.html",
+   "titulo": "Biobío: más de 112.000 clientes fueron afectados por corte de suministro eléctrico",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/07/cables-tendido-el%C3%A9ctrico-cortes-de-luz-electricidad-e1784206901626.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T21:40:24.654Z",
+   "visto": "2026-12-02T21:40:24.654Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/02/appes-chile-crisis-pymes-pesqueras-cuota-jurel.html",
+   "titulo": "Biobío: Gremio pesquero APPES alerta impactos tras acceso menor del 10% al recurso jurel",
+   "resumen": "Serían 10 empresas generadoras de alrededor de 1.800 empleos que podrían estar en riesgo. Hicieron emplazamiento al ministro de Hacienda Jorge Quiroz.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-02-at-16.16.49.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T21:40:24.654Z",
+   "visto": "2026-12-02T21:40:24.654Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/02/regata-de-botes-dragon-san-pedro-de-la-paz-alerta-sobre-el-riesgo-de-recurrencia-de-cancer-mamario",
    "titulo": "Regata de Botes Dragón en San Pedro de la Paz busca visibilizar la recurrencia del cáncer de mama",
@@ -1164,6 +1192,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/01/seminario-literatura-udec-concepcion.html",
+   "titulo": "Posgrados literarios de la UdeC celebran aniversario con debate abierto",
+   "resumen": "Encuentro en la UdeC aborda memoria, dictadura y ecocrítica este miércoles en Concepción.",
+   "imagen": "https://assets.diarioconcepcion.cl/2020/09/Literatura-e1599776264178.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T20:40:19.837Z",
+   "visto": "2026-12-01T20:40:19.837Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/contienen-incendio-galeria-lido.html",
    "titulo": "VIDEO | Bomberos contienen incendio en subterráneo de Galería Lido en Concepción",
    "resumen": "",
@@ -1174,20 +1216,6 @@
    "visto": "2026-12-01T20:40:19.837Z",
    "cats": [
     "regional",
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/01/seminario-literatura-udec-concepcion.html",
-   "titulo": "Posgrados literarios de la UdeC celebran aniversario con debate abierto",
-   "resumen": "Encuentro en la UdeC aborda memoria, dictadura y ecocrítica este miércoles en Concepción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2020/09/Literatura-e1599776264178.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T20:40:19.837Z",
-   "visto": "2026-12-01T20:40:19.837Z",
-   "cats": [
     "cultura"
    ],
    "local": true
@@ -1544,34 +1572,6 @@
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-01T15:50:24.370Z",
-   "visto": "2026-12-01T15:50:24.370Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/concepcion-ajuste-mecanico-gratuito-bicicletas.html",
-   "titulo": "Concepción: ofrecen ajuste mecánico gratuito para bicicletas durante todos los martes de diciembre",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/07/Pedaleando-bajo-lluvia-en-Concepci%C3%B3n-ofrecer%C3%A1n-revisi%C3%B3n-y-reparaci%C3%B3n-gratuita-de-bicicletas_1-e1783368735800.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T15:50:24.370Z",
-   "visto": "2026-12-01T15:50:24.370Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/delegado-provincial-de-arauco-destaco-labores-preventivas-ante-incendios-y-avances-en-seguridad-en-el-territorio/",
-   "titulo": "Delegado Provincial de Arauco destacó labores preventivas ante incendios y avances en seguridad en el territorio",
-   "resumen": "El delegado presidencial de la Provincia de Arauco, Pedro Marileo […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/marileo-768x512.jpeg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-01T15:49:25.000Z",
    "visto": "2026-12-01T15:50:24.370Z",
    "cats": [
     "regional"
