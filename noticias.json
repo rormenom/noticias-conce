@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T16:30:27.774Z",
+ "generado": "2026-12-02T16:40:23.114Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
+    "enlaces": 152,
     "leidas": 67,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 2,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/02/investigan-parricidio-frustrado-en-chiguayante-padre-habria-apunalado-a-su-hijo-en-cerro-manquimavida.shtml",
+   "titulo": "Investigan parricidio frustrado en Chiguayante: padre habría apuñalado a su hijo en cerro Manquimávida",
+   "resumen": "Una denuncia por presunta desgracia reveló un caso de parricidio frustrado en Chiguayante, en la región del Bío Bío. \nDe...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7040271-ahora-288.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-02T16:33:38.000Z",
+   "visto": "2026-12-02T16:40:23.114Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/02/hasta-32o-actualizan-aviso-meteorologico-por-altas-temperaturas.html",
    "titulo": "Hasta 32º: actualizan aviso meteorológico por altas temperaturas",
@@ -1505,20 +1519,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-01T13:14:24.000Z",
    "visto": "2026-12-01T13:20:27.113Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/paro-conductores-rengo-lientur-flota-centauro-las-lilas.html",
-   "titulo": "Por incumplimientos de pagos: conductores de micros Rengo Lientur, Flota Centauro y Flota Las Lilas paralizan sus funciones",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-locomocion-colectiva-foto-isidoro.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T12:50:20.883Z",
-   "visto": "2026-12-01T12:50:20.883Z",
    "cats": [
     "regional"
    ],
