@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T16:40:23.114Z",
+ "generado": "2026-12-02T17:20:20.184Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
+    "enlaces": 153,
     "leidas": 67,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 3,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/02/kotsakis-lidero-historica-primera-etapa-de-la-vuelta-ciclista-biobio.html",
+   "titulo": "Kotsakis lideró histórica primera etapa de la Vuelta Ciclista Biobío",
+   "resumen": "Después de 7 años nuestra Región es escenario de una fiesta grande para el mundo pedalero y un chileno se llevó el primer tramo. Quedan 4 recorridos y hoy habrá largada desde la Plaza Independencia.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Vuelta-Ciclista-Biobi%CC%81o.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T17:20:20.184Z",
+   "visto": "2026-12-02T17:20:20.184Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/02/investigan-parricidio-frustrado-en-chiguayante-padre-habria-apunalado-a-su-hijo-en-cerro-manquimavida.shtml",
    "titulo": "Investigan parricidio frustrado en Chiguayante: padre habría apuñalado a su hijo en cerro Manquimávida",
@@ -2161,20 +2175,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/renato-ramos-al-final-daba-gusto-ver-jugar-a-este-equipo.html",
-   "titulo": "Renato Ramos: “Al final daba gusto ver jugar a este equipo”",
-   "resumen": "Técnico de Lota Schwager analizó esta campaña minera que cerró con un 5-0 sobre San Joaquín y la gente aplaudiendo al equipo. Se fue emocionado tras la conferencia. ¿Será su último partido?",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-16-foto-secundario-lota-schwager-vs-real-san-joaquin-foto-deportes-lota-schwager.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T08:40:21.021Z",
-   "visto": "2026-11-30T08:40:21.021Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/30/tech-horizon-nuble-conecto-ciencia-tecnologia-e-innovacion-con-los-desafios-productivos-de-la-region.html",
    "titulo": "Tech Horizon Ñuble conectó ciencia, tecnología e innovación con los desafíos productivos de la región",
    "resumen": "El encuentro contribuyó a fortalecer las capacidades regionales en I+D+i y transferencia tecnológica, con foco en gestión tecnológica, agroindustria, biotecnología, bioeconomía, seguridad alimentaria y gestión hídrica.",
@@ -2199,6 +2199,20 @@
    "visto": "2026-11-30T08:40:21.021Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/renato-ramos-al-final-daba-gusto-ver-jugar-a-este-equipo.html",
+   "titulo": "Renato Ramos: “Al final daba gusto ver jugar a este equipo”",
+   "resumen": "Técnico de Lota Schwager analizó esta campaña minera que cerró con un 5-0 sobre San Joaquín y la gente aplaudiendo al equipo. Se fue emocionado tras la conferencia. ¿Será su último partido?",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-16-foto-secundario-lota-schwager-vs-real-san-joaquin-foto-deportes-lota-schwager.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T08:40:21.021Z",
+   "visto": "2026-11-30T08:40:21.021Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
