@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T12:50:22.007Z",
+ "generado": "2026-12-02T13:00:29.123Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 61,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/02/briones-pdg-dice-que-se-abstuvo-en-ac-contra-rabat-para-no-entrar-en-pelea-entre-izquierda-y-derecha.shtml",
+   "titulo": "Briones (PDG) dice que se abstuvo en AC contra Rabat para no entrar en pelea entre izquierda y derecha",
+   "resumen": "El diputado del Partido de la Gente, Patricio Briones, defendió su abstención en la acusación constitucional contra el ministro de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7039813-foto-contexto-nota-bbcl-17.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-02T12:54:47.000Z",
+   "visto": "2026-12-02T13:00:29.123Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/02/arranca-en-concepcion-la-vuelta-ciclista-internacional-del-biobio-2026-revisa-el-recorrido-de-sus-cinco-etapas",
    "titulo": "Arranca en Concepción la Vuelta Ciclista Internacional del Biobío 2026: revisa el recorrido de sus cinco etapas",
@@ -1537,20 +1551,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/11/30/concepcion-invertira-50-millones-en-decoracion-navidena-y-arbol-de-20-metros-vecinos-tienen-opiniones-divididas",
-   "titulo": "Concepción invertirá $50 millones en decoración navideña y árbol de 20 metros: vecinos tienen opiniones divididas",
-   "resumen": "Opiniones divididas generó entre los penquistas la aprobación unánime del Concejo Municipal de Concepción de una inversión de $50 millones para la instalación de un árbol de Navidad de 20 metros de altura y ornamentación en distintos puntos del centro de la…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/hermoso-arbol-navidad_53876-144456-e1796073310426.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-30T21:20:21.729Z",
-   "visto": "2026-11-30T21:20:21.729Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.radioudec.cl/mawida-el-juego-de-mesa-penquista-que-ensena-a-reforestar-y-recuperar-ecosistemas/",
    "titulo": "Mawida: el juego de mesa penquista que enseña a reforestar y recuperar ecosistemas",
    "resumen": "Con enfoque educativo, la editorial local Pudú Juegos presentó un […]",
@@ -2886,20 +2886,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/27/doblete-del-basquet-udec-varones-se-coronaron-comandados-por-rivera.html",
-   "titulo": "Doblete del Básquet UdeC: varones se coronaron comandados por Rivera",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-16-basket-udec-universitario-campeon-foto-isidoro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-27T13:00:29.846Z",
-   "visto": "2026-11-27T13:00:29.846Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
