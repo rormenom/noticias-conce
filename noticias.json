@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-02T00:10:20.044Z",
+ "generado": "2026-12-02T00:20:21.869Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -61,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
+    "enlaces": 154,
     "leidas": 63,
     "errores": 0,
     "robots": 0
@@ -1853,10 +1852,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/renato-ramos-al-final-daba-gusto-ver-jugar-a-este-equipo.html",
-   "titulo": "Renato Ramos: “Al final daba gusto ver jugar a este equipo”",
-   "resumen": "Técnico de Lota Schwager analizó esta campaña minera que cerró con un 5-0 sobre San Joaquín y la gente aplaudiendo al equipo. Se fue emocionado tras la conferencia. ¿Será su último partido?",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-16-foto-secundario-lota-schwager-vs-real-san-joaquin-foto-deportes-lota-schwager.jpg",
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/la-gente-gritando-barry-el-orgullo-de-hacer-lo-que-amas.html",
+   "titulo": "La gente gritando “Barry”: el orgullo de hacer lo que amas",
+   "resumen": "Voleibolista de la UdeC intentó con otros deportes, pero la red y los remaches eran el lugar donde siempre debió estar. A veces le faltó apoyo, tuvo que cambiar de ciudad y hoy brilla en el equipo de la UdeC.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-17-francisco-barry-udec-foto-cedida.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T08:40:21.021Z",
@@ -1867,10 +1866,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/la-gente-gritando-barry-el-orgullo-de-hacer-lo-que-amas.html",
-   "titulo": "La gente gritando “Barry”: el orgullo de hacer lo que amas",
-   "resumen": "Voleibolista de la UdeC intentó con otros deportes, pero la red y los remaches eran el lugar donde siempre debió estar. A veces le faltó apoyo, tuvo que cambiar de ciudad y hoy brilla en el equipo de la UdeC.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-17-francisco-barry-udec-foto-cedida.jpg",
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/renato-ramos-al-final-daba-gusto-ver-jugar-a-este-equipo.html",
+   "titulo": "Renato Ramos: “Al final daba gusto ver jugar a este equipo”",
+   "resumen": "Técnico de Lota Schwager analizó esta campaña minera que cerró con un 5-0 sobre San Joaquín y la gente aplaudiendo al equipo. Se fue emocionado tras la conferencia. ¿Será su último partido?",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-16-foto-secundario-lota-schwager-vs-real-san-joaquin-foto-deportes-lota-schwager.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-30T08:40:21.021Z",
