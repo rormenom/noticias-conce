@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T17:20:20.184Z",
+ "generado": "2026-12-02T17:30:28.118Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 22,
-    "leidas": 0,
+    "enlaces": 23,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 67,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,35 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/02/admision-udec-becas-beneficios.html",
+   "titulo": "Admisión 2027: La UdeC reconoce tu trayectoria y rendimiento académico con becas y beneficios",
+   "resumen": "La Universidad de Concepción cuenta con beneficios económicos internos que buscan reconocer el rendimiento académico de sus estudiantes, entregando apoyo para acompañarlos durante su formación profesional.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/04/Campus-de-la-Universidad-de-Concepci%C3%B3n.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T17:30:28.118Z",
+   "visto": "2026-12-02T17:30:28.118Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/02/admision-2027-la-udec-reconoce-tu-trayectoria-y-rendimiento-academico-con-becas-y-beneficios.html",
+   "titulo": "Admisión 2027: La UdeC reconoce tu trayectoria y rendimiento académico con becas y beneficios",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2023/10/Jornada-Forense-Ambiental-se-realiza-en-la-Universidad-de-Concepci%C3%B3n-y-el-centro-EULA.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-02T17:30:28.118Z",
+   "visto": "2026-12-02T17:30:28.118Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/02/kotsakis-lidero-historica-primera-etapa-de-la-vuelta-ciclista-biobio.html",
    "titulo": "Kotsakis lideró histórica primera etapa de la Vuelta Ciclista Biobío",
@@ -1525,20 +1554,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/01/durara-hasta-marzo-partio-marcha-blanca-de-pago-con-tarjeta-en-transporte-publico-del-gran-concepcion.shtml",
-   "titulo": "Marcha blanca durará hasta marzo: partió pago con tarjeta en transporte público del Gran Concepción",
-   "resumen": "El cambio será paulatino y el seremi de Transportes, Henry Campos, llamó a denunciar a quienes vendan la tarjeta del sistema a un mayor costo.",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7038339-pago-tarjeta-transporte-publico.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-01T13:14:24.000Z",
-   "visto": "2026-12-01T13:20:27.113Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/01/estallido-social-indh-condenas-causas-biobio.html",
    "titulo": "Estallido social: menos del 2% de causas patrocinadas por INDH obtuvieron sentencia condenatoria en Biobío",
    "resumen": "Tras siete años de investigaciones, el último caso en la región, donde el organismo fue parte, terminó con una absolución.",
@@ -2901,50 +2916,6 @@
    "visto": "2026-11-27T18:00:28.844Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/27/20-anos-de-la-escuela-de-arquitectura-de-la-universidad-san-sebastian-innovacion-y-vinculacion-con-las-comunidades",
-   "titulo": "20 años de la escuela de arquitectura de la Universidad San Sebastián: Innovación y vinculación con las comunidades",
-   "resumen": "Con dos décadas de trayectoria, la Escuela de Arquitectura de la Universidad San Sebastián (USS) destaca en su aporte a la formación de profesionales y al desarrollo de proyectos con impacto territorial y social. Durante estos años, la carrera ha consolidado…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/Casa-Colmena-5.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-27T17:30:24.464Z",
-   "visto": "2026-11-27T17:30:24.464Z",
-   "cats": [
-    "regional",
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/27/deportes-concepcion-universidad-de-chile-seguridad.html",
-   "titulo": "El “Conce” contra la “U” contará con apertura anticipada de puertas y aforo de casi 25 mil hinchas locales",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/u-de-chile-vs-deportes-concepcion-Universidad-de-Chile.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-27T17:30:24.464Z",
-   "visto": "2026-11-27T17:30:24.464Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/27/delegacion-del-bio-bio-remueve-y-recontrata-a-concejales-que-trabajan-en-el-programa-proempleo.shtml",
-   "titulo": "Delegación del Bío Bío remueve y recontrata a concejales que trabajan en el programa Proempleo",
-   "resumen": "La Delegación Presidencial del Bío Bío revirtió en sólo horas los despidos que había notificado a tres concejales que se...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7034712-delegacion-bio-bio.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-27T17:25:53.000Z",
-   "visto": "2026-11-27T17:30:24.464Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
