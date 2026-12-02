@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T05:50:28.530Z",
+ "generado": "2026-12-02T08:40:28.455Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 0,
+    "enlaces": 56,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 63,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,77 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/02/aclara-podra-avanzar-tras-decision-del-comite-de-ministros-pero-municipio-de-penco-anuncia-acciones.html",
+   "titulo": "Aclara podrá avanzar tras decisión del Comité de Ministros, pero municipio de Penco anuncia acciones",
+   "resumen": "La iniciativa contempla una inversión de US$244 millones y hasta 700 empleos en operación.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-tierras-raras-penco-foto-facebook-somos-aclara.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T08:40:28.455Z",
+   "visto": "2026-12-02T08:40:28.455Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/02/cierre-prodemu-subsecretaria-mujer-deuda.html",
+   "titulo": "“Tienen un endeudamiento muy alto”: subsecretaria de la Mujer explica el cierre de Prodemu",
+   "resumen": "La autoridad sostuvo que las deudas hacían insostenible la continuidad de la fundación y aseguró que sus usuarias podrán acceder a otros programas. También abordó la ejecución de Sala Cuna Universal.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/subsecretaria-mujer-e1796170596640.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T08:40:28.455Z",
+   "visto": "2026-12-02T08:40:28.455Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/02/revista-pedagogica-cuadernos-a-la-mesa-libera-hoy-octavo-numero.html",
+   "titulo": "Revista pedagógica Cuadernos a la Mesa libera hoy su octavo número",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-Felipe-Roa.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T08:40:28.455Z",
+   "visto": "2026-12-02T08:40:28.455Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/02/banda-animales-exoticos-desamparados-nueva-gira-internacional-peru-mexico.html",
+   "titulo": "Banda Animales Exóticos Desamparados harán su debut en tierras peruanas y aztecas",
+   "resumen": "El grupo penquista emprende una nueva aventura internacional, la cual se extenderá del 4 al 13 de diciembre en diversos escenarios de Lima y Ciudad de México, oportunidad en que presentarán su nuevo material de estudio “Ucronías”.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-AED-e1796170721344.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T08:40:28.455Z",
+   "visto": "2026-12-02T08:40:28.455Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/02/cmpc-construccion-madera-inversion-forestal-biobio.html",
+   "titulo": "CMPC proyecta el auge de la construcción en madera y llama a fortalecer la masa forestal del Biobío",
+   "resumen": "En conversación con Diario Concepción, el vicepresidente de Operaciones Forestales de la compañía, Fernando Hasenberg, destacó las oportunidades del sector para los Juegos Panamericanos y Sudamericanos de 2030, además de la urgencia de aprobar las leyes de…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag11-casademadera-foto-corma.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T08:40:28.455Z",
+   "visto": "2026-12-02T08:40:28.455Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/02/confirma-hallazgo-de-nuevos-restos-oseos-en-caso-de-hernan-carrasco-desaparecido-hace-1-ano-en-tome.shtml",
    "titulo": "Confirman hallazgo de nuevos restos óseos en caso de Hernán Carrasco, desaparecido hace 1 año en Tomé",
@@ -180,20 +251,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/01/seminario-literatura-udec-concepcion.html",
-   "titulo": "Posgrados literarios de la UdeC celebran aniversario con debate abierto",
-   "resumen": "Encuentro en la UdeC aborda memoria, dictadura y ecocrítica este miércoles en Concepción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2020/09/Literatura-e1599776264178.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T20:40:19.837Z",
-   "visto": "2026-12-01T20:40:19.837Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/contienen-incendio-galeria-lido.html",
    "titulo": "VIDEO | Bomberos contienen incendio en subterráneo de Galería Lido en Concepción",
    "resumen": "",
@@ -204,6 +261,20 @@
    "visto": "2026-12-01T20:40:19.837Z",
    "cats": [
     "regional",
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/01/seminario-literatura-udec-concepcion.html",
+   "titulo": "Posgrados literarios de la UdeC celebran aniversario con debate abierto",
+   "resumen": "Encuentro en la UdeC aborda memoria, dictadura y ecocrítica este miércoles en Concepción.",
+   "imagen": "https://assets.diarioconcepcion.cl/2020/09/Literatura-e1599776264178.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T20:40:19.837Z",
+   "visto": "2026-12-01T20:40:19.837Z",
+   "cats": [
     "cultura"
    ],
    "local": true
@@ -852,16 +923,44 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/mop-debera-responder-observaciones-ambientales-para-avanzar-con-el-proyecto-puente-amdel.html",
-   "titulo": "MOP deberá responder observaciones ambientales para avanzar con el proyecto Puente Amdel",
-   "resumen": "El SEA emitió el primer Informe Consolidado de Solicitud de Aclaraciones, Rectificaciones y/o Ampliaciones (Icsara), que reúne los requerimientos que tendrá que subsanar el Ministerio de Obras Públicas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-5-Puente-Amdel-render-Municipalidad-de-Hualqui-e1796069967834.jpg",
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/01/estallido-social-indh-condenas-causas-biobio.html",
+   "titulo": "Estallido social: menos del 2% de causas patrocinadas por INDH obtuvieron sentencia condenatoria en Biobío",
+   "resumen": "Tras siete años de investigaciones, el último caso en la región, donde el organismo fue parte, terminó con una absolución.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/INDH.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-01T11:50:21.243Z",
    "visto": "2026-12-01T11:50:21.243Z",
    "cats": [
-    "regional"
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/01/basquetbol-femenino-udec-avanzo-con-comodidad-y-va-en-semis-contra-leones.html",
+   "titulo": "Básquetbol femenino UdeC avanzó con comodidad y va en semis contra Leones",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/basket-UdeC-Femenino.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T11:50:21.243Z",
+   "visto": "2026-12-01T11:50:21.243Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/01/explicando-el-desastre-auricielo-7-puntos-en-una-rueda-y-7-tecnicos.html",
+   "titulo": "Explicando el desastre auricielo: 7 puntos en una rueda y 7 técnicos",
+   "resumen": "Los números que dejó este descenso de la UdeC, que terminó último en la tabla con un segundo semestre horrible y finalizó con el ataque menos efectivo y también el arco más batido del torneo.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/derrotado-UdeC.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T11:50:21.243Z",
+   "visto": "2026-12-01T11:50:21.243Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -895,30 +994,30 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/01/explicando-el-desastre-auricielo-7-puntos-en-una-rueda-y-7-tecnicos.html",
-   "titulo": "Explicando el desastre auricielo: 7 puntos en una rueda y 7 técnicos",
-   "resumen": "Los números que dejó este descenso de la UdeC, que terminó último en la tabla con un segundo semestre horrible y finalizó con el ataque menos efectivo y también el arco más batido del torneo.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/derrotado-UdeC.jpeg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/01/version-2027-conce-a-mil-traera-destacados-montajes-nacionales-e-internacionales.html",
+   "titulo": "Versión 2027 de Conce a Mil traerá destacados montajes nacionales e internacionales",
+   "resumen": "“Mi madre nada”, “Antígona del Pueblo Pez”, “Parque Nacional”, “31 Minutos: Romeo y Julieta” y el pasacalle “Mi amigo Ptero”, serán las propuestas escénicas de la extensión número 16 de Teatro a Mil en nuestra Región que llevará por nombre “Lo vas a vivir”,…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Foto-principal-cedida-Teatro-Biob%C3%ADo-1.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-01T11:50:21.243Z",
    "visto": "2026-12-01T11:50:21.243Z",
    "cats": [
-    "deportes"
+    "cultura"
    ],
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/01/estallido-social-indh-condenas-causas-biobio.html",
-   "titulo": "Estallido social: menos del 2% de causas patrocinadas por INDH obtuvieron sentencia condenatoria en Biobío",
-   "resumen": "Tras siete años de investigaciones, el último caso en la región, donde el organismo fue parte, terminó con una absolución.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/INDH.jpeg",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/mop-debera-responder-observaciones-ambientales-para-avanzar-con-el-proyecto-puente-amdel.html",
+   "titulo": "MOP deberá responder observaciones ambientales para avanzar con el proyecto Puente Amdel",
+   "resumen": "El SEA emitió el primer Informe Consolidado de Solicitud de Aclaraciones, Rectificaciones y/o Ampliaciones (Icsara), que reúne los requerimientos que tendrá que subsanar el Ministerio de Obras Públicas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-5-Puente-Amdel-render-Municipalidad-de-Hualqui-e1796069967834.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-01T11:50:21.243Z",
    "visto": "2026-12-01T11:50:21.243Z",
    "cats": [
-    "politica"
+    "regional"
    ],
    "local": true
   },
@@ -933,34 +1032,6 @@
    "visto": "2026-12-01T11:50:21.243Z",
    "cats": [
     "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/01/basquetbol-femenino-udec-avanzo-con-comodidad-y-va-en-semis-contra-leones.html",
-   "titulo": "Básquetbol femenino UdeC avanzó con comodidad y va en semis contra Leones",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/basket-UdeC-Femenino.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T11:50:21.243Z",
-   "visto": "2026-12-01T11:50:21.243Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/01/version-2027-conce-a-mil-traera-destacados-montajes-nacionales-e-internacionales.html",
-   "titulo": "Versión 2027 de Conce a Mil traerá destacados montajes nacionales e internacionales",
-   "resumen": "“Mi madre nada”, “Antígona del Pueblo Pez”, “Parque Nacional”, “31 Minutos: Romeo y Julieta” y el pasacalle “Mi amigo Ptero”, serán las propuestas escénicas de la extensión número 16 de Teatro a Mil en nuestra Región que llevará por nombre “Lo vas a vivir”,…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Foto-principal-cedida-Teatro-Biob%C3%ADo-1.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T11:50:21.243Z",
-   "visto": "2026-12-01T11:50:21.243Z",
-   "cats": [
-    "cultura"
    ],
    "local": true
   },
@@ -2749,91 +2820,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-27T11:00:28.040Z",
    "visto": "2026-11-27T11:00:28.040Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/27/hospital-regional-estudio-internacional-sepsis-pediatria.html",
-   "titulo": "Hospital Regional aportó en estudio internacional que evaluó magnitud de la sepsis en pediatría",
-   "resumen": "El doctor Raúl Bustos de la UCI Pediátrica del HGGB, fue coordinador nacional de proyecto para generar una base de datos para cuantificar la prevalencia.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-11-hospital-regional-aporto-estudio-internacional-en-evaluo-magnitud-sepsis-en-pediatria-foto-HGGB-e1795741935259.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-27T08:40:20.233Z",
-   "visto": "2026-11-27T08:40:20.233Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/27/dichato-carnaval-biodiversidad-marina-udec.html",
-   "titulo": "Hoy en Dichato: Carnaval de la Biodiversidad Marina UdeC invita a disfrutar las ciencias del mar",
-   "resumen": "Este viernes 27 de noviembre, la Estación de Biología Marina abrirá sus puertas a la comunidad para acercar el conocimiento de forma práctica y lúdica.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-12-carnaval-de-la-biodversidad-marina-UdeC-foto-DOCE-UdeC-e1795741992768.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-27T08:40:20.233Z",
-   "visto": "2026-11-27T08:40:20.233Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/11/27/biobio-discusion-presupuesto-2027.html",
-   "titulo": "Biobío: educación, obras públicas, transporte y cultura marcaron la discusión presupuestaria 2027",
-   "resumen": "El Congreso finalmente despachó la iniciativa tras restituir recursos en áreas específicas sumando flexibilidad regional y fijando compromisos de seguimiento para planes en la Región.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/presupuesto-2027-e1795743367481.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-27T08:40:20.233Z",
-   "visto": "2026-11-27T08:40:20.233Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/11/27/escenika-cumple-19-anos-y-reunira-cuatro-propuestas-de-danza-y-teatro-en-el-biobio.html",
-   "titulo": "Escénika cumple 19 años y reunirá cuatro propuestas de danza y teatro en el Biobío",
-   "resumen": "El encuentro organizado por Balmaceda Arte Joven contempla funciones para estudiantes y presentaciones abiertas a la comunidad, con obras que abordan desde las experiencias personales hasta la memoria de figuras y colectivos de relevancia social. Con entrada…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Principal-cedida-BAJ-Biob%C3%ADo-e1795741789197.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-27T08:40:20.233Z",
-   "visto": "2026-11-27T08:40:20.233Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/11/27/musico-max-tupper-llega-con-su-tour-el-verso-es-una-paloma-a-la-capital-regional.html",
-   "titulo": "Músico Max Tupper llega con su tour “El verso es una paloma” a la capital regional",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Foto-secundaria-Bernardita-Freire-e1795741859992.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-27T08:40:20.233Z",
-   "visto": "2026-11-27T08:40:20.233Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/11/27/ley-sala-cuna-universal-impacto-empleo-femenino-biobio.html",
-   "titulo": "Gobierno prevé que Sala Cuna facilitará ingreso laboral de 11 mil cuidadoras en el Biobío",
-   "resumen": "La iniciativa beneficiará inicialmente a cerca de 15 mil mujeres en la región y tendrá una implementación gradual de cuatro años. Mientras el Observatorio Laboral proyecta un aumento del 13,5 % en la fuerza de trabajo, vecinas y sindicatos valoran el fin de…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-12-sala-cuna-foto-cedida.jpg-e1795741648470.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-27T08:40:20.233Z",
-   "visto": "2026-11-27T08:40:20.233Z",
    "cats": [
     "regional",
     "politica"
