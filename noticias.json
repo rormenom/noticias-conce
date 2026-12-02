@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T22:30:26.419Z",
+ "generado": "2026-12-02T22:50:28.145Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
+    "enlaces": 155,
     "leidas": 65,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/02/un-acto-de-maldad-hombre-confeso-haber-apunalado-a-su-hijo-de-12-anos-con-tea-en-chiguayante",
+   "titulo": "Hombre admitió que apuñaló a su hijo de 12 años con TEA en Chiguayante",
+   "resumen": "El hombre acusado de intentar asesinar a su hijo de 12 años, quien tiene TEA, en Chiguayante, en la región del Bío Bío, confesó el delito. El jueves será sometido a control de detención por parricidio frustrado. La investigación se inició tras una denuncia…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/parricidio-frustrado-chiguayante.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-02T22:50:28.145Z",
+   "visto": "2026-12-02T22:50:28.145Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/02/marcha-de-los-colores-concepcion.html",
    "titulo": "Día Internacional de las Personas con Discapacidad: “Marcha de los Colores” se realizará este jueves en Concepción",
@@ -1551,20 +1565,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/01/nuevo-fiscal-jefe-de-los-angeles-busca-recuperar-la-confianza-de-la-comunidad-tras-casos-de-corrupcion",
-   "titulo": "Nuevo fiscal jefe de Los Ángeles busca recuperar la confianza de la comunidad tras casos de corrupción",
-   "resumen": "César Schibar Díaz asumió el cargo en medio de un proceso de intervención de la Fiscalía Local de Los Ángeles y ante el alto volumen de causas de complejidad que se investigan en la jurisdicción. El abogado destacó la importancia de fortalecer la relación con…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/images-3.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-01T16:30:28.515Z",
-   "visto": "2026-12-01T16:30:28.515Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/01/udec-esquiva-sancion-por-minutos-sub-21-en-liga-de-primera-podran-cumplir-con-regla-ante-catolica",
    "titulo": "UdeC evita castigo por minutos Sub 21 y podrá completar la exigencia ante Universidad Católica",
    "resumen": "Universidad de Concepción confirmó su descenso a la B tras perder ante Unión La Calera en la jornada 29 de la Liga de Primera. No obstante, el Campanil aún tiene una obligación pendiente: alcanzar los minutos sub-21 exigidos por el torneo. Lee también… Cinco…",
@@ -2915,20 +2915,6 @@
    "visto": "2026-11-27T23:10:19.879Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/deportes/mas-deportes/2026/11/27/vuelta-del-biobio-marca-estelar-regreso-de-ciclismo-de-ruta-uci-a-chile-cita-se-celebra-en-diciembre.shtml",
-   "titulo": "Vuelta del Biobío marca estelar regreso de ciclismo de ruta UCI a Chile: cita se celebra en diciembre",
-   "resumen": "El deporte nacional se prepara para vivir uno de los hitos más importantes de la última década. Entre el 1...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7035505-vuelta-al-biobio-foto-de-contexto.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-27T22:45:06.000Z",
-   "visto": "2026-11-27T22:50:21.359Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
