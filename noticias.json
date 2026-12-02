@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T15:30:29.461Z",
+ "generado": "2026-12-02T15:40:26.738Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,29 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 35,
-    "leidas": 4,
+    "enlaces": 34,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/02/pese-a-falta-de-quorum-concejalas-de-los-angeles-insisten-en-llevar-al-alcalde-jose-perez-al-ter-por-apuestas-en-casinos",
+   "titulo": "Pese a falta de quórum: concejalas de Los Ángeles insisten en llevar al alcalde José Pérez al TER por apuestas en casinos",
+   "resumen": "Pese a que Contraloría confirmó la concurrencia del alcalde de Los Ángeles, José Pérez Arriagada, a casinos de juego para realizar apuestas, el Concejo Municipal no reunió las firmas necesarias para presentar un requerimiento ante el Tribunal Electoral…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Diseno-sin-titulo-3.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-02T15:40:26.738Z",
+   "visto": "2026-12-02T15:40:26.738Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/02/vecinos-lirquen-crean-murales-comunitarios-tras-incendios.html",
    "titulo": "Vecinos de Lirquén crean circuito de murales comunitarios para resignificar sus barrios tras los incendios",
@@ -1529,20 +1544,6 @@
    "titulo": "MOP deberá responder observaciones ambientales para avanzar con el proyecto Puente Amdel",
    "resumen": "El SEA emitió el primer Informe Consolidado de Solicitud de Aclaraciones, Rectificaciones y/o Ampliaciones (Icsara), que reúne los requerimientos que tendrá que subsanar el Ministerio de Obras Públicas.",
    "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-5-Puente-Amdel-render-Municipalidad-de-Hualqui-e1796069967834.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T11:50:21.243Z",
-   "visto": "2026-12-01T11:50:21.243Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/ley-sala-cuna-universal-gremios-biobio-empleo.html",
-   "titulo": "Sala Cuna Universal: sector productivo advierte desafíos en cobertura e implementación",
-   "resumen": "Mientras destacan que el nuevo aporte del 0,30% se compensa con la cotización al Seguro de Cesantía, representantes empresariales de la zona subrayan que la implementación será clave para no presionar a las empresas de menor tamaño.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-13-pyme-foto-dairio-concepci%C3%B3n.jpg.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-01T11:50:21.243Z",
