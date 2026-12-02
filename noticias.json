@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T09:00:29.058Z",
+ "generado": "2026-12-02T09:10:23.100Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 19,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
-    "leidas": 61,
+    "enlaces": 151,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 9,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
@@ -106,6 +106,20 @@
    "visto": "2026-12-02T09:00:29.058Z",
    "cats": [
     "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/02/imputado-por-fraude-fiscal-y-juez-alcalde-chamorro-designa-a-su-brazo-derecho-para-impartir-justicia.shtml",
+   "titulo": "Formalizado por fraude fiscal y juez: alcalde Chamorro designa a su coimputado para impartir justicia",
+   "resumen": "Desde abril, Cristian Pinto Garrido es secretario del Juzgado de Policía Local de Coronel y eventual subrogante del juez. Llegó a ese cargo por decisión del alcalde Boris Chamorro pese a estar formalizado por fraude al fisco junto al propio jefe comunal por…",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7037434-chamorro-coronel-abogado-corte-amigo.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-02T09:00:18.000Z",
+   "visto": "2026-12-02T09:10:23.100Z",
+   "cats": [
     "politica"
    ],
    "local": true
