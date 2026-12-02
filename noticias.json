@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T09:20:22.056Z",
+ "generado": "2026-12-02T10:20:22.189Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 60,
+    "enlaces": 152,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 9,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/02/concepcion-la-plaza-peru-volvera-a-ser-transitable-antes-de-navidad-aunque-la-obra-sigue-inconclusa",
+   "titulo": "Concepción: la Plaza Perú volverá a ser transitable antes de Navidad, aunque la obra sigue inconclusa",
+   "resumen": "La Plaza Perú de Concepción volverá a estar disponible para los peatones tras más de un año de espera. La próxima semana se hará una apertura parcial y antes de Navidad el espacio quedará totalmente habilitado, informó el subdirector de construcciones del…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/trabajos-en-plaza-peru.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-02T10:20:22.189Z",
+   "visto": "2026-12-02T10:20:22.189Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/02/florida-juez-mantiene-arresto-domiciliario-a-dueno-de-talcamo-pese-a-seis-incumplimientos",
    "titulo": "Florida: Juez mantiene arresto domiciliario a dueño de Talcamo pese a seis incumplimientos",
@@ -1602,20 +1616,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/30/tierras-raras-en-nacimiento-mineria-descarta-explotacion-en-curso-y-comunidades-indigenas-acusan-ocultamiento-de-informacion",
-   "titulo": "Tierras raras en Nacimiento: Minería descarta explotación en curso y comunidades indígenas acusan ocultamiento de información",
-   "resumen": "La preocupación por los proyectos de tierras raras en Nacimiento continúa generando cuestionamientos entre las comunidades indígenas y habitantes de la comuna, quienes advierten sobre eventuales consecuencias medioambientales y para la salud de la población.…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/17161D524C434D6D15150F55504944731F161F18524240771311-1024x576-1.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-30T15:40:24.152Z",
-   "visto": "2026-11-30T15:40:24.152Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
