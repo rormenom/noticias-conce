@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T12:00:32.133Z",
+ "generado": "2026-12-02T12:10:23.706Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 19,
-    "leidas": 1,
+    "enlaces": 20,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 61,
+    "enlaces": 152,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/02/transmision-en-vivo-vuelta-ciclista-biobio-2026-tvu.html",
+   "titulo": "Costa, valle y cordillera: TVU transmitirá en directo las cinco etapas de la Vuelta Ciclista del Biobío 2026",
+   "resumen": "Revisa el detalle de las cinco etapas y súmate a la señal televisiva y digital.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/transmision-en-vivo-vuelta-ciclista-biobio-2026-tvu-1.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T12:10:23.706Z",
+   "visto": "2026-12-02T12:10:23.706Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/02/en-vivo-vuelta-ciclista-biobio-2026-tvu.html",
+   "titulo": "Sigue en vivo la Vuelta Ciclista Internacional del Biobío 2026 por las pantallas de TVU",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/transmision-en-vivo-vuelta-ciclista-biobio-2026-tvu-2.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-02T12:10:23.706Z",
+   "visto": "2026-12-02T12:10:23.706Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/02/imputado-por-fraude-fiscal-y-juez-alcalde-chamorro-designa-a-su-brazo-derecho-para-impartir-justicia",
    "titulo": "Formalizado por fraude fiscal y juez: alcalde Chamorro designa a su coimputado para impartir justicia",
@@ -343,20 +371,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/02/banda-animales-exoticos-desamparados-nueva-gira-internacional-peru-mexico.html",
-   "titulo": "Banda Animales Exóticos Desamparados harán su debut en tierras peruanas y aztecas",
-   "resumen": "El grupo penquista emprende una nueva aventura internacional, la cual se extenderá del 4 al 13 de diciembre en diversos escenarios de Lima y Ciudad de México, oportunidad en que presentarán su nuevo material de estudio “Ucronías”.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-AED-e1796170721344.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-02T08:40:28.455Z",
-   "visto": "2026-12-02T08:40:28.455Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/02/cmpc-construccion-madera-inversion-forestal-biobio.html",
    "titulo": "CMPC proyecta el auge de la construcción en madera y llama a fortalecer la masa forestal del Biobío",
    "resumen": "En conversación con Diario Concepción, el vicepresidente de Operaciones Forestales de la compañía, Fernando Hasenberg, destacó las oportunidades del sector para los Juegos Panamericanos y Sudamericanos de 2030, además de la urgencia de aprobar las leyes de…",
@@ -367,6 +381,20 @@
    "visto": "2026-12-02T08:40:28.455Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/02/banda-animales-exoticos-desamparados-nueva-gira-internacional-peru-mexico.html",
+   "titulo": "Banda Animales Exóticos Desamparados harán su debut en tierras peruanas y aztecas",
+   "resumen": "El grupo penquista emprende una nueva aventura internacional, la cual se extenderá del 4 al 13 de diciembre en diversos escenarios de Lima y Ciudad de México, oportunidad en que presentarán su nuevo material de estudio “Ucronías”.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-AED-e1796170721344.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T08:40:28.455Z",
+   "visto": "2026-12-02T08:40:28.455Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
@@ -1169,20 +1197,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/01/basquetbol-femenino-udec-avanzo-con-comodidad-y-va-en-semis-contra-leones.html",
-   "titulo": "Básquetbol femenino UdeC avanzó con comodidad y va en semis contra Leones",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/basket-UdeC-Femenino.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T11:50:21.243Z",
-   "visto": "2026-12-01T11:50:21.243Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/01/explicando-el-desastre-auricielo-7-puntos-en-una-rueda-y-7-tecnicos.html",
    "titulo": "Explicando el desastre auricielo: 7 puntos en una rueda y 7 técnicos",
    "resumen": "Los números que dejó este descenso de la UdeC, que terminó último en la tabla con un segundo semestre horrible y finalizó con el ataque menos efectivo y también el arco más batido del torneo.",
@@ -1208,6 +1222,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/01/basquetbol-femenino-udec-avanzo-con-comodidad-y-va-en-semis-contra-leones.html",
+   "titulo": "Básquetbol femenino UdeC avanzó con comodidad y va en semis contra Leones",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/basket-UdeC-Femenino.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T11:50:21.243Z",
+   "visto": "2026-12-01T11:50:21.243Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -1517,20 +1545,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-11-30T20:20:28.356Z",
    "visto": "2026-11-30T20:20:28.356Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/30/perros-dogos-argentinos-atacan-a-hombre-y-sus-dos-mascotas-en-laguna-redonda-en-concepcion.shtml",
-   "titulo": "Perros dogos argentinos atacan a hombre y sus dos mascotas en Laguna Redonda en Concepción",
-   "resumen": "Dos perros dogos argentinos atacaron a transeúntes y sus mascotas en el sector de Laguna Redonda en Concepción, en la...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7037501-ataque-perros-perros-dogos-argentinos-.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-30T19:48:37.000Z",
-   "visto": "2026-11-30T19:50:22.941Z",
    "cats": [
     "regional"
    ],
