@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T13:20:21.204Z",
+ "generado": "2026-12-02T13:40:23.585Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 9,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/02/alerta-preventiva-biobio-incendios-forestales.html",
+   "titulo": "Altas temperaturas y viento puelche de hasta 70 km/h: declaran Alerta Temprana Preventiva en el Biobío",
+   "resumen": "Tras los reportes técnicos de Conaf y los avisos meteorológicos por altas temperaturas y viento puelche con velocidades de 60 km/h y ráfagas de hasta 70 km/h se decretó la medida regional.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-incendios-forestales-e1796218294315.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T13:40:23.585Z",
+   "visto": "2026-12-02T13:40:23.585Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/02/briones-pdg-dice-que-se-abstuvo-en-ac-contra-rabat-para-no-entrar-en-pelea-entre-izquierda-y-derecha",
    "titulo": "Diputado Briones (PDG) explica que se abstuvo en la AC contra Rabat para no alinearse en la disputa política",
@@ -400,20 +414,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/02/cierre-prodemu-subsecretaria-mujer-deuda.html",
-   "titulo": "“Tienen un endeudamiento muy alto”: subsecretaria de la Mujer explica el cierre de Prodemu",
-   "resumen": "La autoridad sostuvo que las deudas hacían insostenible la continuidad de la fundación y aseguró que sus usuarias podrán acceder a otros programas. También abordó la ejecución de Sala Cuna Universal.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/subsecretaria-mujer-e1796170596640.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-02T08:40:28.455Z",
-   "visto": "2026-12-02T08:40:28.455Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/02/cmpc-construccion-madera-inversion-forestal-biobio.html",
    "titulo": "CMPC proyecta el auge de la construcción en madera y llama a fortalecer la masa forestal del Biobío",
    "resumen": "En conversación con Diario Concepción, el vicepresidente de Operaciones Forestales de la compañía, Fernando Hasenberg, destacó las oportunidades del sector para los Juegos Panamericanos y Sudamericanos de 2030, además de la urgencia de aprobar las leyes de…",
@@ -424,6 +424,20 @@
    "visto": "2026-12-02T08:40:28.455Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/02/cierre-prodemu-subsecretaria-mujer-deuda.html",
+   "titulo": "“Tienen un endeudamiento muy alto”: subsecretaria de la Mujer explica el cierre de Prodemu",
+   "resumen": "La autoridad sostuvo que las deudas hacían insostenible la continuidad de la fundación y aseguró que sus usuarias podrán acceder a otros programas. También abordó la ejecución de Sala Cuna Universal.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/subsecretaria-mujer-e1796170596640.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T08:40:28.455Z",
+   "visto": "2026-12-02T08:40:28.455Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
@@ -1268,21 +1282,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/jacqueline-sepulveda-nuestra-coincidencia-con-los-estudiantes-y-la-comunidad-en-el-rechazo-a-los-recortes-presupuestarios-del-gobierno-es-total.html",
-   "titulo": "Jacqueline Sepúlveda: “Nuestra coincidencia con los estudiantes y la comunidad en el rechazo a los recortes presupuestarios del Gobierno es total”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-8-Jacqueline-Sepu%CC%81lveda-rectora-Universidad-de-Concepcio%CC%81n-foto-cedida-Dircom.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T11:50:21.243Z",
-   "visto": "2026-12-01T11:50:21.243Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/01/basquetbol-femenino-udec-avanzo-con-comodidad-y-va-en-semis-contra-leones.html",
    "titulo": "Básquetbol femenino UdeC avanzó con comodidad y va en semis contra Leones",
    "resumen": "",
@@ -1307,6 +1306,21 @@
    "visto": "2026-12-01T11:50:21.243Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/jacqueline-sepulveda-nuestra-coincidencia-con-los-estudiantes-y-la-comunidad-en-el-rechazo-a-los-recortes-presupuestarios-del-gobierno-es-total.html",
+   "titulo": "Jacqueline Sepúlveda: “Nuestra coincidencia con los estudiantes y la comunidad en el rechazo a los recortes presupuestarios del Gobierno es total”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-8-Jacqueline-Sepu%CC%81lveda-rectora-Universidad-de-Concepcio%CC%81n-foto-cedida-Dircom.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T11:50:21.243Z",
+   "visto": "2026-12-01T11:50:21.243Z",
+   "cats": [
+    "regional",
+    "politica"
    ],
    "local": true
   },
@@ -1520,20 +1534,6 @@
    "cats": [
     "regional",
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/30/incendio-afecta-a-instituto-gea-de-la-universidad-de-concepcion",
-   "titulo": "Un incendio causa daños en instalaciones del Instituto Gea de la Universidad de Concepción",
-   "resumen": "Un incendio afecta durante la tarde de este lunes al Instituto de Geología Económica Aplicada (GEA) de la Universidad de Concepción, en la región del Bío Bío. Según antecedentes reunidos por Radio Bío Bío, al menos 10 compañías de Bomberos están desplegadas…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/incendio-gea-udec-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-30T23:00:33.385Z",
-   "visto": "2026-11-30T23:00:33.385Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
