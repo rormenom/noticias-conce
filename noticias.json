@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T16:00:30.724Z",
+ "generado": "2026-12-02T16:10:24.380Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 151,
-    "leidas": 65,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 5,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/02/hockey-wessex-hace-historia-con-oro-y-plata-a-nivel-nacional.html",
+   "titulo": "Hockey Wessex hace historia con oro y plata a nivel nacional",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/hockey-wessex.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T16:10:24.380Z",
+   "visto": "2026-12-02T16:10:24.380Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/02/detienen-a-padre-acusado-de-apunalar-a-su-hijo-de-12-anos-en-cerro-manquimavida-de-chiguayante",
+   "titulo": "Detienen a padre acusado de apuñalar a su hijo de 12 años en cerro Manquimávida de Chiguayante",
+   "resumen": "Un presunto parricidio frustrado quedó al descubierto durante la mañana de este miércoles en la comuna de Chiguayante, luego de que equipos de emergencia encontraran a un niño de 12 años con múltiples heridas cortopunzantes en el cerro Manquimávida. Su padre…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ahora-c9.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-02T16:10:24.380Z",
+   "visto": "2026-12-02T16:10:24.380Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/02/juez-rechaza-endurecer-cautelar-a-dueno-de-talcamo-pero-advierte-que-su-paciencia-no-es-infinita.shtml",
    "titulo": "Juez rechaza endurecer cautelar a dueño de Talcamo, pero advierte que su \"paciencia no es infinita\"",
@@ -1497,20 +1525,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/imacec-octubre-cae-17.html",
-   "titulo": "Imacec: actividad económica de octubre cae en 1,7%",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2025/07/Dinero-monedas-sueldo-m%C3%ADnimo-aumento.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T12:10:20.933Z",
-   "visto": "2026-12-01T12:10:20.933Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/01/estallido-social-indh-condenas-causas-biobio.html",
    "titulo": "Estallido social: menos del 2% de causas patrocinadas por INDH obtuvieron sentencia condenatoria en Biobío",
    "resumen": "Tras siete años de investigaciones, el último caso en la región, donde el organismo fue parte, terminó con una absolución.",
@@ -2161,20 +2175,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/la-gente-gritando-barry-el-orgullo-de-hacer-lo-que-amas.html",
-   "titulo": "La gente gritando “Barry”: el orgullo de hacer lo que amas",
-   "resumen": "Voleibolista de la UdeC intentó con otros deportes, pero la red y los remaches eran el lugar donde siempre debió estar. A veces le faltó apoyo, tuvo que cambiar de ciudad y hoy brilla en el equipo de la UdeC.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-17-francisco-barry-udec-foto-cedida.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T08:40:21.021Z",
-   "visto": "2026-11-30T08:40:21.021Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/30/tech-horizon-nuble-conecto-ciencia-tecnologia-e-innovacion-con-los-desafios-productivos-de-la-region.html",
    "titulo": "Tech Horizon Ñuble conectó ciencia, tecnología e innovación con los desafíos productivos de la región",
    "resumen": "El encuentro contribuyó a fortalecer las capacidades regionales en I+D+i y transferencia tecnológica, con foco en gestión tecnológica, agroindustria, biotecnología, bioeconomía, seguridad alimentaria y gestión hídrica.",
@@ -2199,6 +2199,20 @@
    "visto": "2026-11-30T08:40:21.021Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/la-gente-gritando-barry-el-orgullo-de-hacer-lo-que-amas.html",
+   "titulo": "La gente gritando “Barry”: el orgullo de hacer lo que amas",
+   "resumen": "Voleibolista de la UdeC intentó con otros deportes, pero la red y los remaches eran el lugar donde siempre debió estar. A veces le faltó apoyo, tuvo que cambiar de ciudad y hoy brilla en el equipo de la UdeC.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-17-francisco-barry-udec-foto-cedida.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-11-30T08:40:21.021Z",
+   "visto": "2026-11-30T08:40:21.021Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
