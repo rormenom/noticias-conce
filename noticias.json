@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T14:30:26.102Z",
+ "generado": "2026-12-02T14:40:23.378Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 21,
-    "leidas": 4,
+    "enlaces": 22,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 58,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,58 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 31,
-    "leidas": 8,
+    "enlaces": 32,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/02/vocaciones-con-futuro-las-carreras-menos-conocidas-de-la-udec-con-alta-empleabilidad.html",
+   "titulo": "Vocaciones con futuro: las carreras menos conocidas de la UdeC con alta empleabilidad",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2022/04/UdeC-Campanil.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-02T14:40:23.378Z",
+   "visto": "2026-12-02T14:40:23.378Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/02/diputado-briones-por-casas-de-apuestas-online-mas-que-prohibir-es-regular",
+   "titulo": "Diputado Briones por casas de apuestas online: \"Más que prohibir es regular\"",
+   "resumen": "El debate legislativo sobre las casas de apuestas online en Chile volvió a instalarse en medio de discusiones sobre ludopatía, tributación y auspicios deportivos. En conversación con Canal 9 Bío Bío Televisión, el diputado Patricio Briones abordó el alcance…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/briones-pdg-reprocha-al-gobierno-por-incumplir-acuerdos-y-asegura-que-votaran-megarreforma-en-bloque.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-02T14:40:23.378Z",
+   "visto": "2026-12-02T14:40:23.378Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.radioudec.cl/centro-de-documentacion-teatral-de-valparaiso-busca-resguardar-archivos-historicos-de-las-artes-escenicas/",
+   "titulo": "Centro de Documentación Teatral de Valparaíso busca resguardar archivos históricos de las artes escénicas",
+   "resumen": "Con el objetivo de dotar de recursos y materiales especializados […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/cedoc-valpo-768x512.jpg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-02T14:37:29.000Z",
+   "visto": "2026-12-02T14:40:23.378Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/02/elige-la-udec-y-lidera-el-cambio-hacia-un-futuro-sustentable.html",
    "titulo": "Elige la UdeC y lidera el cambio hacia un futuro sustentable",
@@ -96,10 +140,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/02/elige-educar-docencia-udec.html",
-   "titulo": "Elige educar: la importancia de la docencia en el desarrollo de la región y el país",
+   "url": "https://www.tvu.cl/prensa/2026/12/02/tu-futuro-empieza-aqui-descubre-tu-carrera-y-encuentra-tu-camino-profesional-en-la-udec.html",
+   "titulo": "Tu futuro empieza aquí: descubre tu carrera y encuentra tu camino profesional en la UdeC",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2025/06/Universidad-de-Concepcion-Campus-UdeC-desde-Campanil-4-1024x683-e1749080032732.jpeg",
+   "imagen": "https://assets.tvu.cl/2026/04/Universidad-de-Concepci%C3%B3n-conmemora-centenario-de-sus-bibliotecas-2-e1775862960121.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-02T14:30:26.102Z",
@@ -111,10 +155,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/02/tu-futuro-empieza-aqui-descubre-tu-carrera-y-encuentra-tu-camino-profesional-en-la-udec.html",
-   "titulo": "Tu futuro empieza aquí: descubre tu carrera y encuentra tu camino profesional en la UdeC",
+   "url": "https://www.tvu.cl/prensa/2026/12/02/elige-educar-docencia-udec.html",
+   "titulo": "Elige educar: la importancia de la docencia en el desarrollo de la región y el país",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/04/Universidad-de-Concepci%C3%B3n-conmemora-centenario-de-sus-bibliotecas-2-e1775862960121.jpg",
+   "imagen": "https://assets.tvu.cl/2025/06/Universidad-de-Concepcion-Campus-UdeC-desde-Campanil-4-1024x683-e1749080032732.jpeg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-02T14:30:26.102Z",
@@ -1490,20 +1534,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-01T10:30:24.972Z",
    "visto": "2026-12-01T10:30:24.972Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/01/rescatan-con-vida-a-joven-de-21-anos-que-se-lanzo-al-rio-bio-bio-en-chiguayante",
-   "titulo": "Rescatan con vida a joven de 21 años que se lanzó al río Bío Bío en Chiguayante",
-   "resumen": "Un joven de 21 años fue rescatado con vida tras lanzarse al río Bío Bío, en la comuna de Chiguayante. Según informó el municipio de Chiguayante, el afectado se encuentra bien de salud y recibió una primera atención de profesionales del área sanitaria de la…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-01-a-las-6.10.06%E2%80%AFa.-m.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-01T09:30:25.175Z",
-   "visto": "2026-12-01T09:30:25.175Z",
    "cats": [
     "regional"
    ],
@@ -2887,21 +2917,6 @@
    "fecha": "2026-11-27T15:00:00.000Z",
    "visto": "2026-11-28T00:20:22.089Z",
    "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/27/concepcion-funcionarios-se-manifiestan-por-no-renovacion-de-contratas-en-la-seremi-de-educacion",
-   "titulo": "Concepción: funcionarios se manifiestan por no renovación de contratas en la Seremi de Educación",
-   "resumen": "Una manifestación se registró este viernes en calle San Martín, en el centro de Concepción, justo en las afueras de la Secretaría Regional Ministerial (Seremi) de Educación del Biobío. La protesta fue convocada en rechazo a las desvinculaciones que ya…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/WhatsApp-Image-2026-11-27-at-11.33.28-e1795790056559.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-27T14:40:27.142Z",
-   "visto": "2026-11-27T14:40:27.142Z",
-   "cats": [
-    "regional",
     "politica"
    ],
    "local": true
