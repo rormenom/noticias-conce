@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T14:00:34.353Z",
+ "generado": "2026-12-02T14:30:26.102Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 20,
-    "leidas": 1,
+    "enlaces": 21,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 61,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,50 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/02/elige-la-udec-y-lidera-el-cambio-hacia-un-futuro-sustentable.html",
+   "titulo": "Elige la UdeC y lidera el cambio hacia un futuro sustentable",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/02/Campus-Naturaleza-UdeC-comienza-proceso-de-restauraci%C3%B3n-ecol%C3%B3gica-en-cinco-hect%C3%A1reas-del-Gran-Concepci%C3%B3n-e1770329739638.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-02T14:30:26.102Z",
+   "visto": "2026-12-02T14:30:26.102Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/02/elige-educar-docencia-udec.html",
+   "titulo": "Elige educar: la importancia de la docencia en el desarrollo de la región y el país",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2025/06/Universidad-de-Concepcion-Campus-UdeC-desde-Campanil-4-1024x683-e1749080032732.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-02T14:30:26.102Z",
+   "visto": "2026-12-02T14:30:26.102Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/02/tu-futuro-empieza-aqui-descubre-tu-carrera-y-encuentra-tu-camino-profesional-en-la-udec.html",
+   "titulo": "Tu futuro empieza aquí: descubre tu carrera y encuentra tu camino profesional en la UdeC",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/04/Universidad-de-Concepci%C3%B3n-conmemora-centenario-de-sus-bibliotecas-2-e1775862960121.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-02T14:30:26.102Z",
+   "visto": "2026-12-02T14:30:26.102Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.elconquistadorconcepcion.cl/2026/12/02/vecinos-fueron-parte-del-primer-monitoreo-participativo-de-fauna-ictica-y-calidad-del-agua-del-embalse-angostura/",
    "titulo": "Vecinos fueron parte del primer Monitoreo Participativo de fauna íctica y calidad del agua del Embalse Angostura",
@@ -1477,48 +1521,6 @@
    "cats": [
     "regional",
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/01/gran-concepcion-mop-publica-bases-para-disenar-el-corredor-de-transporte-publico-de-ruta-160",
-   "titulo": "Gran Concepción: MOP publica bases para diseñar el corredor de transporte público de ruta 160",
-   "resumen": "El Ministerio de Obras Públicas (MOP) abrió el proceso para contratar el diseño del corredor de transporte público de la ruta 160, en el Gran Concepción. Las bases son el documento que fija las reglas y requisitos para que las empresas interesadas presenten…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/08/corredores-transporte-publico.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-01T09:10:25.120Z",
-   "visto": "2026-12-01T09:10:25.120Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/01/conductores-de-al-menos-3-recorridos-de-micros-anuncian-paro-para-este-martes-en-el-gran-concepcion",
-   "titulo": "Conductores de tres recorridos de micros paralizarán sus servicios este martes en el Gran Concepción",
-   "resumen": "Conductores de al menos tres recorridos de micros del Gran Concepción anunciaron una huelga para este martes, región del Bío Bío. De acuerdo con antecedentes de La Radio, al menos tres flotas de microbuses se sumarían al paro por presuntos incumplimientos…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/archiv-bbcl-por-conductores-de-al-menos-3-recorridos-de-micros-anuncian-paro-para-este-martes-en-el-gran-concepcion.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-01T09:00:30.121Z",
-   "visto": "2026-12-01T09:00:30.121Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/01/conductores-de-al-menos-3-recorridos-de-micros-anuncian-paro-para-este-martes-en-el-gran-concepcion.shtml",
-   "titulo": "Conductores de al menos 3 recorridos de micros anuncian paro para este martes en el Gran Concepción",
-   "resumen": "Un paro anunciaron para este martes conductores de al menos 3 recorridos de micros en el Gran Concepción, ...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7038132-archiv-bbcl-por-conductores-de-al-menos-3-recorridos-de-micros-anuncian-paro-para-este-martes-en-el-gran-concepcion.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-01T08:05:38.000Z",
-   "visto": "2026-12-01T08:10:21.808Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
