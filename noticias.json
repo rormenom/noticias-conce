@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T21:50:20.141Z",
+ "generado": "2026-12-03T22:00:29.254Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 1,
+    "enlaces": 57,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 145,
-    "leidas": 64,
+    "enlaces": 144,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/talcahuano-regulariza-deudas-previsionales-educacion.html",
+   "titulo": "Talcahuano regulariza deudas previsionales de trabajadores de la educación",
+   "resumen": "Mediante un mecanismo excepcional coordinado con la Tesorería General de la República y la Subdere, el municipio transfirió $1.478 millones directamente a las AFP. El Colegio de Profesores hizo hincapié en corregir el financiamiento de la educación pública.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-municipalidad-talcahuano-foto-isidoro.JPG.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T22:00:29.254Z",
+   "visto": "2026-12-03T22:00:29.254Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/deportes/mas-deportes/2026/12/03/vuelta-del-bio-bio-cristobal-baeza-gana-la-etapa-2-y-mexicano-jose-muniz-asume-liderato-general.shtml",
    "titulo": "Vuelta del Bío Bío: Cristóbal Baeza gana la Etapa 2 y mexicano José Muñiz asume liderato general",
@@ -1557,20 +1571,6 @@
    "visto": "2026-12-02T16:00:30.724Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/02/penco-adelanta-la-temporada-estival-y-habilita-las-primeras-playas-aptas-para-el-bano-en-el-biobio",
-   "titulo": "Penco adelanta la temporada estival y habilita las primeras playas aptas para el baño en el Biobío",
-   "resumen": "Con una apertura anticipada respecto de la fecha oficial a nivel nacional fijada para el 15 de diciembre, la comuna de Penco habilitó las primeras playas aptas para el baño en la Región del Biobío. El despliegue considera cuatro sectores, Playa Negra,…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-02-at-11.03.57-e1796225733919.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-02T15:50:21.936Z",
-   "visto": "2026-12-02T15:50:21.936Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
