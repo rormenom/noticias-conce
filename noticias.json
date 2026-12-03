@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T00:40:19.989Z",
+ "generado": "2026-12-03T00:50:21.220Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -705,20 +705,6 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/02/elige-la-udec-y-lidera-el-cambio-hacia-un-futuro-sustentable.html",
-   "titulo": "Elige la UdeC y lidera el cambio hacia un futuro sustentable",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/02/Campus-Naturaleza-UdeC-comienza-proceso-de-restauraci%C3%B3n-ecol%C3%B3gica-en-cinco-hect%C3%A1reas-del-Gran-Concepci%C3%B3n-e1770329739638.jpeg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-02T14:30:26.102Z",
-   "visto": "2026-12-02T14:30:26.102Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.tvu.cl/prensa/2026/12/02/tu-futuro-empieza-aqui-descubre-tu-carrera-y-encuentra-tu-camino-profesional-en-la-udec.html",
    "titulo": "Tu futuro empieza aquí: descubre tu carrera y encuentra tu camino profesional en la UdeC",
    "resumen": "",
@@ -730,6 +716,20 @@
    "cats": [
     "regional",
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/02/elige-la-udec-y-lidera-el-cambio-hacia-un-futuro-sustentable.html",
+   "titulo": "Elige la UdeC y lidera el cambio hacia un futuro sustentable",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/02/Campus-Naturaleza-UdeC-comienza-proceso-de-restauraci%C3%B3n-ecol%C3%B3gica-en-cinco-hect%C3%A1reas-del-Gran-Concepci%C3%B3n-e1770329739638.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-02T14:30:26.102Z",
+   "visto": "2026-12-02T14:30:26.102Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
