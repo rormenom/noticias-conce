@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-03T18:40:23.153Z",
+ "generado": "2026-12-03T18:50:20.175Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -61,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 144,
+    "enlaces": 143,
     "leidas": 66,
     "errores": 0,
     "robots": 0
@@ -82,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/03/municipalidad-de-santa-juana-cuestiona-bajas-penas-solicitadas-por-fiscalia-por-incendio-de-2023.shtml",
+   "titulo": "Municipalidad de Santa Juana cuestiona bajas penas solicitadas por Fiscalía por incendio de 2023",
+   "resumen": "Querellantes por algunas de las víctimas del incendio de Santa Ana, entre ellos la Municipalidad de Santa Juana,...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7041873-incendio-santa-ana.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-03T18:46:19.000Z",
+   "visto": "2026-12-03T18:50:20.175Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/03/agrupacion-ambiental-rechaza-festival-punk-en-laguna-quinenco-alertan-afectacion-a-aves-y-ecosistema.shtml",
    "titulo": "Agrupación ambiental rechaza festival punk en Laguna Quiñenco: alertan afectación a aves y ecosistema",
@@ -1545,20 +1558,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/02/briones-pdg-dice-que-se-abstuvo-en-ac-contra-rabat-para-no-entrar-en-pelea-entre-izquierda-y-derecha.shtml",
-   "titulo": "Briones (PDG) dice que se abstuvo en AC contra Rabat para no entrar en pelea entre izquierda y derecha",
-   "resumen": "El diputado del Partido de la Gente, Patricio Briones, defendió su abstención en la acusación constitucional contra el ministro de...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7039813-foto-contexto-nota-bbcl-17.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-02T12:54:47.000Z",
-   "visto": "2026-12-02T13:00:29.123Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
