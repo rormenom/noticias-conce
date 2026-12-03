@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-03T11:50:20.920Z",
+ "generado": "2026-12-03T12:00:32.251Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 5,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -75,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 6,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
@@ -420,6 +419,20 @@
    "visto": "2026-12-03T08:40:25.452Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/03/confirman-el-hallazgo-de-nuevos-restos-oseos-de-persona-desaparecida-en-tome/",
+   "titulo": "Confirman el hallazgo de nuevos restos óseos de persona desaparecida en Tomé",
+   "resumen": "Aún se investiga si hubo intervención de terceras personas.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/confirman-hallazgos-tome--768x432.avif",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-03T07:00:09.000Z",
+   "visto": "2026-12-03T12:00:32.251Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1515,20 +1528,6 @@
    "fuenteId": "conquistador",
    "fecha": "2026-12-02T07:40:07.000Z",
    "visto": "2026-12-02T12:50:22.007Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/02/confirma-hallazgo-de-nuevos-restos-oseos-en-caso-de-hernan-carrasco-desaparecido-hace-1-ano-en-tome.shtml",
-   "titulo": "Confirman hallazgo de nuevos restos óseos en caso de Hernán Carrasco, desaparecido hace 1 año en Tomé",
-   "resumen": "La Fiscalía Regional del Bío Bío confirmó el hallazgo de nuevos restos óseos en el marco...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7039605-capturas-por-confirma-hallazgo-de-nuevos-restos-oseos-en-caso-de-hernan-carrasco-desaparecido-hace-1-ano-en-tome.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-02T04:01:32.000Z",
-   "visto": "2026-12-02T04:10:20.832Z",
    "cats": [
     "regional"
    ],
