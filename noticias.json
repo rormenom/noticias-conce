@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T19:40:20.087Z",
+ "generado": "2026-12-03T19:50:20.494Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 143,
-    "leidas": 65,
+    "enlaces": 142,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,64 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/03/mop-biobio-cortafuegos-prevencion-incendios-rutas.html",
+   "titulo": "MOP interviene 876 kilómetros de rutas del Biobío para prevenir incendios forestaltes",
+   "resumen": "Las labores, ejecutadas por la Dirección de Vialidad y sociedades concesionarias durante 2026, registran un 75% de avance y buscan reducir los riesgos de propagación de incendios, proteger a las comunidades y mantener la seguridad y conectividad vial de la…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/roce-2.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T19:50:20.494Z",
+   "visto": "2026-12-03T19:50:20.494Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/03/plan-piloto-concepcion-bid-exportacion-servicios.html",
+   "titulo": "Ministro Quiroz anuncia crédito tributario de 20% para regiones y plan piloto en Concepción",
+   "resumen": "Durante su exposición en EREDE 2026, el ministro de Hacienda, Jorge Quiroz, detalló un crédito tributario de 20% a las remuneraciones para empresas exportadoras de servicios que inviertan en regiones —frente al 15% de Santiago— y confirmó el inicio de una…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/plan-piloto-concepcion-bid-exportacion-servicios-carolina-echague-0-e1796327091357.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T19:50:20.494Z",
+   "visto": "2026-12-03T19:50:20.494Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/03/bohr-fx-estrena-i-was-the-trouble-cancion-electronica-fusion-ciencia.html",
+   "titulo": "BOHR FX estrena “I Was the Trouble” una canción electrónica que se entrelaza con la ciencia",
+   "resumen": "Entre luces y bajos, hace unas semanas atrás BOHR FX estrenó su nuevo single junto a su respectivo videoclip, protagonizado por el científico ficticio Kyle Bohr.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/BOHR_FX_PRESS_PHOTO_01.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T19:50:20.494Z",
+   "visto": "2026-12-03T19:50:20.494Z",
+   "cats": [
+    "cultura",
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/03/formalizan-a-hombre-que-insulto-y-golpeo-a-su-madre-de-77-anos-quedo-con-prohibicion-de-acercarse",
+   "titulo": "Formalizan a hombre acusado de insultar y agredir a su madre de 77 años; no podrá acercarse a ella",
+   "resumen": "Un hombre fue formalizado en la comuna de Los Ángeles, por agredir a su madre, de 77 años. El episodio ocurrió el martes por la tarde, después de una discusión en la que la insultó y acabó haciéndola caer. Los pedidos de ayuda de la mujer alertaron a los…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/detenido-secuestro-empresario-rancagua.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-03T19:50:20.494Z",
+   "visto": "2026-12-03T19:50:20.494Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/03/municipalidad-de-santa-juana-cuestiona-bajas-penas-solicitadas-por-fiscalia-por-incendio-de-2023-2",
    "titulo": "Municipalidad de Santa Juana cuestiona bajas penas solicitadas por Fiscalía por incendio de 2023",
@@ -1555,20 +1613,6 @@
    "visto": "2026-12-02T14:40:23.378Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/02/elige-la-udec-y-lidera-el-cambio-hacia-un-futuro-sustentable.html",
-   "titulo": "Elige la UdeC y lidera el cambio hacia un futuro sustentable",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/02/Campus-Naturaleza-UdeC-comienza-proceso-de-restauraci%C3%B3n-ecol%C3%B3gica-en-cinco-hect%C3%A1reas-del-Gran-Concepci%C3%B3n-e1770329739638.jpeg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-02T14:30:26.102Z",
-   "visto": "2026-12-02T14:30:26.102Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
