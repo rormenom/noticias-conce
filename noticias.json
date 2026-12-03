@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T14:40:21.608Z",
+ "generado": "2026-12-03T14:50:22.276Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 65,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.radioudec.cl/vecinos-de-lirquen-crean-circuito-de-murales-en-zona-afectada-por-los-incendios/",
+   "titulo": "Vecinos de Lirquén crean circuito de murales en zona afectada por los incendios",
+   "resumen": "Como una forma de reconstruir la memoria histórica con una […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/IMG_6705-768x432.jpg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-03T14:46:24.000Z",
+   "visto": "2026-12-03T14:50:22.276Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/final-copa-chile-concepcion-ester-roa.html",
    "titulo": "¿Final de Copa Chile en Concepción?: ANFP oficializa requerimiento para utilizar Ester Roa",
@@ -1485,20 +1499,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-02T10:20:22.189Z",
    "visto": "2026-12-02T10:20:22.189Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/02/florida-juez-mantiene-arresto-domiciliario-a-dueno-de-talcamo-pese-a-seis-incumplimientos",
-   "titulo": "Florida: Juez mantiene arresto domiciliario a dueño de Talcamo pese a seis incumplimientos",
-   "resumen": "El juez de Garantía de Florida, Claudio Gálvez, rechazó enviar a prisión preventiva a Boris Bastidas, dueño de la empresa de casas prefabricadas Talcamo, y mantuvo el arresto domiciliario nocturno que cumple como medida cautelar. Con todo, advirtió que su…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/05/investigan-juez-pucon-dictar-resolucion-causa-abuso-sexual-infantil-pese-a-inhabilitacion.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-02T09:20:22.056Z",
-   "visto": "2026-12-02T09:20:22.056Z",
    "cats": [
     "regional"
    ],
