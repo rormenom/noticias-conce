@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T16:00:33.260Z",
+ "generado": "2026-12-03T16:10:22.338Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
-    "leidas": 63,
+    "enlaces": 151,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 6,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/oro-para-seguel-y-bronce-para-noelia-en-sudamericano-de-ecuador.html",
+   "titulo": "Oro para Seguel y bronce para Noelia en Sudamericano de Ecuador",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/walter-seguel.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T16:10:22.338Z",
+   "visto": "2026-12-03T16:10:22.338Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/operacion-alcatraz-allanamientos-biobio.html",
+   "titulo": "Red de corrupción en Colina II alcanza al Biobío: confirman allanamientos en diversas comunas de la región",
+   "resumen": "Desde el Biobío se señaló que los procedimientos en la zona siguen en desarrollo.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/gendarmeria.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T16:10:22.338Z",
+   "visto": "2026-12-03T16:10:22.338Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/vuelta-al-biobio-teatro-ciclismo.html",
    "titulo": "Vuelta al Biobío: frente al teatro y otra vez con líder chileno",
@@ -540,20 +568,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/la-bandera-de-los-odesur-para-biobio-creo-firmemente-que-el-talento-no-tiene-domicilio.html",
-   "titulo": "La bandera de los Odesur para Biobío: “Creo firmemente que el talento no tiene domicilio”",
-   "resumen": "Subsecretaria del Deporte, María Paz Ríos, es de Chillán, fue lanzadora de jabalina y sabe lo que es moverse a Santiago por falta de oportunidades. Por eso habla con orgullo de este hito deportivo para el 2030.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/maria-paz-rios.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T08:40:25.452Z",
-   "visto": "2026-12-03T08:40:25.452Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/03/ministro-rabat-acusacion-constitucional-senadores-biobio.html",
    "titulo": "Los coletazos de la fallida AC contra Rabat: senadores del Biobío analizan resultado en la Cámara Baja",
    "resumen": "Desde la oposición cuestionan las abstenciones y el rol del PDG durante el libelo. En el oficialismo sostienen que la controversia quedó zanjada a nivel parlamentario.",
@@ -564,6 +578,20 @@
    "visto": "2026-12-03T08:40:25.452Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/la-bandera-de-los-odesur-para-biobio-creo-firmemente-que-el-talento-no-tiene-domicilio.html",
+   "titulo": "La bandera de los Odesur para Biobío: “Creo firmemente que el talento no tiene domicilio”",
+   "resumen": "Subsecretaria del Deporte, María Paz Ríos, es de Chillán, fue lanzadora de jabalina y sabe lo que es moverse a Santiago por falta de oportunidades. Por eso habla con orgullo de este hito deportivo para el 2030.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/maria-paz-rios.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T08:40:25.452Z",
+   "visto": "2026-12-03T08:40:25.452Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -1518,20 +1546,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/02/taco-kilometrico-y-molestia-de-vecinos-genera-paso-de-murgas-en-sector-brisas-del-sol-de-talcahuano.shtml",
-   "titulo": "Taco kilométrico y molestia de vecinos genera paso de murgas en sector Brisas del Sol de Talcahuano",
-   "resumen": "Una gran congestión vehicular generó la tarde de este martes el paso de unas murgas en el sector Brisas...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7039671-taco-en-talcahuano.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-02T11:08:47.000Z",
-   "visto": "2026-12-02T11:10:25.056Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/02/concejo-de-los-angeles-aprobo-presupuesto-de-salud-comunal-2027-tras-dos-sesiones-extraordinarias",
    "titulo": "Concejo de Los Ángeles aprobó presupuesto de salud comunal 2027 tras dos sesiones extraordinarias",
    "resumen": "El concejo municipal de Los Ángeles aprobó el presupuesto de salud comunal para 2027, luego de realizar dos sesiones extraordinarias. La votación se dio en medio de reparos de varios concejales, según informó La Radio. La aprobación era clave para el…",
@@ -2057,20 +2071,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/01/explicando-el-desastre-auricielo-7-puntos-en-una-rueda-y-7-tecnicos.html",
-   "titulo": "Explicando el desastre auricielo: 7 puntos en una rueda y 7 técnicos",
-   "resumen": "Los números que dejó este descenso de la UdeC, que terminó último en la tabla con un segundo semestre horrible y finalizó con el ataque menos efectivo y también el arco más batido del torneo.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/derrotado-UdeC.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T11:50:21.243Z",
-   "visto": "2026-12-01T11:50:21.243Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/01/version-2027-conce-a-mil-traera-destacados-montajes-nacionales-e-internacionales.html",
    "titulo": "Versión 2027 de Conce a Mil traerá destacados montajes nacionales e internacionales",
    "resumen": "“Mi madre nada”, “Antígona del Pueblo Pez”, “Parque Nacional”, “31 Minutos: Romeo y Julieta” y el pasacalle “Mi amigo Ptero”, serán las propuestas escénicas de la extensión número 16 de Teatro a Mil en nuestra Región que llevará por nombre “Lo vas a vivir”,…",
@@ -2081,6 +2081,20 @@
    "visto": "2026-12-01T11:50:21.243Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/01/explicando-el-desastre-auricielo-7-puntos-en-una-rueda-y-7-tecnicos.html",
+   "titulo": "Explicando el desastre auricielo: 7 puntos en una rueda y 7 técnicos",
+   "resumen": "Los números que dejó este descenso de la UdeC, que terminó último en la tabla con un segundo semestre horrible y finalizó con el ataque menos efectivo y también el arco más batido del torneo.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/derrotado-UdeC.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T11:50:21.243Z",
+   "visto": "2026-12-01T11:50:21.243Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -3118,21 +3132,6 @@
     "regional",
     "cultura",
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/11/28/autoridad-niega-doble-sueldo-oficio-de-la-armada-fija-remuneracion-desde-octubre-a-seremi-del-trabajo.html",
-   "titulo": "Autoridad niega doble sueldo: Oficio de la Armada fija remuneración desde octubre a seremi del Trabajo",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/pag-5-Camila-Alvarez-seremi-de-trabajo-foto-carolina.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-11-28T16:10:20.379Z",
-   "visto": "2026-11-28T16:10:20.379Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
