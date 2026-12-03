@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T12:40:22.011Z",
+ "generado": "2026-12-03T13:00:36.006Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 151,
-    "leidas": 63,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 6,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/03/regular-o-prohibir-van-rysselberghe-dice-que-la-udi-aun-estudia-que-hacer-con-los-casinos-online.shtml",
+   "titulo": "¿Regular o prohibir? Van Rysselberghe dice que la UDI aún estudia qué hacer con los casinos online",
+   "resumen": "El senador de la UDI, Enrique Van Rysselberghe, evitó pronunciarse sobre la legalidad de los casinos online en Chile y...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7041324-foto-contexto-nota-bbcl-28.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-03T12:59:11.000Z",
+   "visto": "2026-12-03T13:00:36.006Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/03/transmision-en-vivo-erede-2026-biobio.html",
    "titulo": "Con exposición del ministro de Hacienda, Jorge Quiroz: sigue en directo EREDE 2026 desde el Biobío",
@@ -1475,20 +1489,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/02/cmpc-construccion-madera-inversion-forestal-biobio.html",
-   "titulo": "CMPC proyecta el auge de la construcción en madera y llama a fortalecer la masa forestal del Biobío",
-   "resumen": "En conversación con Diario Concepción, el vicepresidente de Operaciones Forestales de la compañía, Fernando Hasenberg, destacó las oportunidades del sector para los Juegos Panamericanos y Sudamericanos de 2030, además de la urgencia de aprobar las leyes de…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag11-casademadera-foto-corma.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-02T08:40:28.455Z",
-   "visto": "2026-12-02T08:40:28.455Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
