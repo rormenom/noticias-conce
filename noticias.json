@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-03T13:50:20.420Z",
+ "generado": "2026-12-03T14:20:22.486Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -60,10 +61,11 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
+    "enlaces": 152,
     "leidas": 65,
-    "errores": 0,
-    "robots": 0
+    "errores": 1,
+    "robots": 0,
+    "ultimoError": "HTTP 404 (https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/03/voluntariado-de-loreal-groupe-chile-rescata-mas-de-1-000-m%c2%b2-y-apoya-educacion-tecnica-en-san-bernardo.shtml)"
    }
   },
   {
@@ -74,13 +76,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/03/anfp-avanza-por-estadio-de-concepcion-ante-esperada-final-con-superclasico-en-copa-chile.shtml",
+   "titulo": "ANFP avanza por estadio de Concepción ante \"esperada\" final con Superclásico en Copa Chile",
+   "resumen": "Pese a que las semifinales de la Copa Chile siguen su curso con la participación de O’Higgins y Coquimbo Unido,...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7041406-colo-colo-vs-la-u-en-superclasico-en-anfp.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-03T14:12:35.000Z",
+   "visto": "2026-12-03T14:20:22.486Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/workshop-de-sanidad-forestal-en-el-cono-sur-reune-a-actores-locales-y-de-argentina-brasil-uruguay-y-paraguay-en-la-udec/",
    "titulo": "Workshop de Sanidad Forestal en el Cono Sur reúne a actores locales y de Argentina, Brasil, Uruguay y Paraguay en la UdeC",
