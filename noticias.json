@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T20:10:21.860Z",
+ "generado": "2026-12-03T20:20:20.445Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 145,
-    "leidas": 65,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/tarifa-verano-essbio-biobio-nuevo-limite-30-m3-calculadora.html",
+   "titulo": "CALCULADORA | ¿Cuánto subirá tu cuenta del agua en el Biobío? Así impacta el nuevo cobro punta sobre los 30 m³",
+   "resumen": "La tarifa de verano de Essbio en el Biobío bajó el límite de sobreconsumo a 30 m³. Conoce cuánto subirá tu cuenta y usa nuestra calculadora para proyectar tu boleta.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-medidor-de-agua-foto-isidoro.JPG-e1796328371167.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T20:20:20.445Z",
+   "visto": "2026-12-03T20:20:20.445Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/03/fuerte-de-santa-juana-ofrecera-recreaciones-historicas-y-visitas-guiadas-gratuitas-durante-el-verano",
    "titulo": "Santa Juana ofrecerá recreaciones históricas y visitas guiadas gratuitas durante el verano",
@@ -1553,20 +1567,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-02T15:00:34.765Z",
    "visto": "2026-12-02T15:00:34.765Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/02/cmpc-construccion-madera-inversion-forestal-biobio.html",
-   "titulo": "CMPC proyecta el auge de la construcción en madera y llama a fortalecer la masa forestal del Biobío",
-   "resumen": "En conversación con Diario Concepción, el vicepresidente de Operaciones Forestales de la compañía, Fernando Hasenberg, destacó las oportunidades del sector para los Juegos Panamericanos y Sudamericanos de 2030, además de la urgencia de aprobar las leyes de…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag11-casademadera-foto-corma.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-02T15:00:00.000Z",
-   "visto": "2026-12-03T13:10:26.217Z",
    "cats": [
     "regional"
    ],
