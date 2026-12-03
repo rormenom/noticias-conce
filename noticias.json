@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T16:40:21.496Z",
+ "generado": "2026-12-03T16:50:22.763Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 148,
-    "leidas": 66,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,43 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 35,
-    "leidas": 4,
+    "enlaces": 36,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/03/pdi-detiene-a-presunto-autor-de-homicidio-tras-disputa-por-ruidos-molestos-en-san-pedro-de-la-paz",
+   "titulo": "PDI detiene a presunto autor de homicidio tras disputa por ruidos molestos en San Pedro de la Paz",
+   "resumen": "La Brigada de Homicidios de la Policía de Investigaciones (PDI) de Concepción confirmó la detención del presunto autor de un homicidio registrado el pasado 12 de noviembre en la comuna de San Pedro de la Paz, en la región del Biobío. De acuerdo con los…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/OTU56TRNLVHBJL6CWXY6JBXVWU-e1796316287420.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-03T16:50:22.763Z",
+   "visto": "2026-12-03T16:50:22.763Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/03/rechazo-ac-rabat-encuesta-cep-y-evaluacion-del-gobierno-elecciones-en-espana",
+   "titulo": "Rechazo AC Rabat, encuesta CEP y evaluación del gobierno, elecciones en España",
+   "resumen": "En un nuevo episodio del podcast «Lo que está en Juego» de Canal 9 Bío Bío Televisión, los ejes centrales del debate destacaron el rechazo a la acusación constitucional contra el ministro de Justicia, los resultados de la encuesta CEP, las tensiones en torno…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/edit-por-asi-voto-el-pdg-en-la-frustrada-ac-contra-rabat-tras-crisis-por-rebaja-de-penas-a-pederastas.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-03T16:50:22.763Z",
+   "visto": "2026-12-03T16:50:22.763Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/ciudad-en-juego-planificacion-urbana-minvu.html",
    "titulo": "“Ciudad en Juego”: innovador tablero de mesa convierte a la comunidad en planificadores urbanos",
@@ -1513,34 +1542,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/02/hallan-nuevos-restos-oseos-hernan-carrasco-tome.html",
-   "titulo": "Amplían rastreos en Punta de Parra y hallan nuevos restos óseos vinculados a Hernán Carrasco",
-   "resumen": "Desde 2025, el Ministerio Público mantiene abierta la investigación para esclarecer su causa de muerte.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/hallan-nuevos-restos-oseos-hernan-carrasco-tome.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-02T11:50:21.423Z",
-   "visto": "2026-12-02T11:50:21.423Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/02/en-huelga-trabajadores-del-instituto-de-humanidades-de-coronel-protestan-frente-a-sede-del-arzobispado-en-concepcion",
-   "titulo": "En huelga: trabajadores del Instituto de Humanidades de Coronel protestan frente a sede del Arzobispado en Concepción",
-   "resumen": "Trabajadores pertenecientes al sindicato del Instituto de Humanidades de Coronel se manifestaron en las afueras de la sede de los colegios del Arzobispado, en pleno centro de Concepción. La movilización se enmarca en una huelga legal iniciada tras no alcanzar…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Sin-titulo-1.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-02T11:50:21.423Z",
-   "visto": "2026-12-02T11:50:21.423Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
