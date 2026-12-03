@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T16:50:22.763Z",
+ "generado": "2026-12-03T17:10:29.334Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 22,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 148,
-    "leidas": 64,
+    "enlaces": 147,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 6,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/03/fiesta-de-la-merluza-de-quidico-reunio-a-miles-de-familias-y-se-posiciona-como-destino-turistico.html",
+   "titulo": "Fiesta de la Merluza de Quidico reunió a miles de familias del país y se perfila como destino turístico para disfrutar este verano 2027",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/Fiesta-de-la-Merluza-de-Quidico-4.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-03T17:10:29.334Z",
+   "visto": "2026-12-03T17:10:29.334Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/03/pdi-detiene-a-presunto-autor-de-homicidio-tras-disputa-por-ruidos-molestos-en-san-pedro-de-la-paz",
    "titulo": "PDI detiene a presunto autor de homicidio tras disputa por ruidos molestos en San Pedro de la Paz",
