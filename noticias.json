@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T22:10:21.447Z",
+ "generado": "2026-12-03T22:30:33.271Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 56,
     "leidas": 1,
     "errores": 0,
     "robots": 0
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 144,
-    "leidas": 64,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/03/tras-recurso-de-reconsideracion-anfa-reduce-sancion-a-fernandez-vial-a-un-ano-y-club-alista-apelacion",
+   "titulo": "ANFA rebaja a un año la sanción de Fernández Vial tras reconsideración: el club prepara una apelación",
+   "resumen": "Fernández Vial vuelve a tener esperanzas. Luego de que ANFA lo sancionara con dos años de suspensión por los incidentes ocurridos en su último partido ante Municipal Puente Alto, el club fue informado de que la medida se redujo a un año. La propia institución…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/fernandez-vial-incidentes-sancion-reducen-reconsideracion.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-03T22:30:33.271Z",
+   "visto": "2026-12-03T22:30:33.271Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/talcahuano-regulariza-deudas-previsionales-educacion.html",
    "titulo": "Talcahuano regulariza deudas previsionales de trabajadores de la educación",
