@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T17:10:29.334Z",
+ "generado": "2026-12-03T17:20:20.936Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 22,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 147,
-    "leidas": 65,
+    "enlaces": 148,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/santi-gomez-hay-que-bajarles-el-goleo-vienen-de-promediar-90-puntos.html",
+   "titulo": "Santi Gómez: “Hay que bajarles el goleo, vienen de promediar 90 puntos”",
+   "resumen": "Técnico del básquetbol UdeC habló de las semifinales de la Liga que parten este viernes ante Leones, mismo rival con el que arrancará la llave femenina esta tarde.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Diego-Low-Basquet-UdeC-1.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T17:20:20.936Z",
+   "visto": "2026-12-03T17:20:20.936Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/03/principales-panoramas-culturales-proximos-dias-gran-concepcion-7-2.html",
+   "titulo": "Aquí los principales panoramas culturales para los próximos días en el Gran Concepción",
+   "resumen": "Música de diversos estilos y para todos los gustos, y mucho más, es lo que trae la agenda de panoramas culturales para los primeros días de diciembre en nuestra ciudad.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/JUEVES-2.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T17:20:20.936Z",
+   "visto": "2026-12-03T17:20:20.936Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/03/fiesta-de-la-merluza-de-quidico-reunio-a-miles-de-familias-y-se-posiciona-como-destino-turistico.html",
    "titulo": "Fiesta de la Merluza de Quidico reunió a miles de familias del país y se perfila como destino turístico para disfrutar este verano 2027",
@@ -696,10 +724,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/03/nando-garcia-nuevos-trabajos-discograficos-show-bar-callejon.html",
-   "titulo": "Nando García llega con sus nuevos trabajos discográficos bajo el brazo al Bar Callejón",
-   "resumen": "La llegada del músico nacional a nuestra ciudad, se enmarca dentro de una gira nacional en que ha presentado su tercer LP “Lover Man” y su reciente EP “Pura Forma”. Las entradas para su show penquista se encuentran disponibles a través de Portaltickets.…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cr%C3%A9dito-@rockaxisoficial-e1796259244927.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/03/biofoto-desplegara-sexta-version-durante-fin-de-semana-biblioteca-municipal-de-concepcion.html",
+   "titulo": "Biofoto desplegará sexta versión durante el fin de semana en Biblioteca Municipal de Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Biofoto-e1796259197218.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-03T08:40:25.452Z",
@@ -710,10 +738,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/03/biofoto-desplegara-sexta-version-durante-fin-de-semana-biblioteca-municipal-de-concepcion.html",
-   "titulo": "Biofoto desplegará sexta versión durante el fin de semana en Biblioteca Municipal de Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Biofoto-e1796259197218.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/03/nando-garcia-nuevos-trabajos-discograficos-show-bar-callejon.html",
+   "titulo": "Nando García llega con sus nuevos trabajos discográficos bajo el brazo al Bar Callejón",
+   "resumen": "La llegada del músico nacional a nuestra ciudad, se enmarca dentro de una gira nacional en que ha presentado su tercer LP “Lover Man” y su reciente EP “Pura Forma”. Las entradas para su show penquista se encuentran disponibles a través de Portaltickets.…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cr%C3%A9dito-@rockaxisoficial-e1796259244927.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-03T08:40:25.452Z",
