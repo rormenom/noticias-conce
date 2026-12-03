@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T10:40:20.782Z",
+ "generado": "2026-12-03T10:50:21.586Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
-    "leidas": 60,
+    "enlaces": 151,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,42 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 34,
-    "leidas": 6,
+    "enlaces": 35,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/03/uso-las-claves-de-su-pareja-fallecido-para-transferir-16-millones-y-fue-condenada-en-los-angeles",
+   "titulo": "Usó las claves de su pareja fallecido para transferir $16 millones y fue condenada en Los Ángeles",
+   "resumen": "El Tribunal Oral de Los Ángeles declaró culpable de hurto a una mujer que transfirió 16 millones de pesos desde la cuenta corriente de su pareja pocas horas después de que él muriera. El mismo tribunal acogió además la demanda civil de los herederos, que…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/TRANSFERENCIA.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-03T10:50:21.586Z",
+   "visto": "2026-12-03T10:50:21.586Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/03/municipalidad-de-concepcion-arriesga-pago-de-400-millones-por-demandas-de-empresa-de-estacionamientos.shtml",
+   "titulo": "Municipalidad de Concepción arriesga pago de $400 millones por demandas de empresa de estacionamientos",
+   "resumen": "Ad portas de la sentencia se encuentra una de dos demandas que enfrenta la Municipalidad de Concepción, región del...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7041139-municipalidad-concepcion.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-03T10:41:16.000Z",
+   "visto": "2026-12-03T10:50:21.586Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/03/vuelta-ciclista-caravana-y-corrida-familiar-provocaran-cortes-de-transito-en-el-gran-concepcion",
    "titulo": "Vuelta ciclista, caravana y corrida familiar provocarán cortes de tránsito en el Gran Concepción",
@@ -1573,20 +1601,6 @@
    "visto": "2026-12-01T20:50:21.564Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/bono-formalizacion-laboral-beneficiarios-biobio.html",
-   "titulo": "393 beneficiarios en la región, al mes de octubre, han recibido el pago del Bono por Formalización Laboral",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-joven-en-situacion-de-calle-foto-carolina.jpg-850x500.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T20:10:24.600Z",
-   "visto": "2026-12-01T20:10:24.600Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
