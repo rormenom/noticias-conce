@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T20:50:21.967Z",
+ "generado": "2026-12-03T21:10:21.490Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 1,
+    "enlaces": 57,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 147,
+    "enlaces": 144,
     "leidas": 63,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/festival-de-musica-laguna-quinenco.html",
+   "titulo": "Laguna Quiñenco: organización de festival de música genera preocupación por afectación a ecosistemas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-03-at-5.35.21-PM.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T21:10:21.490Z",
+   "visto": "2026-12-03T21:10:21.490Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/03/diputado-alvaro-ortiz-apuesta-por-prohibir-las-plataformas-de-apuestas-online-en-chile",
    "titulo": "Diputado Ortiz rechaza regular apuestas online y advierte sobre adicción en adolescentes en Chile",
