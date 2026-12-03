@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T19:30:25.652Z",
+ "generado": "2026-12-03T19:40:20.087Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 144,
+    "enlaces": 143,
     "leidas": 65,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/03/municipalidad-de-santa-juana-cuestiona-bajas-penas-solicitadas-por-fiscalia-por-incendio-de-2023-2",
+   "titulo": "Municipalidad de Santa Juana cuestiona bajas penas solicitadas por Fiscalía por incendio de 2023",
+   "resumen": "Querellantes por algunas de las víctimas del incendio de Santa Ana, entre ellos la Municipalidad de Santa Juana, región del Bío Bío, pedirán penas más altas que las solicitadas por la Fiscalía en su acusación. El argumento es que los 5 años de cárcel que…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/incendio-santa-ana.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-03T19:40:20.087Z",
+   "visto": "2026-12-03T19:40:20.087Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/biobio-deficit-suelo-habitacional-brecha-viviendas.html",
    "titulo": "Déficit de suelo habitacional: estudio advierte que Biobío posee la segunda mayor brecha del país",
@@ -3170,21 +3184,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-11-28T23:30:26.421Z",
    "visto": "2026-11-28T23:30:26.421Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/28/corte-ordena-a-municipalidad-de-lota-devolver-al-fisco-410-millones-por-fondos-no-justificados.shtml",
-   "titulo": "Corte ordena a municipio de Lota devolver al fisco $410 millones por fondos no justificados",
-   "resumen": "La Corte de Apelaciones de Santiago confirmó que la Municipalidad de Lota debe devolver al fisco 410 millones de pesos...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7035940-municipalidad-lota-fondos-fisco.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-28T19:35:35.000Z",
-   "visto": "2026-11-28T19:40:20.050Z",
    "cats": [
     "regional",
     "politica"
