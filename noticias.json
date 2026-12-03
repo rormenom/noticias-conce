@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T12:30:24.731Z",
+ "generado": "2026-12-03T12:40:22.011Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
-    "leidas": 61,
+    "enlaces": 151,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,29 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 8,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/03/transmision-en-vivo-erede-2026-biobio.html",
+   "titulo": "Con exposición del ministro de Hacienda, Jorge Quiroz: sigue en directo EREDE 2026 desde el Biobío",
+   "resumen": "Bajo el lema “Biobío toma la delantera”, la XXXVIII edición del Encuentro Regional de Empresas organizado por Irade aborda este jueves 3 de diciembre los desafíos y oportunidades de desarrollo de la zona.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/transmision-en-vivo-erede-2026-concepcion-tvu.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T12:40:22.011Z",
+   "visto": "2026-12-03T12:40:22.011Z",
+   "cats": [
+    "regional",
+    "cultura",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/vuelta-biobio-2026-etapa-2-cortes-transito-rutas.html",
    "titulo": "Vuelta Ciclista del Biobío 2026: revisa las calles, rutas y horarios de los cortes de tránsito por la Etapa 2 este jueves",
@@ -353,20 +369,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/03/aulas-locales-oceano-escolares-dron-marino.html",
-   "titulo": "De aulas locales a cuidar el océano: escolares crean dron marino para detectar escape de salmones",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/primera-p%C3%A1gina-e1796259376722.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T08:40:25.452Z",
-   "visto": "2026-12-03T08:40:25.452Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/03/ministro-rabat-acusacion-constitucional-senadores-biobio.html",
    "titulo": "Los coletazos de la fallida AC contra Rabat: senadores del Biobío analizan resultado en la Cámara Baja",
    "resumen": "Desde la oposición cuestionan las abstenciones y el rol del PDG durante el libelo. En el oficialismo sostienen que la controversia quedó zanjada a nivel parlamentario.",
@@ -391,6 +393,20 @@
    "visto": "2026-12-03T08:40:25.452Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/03/aulas-locales-oceano-escolares-dron-marino.html",
+   "titulo": "De aulas locales a cuidar el océano: escolares crean dron marino para detectar escape de salmones",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/primera-p%C3%A1gina-e1796259376722.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T08:40:25.452Z",
+   "visto": "2026-12-03T08:40:25.452Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
