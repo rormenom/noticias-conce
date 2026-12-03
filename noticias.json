@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T20:30:27.324Z",
+ "generado": "2026-12-03T20:40:21.824Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,10 +60,11 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 145,
-    "leidas": 64,
-    "errores": 0,
-    "robots": 0
+    "enlaces": 146,
+    "leidas": 62,
+    "errores": 2,
+    "robots": 0,
+    "ultimoError": "HTTP 404 (https://www.biobiochile.cl/noticias/artes-y-cultura/musica/2026/12/03/llega-al-streaming-la-biopic-de-michael-jackson-que-reunio-1-3-millones-de-espectadores-en-chile.shtml)"
    }
   },
   {
@@ -81,6 +82,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.radioudec.cl/ministro-quiroz-en-erede-2026-tenemos-las-mejores-perspectivas-de-inversion-de-los-ultimos-diez-anos/",
+   "titulo": "Ministro Quiroz en EREDE 2026: “Tenemos las mejores perspectivas de inversión de los últimos diez años”",
+   "resumen": "El Encuentro Regional de la Empresa (Erede) 2026 convocó este […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/QUIROZZ-768x525.jpg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-03T20:30:59.000Z",
+   "visto": "2026-12-03T20:40:21.824Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/tarifa-verano-essbio-biobio-nuevo-limite-30-m3-calculadora.html",
    "titulo": "CALCULADORA | ¿Cuánto subirá tu cuenta del agua en el Biobío? Así impacta el nuevo cobro punta sobre los 30 m³",
@@ -1539,20 +1555,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-02T15:30:29.461Z",
    "visto": "2026-12-02T15:30:29.461Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/02/versluys-lanza-su-concurso-de-fin-de-ano-y-sorteara-un-suzuki-swift-hibrido-por-compras-de-pan-de-pascua",
-   "titulo": "Versluys lanza su concurso de fin de año y sorteará un Suzuki Swift híbrido por compras de pan de Pascua",
-   "resumen": "La centro comercial Versluys ya se prepara para la Navidad en su local de Brisa del Sol donde, además de instalar un árbol navideño y un sillón para el Viejito Pascuero, exhibe el Suzuki Swift híbrido cero kilómetro que sorteará el próximo lunes 28 de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-02-at-10.26.50.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-02T15:20:22.880Z",
-   "visto": "2026-12-02T15:20:22.880Z",
    "cats": [
     "regional"
    ],
