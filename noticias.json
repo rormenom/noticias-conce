@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T09:20:22.010Z",
+ "generado": "2026-12-03T09:30:31.109Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 64,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,35 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/03/chiguayante-recibira-229-millones-para-mejorar-dos-cruces-con-semaforos-en-la-avenida-8-oriente",
+   "titulo": "Chiguayante recibirá $229 millones para mejorar dos cruces con semáforos en la avenida 8 Oriente",
+   "resumen": "La Subsecretaría de Desarrollo Regional y Administrativo (SUBDERE) del Bío Bío anunció recursos para intervenir dos cruces con semáforos en la avenida 8 Oriente, en Chiguayante. La inversión total es de unos 229 millones de pesos y busca disminuir los…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/atropello-chiguayante.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-03T09:30:31.109Z",
+   "visto": "2026-12-03T09:30:31.109Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/03/kast-promete-esfuerzos-para-tener-lista-la-infraestructura-de-los-juegos-odesur-2030-en-el-bio-bio",
+   "titulo": "Kast promete esfuerzos para tener lista la infraestructura de los Juegos Odesur 2030 en el Bío Bío",
+   "resumen": "El presidente José Antonio Kast aseguró que realizar los Juegos Odesur 2030 en la región del Bío Bío es una inversión y que se harán los esfuerzos necesarios para levantar la infraestructura que exige la competencia internacional, incluido un recinto…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/KAST-ODESUR-.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-03T09:30:31.109Z",
+   "visto": "2026-12-03T09:30:31.109Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/03/municipio-de-santa-juana-pedira-penas-mayores-a-los-5-anos-que-busca-fiscalia-por-incendio-de-2023",
    "titulo": "Municipio de Santa Juana pedirá penas mayores a los 5 años que busca Fiscalía por incendio de 2023",
@@ -1556,20 +1585,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-01T19:50:21.292Z",
    "visto": "2026-12-01T19:50:21.292Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/turismo-biobio-meta-pib-2030.html",
-   "titulo": "Biobío busca elevar aporte del turismo al PIB de 3% a 4% hacia 2030",
-   "resumen": "La iniciativa busca mejorar el acceso de emprendedores turísticos a instrumentos de financiamiento.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/07/Chile-consolida-liderazgo-mundial-en-turismo-aventura-y-Biob%C3%ADo-proyecta-auge-econ%C3%B3mico-en-el-sector2-e1784254461917.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T19:40:22.162Z",
-   "visto": "2026-12-01T19:40:22.162Z",
    "cats": [
     "regional"
    ],
