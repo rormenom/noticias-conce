@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T21:20:20.044Z",
+ "generado": "2026-12-03T21:40:22.108Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 56,
     "leidas": 1,
     "errores": 0,
     "robots": 0
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 148,
-    "leidas": 63,
+    "enlaces": 145,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -1166,10 +1166,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/02/corte-suministro-electrico-biobio.html",
-   "titulo": "Biobío: más de 112.000 clientes fueron afectados por corte de suministro eléctrico",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/07/cables-tendido-el%C3%A9ctrico-cortes-de-luz-electricidad-e1784206901626.jpg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/02/appes-chile-crisis-pymes-pesqueras-cuota-jurel.html",
+   "titulo": "Biobío: Gremio pesquero APPES alerta impactos tras acceso menor del 10% al recurso jurel",
+   "resumen": "Serían 10 empresas generadoras de alrededor de 1.800 empleos que podrían estar en riesgo. Hicieron emplazamiento al ministro de Hacienda Jorge Quiroz.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-02-at-16.16.49.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-02T21:40:24.654Z",
@@ -1180,10 +1180,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/02/appes-chile-crisis-pymes-pesqueras-cuota-jurel.html",
-   "titulo": "Biobío: Gremio pesquero APPES alerta impactos tras acceso menor del 10% al recurso jurel",
-   "resumen": "Serían 10 empresas generadoras de alrededor de 1.800 empleos que podrían estar en riesgo. Hicieron emplazamiento al ministro de Hacienda Jorge Quiroz.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-02-at-16.16.49.jpeg",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/02/corte-suministro-electrico-biobio.html",
+   "titulo": "Biobío: más de 112.000 clientes fueron afectados por corte de suministro eléctrico",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/07/cables-tendido-el%C3%A9ctrico-cortes-de-luz-electricidad-e1784206901626.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-02T21:40:24.654Z",
