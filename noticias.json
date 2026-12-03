@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T14:30:30.001Z",
+ "generado": "2026-12-03T14:40:21.608Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -62,9 +62,8 @@
     "paginas": 4,
     "enlaces": 152,
     "leidas": 65,
-    "errores": 1,
-    "robots": 0,
-    "ultimoError": "HTTP 404 (https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/03/voluntariado-de-loreal-groupe-chile-rescata-mas-de-1-000-m%c2%b2-y-apoya-educacion-tecnica-en-san-bernardo.shtml)"
+    "errores": 0,
+    "robots": 0
    }
   },
   {
@@ -82,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/final-copa-chile-concepcion-ester-roa.html",
+   "titulo": "¿Final de Copa Chile en Concepción?: ANFP oficializa requerimiento para utilizar Ester Roa",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/colocolo-udechile-en-collao.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T14:40:21.608Z",
+   "visto": "2026-12-03T14:40:21.608Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/03/anfp-avanza-por-estadio-de-concepcion-ante-esperada-final-con-superclasico-en-copa-chile.shtml",
    "titulo": "ANFP avanza por estadio de Concepción ante \"esperada\" final con Superclásico en Copa Chile",
