@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-03T18:10:20.912Z",
+ "generado": "2026-12-03T18:20:21.266Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 146,
-    "leidas": 66,
+    "enlaces": 145,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/03/quiroz-dice-que-ahora-hay-senales-de-recuperacion-economica-pese-a-posible-cierre-de-2026-en-rojo",
+   "titulo": "En EREDE: ministro Quiroz anuncia señales de recuperación económica, aunque 2026 podría terminar con cifras negativas",
+   "resumen": "El ministro de Hacienda, Jorge Quiroz, asistió a la nueva edición del Encuentro Regional de la Empresa (EREDE) 2026, realizada en la región del Bío Bío. En su presentación de cierre del encuentro, el titular de las finanzas públicas afirmó que los indicios de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/quiroz-dice-que-_ahora_-hay-senales-de-recuperacion-economica-pese-a-posible-caida-en-2026.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-03T18:20:21.266Z",
+   "visto": "2026-12-03T18:20:21.266Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/santi-gomez-hay-que-bajarles-el-goleo-vienen-de-promediar-90-puntos.html",
    "titulo": "Santi Gómez: “Hay que bajarles el goleo, vienen de promediar 90 puntos”",
@@ -1557,20 +1571,6 @@
    "visto": "2026-12-02T12:10:23.706Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/02/en-vivo-vuelta-ciclista-biobio-2026-tvu.html",
-   "titulo": "Sigue en vivo la Vuelta Ciclista Internacional del Biobío 2026 por las pantallas de TVU",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/transmision-en-vivo-vuelta-ciclista-biobio-2026-tvu-2.png",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-02T12:10:23.706Z",
-   "visto": "2026-12-02T12:10:23.706Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
