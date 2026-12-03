@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T17:20:20.936Z",
+ "generado": "2026-12-03T18:00:32.674Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 148,
-    "leidas": 64,
+    "enlaces": 147,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -3144,21 +3144,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/11/28/festival-santiago-wild-desplegara-inedita-version-udec-exhibiciones-films-reflexion-cientifica.html",
-   "titulo": "Festival Santiago Wild desplegará inédita versión en la UdeC con exhibiciones de films y reflexión científica",
-   "resumen": "La cita, que fusiona proyecciones de documentales y cortos con conversatorios con expertos científicos, se realizará por primera vez en Concepción este 30 de noviembre desde las 14.00 horas en el Auditorio de Humanidades y Arte de la Universidad de…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Pumas-de-la-Estepa.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-28T18:00:31.372Z",
-   "visto": "2026-11-28T18:00:31.372Z",
-   "cats": [
-    "cultura",
-    "tecnologia"
    ],
    "local": true
   }
