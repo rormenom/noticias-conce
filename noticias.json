@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T09:10:22.040Z",
+ "generado": "2026-12-03T09:20:22.010Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 65,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,57 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 5,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/03/municipio-de-santa-juana-pedira-penas-mayores-a-los-5-anos-que-busca-fiscalia-por-incendio-de-2023",
+   "titulo": "Municipio de Santa Juana pedirá penas mayores a los 5 años que busca Fiscalía por incendio de 2023",
+   "resumen": "La Municipalidad de Santa Juana y otros querellantes presentarán una acusación particular para pedir penas mayores a las que solicitó la Fiscalía por el incendio forestal de Santa Ana, ocurrido en 2023. Así lo informó Radio Bío Bío. El Ministerio Público pide…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/megaincendio-santa-ana.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-03T09:20:22.010Z",
+   "visto": "2026-12-03T09:20:22.010Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/03/doce-familias-siguen-en-la-toma-villa-el-eden-de-curanilahue-pese-a-la-inminente-orden-de-desalojo",
+   "titulo": "Doce familias siguen en la toma Villa El Edén de Curanilahue pese a la inminente orden de desalojo",
+   "resumen": "Doce familias continúan viviendo en la toma Villa El Edén, en Curanilahue, en el sector conocido como La Colcha, aunque la orden de desalojo está cerca. Así lo informó la Delegación Presidencial de la Provincia de Arauco. El delegado presidencial provincial,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/TOMA-CHUE-VILLA-EL-EDEN.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-03T09:20:22.010Z",
+   "visto": "2026-12-03T09:20:22.010Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.radioudec.cl/chile-recibio-la-bandera-odesur-y-da-inicio-a-los-preparativos-de-los-juegos-suramericanos-biobio-2030/",
+   "titulo": "Chile recibió la bandera ODESUR y da inicio a los preparativos de los Juegos Suramericanos Biobío 2030",
+   "resumen": "El Presidente de la República, José Antonio Kast, encabezó este […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/presidente-jose-antonio-kast-recibe-bandera-odesur-y-da-inicio-a-los-preparativos-de-los-juegos-suramericanos-biobio-2030-2-768x512.jpg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-03T09:15:29.000Z",
+   "visto": "2026-12-03T09:20:22.010Z",
+   "cats": [
+    "deportes",
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/03/alcalde-de-coronel-y-abogado-desestiman-dudas-de-la-justicia-sobre-nombramiento-en-tribunal-municipal",
    "titulo": "Alcalde de Coronel y abogado rechazan cuestionamientos judiciales al nombramiento en tribunal municipal",
@@ -1571,20 +1615,6 @@
    "visto": "2026-12-01T19:20:21.688Z",
    "cats": [
     "cultura",
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/aire-acondicionado-consumo-biobio.html",
-   "titulo": "Verano: llaman a revisar certificación SEC de ventiladores y aire acondicionado",
-   "resumen": "Recomiendan utilizar el aire acondicionado entre 24 y 26 grados para reducir el consumo.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/6.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T19:10:23.603Z",
-   "visto": "2026-12-01T19:10:23.603Z",
-   "cats": [
     "regional"
    ],
    "local": true
