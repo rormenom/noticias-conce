@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T18:50:20.175Z",
+ "generado": "2026-12-03T19:00:29.476Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 143,
-    "leidas": 66,
+    "enlaces": 144,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/fernandez-vial-rebajan-sancion-un-ano.html",
+   "titulo": "Fernández Vial: rebajan sanción a un año, pero agotarán instancias para competir en 2027",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Fern%C3%A1ndez-Vial-e1795732102452.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T19:00:29.476Z",
+   "visto": "2026-12-03T19:00:29.476Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/03/municipalidad-de-santa-juana-cuestiona-bajas-penas-solicitadas-por-fiscalia-por-incendio-de-2023.shtml",
    "titulo": "Municipalidad de Santa Juana cuestiona bajas penas solicitadas por Fiscalía por incendio de 2023",
