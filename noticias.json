@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T15:50:22.633Z",
+ "generado": "2026-12-03T16:00:33.260Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 150,
-    "leidas": 66,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,56 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 4,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/vuelta-al-biobio-teatro-ciclismo.html",
+   "titulo": "Vuelta al Biobío: frente al teatro y otra vez con líder chileno",
+   "resumen": "Segunda etapa de la Vuelta Ciclista estuvo marcada por los inconvenientes en el camino, cerca de los dos kilómetros finales, y la arremetida de Cristóbal Baeza para quedarse con el primer lugar.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-43.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T16:00:33.260Z",
+   "visto": "2026-12-03T16:00:33.260Z",
+   "cats": [
+    "deportes",
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/03/pago-electronico-en-el-gran-concepcion-debuta-con-fallas-en-validadores-y-problemas-con-pase-escolar",
+   "titulo": "Pago electrónico debuta en el Gran Concepción con fallas en validadores y dificultades para usar el pase escolar",
+   "resumen": "El nuevo sistema de pago electrónico del transporte público del Gran Concepción comenzó a operar con fallas en algunos validadores y problemas para pagar con el pase escolar. En las primeras horas, pasajeros y conductores informaron dificultades para usar las…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-32.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-03T16:00:33.260Z",
+   "visto": "2026-12-03T16:00:33.260Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/03/nina-de-un-ano-y-10-meses-queda-grave-tras-ser-atropellada-accidentalmente-por-su-padre-en-mulchen",
+   "titulo": "Niña de un año y 10 meses queda grave tras ser atropellada accidentalmente por su padre en Mulchén",
+   "resumen": "La menor fue trasladada de urgencia al Hospital de Los Ángeles debido a la gravedad de sus lesiones. El conductor quedó apercibido a la espera de nuevas diligencias investigativas. Una niña de un año y 10 meses resultó con lesiones de carácter grave tras ser…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/images-4.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-03T16:00:33.260Z",
+   "visto": "2026-12-03T16:00:33.260Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/03/pago-electronico-en-el-gran-concepcion-debuta-con-fallas-en-validadores-y-problemas-con-pase-escolar.shtml",
    "titulo": "Pago electrónico en el Gran Concepción debuta con fallas en validadores y problemas con pase escolar",
@@ -2028,20 +2071,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/01/basquetbol-femenino-udec-avanzo-con-comodidad-y-va-en-semis-contra-leones.html",
-   "titulo": "Básquetbol femenino UdeC avanzó con comodidad y va en semis contra Leones",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/basket-UdeC-Femenino.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T11:50:21.243Z",
-   "visto": "2026-12-01T11:50:21.243Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/01/version-2027-conce-a-mil-traera-destacados-montajes-nacionales-e-internacionales.html",
    "titulo": "Versión 2027 de Conce a Mil traerá destacados montajes nacionales e internacionales",
    "resumen": "“Mi madre nada”, “Antígona del Pueblo Pez”, “Parque Nacional”, “31 Minutos: Romeo y Julieta” y el pasacalle “Mi amigo Ptero”, serán las propuestas escénicas de la extensión número 16 de Teatro a Mil en nuestra Región que llevará por nombre “Lo vas a vivir”,…",
@@ -2052,6 +2081,20 @@
    "visto": "2026-12-01T11:50:21.243Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/01/basquetbol-femenino-udec-avanzo-con-comodidad-y-va-en-semis-contra-leones.html",
+   "titulo": "Básquetbol femenino UdeC avanzó con comodidad y va en semis contra Leones",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/basket-UdeC-Femenino.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-01T11:50:21.243Z",
+   "visto": "2026-12-01T11:50:21.243Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
