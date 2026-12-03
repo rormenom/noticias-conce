@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T22:30:33.271Z",
+ "generado": "2026-12-03T22:40:24.836Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 1,
+    "enlaces": 57,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 144,
+    "enlaces": 145,
     "leidas": 63,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/essbio-mide-la-aplicacion-que-permite-recibir-alertas-por-consumo-de-agua-potable-inusual.html",
+   "titulo": "Essbio MIDE: la aplicación que permite recibir alertas por consumo de agua potable inusual",
+   "resumen": "La sanitaria obtuvo el Premio IniciativaMayor, de SelloMayor e ICARE y el Reconocimiento a la Innovación en Gestión Sustentable (RIGS), de la Cámara Chileno Británica de Comercio por su App Essbio MIDE y la funcionalidad Mensaje Vital, que permite alertar…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/DSC_0448.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T22:40:24.836Z",
+   "visto": "2026-12-03T22:40:24.836Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/03/tras-recurso-de-reconsideracion-anfa-reduce-sancion-a-fernandez-vial-a-un-ano-y-club-alista-apelacion",
    "titulo": "ANFA rebaja a un año la sanción de Fernández Vial tras reconsideración: el club prepara una apelación",
@@ -1558,20 +1572,6 @@
    "visto": "2026-12-02T16:10:24.380Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/02/detienen-a-padre-acusado-de-apunalar-a-su-hijo-de-12-anos-en-cerro-manquimavida-de-chiguayante",
-   "titulo": "Detienen a padre acusado de apuñalar a su hijo de 12 años en cerro Manquimávida de Chiguayante",
-   "resumen": "Un presunto parricidio frustrado quedó al descubierto durante la mañana de este miércoles en la comuna de Chiguayante, luego de que equipos de emergencia encontraran a un niño de 12 años con múltiples heridas cortopunzantes en el cerro Manquimávida. Su padre…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ahora-c9.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-02T16:10:24.380Z",
-   "visto": "2026-12-02T16:10:24.380Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
