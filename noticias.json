@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-03T19:20:21.603Z",
+ "generado": "2026-12-03T19:30:25.652Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -62,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 144,
-    "leidas": 66,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +81,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/biobio-deficit-suelo-habitacional-brecha-viviendas.html",
+   "titulo": "Déficit de suelo habitacional: estudio advierte que Biobío posee la segunda mayor brecha del país",
+   "resumen": "El informe cifra en casi 10 mil las viviendas nuevas que no tendrían cobertura potencial en la región y advierte dificultades para habilitar terrenos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/deficit-habitacional-suelos-gran-concepcion.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T19:30:25.652Z",
+   "visto": "2026-12-03T19:30:25.652Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/03/formalizan-a-hombre-que-insulto-y-golpeo-a-su-madre-de-77-anos-quedo-con-prohibicion-de-acercarse.shtml",
+   "titulo": "Formalizan a hombre que insultó y golpeó a su madre de 77 años: quedó con prohibición de acercarse",
+   "resumen": "Un hombre fue formalizado por agredir físicamente a su madre, de 77 años, en la comuna de Los Ángeles, región...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7041871-detenido-secuestro-empresario-rancagua.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-03T19:27:31.000Z",
+   "visto": "2026-12-03T19:30:25.652Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/03/efe-logistica-piloto-ferroviario-biobio-neuquen.html",
    "titulo": "Mesa Comex Biobío impulsa piloto ferroviario que conectará el Biobío, Araucanía y Neuquén",
@@ -241,10 +268,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/ciudad-en-juego-planificacion-urbana-minvu.html",
-   "titulo": "“Ciudad en Juego”: innovador tablero de mesa convierte a la comunidad en planificadores urbanos",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-03-at-12.38.23-PM.jpeg",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/carnaval-talcahuano-2026-ultimas-jornadas-zumbale-primo.html",
+   "titulo": "Carnaval de Talcahuano prepara cierre con recorrido por Los Cerros y show de Zúmbale Primo",
+   "resumen": "La celebración por los 262 años de la comuna puerto finalizará este sábado 5 de diciembre con una actividad frente al Coliseo La Tortuga, donde también se premiará a la Reina del Carnaval y a la murga ganadora de esta edición.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/carnaval-talcahuano-2026-ultimas-jornadas-9-e1796314665498.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-03T16:30:26.556Z",
@@ -255,10 +282,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/carnaval-talcahuano-2026-ultimas-jornadas-zumbale-primo.html",
-   "titulo": "Carnaval de Talcahuano prepara cierre con recorrido por Los Cerros y show de Zúmbale Primo",
-   "resumen": "La celebración por los 262 años de la comuna puerto finalizará este sábado 5 de diciembre con una actividad frente al Coliseo La Tortuga, donde también se premiará a la Reina del Carnaval y a la murga ganadora de esta edición.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/carnaval-talcahuano-2026-ultimas-jornadas-9-e1796314665498.jpg",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/ciudad-en-juego-planificacion-urbana-minvu.html",
+   "titulo": "“Ciudad en Juego”: innovador tablero de mesa convierte a la comunidad en planificadores urbanos",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-03-at-12.38.23-PM.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-03T16:30:26.556Z",
@@ -1558,20 +1585,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/02/vecinos-fueron-parte-del-primer-monitoreo-participativo-de-fauna-ictica-y-calidad-del-agua-del-embalse-angostura/",
-   "titulo": "Vecinos fueron parte del primer Monitoreo Participativo de fauna íctica y calidad del agua del Embalse Angostura",
-   "resumen": "Dirigentes de organizaciones territoriales y funcionales de Quilaco y Santa Bárbara fueron parte de un trabajo en terreno que, junto a científicos de la Universidad de Concepción y profesionales de la empresa Colbún, les permitió conocer cómo se estudia el…",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/vecinos-colbun--300x169.jpg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-02T13:54:46.000Z",
-   "visto": "2026-12-02T14:00:34.353Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
