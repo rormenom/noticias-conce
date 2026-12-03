@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T21:10:21.490Z",
+ "generado": "2026-12-03T21:20:20.044Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 144,
+    "enlaces": 148,
     "leidas": 63,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/03/al-menos-un-lesionado-tras-colision-con-posterior-volcamiento-en-puente-juan-pablo-ii-en-concepcion",
+   "titulo": "Una persona resulta lesionada en choque seguido de volcamiento en el puente Juan Pablo II de Concepción",
+   "resumen": "La tarde de este miércoles se produjo un accidente de tránsito en el Puente Juan Pablo II en Concepción. Se reportaría una persona lesionada. Las causas del hecho están siendo investigadas. Tres vehículos chocaron en dirección a San Pedro de la Paz, y uno de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/ahora-c9.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-03T21:20:20.044Z",
+   "visto": "2026-12-03T21:20:20.044Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/festival-de-musica-laguna-quinenco.html",
    "titulo": "Laguna Quiñenco: organización de festival de música genera preocupación por afectación a ecosistemas",
@@ -1539,20 +1553,6 @@
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-02-at-11.03.57-e1796225733919.jpeg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
-   "fecha": "2026-12-02T15:50:21.936Z",
-   "visto": "2026-12-02T15:50:21.936Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/02/chiguayante-obras-cruces-viales-semaforos.html",
-   "titulo": "Chiguayante: anuncian obras para mejorar cruces viales y normalizar semáforos",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-02-at-12.18.37-PM.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-02T15:50:21.936Z",
    "visto": "2026-12-02T15:50:21.936Z",
    "cats": [
