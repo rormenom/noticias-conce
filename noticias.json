@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T19:50:20.494Z",
+ "generado": "2026-12-03T20:00:31.782Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 3,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 142,
-    "leidas": 62,
+    "enlaces": 145,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -74,27 +74,13 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/03/mop-biobio-cortafuegos-prevencion-incendios-rutas.html",
-   "titulo": "MOP interviene 876 kilómetros de rutas del Biobío para prevenir incendios forestaltes",
-   "resumen": "Las labores, ejecutadas por la Dirección de Vialidad y sociedades concesionarias durante 2026, registran un 75% de avance y buscan reducir los riesgos de propagación de incendios, proteger a las comunidades y mantener la seguridad y conectividad vial de la…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/roce-2.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T19:50:20.494Z",
-   "visto": "2026-12-03T19:50:20.494Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/03/plan-piloto-concepcion-bid-exportacion-servicios.html",
    "titulo": "Ministro Quiroz anuncia crédito tributario de 20% para regiones y plan piloto en Concepción",
@@ -107,6 +93,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/03/mop-biobio-cortafuegos-prevencion-incendios-rutas.html",
+   "titulo": "MOP interviene 876 kilómetros de rutas del Biobío para prevenir incendios forestaltes",
+   "resumen": "Las labores, ejecutadas por la Dirección de Vialidad y sociedades concesionarias durante 2026, registran un 75% de avance y buscan reducir los riesgos de propagación de incendios, proteger a las comunidades y mantener la seguridad y conectividad vial de la…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/roce-2.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T19:50:20.494Z",
+   "visto": "2026-12-03T19:50:20.494Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -368,20 +368,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/oro-para-seguel-y-bronce-para-noelia-en-sudamericano-de-ecuador.html",
-   "titulo": "Oro para Seguel y bronce para Noelia en Sudamericano de Ecuador",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/walter-seguel.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T16:10:22.338Z",
-   "visto": "2026-12-03T16:10:22.338Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/operacion-alcatraz-allanamientos-biobio.html",
    "titulo": "Red de corrupción en Colina II alcanza al Biobío: confirman allanamientos en diversas comunas de la región",
    "resumen": "Desde el Biobío se señaló que los procedimientos en la zona siguen en desarrollo.",
@@ -392,6 +378,20 @@
    "visto": "2026-12-03T16:10:22.338Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/oro-para-seguel-y-bronce-para-noelia-en-sudamericano-de-ecuador.html",
+   "titulo": "Oro para Seguel y bronce para Noelia en Sudamericano de Ecuador",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/walter-seguel.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T16:10:22.338Z",
+   "visto": "2026-12-03T16:10:22.338Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -1559,14 +1559,14 @@
    "local": true
   },
   {
-   "url": "https://www.radioudec.cl/penco-recurrira-al-tribunal-ambiental-para-impugnar-aprobacion-del-proyecto-de-tierras-raras/",
-   "titulo": "Penco recurrirá al Tribunal Ambiental para impugnar aprobación del proyecto de tierras raras",
-   "resumen": "El Comité de Ministros resolvió mantener la calificación ambiental favorable […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/Foto_01-1-1-768x576.jpeg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-02T14:57:02.000Z",
-   "visto": "2026-12-02T15:00:34.765Z",
+   "url": "https://www.tvu.cl/prensa/2026/12/02/elige-la-udec-y-lidera-el-cambio-hacia-un-futuro-sustentable.html",
+   "titulo": "Elige la UdeC y lidera el cambio hacia un futuro sustentable",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/02/Campus-Naturaleza-UdeC-comienza-proceso-de-restauraci%C3%B3n-ecol%C3%B3gica-en-cinco-hect%C3%A1reas-del-Gran-Concepci%C3%B3n-e1770329739638.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-02T15:00:00.000Z",
+   "visto": "2026-12-03T20:00:31.782Z",
    "cats": [
     "regional"
    ],
