@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T12:00:32.251Z",
+ "generado": "2026-12-03T12:30:24.731Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 3,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -47,7 +47,7 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 24,
+    "enlaces": 23,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 59,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -419,6 +419,20 @@
    "visto": "2026-12-03T08:40:25.452Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/03/mop-y-conaf-presentan-plan-de-corfafuegos-en-nuble/",
+   "titulo": "MOP y Conaf presentan Plan de Corfafuegos en Ñuble",
+   "resumen": "Se intervendrán 236 kilómetros de caminos para prevenir incendios forestales.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/conaf-mop-nuble-limpieza-ante-incendios-768x576.jpg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-03T07:15:45.000Z",
+   "visto": "2026-12-03T12:30:24.731Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1516,20 +1530,6 @@
    "visto": "2026-12-02T08:40:28.455Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/02/393-beneficiarios-en-la-region-han-recibido-el-pago-del-bono-por-formalizacion-laboral/",
-   "titulo": "393 beneficiarios en la región han recibido el pago del Bono por Formalización Laboral",
-   "resumen": "Al mes de octubre: 6 de ellos son personas participantes del programa para personas en situación de calle.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/bono-biobio-2026-768x432.jpeg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-02T07:40:07.000Z",
-   "visto": "2026-12-02T12:50:22.007Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
