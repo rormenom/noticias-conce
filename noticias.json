@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T16:10:22.338Z",
+ "generado": "2026-12-03T16:20:30.836Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 64,
+    "enlaces": 149,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -82,20 +82,6 @@
  ],
  "items": [
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/oro-para-seguel-y-bronce-para-noelia-en-sudamericano-de-ecuador.html",
-   "titulo": "Oro para Seguel y bronce para Noelia en Sudamericano de Ecuador",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/walter-seguel.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T16:10:22.338Z",
-   "visto": "2026-12-03T16:10:22.338Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/operacion-alcatraz-allanamientos-biobio.html",
    "titulo": "Red de corrupción en Colina II alcanza al Biobío: confirman allanamientos en diversas comunas de la región",
    "resumen": "Desde el Biobío se señaló que los procedimientos en la zona siguen en desarrollo.",
@@ -106,6 +92,20 @@
    "visto": "2026-12-03T16:10:22.338Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/oro-para-seguel-y-bronce-para-noelia-en-sudamericano-de-ecuador.html",
+   "titulo": "Oro para Seguel y bronce para Noelia en Sudamericano de Ecuador",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/walter-seguel.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T16:10:22.338Z",
+   "visto": "2026-12-03T16:10:22.338Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
