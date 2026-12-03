@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T16:20:30.836Z",
+ "generado": "2026-12-03T16:30:26.556Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 149,
-    "leidas": 66,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/carnaval-talcahuano-2026-ultimas-jornadas-zumbale-primo.html",
+   "titulo": "Carnaval de Talcahuano prepara cierre con recorrido por Los Cerros y show de Zúmbale Primo",
+   "resumen": "La celebración por los 262 años de la comuna puerto finalizará este sábado 5 de diciembre con una actividad frente al Coliseo La Tortuga, donde también se premiará a la Reina del Carnaval y a la murga ganadora de esta edición.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/carnaval-talcahuano-2026-ultimas-jornadas-9-e1796314665498.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T16:30:26.556Z",
+   "visto": "2026-12-03T16:30:26.556Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/ciudad-en-juego-planificacion-urbana-minvu.html",
+   "titulo": "“Ciudad en Juego”: innovador tablero de mesa convierte a la comunidad en planificadores urbanos",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-03-at-12.38.23-PM.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T16:30:26.556Z",
+   "visto": "2026-12-03T16:30:26.556Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/operacion-alcatraz-allanamientos-biobio.html",
    "titulo": "Red de corrupción en Colina II alcanza al Biobío: confirman allanamientos en diversas comunas de la región",
@@ -1146,12 +1174,12 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/02/chiguayante-obras-cruces-viales-semaforos.html",
-   "titulo": "Chiguayante: anuncian obras para mejorar cruces viales y normalizar semáforos",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-02-at-12.18.37-PM.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
+   "url": "https://www.canal9.cl/episodios/2026/12/02/penco-adelanta-la-temporada-estival-y-habilita-las-primeras-playas-aptas-para-el-bano-en-el-biobio",
+   "titulo": "Penco adelanta la temporada estival y habilita las primeras playas aptas para el baño en el Biobío",
+   "resumen": "Con una apertura anticipada respecto de la fecha oficial a nivel nacional fijada para el 15 de diciembre, la comuna de Penco habilitó las primeras playas aptas para el baño en la Región del Biobío. El despliegue considera cuatro sectores, Playa Negra,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-02-at-11.03.57-e1796225733919.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
    "fecha": "2026-12-02T15:50:21.936Z",
    "visto": "2026-12-02T15:50:21.936Z",
    "cats": [
@@ -1160,12 +1188,12 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/02/penco-adelanta-la-temporada-estival-y-habilita-las-primeras-playas-aptas-para-el-bano-en-el-biobio",
-   "titulo": "Penco adelanta la temporada estival y habilita las primeras playas aptas para el baño en el Biobío",
-   "resumen": "Con una apertura anticipada respecto de la fecha oficial a nivel nacional fijada para el 15 de diciembre, la comuna de Penco habilitó las primeras playas aptas para el baño en la Región del Biobío. El despliegue considera cuatro sectores, Playa Negra,…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-02-at-11.03.57-e1796225733919.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/02/chiguayante-obras-cruces-viales-semaforos.html",
+   "titulo": "Chiguayante: anuncian obras para mejorar cruces viales y normalizar semáforos",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-02-at-12.18.37-PM.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-02T15:50:21.936Z",
    "visto": "2026-12-02T15:50:21.936Z",
    "cats": [
@@ -1511,20 +1539,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-02T11:50:21.423Z",
    "visto": "2026-12-02T11:50:21.423Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/02/taco-kilometrico-y-molestia-de-vecinos-genera-paso-de-murgas-en-sector-brisas-del-sol-de-talcahuano",
-   "titulo": "El paso de murgas por Brisas del Sol desata críticas vecinales por un taco kilométrico en Talcahuano",
-   "resumen": "El paso de varias murgas provocó este martes por la tarde una importante congestión vehicular en el sector Brisas del Sol de Talcahuano, causando el descontento de los vecinos. La actividad se enmarcó en el carnaval de la comuna puerto, organizado con motivo…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/taco-en-talcahuano.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-02T11:40:20.338Z",
-   "visto": "2026-12-02T11:40:20.338Z",
    "cats": [
     "regional"
    ],
@@ -3116,22 +3130,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/11/28/sabor-aroma-y-textura-udec-inaugura-laboratorio-para-evaluar-nuevos-alimentos.html",
-   "titulo": "Sabor, aroma y textura: UdeC inaugura laboratorio para evaluar nuevos alimentos",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/pag-9-laboratorio-para-evaluar-nuevos-alimentos-foto-cedida.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-11-28T16:30:24.302Z",
-   "visto": "2026-11-28T16:30:24.302Z",
-   "cats": [
-    "regional",
-    "cultura",
-    "tecnologia"
    ],
    "local": true
   }
