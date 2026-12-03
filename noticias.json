@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-03T11:40:23.051Z",
+ "generado": "2026-12-03T11:50:20.920Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -34,8 +35,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 6,
+    "enlaces": 56,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +49,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 24,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +61,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
+    "enlaces": 153,
     "leidas": 59,
     "errores": 0,
     "robots": 0
@@ -74,7 +75,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 4,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
@@ -82,12 +83,12 @@
  ],
  "items": [
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/03/vuelta-biobio-2026-etapa-2-transmision-tvu.html",
-   "titulo": "Sigue en vivo la Etapa 2 de la Vuelta Ciclista Internacional del Biobío 2026: el pelotón une Concepción, Tomé y Rafael",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/francisco-kotsakis-e1796297553803.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/vuelta-biobio-2026-etapa-2-cortes-transito-rutas.html",
+   "titulo": "Vuelta Ciclista del Biobío 2026: revisa las calles, rutas y horarios de los cortes de tránsito por la Etapa 2 este jueves",
+   "resumen": "Carabineros aplicará cortes móviles de tránsito durante el avance de la caravana.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/transmision-en-vivo-vuelta-ciclista-biobio-2026-tvu-2-1.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-03T11:40:23.051Z",
    "visto": "2026-12-03T11:40:23.051Z",
    "cats": [
@@ -96,12 +97,12 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/vuelta-biobio-2026-etapa-2-cortes-transito-rutas.html",
-   "titulo": "Vuelta Ciclista del Biobío 2026: revisa las calles, rutas y horarios de los cortes de tránsito por la Etapa 2 este jueves",
-   "resumen": "Carabineros aplicará cortes móviles de tránsito durante el avance de la caravana.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/transmision-en-vivo-vuelta-ciclista-biobio-2026-tvu-2-1.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
+   "url": "https://www.tvu.cl/prensa/2026/12/03/vuelta-biobio-2026-etapa-2-transmision-tvu.html",
+   "titulo": "Sigue en vivo la Etapa 2 de la Vuelta Ciclista Internacional del Biobío 2026: el pelotón une Concepción, Tomé y Rafael",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/francisco-kotsakis-e1796297553803.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
    "fecha": "2026-12-03T11:40:23.051Z",
    "visto": "2026-12-03T11:40:23.051Z",
    "cats": [
