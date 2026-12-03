@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-03T15:40:22.107Z",
+ "generado": "2026-12-03T15:50:22.633Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 65,
+    "enlaces": 150,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/03/pago-electronico-en-el-gran-concepcion-debuta-con-fallas-en-validadores-y-problemas-con-pase-escolar.shtml",
+   "titulo": "Pago electrónico en el Gran Concepción debuta con fallas en validadores y problemas con pase escolar",
+   "resumen": "Con inconvenientes en algunos validadores y dificultades para pagar con el pase escolar, comenzó a funcionar el nuevo sistema de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7041542-foto-contexto-nota-bbcl-32.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-03T15:43:22.000Z",
+   "visto": "2026-12-03T15:50:22.633Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/03/trabajadores-de-la-seremi-de-salud-protestan-en-concepcion-por-la-no-renovacion-de-34-contratos",
    "titulo": "Concepción: trabajadores de la Seremi de Salud protestan en la no renovación de 34 contratos",
