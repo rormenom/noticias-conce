@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T20:40:21.824Z",
+ "generado": "2026-12-03T20:50:21.967Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,11 +60,10 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 146,
-    "leidas": 62,
-    "errores": 2,
-    "robots": 0,
-    "ultimoError": "HTTP 404 (https://www.biobiochile.cl/noticias/artes-y-cultura/musica/2026/12/03/llega-al-streaming-la-biopic-de-michael-jackson-que-reunio-1-3-millones-de-espectadores-en-chile.shtml)"
+    "enlaces": 147,
+    "leidas": 63,
+    "errores": 0,
+    "robots": 0
    }
   },
   {
@@ -75,13 +74,42 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/03/diputado-alvaro-ortiz-apuesta-por-prohibir-las-plataformas-de-apuestas-online-en-chile",
+   "titulo": "Diputado Ortiz rechaza regular apuestas online y advierte sobre adicción en adolescentes en Chile",
+   "resumen": "En medio del debate legislativo por la regulación de las plataformas de apuestas online, el diputado por la región del Biobío y presidente de la Democracia Cristiana (DC), Álvaro Ortiz, manifestó su rechazo a la legalización de estos sitios, apuntando a las…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/A_UNO_1784684-e1796330838123.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-03T20:50:21.967Z",
+   "visto": "2026-12-03T20:50:21.967Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/03/al-menos-un-lesionado-tras-colision-con-posterior-volcamiento-en-puente-juan-pablo-ii-en-concepcion.shtml",
+   "titulo": "Al menos un lesionado tras colisión con posterior volcamiento en Puente Juan Pablo II en Concepción",
+   "resumen": "Un accidente de tránsito se registró la tarde de este miércoles en el Puente Juan Pablo II en Concepción, en...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7042107-ahora-288.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-03T20:40:32.000Z",
+   "visto": "2026-12-03T20:50:21.967Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/ministro-quiroz-en-erede-2026-tenemos-las-mejores-perspectivas-de-inversion-de-los-ultimos-diez-anos/",
    "titulo": "Ministro Quiroz en EREDE 2026: “Tenemos las mejores perspectivas de inversión de los últimos diez años”",
@@ -1529,34 +1557,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/02/vecinos-lirquen-crean-murales-comunitarios-tras-incendios.html",
-   "titulo": "Vecinos de Lirquén crean circuito de murales comunitarios para resignificar sus barrios tras los incendios",
-   "resumen": "Más de 60 habitantes y dirigentes de las organizaciones Antonio Varas, Vista Hermosa y Villa Miramar participaron en el proyecto.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/vecinos-lirquen-crean-murales-comunitarios-tras-incendios-2-e1796225148821.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-02T15:30:29.461Z",
-   "visto": "2026-12-02T15:30:29.461Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/02/de-dichato-a-hualqui-revista-cuadernos-a-la-mesa-recorre-iniciativas-culturales-de-la-provincia",
-   "titulo": "De Dichato a Hualqui: revista Cuadernos a la Mesa recorre iniciativas culturales de la provincia",
-   "resumen": "Este miércoles 2 de diciembre, las redes sociales de Cuadernos a la Mesa abren las puertas de su octava edición. La revista digital de educación artística de la provincia de Concepción se lanza hoy y se puede descargar gratis desde la cuenta…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Cedida-CALM-2026-Ph.-Jose-Miguel-Cid-scaled.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-02T15:30:29.461Z",
-   "visto": "2026-12-02T15:30:29.461Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
