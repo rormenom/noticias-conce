@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T09:40:20.692Z",
+ "generado": "2026-12-03T10:20:24.161Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
-    "leidas": 64,
+    "enlaces": 153,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/03/senador-van-rysselberghe-evita-definir-si-los-casinos-online-son-ilegales-y-pide-mas-debate",
+   "titulo": "Senador Van Rysselberghe evita definir si los casinos online son ilegales y pide más debate",
+   "resumen": "El senador de la UDI Enrique Van Rysselberghe evitó pronunciarse sobre si los casinos online son legales o ilegales y afirmó que es un debate que debe darse en el Congreso. El tema se ha vuelto un dolor de cabeza para el Congreso, en medio de una discusión…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/EVR.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-03T10:20:24.161Z",
+   "visto": "2026-12-03T10:20:24.161Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/escuelas-rurales-de-santa-juana-cuentan-con-agua-caliente-gracias-a-la-implementacion-de-sistemas-solares/",
    "titulo": "Escuelas rurales de Santa Juana cuentan con agua caliente gracias a la implementación de sistemas solares",
@@ -1573,20 +1588,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/01/odepa-sag-estadisticas-apicolas-polinizacion-2026.html",
-   "titulo": "Odepa y SAG publican cifras actualizadas de existencias y actividades apícolas 2026",
-   "resumen": "La actualización permite conocer la evolución de las existencias apícolas y el número de apicultores entre 2019 y 2026, con información desagregada a nivel nacional, regional y comunal.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/10/pag-14-apicultura-abejas-miel-foto-isidoro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T19:50:21.292Z",
-   "visto": "2026-12-01T19:50:21.292Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
