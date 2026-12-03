@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T13:30:27.077Z",
+ "generado": "2026-12-03T13:40:20.954Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 149,
-    "leidas": 63,
+    "enlaces": 150,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 7,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/03/ministro-de-hacienda-encabezara-cierre-de-enrede-2026-encuentro-abordara-los-desafios-economicos-del-biobio",
+   "titulo": "Ministro de Hacienda encabezará cierre de Erede 2026: encuentro abordará los desafíos económicos del Biobío",
+   "resumen": "Con la presencia del ministro de Hacienda, Jorge Quiroz, se desarrollará este jueves la versión número 38 del Encuentro Regional de Empresas (Erede), instancia que reunirá a representantes del mundo empresarial y académico en el centro de eventos SurActivo.…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-03-at-9.32.39-AM-e1796304878556.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-03T13:40:20.954Z",
+   "visto": "2026-12-03T13:40:20.954Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/03/regular-o-prohibir-van-rysselberghe-dice-que-la-udi-aun-estudia-que-hacer-con-los-casinos-online",
    "titulo": "Van Rysselberghe afirma que la UDI aún evalúa si regular o prohibir los casinos online",
@@ -1459,20 +1474,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/02/confirma-hallazgo-de-nuevos-restos-oseos-en-caso-de-hernan-carrasco-desaparecido-hace-1-ano-en-tome",
-   "titulo": "Encuentran nuevos restos óseos en la investigación por la desaparición de Hernán Carrasco en Tomé",
-   "resumen": "La Fiscalía Regional del Bío Bío confirmó que se encontraron nuevos restos óseos durante la búsqueda de Hernán Carrasco, quien desapareció hace un año en Tomé. El martes, el Ministerio Público comunicó que se hallaron restos en el sector Punta de Parra,…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/capturas-por-confirma-hallazgo-de-nuevos-restos-oseos-en-caso-de-hernan-carrasco-desaparecido-hace-1-ano-en-tome.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-02T09:00:29.058Z",
-   "visto": "2026-12-02T09:00:29.058Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
