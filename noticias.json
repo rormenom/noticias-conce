@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T13:00:36.006Z",
+ "generado": "2026-12-03T13:10:26.217Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 65,
+    "enlaces": 149,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 5,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
@@ -1054,6 +1054,20 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-02T15:00:34.765Z",
    "visto": "2026-12-02T15:00:34.765Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/02/cmpc-construccion-madera-inversion-forestal-biobio.html",
+   "titulo": "CMPC proyecta el auge de la construcción en madera y llama a fortalecer la masa forestal del Biobío",
+   "resumen": "En conversación con Diario Concepción, el vicepresidente de Operaciones Forestales de la compañía, Fernando Hasenberg, destacó las oportunidades del sector para los Juegos Panamericanos y Sudamericanos de 2030, además de la urgencia de aprobar las leyes de…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag11-casademadera-foto-corma.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T15:00:00.000Z",
+   "visto": "2026-12-03T13:10:26.217Z",
    "cats": [
     "regional"
    ],
@@ -3020,20 +3034,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/deportes/basquetbol/2026/11/28/tension-en-la-nba-un-hincha-empujo-a-luka-doncic-tras-spurs-vs-lakers-y-fue-expulsado-del-estadio.shtml",
-   "titulo": "Tensión en la NBA: un hincha empujó a Luka Doncic tras Spurs vs. Lakers y fue expulsado del estadio",
-   "resumen": "Luka Doncic, jugador de Los Ángeles Lakers, fue empujado por un espectador cuando se dirigía al vestuario tras la derrota...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7035764-nba-luka-doncic-empujon-aficionado.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-28T13:05:09.000Z",
-   "visto": "2026-11-28T13:10:20.641Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
