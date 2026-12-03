@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T14:50:22.276Z",
+ "generado": "2026-12-03T15:00:38.400Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
-    "leidas": 66,
+    "enlaces": 150,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/03/anfp-avanza-por-estadio-de-concepcion-ante-esperada-final-con-superclasico-en-copa-chile",
+   "titulo": "ANFP gestiona el estadio de Concepción ante una posible final de Copa Chile con Superclásico",
+   "resumen": "Aunque las semifinales de la Copa Chile aún se disputan con O’Higgins y Coquimbo Unido como protagonistas, crece la expectativa por una eventual final entre Colo Colo y La U. Para que se concrete ese escenario, los azules tendrán que vencer a los nortinos,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/colo-colo-vs-la-u-en-superclasico-en-anfp.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-03T15:00:38.400Z",
+   "visto": "2026-12-03T15:00:38.400Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/vecinos-de-lirquen-crean-circuito-de-murales-en-zona-afectada-por-los-incendios/",
    "titulo": "Vecinos de Lirquén crean circuito de murales en zona afectada por los incendios",
