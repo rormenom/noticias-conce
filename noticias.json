@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T10:50:21.586Z",
+ "generado": "2026-12-03T11:00:33.969Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 61,
+    "enlaces": 152,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 5,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/03/alertan-que-romanas-de-la-ruta-de-la-madera-en-bio-bio-no-funcionan-y-provocan-atochamientos",
+   "titulo": "Alertan que romanas de la Ruta de la Madera en Bío Bío no funcionan y provocan atochamientos",
+   "resumen": "Las romanas de pesaje de la ruta de la madera, en la Región del Bío Bío, no estarían operando con sus sistemas selectivos, lo que genera preocupación entre los transportistas forestales. Las romanas son balanzas donde se controla el peso de los camiones de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/PESAJE-CAMIONES-.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-03T11:00:33.969Z",
+   "visto": "2026-12-03T11:00:33.969Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/03/camion-con-semirremolque-provoco-choque-de-nueve-autos-que-dejo-un-muerto-en-los-angeles",
+   "titulo": "Camión con semirremolque provocó choque de nueve autos que dejó un muerto en Los Ángeles",
+   "resumen": "Omar Hormazábal, de 71 años, murió en un choque múltiple en el que se vieron involucrados nueve vehículos en avenida Las Industrias, al sur de Los Ángeles, entre los cruces Santa Bárbara y El Molino. El accidente ocurrió cerca de las 18:30 horas del martes.…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/08/sml-contexto.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-03T11:00:33.969Z",
+   "visto": "2026-12-03T11:00:33.969Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/03/uso-las-claves-de-su-pareja-fallecido-para-transferir-16-millones-y-fue-condenada-en-los-angeles",
    "titulo": "Usó las claves de su pareja fallecido para transferir $16 millones y fue condenada en Los Ángeles",
@@ -1520,20 +1548,6 @@
    "local": true
   },
   {
-   "url": "https://www.radioudec.cl/avion-hercules-c-130-aterrizo-en-biobio-para-fortalecer-el-combate-de-incendios-forestales/",
-   "titulo": "Avión Hércules C-130 aterrizó en Biobío para fortalecer el combate de incendios forestales",
-   "resumen": "El avión tanquero pesado Hércules C-130, dispuesto por la Corporación […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/IMG_6764-768x576.jpeg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-01T22:01:19.000Z",
-   "visto": "2026-12-01T22:10:20.799Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/01/director-del-servicio-de-proteccion-a-la-ninez-presenta-su-renuncia-al-cargo.html",
    "titulo": "Director del Servicio de Protección a la Niñez presenta su renuncia al cargo",
    "resumen": "",
@@ -1544,20 +1558,6 @@
    "visto": "2026-12-01T21:30:30.096Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/ultima-navidad-ciudad-del-nino-hualpen-campana-solidaria.html",
-   "titulo": "Última Navidad en la Ciudad del Niño de Hualpén: lanzan campaña solidaria para 12 menores",
-   "resumen": "La Ciudad del Niño de Hualpén vivirá su última Navidad antes de reubicar a sus 12 residentes. Conoce la campaña solidaria que busca acompañarlos y cómo puedes aportar.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/BASES.01_14_42_20.Imagen-fija001.jpg-e1796157432982.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T20:50:21.564Z",
-   "visto": "2026-12-01T20:50:21.564Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
