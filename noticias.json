@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-03T14:20:22.486Z",
+ "generado": "2026-12-03T14:30:30.001Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -48,7 +47,7 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 23,
+    "enlaces": 22,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -1191,6 +1190,20 @@
    "local": true
   },
   {
+   "url": "https://www.tvu.cl/prensa/2026/12/02/elige-la-udec-y-lidera-el-cambio-hacia-un-futuro-sustentable.html",
+   "titulo": "Elige la UdeC y lidera el cambio hacia un futuro sustentable",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/02/Campus-Naturaleza-UdeC-comienza-proceso-de-restauraci%C3%B3n-ecol%C3%B3gica-en-cinco-hect%C3%A1reas-del-Gran-Concepci%C3%B3n-e1770329739638.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-02T14:30:26.102Z",
+   "visto": "2026-12-02T14:30:26.102Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.tvu.cl/prensa/2026/12/02/elige-educar-docencia-udec.html",
    "titulo": "Elige educar: la importancia de la docencia en el desarrollo de la región y el país",
    "resumen": "",
@@ -1217,20 +1230,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/02/elige-la-udec-y-lidera-el-cambio-hacia-un-futuro-sustentable.html",
-   "titulo": "Elige la UdeC y lidera el cambio hacia un futuro sustentable",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/02/Campus-Naturaleza-UdeC-comienza-proceso-de-restauraci%C3%B3n-ecol%C3%B3gica-en-cinco-hect%C3%A1reas-del-Gran-Concepci%C3%B3n-e1770329739638.jpeg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-02T14:30:26.102Z",
-   "visto": "2026-12-02T14:30:26.102Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
