@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T23:10:21.917Z",
+ "generado": "2026-12-04T23:20:21.861Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 67,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/04/ivan-poduje-kast-remueve-ministro-de-vivienda.html",
+   "titulo": "Tras críticas a Dipres: Presidente Kast remueve del cargo al ministro de Vivienda, Iván Poduje",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/ivan-poduje-ministro-vivienda.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T23:20:21.861Z",
+   "visto": "2026-12-04T23:20:21.861Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/deportes/mas-deportes/2026/12/04/golpe-de-autoridad-en-ralco-john-borstelmann-conquista-la-etapa-3-de-la-vuelta-ciclista-del-bio-bio.shtml",
    "titulo": "Golpe de autoridad en Ralco: John Borstelmann conquista la Etapa 3 de la Vuelta Ciclista del Bío Bío",
@@ -2338,20 +2352,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/02/cierre-prodemu-subsecretaria-mujer-deuda.html",
-   "titulo": "“Tienen un endeudamiento muy alto”: subsecretaria de la Mujer explica el cierre de Prodemu",
-   "resumen": "La autoridad sostuvo que las deudas hacían insostenible la continuidad de la fundación y aseguró que sus usuarias podrán acceder a otros programas. También abordó la ejecución de Sala Cuna Universal.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/subsecretaria-mujer-e1796170596640.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-02T08:40:28.455Z",
-   "visto": "2026-12-02T08:40:28.455Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/02/aclara-podra-avanzar-tras-decision-del-comite-de-ministros-pero-municipio-de-penco-anuncia-acciones.html",
    "titulo": "Aclara podrá avanzar tras decisión del Comité de Ministros, pero municipio de Penco anuncia acciones",
    "resumen": "La iniciativa contempla una inversión de US$244 millones y hasta 700 empleos en operación.",
@@ -2377,6 +2377,20 @@
    "visto": "2026-12-02T08:40:28.455Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/02/cierre-prodemu-subsecretaria-mujer-deuda.html",
+   "titulo": "“Tienen un endeudamiento muy alto”: subsecretaria de la Mujer explica el cierre de Prodemu",
+   "resumen": "La autoridad sostuvo que las deudas hacían insostenible la continuidad de la fundación y aseguró que sus usuarias podrán acceder a otros programas. También abordó la ejecución de Sala Cuna Universal.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/subsecretaria-mujer-e1796170596640.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-02T08:40:28.455Z",
+   "visto": "2026-12-02T08:40:28.455Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
@@ -3501,20 +3515,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-11-29T23:26:56.000Z",
    "visto": "2026-11-29T23:30:22.790Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/11/29/un-tiempo-le-basto-la-u-goleo-a-deportes-concepcion-y-se-quedo-con-chile-2-de-copa-libertadores-2027",
-   "titulo": "La U venció con goleada a Deportes Concepción y aseguró el cupo Chile 2 para la Libertadores 2027",
-   "resumen": "La U necesitó apenas 45 minutos para sellar una categórica victoria. En su visita al Estadio Ester Roa Rebolledo, goleó 1-5 a Deportes Concepción y cumplió su principal meta de la temporada: clasificar a la Copa Libertadores 2027 como Chile 2. Frente a más de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/la-u-goleo-a-deportes-concepcion.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-11-29T23:20:23.625Z",
-   "visto": "2026-11-29T23:20:23.625Z",
    "cats": [
     "deportes"
    ],
