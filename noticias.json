@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T21:30:24.821Z",
+ "generado": "2026-12-04T21:50:20.047Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 3,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/hermanos-antihuen-agresion-carcel.html",
+   "titulo": "Agreden en la cárcel a los hermanos Antihuén, condenados por triple homicidio a carabineros en Cañete",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-11.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T21:50:20.047Z",
+   "visto": "2026-12-04T21:50:20.047Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/04/un-estadio-menos-dpr-del-bio-bio-rechaza-solicitud-de-anfp-de-llevar-final-de-copa-chile-al-ester-roa",
    "titulo": "Un estadio menos: DPR del Bío Bío rechaza solicitud de ANFP de llevar final de Copa Chile al Ester Roa",
@@ -1578,20 +1592,6 @@
    "visto": "2026-12-03T16:10:22.338Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/operacion-alcatraz-allanamientos-biobio.html",
-   "titulo": "Red de corrupción en Colina II alcanza al Biobío: confirman allanamientos en diversas comunas de la región",
-   "resumen": "Desde el Biobío se señaló que los procedimientos en la zona siguen en desarrollo.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/gendarmeria.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T16:10:22.338Z",
-   "visto": "2026-12-03T16:10:22.338Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
