@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T16:30:25.766Z",
+ "generado": "2026-12-04T16:40:22.733Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 65,
+    "leidas": 67,
     "errores": 0,
     "robots": 0
    }
@@ -73,8 +73,8 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 31,
-    "leidas": 5,
+    "enlaces": 32,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -3428,20 +3428,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/29/posible-pago-de-doble-sueldo-mantiene-en-el-centro-de-la-polemica-a-seremi-del-trabajo-del-bio-bio.shtml",
-   "titulo": "Posible pago de doble sueldo mantiene en el centro de la polémica a seremi del Trabajo del Bío Bío",
-   "resumen": "Una discrepancia jurídica entre la Contraloría General de la República y la Armada de Chile mantiene bajo cuestionamiento la situación...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7036350-seremi-trabajo-bio-bio-1.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-29T16:32:12.000Z",
-   "visto": "2026-11-29T16:40:21.593Z",
-   "cats": [
-    "politica"
    ],
    "local": true
   }
