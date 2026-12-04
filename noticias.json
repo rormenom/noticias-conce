@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T19:50:23.632Z",
+ "generado": "2026-12-04T20:10:20.589Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 149,
-    "leidas": 66,
+    "enlaces": 150,
+    "leidas": 67,
     "errores": 0,
     "robots": 0
    }
@@ -897,6 +897,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/04/diputados-biobio-redes-sociales-reels.html",
+   "titulo": "Parlamentarios del Biobío fijan postura por propuesta para frenar uso de redes sociales en la Sala",
+   "resumen": "Diputados y diputadas de distintas bancadas respaldan el poner límites al uso de transmisiones en vivo durante los debates en Sala, apelando al decoro y orden legislativo, aunque persisten matices por excepciones.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/camara-diputados.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T08:40:19.648Z",
+   "visto": "2026-12-04T08:40:19.648Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/04/quiroz-anuncia-fovi-y-medidas-para-reactivar-vivienda.html",
    "titulo": "Plan piloto en Concepción: Gobierno anuncia crédito tributario de 20% para regiones",
    "resumen": "El ministro de Hacienda, Jorge Quiroz, presentó la iniciativa que busca impulsar la compra de viviendas. Esto durante su participación en Erede.",
@@ -936,20 +950,6 @@
    "visto": "2026-12-04T08:40:19.648Z",
    "cats": [
     "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/04/diputados-biobio-redes-sociales-reels.html",
-   "titulo": "Parlamentarios del Biobío fijan postura por propuesta para frenar uso de redes sociales en la Sala",
-   "resumen": "Diputados y diputadas de distintas bancadas respaldan el poner límites al uso de transmisiones en vivo durante los debates en Sala, apelando al decoro y orden legislativo, aunque persisten matices por excepciones.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/camara-diputados.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T08:40:19.648Z",
-   "visto": "2026-12-04T08:40:19.648Z",
-   "cats": [
-    "politica"
    ],
    "local": true
   },
