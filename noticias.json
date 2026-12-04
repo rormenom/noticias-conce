@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T09:20:24.064Z",
+ "generado": "2026-12-04T10:30:23.982Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 145,
-    "leidas": 60,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/04/empleo-fuga-de-profesionales-y-ley-de-incendios-los-temas-del-encuentro-de-empresas-en-el-bio-bio",
+   "titulo": "Empleo, fuga de profesionales y ley de incendios: los temas del encuentro de empresas en el Bío Bío",
+   "resumen": "El ministro de Hacienda, Jorge Quiroz, intervino con una exposición corta sobre el rumbo económico de Chile en el Encuentro Regional de Empresas (EREDE) 2026, realizado en el Bío Bío. Terminada su charla, abandonó el lugar sin hablar con periodistas ni…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/EREDE.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-04T10:30:23.982Z",
+   "visto": "2026-12-04T10:30:23.982Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/04/ministro-quiroz-llega-tarde-a-erede-en-el-bio-bio-y-se-retira-por-la-cocina-sin-hablar-con-la-prensa",
    "titulo": "Ministro Quiroz llega tarde a EREDE en el Bío Bío y se retira por la cocina sin hablar con la prensa",
@@ -1572,20 +1586,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-02T18:30:29.945Z",
    "visto": "2026-12-02T18:30:29.945Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/02/55632/",
-   "titulo": "Ñuble supera el promedio nacional en avance de la encuesta Casen 2026",
-   "resumen": "Y alcanza un 39,5% de cobertura.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/gore-ñuble-avance-casen-2026-768x512.jpeg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-02T18:29:09.000Z",
-   "visto": "2026-12-02T19:30:27.017Z",
    "cats": [
     "regional"
    ],
