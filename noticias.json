@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T11:30:31.690Z",
+ "generado": "2026-12-04T11:40:20.624Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 56,
     "leidas": 1,
     "errores": 0,
     "robots": 0
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 141,
+    "enlaces": 142,
     "leidas": 62,
     "errores": 0,
     "robots": 0
@@ -333,6 +333,20 @@
    "fuenteId": "conquistador",
    "fecha": "2026-12-04T07:14:50.000Z",
    "visto": "2026-12-04T11:30:31.690Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/04/realizaran-operativo-masivo-de-entrega-de-tag-en-centro-comercial-de-chillan/",
+   "titulo": "Realizarán operativo masivo de entrega de TAG en centro comercial de Chillan",
+   "resumen": "Previo a vacaciones de verano. la instancia está programada entre el 7 y el 18 de diciembre.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/dispositivo-TAG-vivo-Outlet-Chillan-768x432.png",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-04T07:00:25.000Z",
+   "visto": "2026-12-04T11:40:20.624Z",
    "cats": [
     "regional"
    ],
@@ -1069,12 +1083,12 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/vuelta-biobio-2026-etapa-2-cortes-transito-rutas.html",
-   "titulo": "Vuelta Ciclista del Biobío 2026: revisa las calles, rutas y horarios de los cortes de tránsito por la Etapa 2 este jueves",
-   "resumen": "Carabineros aplicará cortes móviles de tránsito durante el avance de la caravana.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/transmision-en-vivo-vuelta-ciclista-biobio-2026-tvu-2-1.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
+   "url": "https://www.tvu.cl/prensa/2026/12/03/vuelta-biobio-2026-etapa-2-transmision-tvu.html",
+   "titulo": "Sigue en vivo la Etapa 2 de la Vuelta Ciclista Internacional del Biobío 2026: el pelotón une Concepción, Tomé y Rafael",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/francisco-kotsakis-e1796297553803.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
    "fecha": "2026-12-03T11:40:23.051Z",
    "visto": "2026-12-03T11:40:23.051Z",
    "cats": [
@@ -1083,12 +1097,12 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/03/vuelta-biobio-2026-etapa-2-transmision-tvu.html",
-   "titulo": "Sigue en vivo la Etapa 2 de la Vuelta Ciclista Internacional del Biobío 2026: el pelotón une Concepción, Tomé y Rafael",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/francisco-kotsakis-e1796297553803.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/vuelta-biobio-2026-etapa-2-cortes-transito-rutas.html",
+   "titulo": "Vuelta Ciclista del Biobío 2026: revisa las calles, rutas y horarios de los cortes de tránsito por la Etapa 2 este jueves",
+   "resumen": "Carabineros aplicará cortes móviles de tránsito durante el avance de la caravana.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/transmision-en-vivo-vuelta-ciclista-biobio-2026-tvu-2-1.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-03T11:40:23.051Z",
    "visto": "2026-12-03T11:40:23.051Z",
    "cats": [
@@ -1545,20 +1559,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-02T21:40:24.654Z",
    "visto": "2026-12-02T21:40:24.654Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/02/regata-de-botes-dragon-san-pedro-de-la-paz-alerta-sobre-el-riesgo-de-recurrencia-de-cancer-mamario",
-   "titulo": "Regata de Botes Dragón en San Pedro de la Paz busca visibilizar la recurrencia del cáncer de mama",
-   "resumen": "La actividad reunió a numerosos integrantes de la comunidad en una charla para crear conciencia sobre la posibilidad de que el cáncer de mama reaparezca. También convocó, por primera vez, a Dragonas por un Lazo, de Santiago; Remadoras Rosas, de San Pedro de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/remo-novartis.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-02T21:30:26.535Z",
-   "visto": "2026-12-02T21:30:26.535Z",
    "cats": [
     "regional"
    ],
