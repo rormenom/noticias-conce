@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T13:40:21.529Z",
+ "generado": "2026-12-04T13:50:21.608Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 142,
-    "leidas": 61,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,42 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 35,
-    "leidas": 6,
+    "enlaces": 34,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/04/mellado-primeras-declaraciones-delegado-biobio.html",
+   "titulo": "Juan Pablo Mellado tras ser ratificado: “Ayer recibí el llamado del Presidente Kast y lo tomo con mucha responsabilidad”",
+   "resumen": "Mellado enfatizó el rol del gabinete regional durante los últimos ocho meses y comprometió una gestión marcada por el trabajo en equipo y la humildad.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/mellado-primeras-declaraciones-delegado-biobio-e1796391840748.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T13:50:21.608Z",
+   "visto": "2026-12-04T13:50:21.608Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/04/caso-hdr-corte-de-apelaciones-de-concepcion-revisa-prision-preventiva-de-dueno-de-automotora-acusado-de-estafa-reiterada",
+   "titulo": "Corte de Apelaciones de Concepción revisa prisión preventiva de dueño de automotora acusado de estafa reiterada",
+   "resumen": "Durante la mañana de este viernes, la Corte de Apelaciones de Concepción revisará la medida cautelar de prisión preventiva decretada contra Reinaldo Lara, dueño de la automotora HDR, quien permanece imputado por el delito de estafa reiterada. La revisión se…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-04-at-10.41.17-e1796392019274.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-04T13:50:21.608Z",
+   "visto": "2026-12-04T13:50:21.608Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/un-mes-despues-juan-pablo-mellado-fue-ratificado-como-delegado-presidencial-regional-del-biobio/",
    "titulo": "Un mes después: Juan Pablo Mellado fue ratificado como delegado presidencial regional del Biobío",
@@ -1548,20 +1576,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/02/hombre-tenia-doble-vida-condenan-a-mujer-por-hurtar-16-millones-a-conviviente-a-horas-de-su-muerte.shtml",
-   "titulo": "Hombre tenía doble vida: Condenan a mujer por hurtar $16 millones a conviviente a horas de su muerte",
-   "resumen": "Una mujer fue condenada por hurtar $16 millones desde la cuenta bancaria de su conviviente solo horas después de su...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7040827-robo-pareja-recien-fallecida-los-angeles.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-02T22:57:41.000Z",
-   "visto": "2026-12-02T23:00:30.072Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
