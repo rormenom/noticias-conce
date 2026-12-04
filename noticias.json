@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T15:10:19.334Z",
+ "generado": "2026-12-04T15:20:20.473Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
+    "enlaces": 150,
     "leidas": 64,
     "errores": 0,
     "robots": 0
@@ -73,29 +73,14 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 32,
-    "leidas": 4,
+    "enlaces": 31,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/04/admision-2027-la-udec-premia-tu-eleccion-con-becas-exclusivas-por-carrera.html",
-   "titulo": "Admisión 2027: la UdeC premia tu elección con becas exclusivas por carrera",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/04/Universidad-de-Concepci%C3%B3n-conmemora-centenario-de-sus-bibliotecas-2-e1775862960121.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-04T15:10:19.334Z",
-   "visto": "2026-12-04T15:10:19.334Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
   {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/04/admision-2027-la-udec-premia-tu-eleccion-con-becas-exclusivas-por-carrera.html",
    "titulo": "Admisión 2027: la UdeC premia tu elección con becas exclusivas por carrera",
@@ -107,6 +92,21 @@
    "visto": "2026-12-04T15:10:19.334Z",
    "cats": [
     "tecnologia",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/04/admision-2027-la-udec-premia-tu-eleccion-con-becas-exclusivas-por-carrera.html",
+   "titulo": "Admisión 2027: la UdeC premia tu elección con becas exclusivas por carrera",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/04/Universidad-de-Concepci%C3%B3n-conmemora-centenario-de-sus-bibliotecas-2-e1775862960121.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-04T15:10:19.334Z",
+   "visto": "2026-12-04T15:10:19.334Z",
+   "cats": [
+    "regional",
     "politica"
    ],
    "local": true
@@ -1192,6 +1192,20 @@
    "visto": "2026-12-03T15:00:38.400Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/03/aclara-penco-vecinos-divididos.html",
+   "titulo": "Penco se divide por proyecto de Aclara: vecinos respaldan inversión y otros advierten riesgos",
+   "resumen": "Seremi de Minería destacó el potencial productivo y de generación de empleos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-aerea-de-Penco-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T15:00:00.000Z",
+   "visto": "2026-12-04T15:20:20.473Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
