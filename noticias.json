@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T20:40:23.291Z",
+ "generado": "2026-12-04T21:00:28.919Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
+    "enlaces": 151,
     "leidas": 66,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/04/pack-de-regalo-para-mujer-3-ideas-para-sorprender-esta-navidad-con-farmacias-knop.html",
+   "titulo": "Pack de regalo para mujer: 3 ideas para sorprender esta Navidad con Farmacias Knop",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pack-de-regalo-para-mujer-3-ideas-para-sorprender-esta-navidad-con-farmacias-knop-146447.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-04T21:00:28.919Z",
+   "visto": "2026-12-04T21:00:28.919Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/transito-suspendido-por-fatal-colision-en-el-bypass-penco-lirquen-al-menos-un-fallecido-deja-accidente.html",
    "titulo": "Tránsito suspendido por fatal colisión en el bypass Penco-Lirquén: al menos un fallecido deja accidente",
@@ -1564,20 +1579,6 @@
    "cats": [
     "deportes",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/03/pago-electronico-en-el-gran-concepcion-debuta-con-fallas-en-validadores-y-problemas-con-pase-escolar",
-   "titulo": "Pago electrónico debuta en el Gran Concepción con fallas en validadores y dificultades para usar el pase escolar",
-   "resumen": "El nuevo sistema de pago electrónico del transporte público del Gran Concepción comenzó a operar con fallas en algunos validadores y problemas para pagar con el pase escolar. En las primeras horas, pasajeros y conductores informaron dificultades para usar las…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-32.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-03T16:00:33.260Z",
-   "visto": "2026-12-03T16:00:33.260Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
