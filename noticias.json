@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T08:40:19.648Z",
+ "generado": "2026-12-04T08:50:19.162Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 7,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 145,
-    "leidas": 57,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -111,6 +111,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/04/udec-alberga-las-primeras-jornadas-chilenas-de-robotica-e-inteligencia-artificial.html",
+   "titulo": "UdeC alberga las primeras Jornadas Chilenas de Robótica e Inteligencia Artificial",
+   "resumen": "Estos 3 y 4 de diciembre se realizó el evento liderada por el Departamento de Ingeniería Informática y Ciencias de la Computación y la IEEE Sección Centro y Sur de Chile.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/primer-ap%C3%A1gina.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T08:40:19.648Z",
+   "visto": "2026-12-04T08:40:19.648Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/04/diputados-biobio-redes-sociales-reels.html",
    "titulo": "Parlamentarios del Biobío fijan postura por propuesta para frenar uso de redes sociales en la Sala",
    "resumen": "Diputados y diputadas de distintas bancadas respaldan el poner límites al uso de transmisiones en vivo durante los debates en Sala, apelando al decoro y orden legislativo, aunque persisten matices por excepciones.",
@@ -149,20 +163,6 @@
    "visto": "2026-12-04T08:40:19.648Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/04/udec-alberga-las-primeras-jornadas-chilenas-de-robotica-e-inteligencia-artificial.html",
-   "titulo": "UdeC alberga las primeras Jornadas Chilenas de Robótica e Inteligencia Artificial",
-   "resumen": "Estos 3 y 4 de diciembre se realizó el evento liderada por el Departamento de Ingeniería Informática y Ciencias de la Computación y la IEEE Sección Centro y Sur de Chile.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/primer-ap%C3%A1gina.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T08:40:19.648Z",
-   "visto": "2026-12-04T08:40:19.648Z",
-   "cats": [
-    "tecnologia"
    ],
    "local": true
   },
