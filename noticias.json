@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T12:20:20.960Z",
+ "generado": "2026-12-04T13:00:35.605Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 36,
+    "enlaces": 35,
     "leidas": 6,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/04/nicolas-grau-economia-biobio-plan-fortalecimiento-quiroz.html",
+   "titulo": "Exministro Nicolás Grau: “Biobío es la Región que está más lejos de su potencial y debiera estar punteando la tabla”",
+   "resumen": "En entrevista con el programa Nuestra Pauta de Radio UdeC, el exministro de Hacienda y Economía analizó el escenario productivo del Biobío.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ministro-nicolas-grau-foto-isidoro--e1796388454656.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T13:00:35.605Z",
+   "visto": "2026-12-04T13:00:35.605Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/pronostico-tiempo-biobio-lluvia-viento-sabado.html",
    "titulo": "Sistema frontal dejará hasta 30 mm de lluvia en la cordillera del Biobío y rachas de viento de 60 km/h este sábado",
@@ -268,20 +282,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/04/udec-alberga-las-primeras-jornadas-chilenas-de-robotica-e-inteligencia-artificial.html",
-   "titulo": "UdeC alberga las primeras Jornadas Chilenas de Robótica e Inteligencia Artificial",
-   "resumen": "Estos 3 y 4 de diciembre se realizó el evento liderada por el Departamento de Ingeniería Informática y Ciencias de la Computación y la IEEE Sección Centro y Sur de Chile.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/primer-ap%C3%A1gina.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T08:40:19.648Z",
-   "visto": "2026-12-04T08:40:19.648Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/04/diputados-biobio-redes-sociales-reels.html",
    "titulo": "Parlamentarios del Biobío fijan postura por propuesta para frenar uso de redes sociales en la Sala",
    "resumen": "Diputados y diputadas de distintas bancadas respaldan el poner límites al uso de transmisiones en vivo durante los debates en Sala, apelando al decoro y orden legislativo, aunque persisten matices por excepciones.",
@@ -321,6 +321,20 @@
    "visto": "2026-12-04T08:40:19.648Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/04/udec-alberga-las-primeras-jornadas-chilenas-de-robotica-e-inteligencia-artificial.html",
+   "titulo": "UdeC alberga las primeras Jornadas Chilenas de Robótica e Inteligencia Artificial",
+   "resumen": "Estos 3 y 4 de diciembre se realizó el evento liderada por el Departamento de Ingeniería Informática y Ciencias de la Computación y la IEEE Sección Centro y Sur de Chile.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/primer-ap%C3%A1gina.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T08:40:19.648Z",
+   "visto": "2026-12-04T08:40:19.648Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
@@ -1545,20 +1559,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-02T22:24:42.000Z",
    "visto": "2026-12-02T22:30:26.419Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/02/appes-chile-crisis-pymes-pesqueras-cuota-jurel.html",
-   "titulo": "Biobío: Gremio pesquero APPES alerta impactos tras acceso menor del 10% al recurso jurel",
-   "resumen": "Serían 10 empresas generadoras de alrededor de 1.800 empleos que podrían estar en riesgo. Hicieron emplazamiento al ministro de Hacienda Jorge Quiroz.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-02-at-16.16.49.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-02T21:40:24.654Z",
-   "visto": "2026-12-02T21:40:24.654Z",
    "cats": [
     "regional"
    ],
