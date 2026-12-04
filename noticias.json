@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T20:10:20.589Z",
+ "generado": "2026-12-04T20:31:18.386Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 1,
+    "enlaces": 56,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
-    "leidas": 67,
+    "enlaces": 152,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/transito-suspendido-por-fatal-colision-en-el-bypass-penco-lirquen-al-menos-un-fallecido-deja-accidente.html",
+   "titulo": "Tránsito suspendido por fatal colisión en el bypass Penco-Lirquén: al menos un fallecido deja accidente",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Tr%C3%A1nsito-suspendido-por-fatal-colisi%C3%B3n-en-el-bypass-Penco-%E2%80%93-Lirqu%C3%A9n-al-menos-un-fallecido-deja-accidente.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T20:31:18.386Z",
+   "visto": "2026-12-04T20:31:18.386Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/brigadistas-forestales-reciben-capacitacion-en-prevencion-del-hantavirus.html",
    "titulo": "Brigadistas forestales reciben capacitación en prevención del Hantavirus",
@@ -1558,20 +1572,6 @@
    "titulo": "Pago electrónico debuta en el Gran Concepción con fallas en validadores y dificultades para usar el pase escolar",
    "resumen": "El nuevo sistema de pago electrónico del transporte público del Gran Concepción comenzó a operar con fallas en algunos validadores y problemas para pagar con el pase escolar. En las primeras horas, pasajeros y conductores informaron dificultades para usar las…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-32.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-03T16:00:33.260Z",
-   "visto": "2026-12-03T16:00:33.260Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/03/nina-de-un-ano-y-10-meses-queda-grave-tras-ser-atropellada-accidentalmente-por-su-padre-en-mulchen",
-   "titulo": "Niña de un año y 10 meses queda grave tras ser atropellada accidentalmente por su padre en Mulchén",
-   "resumen": "La menor fue trasladada de urgencia al Hospital de Los Ángeles debido a la gravedad de sus lesiones. El conductor quedó apercibido a la espera de nuevas diligencias investigativas. Una niña de un año y 10 meses resultó con lesiones de carácter grave tras ser…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/images-4.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-03T16:00:33.260Z",
