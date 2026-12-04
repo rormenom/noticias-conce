@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T19:40:20.324Z",
+ "generado": "2026-12-04T19:50:23.632Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
+    "enlaces": 57,
     "leidas": 2,
     "errores": 0,
     "robots": 0
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 148,
+    "enlaces": 149,
     "leidas": 66,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/brigadistas-forestales-reciben-capacitacion-en-prevencion-del-hantavirus.html",
+   "titulo": "Brigadistas forestales reciben capacitación en prevención del Hantavirus",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Brigadistas-forestales-reciben-capacitaci%C3%B3n-en-prevenci%C3%B3n-del-Hantavirus.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T19:50:23.632Z",
+   "visto": "2026-12-04T19:50:23.632Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/04/festival-cafeyna-segunda-version-penquista-plaza-bicentenario-musica-local-cafe.html",
    "titulo": "Festival Cafeyna desplegará segunda versión penquista fusionando música local con iniciativas del rubro cafetero",
@@ -1182,6 +1196,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/03/mop-biobio-cortafuegos-prevencion-incendios-rutas.html",
+   "titulo": "MOP interviene 876 kilómetros de rutas del Biobío para prevenir incendios forestaltes",
+   "resumen": "Las labores, ejecutadas por la Dirección de Vialidad y sociedades concesionarias durante 2026, registran un 75% de avance y buscan reducir los riesgos de propagación de incendios, proteger a las comunidades y mantener la seguridad y conectividad vial de la…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/roce-2.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T19:50:20.494Z",
+   "visto": "2026-12-03T19:50:20.494Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/03/plan-piloto-concepcion-bid-exportacion-servicios.html",
    "titulo": "Ministro Quiroz anuncia crédito tributario de 20% para regiones y plan piloto en Concepción",
    "resumen": "Durante su exposición en EREDE 2026, el ministro de Hacienda, Jorge Quiroz, detalló un crédito tributario de 20% a las remuneraciones para empresas exportadoras de servicios que inviertan en regiones —frente al 15% de Santiago— y confirmó el inicio de una…",
@@ -1193,20 +1221,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/03/mop-biobio-cortafuegos-prevencion-incendios-rutas.html",
-   "titulo": "MOP interviene 876 kilómetros de rutas del Biobío para prevenir incendios forestaltes",
-   "resumen": "Las labores, ejecutadas por la Dirección de Vialidad y sociedades concesionarias durante 2026, registran un 75% de avance y buscan reducir los riesgos de propagación de incendios, proteger a las comunidades y mantener la seguridad y conectividad vial de la…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/roce-2.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T19:50:20.494Z",
-   "visto": "2026-12-03T19:50:20.494Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -1562,20 +1576,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-03T16:00:33.260Z",
    "visto": "2026-12-03T16:00:33.260Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/03/pago-electronico-en-el-gran-concepcion-debuta-con-fallas-en-validadores-y-problemas-con-pase-escolar.shtml",
-   "titulo": "Pago electrónico en el Gran Concepción debuta con fallas en validadores y problemas con pase escolar",
-   "resumen": "Con inconvenientes en algunos validadores y dificultades para pagar con el pase escolar, comenzó a funcionar el nuevo sistema de...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7041542-foto-contexto-nota-bbcl-32.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-03T15:43:22.000Z",
-   "visto": "2026-12-03T15:50:22.633Z",
    "cats": [
     "regional"
    ],
@@ -3517,21 +3517,6 @@
    "visto": "2026-11-29T21:30:25.734Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/11/29/gustavo-meza-y-su-huella-en-el-teatro-de-la-universidad-de-concepcion-el-legado-de-un-maestro-de-las-tablas.html",
-   "titulo": "Gustavo Meza y su huella en el Teatro de la Universidad de Concepción: el legado de un maestro de las tablas",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/Gustavo-Meza-Teatro-a-Mil.jpeg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-11-29T19:50:22.950Z",
-   "visto": "2026-11-29T19:50:22.950Z",
-   "cats": [
-    "regional",
-    "cultura"
    ],
    "local": true
   }
