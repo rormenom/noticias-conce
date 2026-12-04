@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T21:20:19.389Z",
+ "generado": "2026-12-04T21:30:24.821Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 67,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 2,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/04/un-estadio-menos-dpr-del-bio-bio-rechaza-solicitud-de-anfp-de-llevar-final-de-copa-chile-al-ester-roa",
+   "titulo": "Un estadio menos: DPR del Bío Bío rechaza solicitud de ANFP de llevar final de Copa Chile al Ester Roa",
+   "resumen": "La final de la Copa Chile 2026 no se jugará en el Estadio Ester Roa Rebolledo de Concepción. Las autoridades de la Región del Bío Bío rechazaron la solicitud de la Asociación Nacional de Fútbol Profesional (ANFP) para ocupar el recinto el domingo 13 de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/tomsonbrass-7.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-04T21:30:24.821Z",
+   "visto": "2026-12-04T21:30:24.821Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/04/un-estadio-menos-dpr-del-bio-bio-rechaza-solicitud-de-anfp-de-llevar-final-de-copa-chile-al-ester-roa.shtml",
    "titulo": "Un estadio menos: DPR del Bío Bío rechaza solicitud de ANFP de llevar final de Copa Chile al Ester Roa",
@@ -3532,20 +3546,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/universidad-de-chile/2026/11/29/hinchas-de-la-u-se-infiltraron-en-partido-ante-concepcion-duelo-se-autorizo-solo-con-publico-local.shtml",
-   "titulo": "Hinchas de La U se infiltraron en partido ante Concepción: duelo se autorizó solo con público local",
-   "resumen": "Más de dos mil hinchas de La U se apersonaron este domingo en el duelo entre los azules y Deportes...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7036523-hinchas-de-la-u-en-partido-ante-deportes-concepcion.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-29T21:21:23.000Z",
-   "visto": "2026-11-29T21:30:25.734Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
