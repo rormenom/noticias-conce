@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T19:20:20.137Z",
+ "generado": "2026-12-04T19:30:26.327Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 147,
-    "leidas": 67,
+    "enlaces": 148,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,55 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 2,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/04/mas-de-4-horas-de-pedaleo-john-borstelmann-festejo-en-tercera-etapa.html",
+   "titulo": "Más de 4 horas de pedaleo: John Borstelmann festejó en tercera etapa",
+   "resumen": "Estadounidense fue el mejor en tercera etapa de la Vuelta Al Biobío, que ahora vivirá sus últimas dos jornadas de competencia.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/John-Borstelmann.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T19:30:26.327Z",
+   "visto": "2026-12-04T19:30:26.327Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/04/persisten-fallas-en-pago-electronico-de-micros-en-el-gran-concepcion-conductores-cubren-validadores",
+   "titulo": "Micros del Gran Concepción siguen con fallas en el pago electrónico y conductores deben cubrir validadores",
+   "resumen": "Persisten las dificultades con el pago electrónico en el transporte público del Gran Concepción. Conductores reportaron que algunos validadores están fuera de servicio, y la Seremi de Transportes pidió a la empresa responsable reforzar sus equipos de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/persisten-fallas-en-pago-electronico-de-micros-en-el-gran-concepcion_-conductores-cubren-validadores.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-04T19:30:26.327Z",
+   "visto": "2026-12-04T19:30:26.327Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/04/pdi-desarticula-banda-narco-vinculada-a-balacera-en-monte-aguila-y-homicidio-de-padre-en-tome",
+   "titulo": "PDI desbarata grupo narco relacionado con tiroteo en Monte Águila y asesinato de un padre en Tomé",
+   "resumen": "La PDI arrestó a siete personas que formarían parte de una organización criminal dedicada al narcotráfico en la región del Bío Bío y que estaría relacionada con distintos episodios de violencia en Monte Águila y Tomé. La indagatoria permitió decomisar drogas,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-43.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-04T19:30:26.327Z",
+   "visto": "2026-12-04T19:30:26.327Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/04/mop-confirma-negociaciones-ruta-interportuaria.html",
    "titulo": "Posibles rebajas tarifarias en Ruta Interportuaria: MOP reconoce negociaciones vigentes y evita adelantar plazos",
@@ -111,6 +153,20 @@
    "local": true
   },
   {
+   "url": "https://www.canal9.cl/episodios/2026/12/04/al-menos-un-fallecido-deja-grave-accidente-de-transito-en-bypass-penco-lirquen",
+   "titulo": "Accidente grave en el bypass Penco-Lirquén deja al menos una persona fallecida",
+   "resumen": "Una persona murió la tarde de este viernes en un accidente de tránsito entre un vehículo menor y un camión en la Ruta 150, cerca de Penco, en la región del Bío Bío. Según los primeros antecedentes, la víctima se desplazaba en el vehículo menor y falleció en…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-42.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-04T19:00:31.824Z",
+   "visto": "2026-12-04T19:00:31.824Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.canal9.cl/episodios/2026/12/04/giacaman-insiste-en-bautizar-puente-ferroviario-como-sebastian-pinera-y-reabre-debate-entre-parlamentarios-del-biobio",
    "titulo": "Giacaman insiste en bautizar Puente Ferroviario como Sebastián Piñera y reabre debate entre parlamentarios del Biobío",
    "resumen": "A más de un año de la entrada en operaciones del nuevo Puente Ferroviario sobre el río Biobío, el gobernador regional, Sergio Giacaman, retomó la propuesta de bautizar el viaducto con el nombre del expresidente Sebastián Piñera, iniciativa que ya había sido…",
@@ -130,20 +186,6 @@
    "titulo": "Los hermanos Antihuén, condenados por el triple crimen de carabineros en Cañete, fueron apuñalados en prisión.",
    "resumen": "Los hermanos Tomás, Yeferson y Felipe Antihuen Santi, sentenciados a presidio perpetuo calificado por el asesinato de tres carabineros en Cañete, sufrieron lesiones con armas cortopunzantes durante un hecho violento ocurrido en el Complejo Penitenciario Bío…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/apunalan-en-la-carcel-a-los-hermanos-antihuen-condenados-por-triple-crimen-de-carabineros-en-canete.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-04T19:00:31.824Z",
-   "visto": "2026-12-04T19:00:31.824Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/04/al-menos-un-fallecido-deja-grave-accidente-de-transito-en-bypass-penco-lirquen",
-   "titulo": "Accidente grave en el bypass Penco-Lirquén deja al menos una persona fallecida",
-   "resumen": "Una persona murió la tarde de este viernes en un accidente de tránsito entre un vehículo menor y un camión en la Ruta 150, cerca de Penco, en la región del Bío Bío. Según los primeros antecedentes, la víctima se desplazaba en el vehículo menor y falleció en…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-42.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-04T19:00:31.824Z",
@@ -1555,20 +1597,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/03/aclara-penco-vecinos-divididos.html",
-   "titulo": "Penco se divide por proyecto de Aclara: vecinos respaldan inversión y otros advierten riesgos",
-   "resumen": "Seremi de Minería destacó el potencial productivo y de generación de empleos.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-aerea-de-Penco-foto-carolina.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T15:00:00.000Z",
-   "visto": "2026-12-04T15:20:20.473Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/final-copa-chile-concepcion-ester-roa.html",
    "titulo": "¿Final de Copa Chile en Concepción?: ANFP oficializa requerimiento para utilizar Ester Roa",
    "resumen": "",
@@ -1731,20 +1759,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/la-bandera-de-los-odesur-para-biobio-creo-firmemente-que-el-talento-no-tiene-domicilio.html",
-   "titulo": "La bandera de los Odesur para Biobío: “Creo firmemente que el talento no tiene domicilio”",
-   "resumen": "Subsecretaria del Deporte, María Paz Ríos, es de Chillán, fue lanzadora de jabalina y sabe lo que es moverse a Santiago por falta de oportunidades. Por eso habla con orgullo de este hito deportivo para el 2030.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/maria-paz-rios.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T08:40:25.452Z",
-   "visto": "2026-12-03T08:40:25.452Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/03/nando-garcia-nuevos-trabajos-discograficos-show-bar-callejon.html",
    "titulo": "Nando García llega con sus nuevos trabajos discográficos bajo el brazo al Bar Callejón",
    "resumen": "La llegada del músico nacional a nuestra ciudad, se enmarca dentro de una gira nacional en que ha presentado su tercer LP “Lover Man” y su reciente EP “Pura Forma”. Las entradas para su show penquista se encuentran disponibles a través de Portaltickets.…",
@@ -1783,6 +1797,20 @@
    "visto": "2026-12-03T08:40:25.452Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/la-bandera-de-los-odesur-para-biobio-creo-firmemente-que-el-talento-no-tiene-domicilio.html",
+   "titulo": "La bandera de los Odesur para Biobío: “Creo firmemente que el talento no tiene domicilio”",
+   "resumen": "Subsecretaria del Deporte, María Paz Ríos, es de Chillán, fue lanzadora de jabalina y sabe lo que es moverse a Santiago por falta de oportunidades. Por eso habla con orgullo de este hito deportivo para el 2030.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/maria-paz-rios.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T08:40:25.452Z",
+   "visto": "2026-12-03T08:40:25.452Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
