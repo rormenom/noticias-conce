@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T11:10:21.632Z",
+ "generado": "2026-12-04T11:20:19.386Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 144,
-    "leidas": 60,
+    "enlaces": 142,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 8,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/04/juan-pablo-mellado-delegado-presidencial-biobio.html",
+   "titulo": "Tras 35 días de subrogancia, Juan Pablo Mellado es ratificado como Delegado Presidencial Regional del Biobío",
+   "resumen": "Mediante un comunicado emitido este viernes 4 de diciembre, la Presidencia confirmó en el cargo titular a quien se desempeñaba como autoridad subrogante desde el pasado 30 de octubre, luego de la renuncia de Julio Anativia.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/juan-pablo-mellado-e1796382755130.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T11:20:19.386Z",
+   "visto": "2026-12-04T11:20:19.386Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/04/kast-nombra-a-juan-pablo-mellado-como-nuevo-delegado-presidencial-regional-del-bio-bio",
    "titulo": "Kast nombra a Juan Pablo Mellado como nuevo delegado presidencial regional del Bío Bío",
@@ -226,21 +240,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/04/quiroz-anuncia-fovi-y-medidas-para-reactivar-vivienda.html",
-   "titulo": "Plan piloto en Concepción: Gobierno anuncia crédito tributario de 20% para regiones",
-   "resumen": "El ministro de Hacienda, Jorge Quiroz, presentó la iniciativa que busca impulsar la compra de viviendas. Esto durante su participación en Erede.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-Jorge-Quiroz-ministro-de-Hacienda-foto-carolina.jpg-1.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T08:40:19.648Z",
-   "visto": "2026-12-04T08:40:19.648Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/operacion-alcatraz-allanamientos-biobio-2.html",
    "titulo": "Dos gendarmes del Biobío detenidos y 10 domicilios allanados en Operación Alcatraz",
    "resumen": "El operativo contra una red criminal en Colina II incluyó procedimientos en Concepción y Arauco.",
@@ -293,6 +292,21 @@
    "visto": "2026-12-04T08:40:19.648Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/04/quiroz-anuncia-fovi-y-medidas-para-reactivar-vivienda.html",
+   "titulo": "Plan piloto en Concepción: Gobierno anuncia crédito tributario de 20% para regiones",
+   "resumen": "El ministro de Hacienda, Jorge Quiroz, presentó la iniciativa que busca impulsar la compra de viviendas. Esto durante su participación en Erede.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-Jorge-Quiroz-ministro-de-Hacienda-foto-carolina.jpg-1.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T08:40:19.648Z",
+   "visto": "2026-12-04T08:40:19.648Z",
+   "cats": [
+    "regional",
+    "politica"
    ],
    "local": true
   },
