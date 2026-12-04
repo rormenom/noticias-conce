@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T13:00:35.605Z",
+ "generado": "2026-12-04T13:10:19.382Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 143,
-    "leidas": 61,
+    "enlaces": 144,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 6,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/04/concepcion-lanza-plan-operativo-navidad-con-seguridad-revisa-horarios-de-comercio",
+   "titulo": "Concepción lanza plan operativo \"Navidad con Seguridad\": revisa horarios de comercio",
+   "resumen": "Con un despliegue conjunto en la Plaza Independencia de Concepción, autoridades locales, Carabineros y representantes del comercio dieron el vamos al plan operativo «Navidad con Seguridad». La iniciativa busca resguardar a los transeúntes y locatarios frente…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-04-at-10.04.29-e1796389555667.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-04T13:10:19.382Z",
+   "visto": "2026-12-04T13:10:19.382Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/04/organizan-la-primera-feria-del-compostaje-de-concepcion",
+   "titulo": "Fundación El Árbol y Red de Compostaje Comunitario organizan la primera Feria del compostaje de Concepción",
+   "resumen": "Este viernes 4 de diciembre, desde las 12:00 horas, en la Facultad de Química de la Universidad de Concepción, se realizará la primera Feria del Compostaje, organizada por la Fundación El Árbol y la Red de Compostaje Comunitario del Gran Concepción,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/AFICHE-e1796389514292.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-04T13:10:19.382Z",
+   "visto": "2026-12-04T13:10:19.382Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/04/nicolas-grau-economia-biobio-plan-fortalecimiento-quiroz.html",
    "titulo": "Exministro Nicolás Grau: “Biobío es la Región que está más lejos de su potencial y debiera estar punteando la tabla”",
@@ -1531,34 +1559,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-02T22:50:28.145Z",
    "visto": "2026-12-02T22:50:28.145Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/02/marcha-de-los-colores-concepcion.html",
-   "titulo": "Día Internacional de las Personas con Discapacidad: “Marcha de los Colores” se realizará este jueves en Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/515472992_24391452787114502_8545094231310275799_n.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-02T22:30:26.419Z",
-   "visto": "2026-12-02T22:30:26.419Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/02/un-acto-de-maldad-hombre-confeso-haber-apunalado-a-su-hijo-de-12-anos-con-tea-en-chiguayante.shtml",
-   "titulo": "\"Un acto de maldad\": hombre confesó haber apuñalado a su hijo de 12 años con TEA en Chiguayante",
-   "resumen": "Confeso está el hombre que intentó matar a su hijo de 12 años con TEA en Chiguayante, en la ...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7040826-parricidio-frustrado-chiguayante.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-02T22:24:42.000Z",
-   "visto": "2026-12-02T22:30:26.419Z",
    "cats": [
     "regional"
    ],
