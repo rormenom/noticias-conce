@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T14:10:20.535Z",
+ "generado": "2026-12-04T14:20:21.352Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -47,7 +47,7 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 20,
+    "enlaces": 21,
     "leidas": 1,
     "errores": 0,
     "robots": 0
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 147,
-    "leidas": 61,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 33,
+    "enlaces": 32,
     "leidas": 6,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,35 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/04/llega-navijazz-y-la-magia-del-swing-con-el-coro-la-orquesta-sinfonica-udec-y-la-big-band-jazz-concepcion.html",
+   "titulo": "Llega NaviJazz y la magia del swing con el Coro, la Orquesta Sinfónica UdeC y la Big Band Jazz Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Concierto-de-Navidad.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T14:20:21.352Z",
+   "visto": "2026-12-04T14:20:21.352Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/04/navijazz-concierto-navideno-corcudec-llegara-a-los-angeles-chillan-y-concepcion.html",
+   "titulo": "NaviJazz: concierto navideño Corcudec llegará a Los Ángeles, Chillán y Concepción",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/Concierto-de-Navidad.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-04T14:20:21.352Z",
+   "visto": "2026-12-04T14:20:21.352Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/04/dos-personas-mueren-tras-violenta-colision-entre-camion-y-vehiculo-menor-en-yumbel.shtml",
    "titulo": "Dos personas mueren tras violenta colisión entre camión y vehículo menor en Yumbel",
@@ -353,20 +382,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/operacion-alcatraz-allanamientos-biobio-2.html",
-   "titulo": "Dos gendarmes del Biobío detenidos y 10 domicilios allanados en Operación Alcatraz",
-   "resumen": "El operativo contra una red criminal en Colina II incluyó procedimientos en Concepción y Arauco.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-allanamiento-operacio%CC%81n-alcatraz-foto-ministerio-de-seguridad-pu%CC%81blica.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T08:40:19.648Z",
-   "visto": "2026-12-04T08:40:19.648Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/04/diputados-biobio-redes-sociales-reels.html",
    "titulo": "Parlamentarios del Biobío fijan postura por propuesta para frenar uso de redes sociales en la Sala",
    "resumen": "Diputados y diputadas de distintas bancadas respaldan el poner límites al uso de transmisiones en vivo durante los debates en Sala, apelando al decoro y orden legislativo, aunque persisten matices por excepciones.",
@@ -392,6 +407,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/operacion-alcatraz-allanamientos-biobio-2.html",
+   "titulo": "Dos gendarmes del Biobío detenidos y 10 domicilios allanados en Operación Alcatraz",
+   "resumen": "El operativo contra una red criminal en Colina II incluyó procedimientos en Concepción y Arauco.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-allanamiento-operacio%CC%81n-alcatraz-foto-ministerio-de-seguridad-pu%CC%81blica.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T08:40:19.648Z",
+   "visto": "2026-12-04T08:40:19.648Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1545,20 +1574,6 @@
    "fuenteId": "conquistador",
    "fecha": "2026-12-03T07:15:45.000Z",
    "visto": "2026-12-03T12:30:24.731Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/03/confirman-el-hallazgo-de-nuevos-restos-oseos-de-persona-desaparecida-en-tome/",
-   "titulo": "Confirman el hallazgo de nuevos restos óseos de persona desaparecida en Tomé",
-   "resumen": "Aún se investiga si hubo intervención de terceras personas.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/confirman-hallazgos-tome--768x432.avif",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-03T07:00:09.000Z",
-   "visto": "2026-12-03T12:00:32.251Z",
    "cats": [
     "regional"
    ],
