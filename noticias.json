@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T16:20:20.323Z",
+ "generado": "2026-12-04T16:30:25.766Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
-    "leidas": 1,
+    "enlaces": 56,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
+    "enlaces": 152,
     "leidas": 65,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,55 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/04/detienen-a-hombre-acusado-de-abuso-sexual-a-mujer-en-dependencias-de-la-udec",
+   "titulo": "Arrestan a hombre señalado por agredir sexualmente a una mujer en instalaciones de la UdeC",
+   "resumen": "Un sujeto de 56 años fue arrestado por su presunta responsabilidad en un abuso sexual contra una mujer dentro de la Universidad de Concepción (UdeC). De acuerdo con los primeros antecedentes recopilados por Radio Bío Bío, el incidente tuvo lugar la noche del…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/detenido-abuso-sexual.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-04T16:30:25.766Z",
+   "visto": "2026-12-04T16:30:25.766Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/04/sismo-de-magnitud-4-0-sacude-a-la-zona-centro-sur-del-pais-epicentro-fue-en-el-bio-bio",
+   "titulo": "Temblor de magnitud 4,3 se registra en la zona centro-sur, con epicentro en la Región del Biobío",
+   "resumen": "Un temblor de baja intensidad se registró la mañana de este viernes en la zona centro sur del país. El Centro Sismológico Nacional (CSN) informó que el sismo ocurrió a las 11:47 horas y tuvo una magnitud de 4.3. El movimiento tuvo su epicentro 17 kilómetros…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/sismo-6.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-04T16:30:25.766Z",
+   "visto": "2026-12-04T16:30:25.766Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/04/udec-se-niega-a-la-b-pide-desafiliacion-de-limache-y-cobresal-en-denuncias-al-tribunal-de-disciplina",
+   "titulo": "UdeC exige la desafiliación de Limache y Cobresal ante el Tribunal de Disciplina",
+   "resumen": "La UdeC no acepta el descenso. El equipo penquista perdió la categoría en términos matemáticos tras caer ante Unión La Calera el pasado 29 de noviembre, pero este viernes presentó oficialmente denuncias contra Deportes Limache y Cobresal ante el Tribunal de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/udec-se-niega-descenso-denuncias-contra-limache-y-cobresal.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-04T16:30:25.766Z",
+   "visto": "2026-12-04T16:30:25.766Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/teatro-biobio-premio-aporte-urbano-2026.html",
    "titulo": "Teatro Biobío gana el Premio Aporte Urbano 2026 como mejor proyecto de infraestructura urbana del país",
@@ -1518,34 +1560,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-03T10:50:21.586Z",
    "visto": "2026-12-03T10:50:21.586Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/03/municipalidad-de-concepcion-arriesga-pago-de-400-millones-por-demandas-de-empresa-de-estacionamientos.shtml",
-   "titulo": "Municipalidad de Concepción arriesga pago de $400 millones por demandas de empresa de estacionamientos",
-   "resumen": "Ad portas de la sentencia se encuentra una de dos demandas que enfrenta la Municipalidad de Concepción, región del...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7041139-municipalidad-concepcion.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-03T10:41:16.000Z",
-   "visto": "2026-12-03T10:50:21.586Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/03/vuelta-ciclista-caravana-y-corrida-familiar-provocaran-cortes-de-transito-en-el-gran-concepcion",
-   "titulo": "Vuelta ciclista, caravana y corrida familiar provocarán cortes de tránsito en el Gran Concepción",
-   "resumen": "Varios eventos deportivos y festivos se realizarán este fin de semana en el Gran Concepción, sobre todo entre Concepción y San Pedro de la Paz, y obligarán a modificar el tránsito en distintos sectores. Los municipios de ambas comunas pidieron a la población…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/CARAVANA-COCA-COLA-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-03T10:40:20.782Z",
-   "visto": "2026-12-03T10:40:20.782Z",
    "cats": [
     "regional"
    ],
