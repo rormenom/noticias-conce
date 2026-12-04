@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T18:00:33.535Z",
+ "generado": "2026-12-04T18:20:20.661Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 148,
-    "leidas": 68,
+    "enlaces": 150,
+    "leidas": 67,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 2,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/04/autoridades-del-bio-bio-destacan-designacion-de-mellado-como-delegado-pese-al-tiempo-transcurrido",
+   "titulo": "Gobernador Giacaman valora la designación de Mellado como delegado presidencial regional, pese a la demora",
+   "resumen": "Un comunicado difundido temprano este viernes ratificó lo que se adelantaba desde la semana pasada: la designación de Juan Pablo Mellado como nuevo delegado presidencial regional del Bío Bío. Mellado indicó que el presidente José Antonio Kast le comunicó la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/cedida-9.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-04T18:20:20.661Z",
+   "visto": "2026-12-04T18:20:20.661Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/04/autoridades-del-bio-bio-destacan-designacion-de-mellado-como-delegado-pese-al-tiempo-transcurrido.shtml",
    "titulo": "Autoridades del Bío Bío destacan designación de Mellado como delegado pese al tiempo transcurrido",
@@ -1557,20 +1572,6 @@
    "titulo": "Alertan que romanas de la Ruta de la Madera en Bío Bío no funcionan y provocan atochamientos",
    "resumen": "Las romanas de pesaje de la ruta de la madera, en la Región del Bío Bío, no estarían operando con sus sistemas selectivos, lo que genera preocupación entre los transportistas forestales. Las romanas son balanzas donde se controla el peso de los camiones de…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/PESAJE-CAMIONES-.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-03T11:00:33.969Z",
-   "visto": "2026-12-03T11:00:33.969Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/03/camion-con-semirremolque-provoco-choque-de-nueve-autos-que-dejo-un-muerto-en-los-angeles",
-   "titulo": "Camión con semirremolque provocó choque de nueve autos que dejó un muerto en Los Ángeles",
-   "resumen": "Omar Hormazábal, de 71 años, murió en un choque múltiple en el que se vieron involucrados nueve vehículos en avenida Las Industrias, al sur de Los Ángeles, entre los cruces Santa Bárbara y El Molino. El accidente ocurrió cerca de las 18:30 horas del martes.…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/08/sml-contexto.png",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-03T11:00:33.969Z",
