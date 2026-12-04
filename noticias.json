@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T18:20:20.661Z",
+ "generado": "2026-12-04T18:30:28.450Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
-    "leidas": 67,
+    "enlaces": 149,
+    "leidas": 68,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 3,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/04/al-menos-un-fallecido-deja-grave-accidente-de-transito-en-bypass-penco-lirquen.shtml",
+   "titulo": "Al menos un fallecido deja grave accidente de tránsito en Bypass Penco - Lirquén",
+   "resumen": "Una persona falleció la tarde de este viernes tras un accidente de tránsito que involucró a un vehículo menor y...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7043308-ahora-288.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-04T18:28:49.000Z",
+   "visto": "2026-12-04T18:30:28.450Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/04/autoridades-del-bio-bio-destacan-designacion-de-mellado-como-delegado-pese-al-tiempo-transcurrido",
    "titulo": "Gobernador Giacaman valora la designación de Mellado como delegado presidencial regional, pese a la demora",
@@ -1562,20 +1576,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-03T11:40:23.051Z",
    "visto": "2026-12-03T11:40:23.051Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/03/alertan-que-romanas-de-la-ruta-de-la-madera-en-bio-bio-no-funcionan-y-provocan-atochamientos",
-   "titulo": "Alertan que romanas de la Ruta de la Madera en Bío Bío no funcionan y provocan atochamientos",
-   "resumen": "Las romanas de pesaje de la ruta de la madera, en la Región del Bío Bío, no estarían operando con sus sistemas selectivos, lo que genera preocupación entre los transportistas forestales. Las romanas son balanzas donde se controla el peso de los camiones de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/PESAJE-CAMIONES-.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-03T11:00:33.969Z",
-   "visto": "2026-12-03T11:00:33.969Z",
    "cats": [
     "regional"
    ],
