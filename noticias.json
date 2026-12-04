@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T16:40:22.733Z",
+ "generado": "2026-12-04T17:30:26.658Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
+    "enlaces": 150,
     "leidas": 67,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 3,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/04/no-sera-en-conce-delegacion-presidencial-le-cierra-la-puerta-a-final-de-copa-chile.html",
+   "titulo": "No será en Conce: Delegación Presidencial le cierra la puerta a final de Copa Chile",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/No-ser%C3%A1-en-Conce-Delegaci%C3%B3n-Presidencial-le-cierra-la-puerta-a-final-de-Copa-Chile.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T17:30:26.658Z",
+   "visto": "2026-12-04T17:30:26.658Z",
+   "cats": [
+    "deportes",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/04/detienen-a-hombre-acusado-de-abuso-sexual-a-mujer-en-dependencias-de-la-udec",
    "titulo": "Arrestan a hombre señalado por agredir sexualmente a una mujer en instalaciones de la UdeC",
