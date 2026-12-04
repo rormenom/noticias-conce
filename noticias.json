@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T16:00:32.514Z",
+ "generado": "2026-12-04T16:10:22.242Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/04/bomberos-de-concepcion-organizan-campanas-navidenas-reciben-donaciones-de-dulces",
+   "titulo": "Bomberos de Concepción organizan campañas navideñas: Reciben donaciones de dulces",
+   "resumen": "El próximo domingo 20 de diciembre, bomberos de la primera, tercera, quinta y octava compañía de Bomberos de Concepción saldrán desde sus cuarteles a recorres sus sectores entregando dulces. Para ello, cada unidad inició una campaña de recolección de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/OCTAVA-COMPANIA-BOMBEROS.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-04T16:10:22.242Z",
+   "visto": "2026-12-04T16:10:22.242Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/chorlos-nevados-crian-polluelos-chorlo-collar-maule.html",
    "titulo": "Investigadores penquistas descubren que pareja de chorlos nevados incubó y crió polluelos de otra especie",
@@ -568,20 +582,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/04/diputados-biobio-redes-sociales-reels.html",
-   "titulo": "Parlamentarios del Biobío fijan postura por propuesta para frenar uso de redes sociales en la Sala",
-   "resumen": "Diputados y diputadas de distintas bancadas respaldan el poner límites al uso de transmisiones en vivo durante los debates en Sala, apelando al decoro y orden legislativo, aunque persisten matices por excepciones.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/camara-diputados.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T08:40:19.648Z",
-   "visto": "2026-12-04T08:40:19.648Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/04/quiroz-anuncia-fovi-y-medidas-para-reactivar-vivienda.html",
    "titulo": "Plan piloto en Concepción: Gobierno anuncia crédito tributario de 20% para regiones",
    "resumen": "El ministro de Hacienda, Jorge Quiroz, presentó la iniciativa que busca impulsar la compra de viviendas. Esto durante su participación en Erede.",
@@ -592,6 +592,20 @@
    "visto": "2026-12-04T08:40:19.648Z",
    "cats": [
     "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/04/diputados-biobio-redes-sociales-reels.html",
+   "titulo": "Parlamentarios del Biobío fijan postura por propuesta para frenar uso de redes sociales en la Sala",
+   "resumen": "Diputados y diputadas de distintas bancadas respaldan el poner límites al uso de transmisiones en vivo durante los debates en Sala, apelando al decoro y orden legislativo, aunque persisten matices por excepciones.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/camara-diputados.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T08:40:19.648Z",
+   "visto": "2026-12-04T08:40:19.648Z",
+   "cats": [
     "politica"
    ],
    "local": true
