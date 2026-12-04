@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T15:30:29.522Z",
+ "generado": "2026-12-04T15:40:21.590Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 0,
+    "enlaces": 57,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
-    "leidas": 65,
+    "enlaces": 151,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,55 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 4,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/penco-incendios-forestales-camaras-dron-termico.html",
+   "titulo": "Cámaras y drones térmicos vigilarán los cerros de Penco Lirquén ante el riesgo de incendios forestales",
+   "resumen": "La Municipalidad implementó un plan preventivo que contempla rondas cada dos horas en 12 cámaras, entre las 09:00 y las 23:00 horas, y el despliegue de un dron térmico al mediodía y a las 17:00 en jornadas con temperaturas superiores a 28 grados y condiciones…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/FOTO_03-5.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T15:40:21.590Z",
+   "visto": "2026-12-04T15:40:21.590Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/04/chiguayante-vecinos-de-condominio-parque-verde-denuncian-ruidos-y-falta-de-informacion-por-demolicion-colindante",
+   "titulo": "Chiguayante: vecinos de condominio Parque Verde denuncian ruidos por demolición colindante",
+   "resumen": "Residentes del Condominio Parque Verde, en la comuna de Chiguayante, expresaron su molestia por los ruidos continuos, el polvo y la falta de información oficial tras trabajos de demolición ejecutados en un terreno colindante al conjunto habitacional. Según el…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-04-at-12.19.20-e1796398354401.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-04T15:40:21.590Z",
+   "visto": "2026-12-04T15:40:21.590Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.radioudec.cl/de-argentina-a-espana-estos-son-los-nombres-que-llegaran-a-la-furia-del-libro-de-verano-2026/",
+   "titulo": "De Argentina a España: Estos son los nombres que llegarán a la Furia del Libro de Verano 2026",
+   "resumen": "“Queremos más tiempo para leer» no es solo el lema […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/invitados-collage-La-Furia-768x531.jpg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-04T15:39:31.000Z",
+   "visto": "2026-12-04T15:40:21.590Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/04/como-elegir-un-suv-hibrido-para-uso-diario-y-trayectos-largos.html",
    "titulo": "¿Cómo elegir un SUV híbrido para uso diario y trayectos largos?",
