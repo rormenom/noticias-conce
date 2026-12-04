@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T15:20:20.473Z",
+ "generado": "2026-12-04T15:30:29.522Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 150,
-    "leidas": 64,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,42 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/04/como-elegir-un-suv-hibrido-para-uso-diario-y-trayectos-largos.html",
+   "titulo": "¿Cómo elegir un SUV híbrido para uso diario y trayectos largos?",
+   "resumen": "Más allá de la ficha técnica, elegir un SUV híbrido para el uso diario y los viajes largos exige evaluar el consumo real según el tipo de ruta, la autonomía con carga completa y el confort tras varias horas al volante.",
+   "imagen": "https://assets.tvu.cl/2026/12/como-elegir-un-suv-hibrido-para-uso-diario-y-trayectos-largos-146142.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-04T15:30:29.522Z",
+   "visto": "2026-12-04T15:30:29.522Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/04/udec-se-niega-a-la-b-pide-desafiliacion-de-limache-y-cobresal-en-denuncias-al-tribunal-de-disciplina.shtml",
+   "titulo": "UdeC se niega a la B: pide desafiliación de Limache y Cobresal en denuncias al Tribunal de Disciplina",
+   "resumen": "La UdeC se niega al descenso. El cuadro penquista, que perdió matemáticamente la categoría en cancha con su derrota ante...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7042966-udec-se-niega-descenso-denuncias-contra-limache-y-cobresal.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-04T15:25:09.000Z",
+   "visto": "2026-12-04T15:30:29.522Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/04/admision-2027-la-udec-premia-tu-eleccion-con-becas-exclusivas-por-carrera.html",
    "titulo": "Admisión 2027: la UdeC premia tu elección con becas exclusivas por carrera",
@@ -1506,20 +1535,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/03/doce-familias-siguen-en-la-toma-villa-el-eden-de-curanilahue-pese-a-la-inminente-orden-de-desalojo",
-   "titulo": "Doce familias siguen en la toma Villa El Edén de Curanilahue pese a la inminente orden de desalojo",
-   "resumen": "Doce familias continúan viviendo en la toma Villa El Edén, en Curanilahue, en el sector conocido como La Colcha, aunque la orden de desalojo está cerca. Así lo informó la Delegación Presidencial de la Provincia de Arauco. El delegado presidencial provincial,…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/TOMA-CHUE-VILLA-EL-EDEN.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-03T09:20:22.010Z",
-   "visto": "2026-12-03T09:20:22.010Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -3355,20 +3370,6 @@
    "visto": "2026-11-29T16:40:21.593Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/11/29/gustavo-meza-y-su-huella-en-el-teatro-de-la-universidad-de-concepcion-el-legado-de-un-maestro-de-las-tablas.html",
-   "titulo": "Gustavo Meza y su huella en el Teatro de la Universidad de Concepción: el legado de un maestro de las tablas",
-   "resumen": "El actor falleció la noche del viernes 27 de diciembre",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Gustavo-Meza-Teatro-a-Mil.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-29T15:30:28.348Z",
-   "visto": "2026-11-29T15:30:28.348Z",
-   "cats": [
-    "cultura"
    ],
    "local": true
   }
