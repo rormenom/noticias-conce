@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T16:10:22.242Z",
+ "generado": "2026-12-04T16:20:20.323Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/teatro-biobio-premio-aporte-urbano-2026.html",
+   "titulo": "Teatro Biobío gana el Premio Aporte Urbano 2026 como mejor proyecto de infraestructura urbana del país",
+   "resumen": "La obra de Smiljan Radić, Gabriela Medrano y Eduardo Castillo, ubicado en la costanera penquista, fue reconocida en la 12ª edición del galardón, que este año premió a nueve proyectos de cinco regiones, desde Antofagasta a Punta Arenas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2025/09/pag-4-teatro-biobio-carolina-e1756942937792.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T16:20:20.323Z",
+   "visto": "2026-12-04T16:20:20.323Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/04/bomberos-de-concepcion-organizan-campanas-navidenas-reciben-donaciones-de-dulces",
    "titulo": "Bomberos de Concepción organizan campañas navideñas: Reciben donaciones de dulces",
@@ -1527,20 +1542,6 @@
    "titulo": "Vuelta ciclista, caravana y corrida familiar provocarán cortes de tránsito en el Gran Concepción",
    "resumen": "Varios eventos deportivos y festivos se realizarán este fin de semana en el Gran Concepción, sobre todo entre Concepción y San Pedro de la Paz, y obligarán a modificar el tránsito en distintos sectores. Los municipios de ambas comunas pidieron a la población…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/CARAVANA-COCA-COLA-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-03T10:40:20.782Z",
-   "visto": "2026-12-03T10:40:20.782Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/03/carabineros-detiene-a-dos-personas-en-mulchen-y-recupera-especies-robadas-gracias-a-camaras",
-   "titulo": "Carabineros detiene a dos personas en Mulchén y recupera especies robadas gracias a cámaras",
-   "resumen": "Carabineros de la Segunda Comisaría de Mulchén detuvo a dos personas y recuperó parte de las especies robadas desde una vivienda del sector Santa Adriana, el pasado 30 de noviembre. El caso se esclareció con el análisis de las cámaras de seguridad de la…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/detenido-en-mulchen-1200x633-1.png",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-03T10:40:20.782Z",
