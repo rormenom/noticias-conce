@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T19:10:21.018Z",
+ "generado": "2026-12-04T19:20:20.137Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 148,
-    "leidas": 68,
+    "enlaces": 147,
+    "leidas": 67,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,35 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/04/mop-confirma-negociaciones-ruta-interportuaria.html",
+   "titulo": "Posibles rebajas tarifarias en Ruta Interportuaria: MOP reconoce negociaciones vigentes y evita adelantar plazos",
+   "resumen": "Desde el MOP ratificaron que existen conversaciones en desarrollo, aunque precisaron que todavía no hay medidas definidas ni plazos cerrados.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/mop-confirma-negociaciones-ruta-interportuaria-2-e1796411627680.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T19:20:20.137Z",
+   "visto": "2026-12-04T19:20:20.137Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/04/pdi-desarticula-banda-narco-vinculada-a-balacera-en-monte-aguila-y-homicidio-de-padre-en-tome.shtml",
+   "titulo": "PDI desarticula banda narco vinculada a balacera en Monte Águila y homicidio de padre en Tomé",
+   "resumen": "Detectives de la PDI detuvieron a siete personas que integrarían una organización criminal dedicada al tráfico de drogas en la...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7043376-foto-contexto-nota-bbcl-43.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-04T19:12:59.000Z",
+   "visto": "2026-12-04T19:20:20.137Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/04/giacaman-insiste-en-bautizar-puente-ferroviario-como-sebastian-pinera-y-reabre-debate-entre-parlamentarios-del-biobio",
    "titulo": "Giacaman insiste en bautizar Puente Ferroviario como Sebastián Piñera y reabre debate entre parlamentarios del Biobío",
@@ -1534,20 +1563,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-03T15:00:00.000Z",
    "visto": "2026-12-04T15:20:20.473Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/vecinos-de-lirquen-crean-circuito-de-murales-en-zona-afectada-por-los-incendios/",
-   "titulo": "Vecinos de Lirquén crean circuito de murales en zona afectada por los incendios",
-   "resumen": "Como una forma de reconstruir la memoria histórica con una […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/IMG_6705-768x432.jpg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-03T14:46:24.000Z",
-   "visto": "2026-12-03T14:50:22.276Z",
    "cats": [
     "regional"
    ],
