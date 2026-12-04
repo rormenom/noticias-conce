@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T14:30:27.066Z",
+ "generado": "2026-12-04T15:00:32.256Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 148,
-    "leidas": 61,
+    "enlaces": 150,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/04/sismo-de-magnitud-4-0-sacude-a-la-zona-centro-sur-del-pais-epicentro-fue-en-el-bio-bio.shtml",
+   "titulo": "Sismo de magnitud 4.0 sacude a la zona centro sur del país: epicentro fue en el Bío Bío",
+   "resumen": "Un sismo de ligera magnitud sacudió la mañana de este viernes a la zona centro sur del país.\nSegún información preliminar...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7042879-sismo-6.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-04T14:58:09.000Z",
+   "visto": "2026-12-04T15:00:32.256Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.radioudec.cl/camaras-y-drones-termicos-vigilaran-los-cerros-de-penco-lirquen-ante-el-riesgo-de-incendios-forestales/",
+   "titulo": "Cámaras y drones térmicos vigilarán los cerros de Penco Lirquén ante el riesgo de incendios forestales",
+   "resumen": "La Municipalidad de Penco Lirquén puso en marcha un plan […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/vigilancia-penco-768x455.jpeg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-04T14:54:13.000Z",
+   "visto": "2026-12-04T15:00:32.256Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/04/ministro-quiroz-llega-tarde-a-erede-bio-bio-se-fue-por-la-cocina-sin-hablar-con-la-prensa.shtml",
    "titulo": "Ministro Quiroz llega tarde a EREDE Bío Bío: se fue por la cocina sin hablar con la prensa",
@@ -1562,34 +1590,6 @@
    "visto": "2026-12-03T08:40:25.452Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/ola-calor-biobio-municipios-refuerzan-prevencion-incendios.html",
-   "titulo": "Hasta 33 °C: municipios del Gran Concepción refuerzan prevención ante riesgo de incendios forestales",
-   "resumen": "Talcahuano, Chiguayante, Hualpén y Concepción detallaron sus medidas para enfrentar la temporada 2026-2027, que incluyen cortafuegos, patrullajes, monitoreo con drones y preparación de planes de evacuación",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-ola-de-calor-persona-bebiendo-agua-foto-carolina-e1796247056745.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T08:40:25.452Z",
-   "visto": "2026-12-03T08:40:25.452Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/03/mop-y-conaf-presentan-plan-de-corfafuegos-en-nuble/",
-   "titulo": "MOP y Conaf presentan Plan de Corfafuegos en Ñuble",
-   "resumen": "Se intervendrán 236 kilómetros de caminos para prevenir incendios forestales.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/conaf-mop-nuble-limpieza-ante-incendios-768x576.jpg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-03T07:15:45.000Z",
-   "visto": "2026-12-03T12:30:24.731Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -3325,34 +3325,6 @@
    "visto": "2026-11-29T15:30:28.348Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/29/y-cayo-la-lapida-campanil-regresa-rapidamente-a-la-b.html",
-   "titulo": "Y cayó la lápida: Campanil regresa rápidamente a la B",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/calera-udec.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-29T15:00:00.000Z",
-   "visto": "2026-11-30T01:40:21.406Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/29/huachipato-perdio-sumo-tres-fechas-sin-ganar-y-se-quedo-sin-sudamericana.html",
-   "titulo": "Huachipato perdió, sumó tres fechas sin ganar y se quedó sin Sudamericana",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/uc-huachipato.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-29T15:00:00.000Z",
-   "visto": "2026-11-30T00:00:34.482Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
