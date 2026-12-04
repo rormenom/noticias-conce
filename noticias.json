@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T19:30:26.327Z",
+ "generado": "2026-12-04T19:40:20.324Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 148,
-    "leidas": 65,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 4,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/04/festival-cafeyna-segunda-version-penquista-plaza-bicentenario-musica-local-cafe.html",
+   "titulo": "Festival Cafeyna desplegará segunda versión penquista fusionando música local con iniciativas del rubro cafetero",
+   "resumen": "El encuentro se realizará este 5 y domingo 6 de diciembre al aire libre y con entrada liberada en la Plaza Bicentenario. Bajo la curaduría de Suena el Río Producciones y el sello Torrencial Distro, la programación apuesta por el recambio sonoro del Biobío,…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/foto-@RAFARAYA.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T19:40:20.324Z",
+   "visto": "2026-12-04T19:40:20.324Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/04/mas-de-4-horas-de-pedaleo-john-borstelmann-festejo-en-tercera-etapa.html",
    "titulo": "Más de 4 horas de pedaleo: John Borstelmann festejó en tercera etapa",
@@ -926,20 +940,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/04/udec-alberga-las-primeras-jornadas-chilenas-de-robotica-e-inteligencia-artificial.html",
-   "titulo": "UdeC alberga las primeras Jornadas Chilenas de Robótica e Inteligencia Artificial",
-   "resumen": "Estos 3 y 4 de diciembre se realizó el evento liderada por el Departamento de Ingeniería Informática y Ciencias de la Computación y la IEEE Sección Centro y Sur de Chile.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/primer-ap%C3%A1gina.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T08:40:19.648Z",
-   "visto": "2026-12-04T08:40:19.648Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/04/feria-del-libro-udec-reunira-destacadas-figuras-literatura-nacional-y-contempla-diversas-actividades-gratuitas.html",
    "titulo": "Feria del Libro UdeC reunirá a destacadas figuras de la literatura nacional  y contempla diversas actividades gratuitas",
    "resumen": "Durante tres jornadas -del 15 al 17 de enero- los prados centrales de la Universidad de Concepción recibirán una nueva edición de este evento literario estival -en el marco de la Escuela de Verano UdeC 2027 “El Tiempo”-con presentaciones de diversos autores…",
@@ -950,6 +950,20 @@
    "visto": "2026-12-04T08:40:19.648Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/04/udec-alberga-las-primeras-jornadas-chilenas-de-robotica-e-inteligencia-artificial.html",
+   "titulo": "UdeC alberga las primeras Jornadas Chilenas de Robótica e Inteligencia Artificial",
+   "resumen": "Estos 3 y 4 de diciembre se realizó el evento liderada por el Departamento de Ingeniería Informática y Ciencias de la Computación y la IEEE Sección Centro y Sur de Chile.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/primer-ap%C3%A1gina.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T08:40:19.648Z",
+   "visto": "2026-12-04T08:40:19.648Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
