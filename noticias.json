@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T09:30:25.602Z",
+ "generado": "2026-12-05T11:10:22.995Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
+    "enlaces": 150,
     "leidas": 65,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 4,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/leones-ha-sido-una-pesadilla-para-el-basquetbol-udec.html",
+   "titulo": "Leones ha sido una pesadilla para el básquetbol UdeC",
+   "resumen": "Las damas van 0-2 abajo en su serie de semifinales, mientras que los varones cayeron por abultado marcador en el primer juego.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/raziyah-farrington-1.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-05T11:10:22.995Z",
+   "visto": "2026-12-05T11:10:22.995Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/05/hombre-muere-en-camioneta-incendiada-en-hualpen-vecinos-habrian-intentado-rescatarlo",
    "titulo": "Un hombre fallece dentro de una camioneta incendiada en Hualpén pese a los intentos de rescate de vecinos",
