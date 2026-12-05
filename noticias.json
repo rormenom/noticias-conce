@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T08:40:18.161Z",
+ "generado": "2026-12-05T08:50:25.295Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 9,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 151,
-    "leidas": 58,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -81,20 +81,6 @@
   }
  ],
  "items": [
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/sudamericana-o-nada-el-leon-define-todo-en-casa-de-limache.html",
-   "titulo": "Sudamericana o nada: el “León” define todo en casa de Limache",
-   "resumen": "D. Concepción necesita ganar como visita y esperar algunos resultados para intentar meterse entre los 7 primeros del campeonato. Paralelamente, Huachipato podría darle una mano ante Ñublense.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-deportes-concepcion-vs-deportes-limache-foto-cedida.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T08:40:18.161Z",
-   "visto": "2026-12-05T08:40:18.161Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/05/appes-chile-crisis-financiera-cuota-jurel-biobio.html",
    "titulo": "Pymes pesqueras del Biobío acusan crisis financiera por baja captura de jurel y piden apoyo al Gobierno",
@@ -121,6 +107,20 @@
    "visto": "2026-12-05T08:40:18.161Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/sudamericana-o-nada-el-leon-define-todo-en-casa-de-limache.html",
+   "titulo": "Sudamericana o nada: el “León” define todo en casa de Limache",
+   "resumen": "D. Concepción necesita ganar como visita y esperar algunos resultados para intentar meterse entre los 7 primeros del campeonato. Paralelamente, Huachipato podría darle una mano ante Ñublense.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-deportes-concepcion-vs-deportes-limache-foto-cedida.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-05T08:40:18.161Z",
+   "visto": "2026-12-05T08:40:18.161Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
