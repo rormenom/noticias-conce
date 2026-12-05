@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T02:10:18.759Z",
+ "generado": "2026-12-05T02:30:22.437Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
+    "enlaces": 151,
     "leidas": 66,
     "errores": 0,
     "robots": 0
@@ -1039,20 +1039,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/operacion-alcatraz-allanamientos-biobio-2.html",
-   "titulo": "Dos gendarmes del Biobío detenidos y 10 domicilios allanados en Operación Alcatraz",
-   "resumen": "El operativo contra una red criminal en Colina II incluyó procedimientos en Concepción y Arauco.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-allanamiento-operacio%CC%81n-alcatraz-foto-ministerio-de-seguridad-pu%CC%81blica.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T08:40:19.648Z",
-   "visto": "2026-12-04T08:40:19.648Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/04/los-numeros-de-zapata-ortiz-y-ramos-en-esta-temporada-2026.html",
    "titulo": "Los números de Zapata, Ortiz y Ramos en esta temporada 2026",
    "resumen": "Técnicos de Vial, Naval y Lota Schwager tuvieron rendimientos sobre el 50 por ciento. ¿Les alcanzará para continuar?",
@@ -1063,6 +1049,20 @@
    "visto": "2026-12-04T08:40:19.648Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/operacion-alcatraz-allanamientos-biobio-2.html",
+   "titulo": "Dos gendarmes del Biobío detenidos y 10 domicilios allanados en Operación Alcatraz",
+   "resumen": "El operativo contra una red criminal en Colina II incluyó procedimientos en Concepción y Arauco.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-allanamiento-operacio%CC%81n-alcatraz-foto-ministerio-de-seguridad-pu%CC%81blica.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T08:40:19.648Z",
+   "visto": "2026-12-04T08:40:19.648Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
