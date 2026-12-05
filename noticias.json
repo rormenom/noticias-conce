@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T17:10:20.498Z",
+ "generado": "2026-12-05T17:20:19.291Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 32,
+    "enlaces": 33,
     "leidas": 5,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/05/denuncia-de-acoso-laboral-complica-a-ubb-indagan-a-3-funcionarios-y-defensa-pide-suspender-a-rector",
+   "titulo": "UBB investiga a tres funcionarios por acoso laboral y la defensa solicita suspender al rector",
+   "resumen": "La Universidad del Bío Bío (UBB) abrió un sumario por una denuncia de presunto acoso laboral contra el director de Extensión, Rodrigo Villalobos, y otros dos funcionarios. La decisión se produjo después de que la Corte de Apelaciones de Concepción acogiera un…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/denuncia-por-ley-karin-en-la-ubb.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-05T17:20:19.291Z",
+   "visto": "2026-12-05T17:20:19.291Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/05/diversas-reacciones-genero-en-el-biobio-salida-del-otrora-ministro-de-vivienda",
    "titulo": "Diversas reacciones generó en el Biobío salida del otrora ministro de Vivienda",
@@ -1692,20 +1706,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/03/efe-logistica-piloto-ferroviario-biobio-neuquen.html",
-   "titulo": "Mesa Comex Biobío impulsa piloto ferroviario que conectará el Biobío, Araucanía y Neuquén",
-   "resumen": "Iniciativa liderada por EFE Logística busca promover una integración comercial eficiente entre la macrozona sur de Chile y Argentina, con la participación de los puertos de Coronel, San Vicente y Lirquén.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/IMG_2773.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T19:10:28.030Z",
-   "visto": "2026-12-03T19:10:28.030Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.elconquistadorconcepcion.cl/2026/12/03/gobierno-llama-a-adultos-mayores-de-nuble-a-solicitar-el-fin-del-pago-de-contribuciones/",
    "titulo": "Gobierno llama a adultos mayores de Ñuble a solicitar el fin del pago de contribuciones",
    "resumen": "Antes del 31 De diciembre",
@@ -3199,20 +3199,6 @@
    "visto": "2026-11-30T17:40:25.690Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/11/30/diputados-biobio-inmolacion-moneda-desempleo.html",
-   "titulo": "Crisis por desempleo: diputados del Biobío reaccionan a intento de inmolación frente a La Moneda",
-   "resumen": "El intento de inmolación ocurrido frente a La Moneda abrió un debate entre congresistas del Biobío sobre el desempleo.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/palacio-la-moneda-a-lo-bonzo-desempleo-diputados-biobio-e1796058775851.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T17:20:22.787Z",
-   "visto": "2026-11-30T17:20:22.787Z",
-   "cats": [
-    "politica"
    ],
    "local": true
   }
