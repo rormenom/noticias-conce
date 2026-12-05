@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T18:40:19.834Z",
+ "generado": "2026-12-05T19:00:26.466Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
+    "enlaces": 152,
     "leidas": 62,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/05/caida-escenario-festival-feriosa-parque-bicentenario-concepcion.html",
+   "titulo": "Emergencia en parque Bicentenario: colapsa el escenario en festival Feriosa",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-05-at-15.46.30.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-05T19:00:26.466Z",
+   "visto": "2026-12-05T19:00:26.466Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/05/locatarios-de-penco-temen-que-reconstruccion-se-frene-tras-salida-de-ivan-poduje.html",
    "titulo": "Locatarios de Penco temen que reconstrucción se frene tras salida de Iván Poduje",
@@ -140,10 +155,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/05/oriundo-de-chiguayante-alerta-por-cobertura-de-salud-de-hija-interdicta-y-abre-debate-sobre-la-ley.html",
-   "titulo": "Oriundo de Chiguayante alerta por cobertura de salud de hija interdicta y abre debate sobre la ley",
+   "url": "https://www.tvu.cl/prensa/2026/12/05/d-camara-cerrara-temporada-2026-con-el-encuentro-de-cuerdas-y-percusion-contrapulso.html",
+   "titulo": "D-Cámara cerrará temporada 2026 con el encuentro de cuerdas y percusión “Contrapulso”",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-7-tribunales-de-justicia-foto-isidoro.jpg",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-14-contrapulso-encuentro-de-cuerdas-persucion-y-nuevas-generaciones-foto-cedida-Corcudec.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-05T17:40:20.738Z",
@@ -168,10 +183,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/05/d-camara-cerrara-temporada-2026-con-el-encuentro-de-cuerdas-y-percusion-contrapulso.html",
-   "titulo": "D-Cámara cerrará temporada 2026 con el encuentro de cuerdas y percusión “Contrapulso”",
+   "url": "https://www.tvu.cl/prensa/2026/12/05/oriundo-de-chiguayante-alerta-por-cobertura-de-salud-de-hija-interdicta-y-abre-debate-sobre-la-ley.html",
+   "titulo": "Oriundo de Chiguayante alerta por cobertura de salud de hija interdicta y abre debate sobre la ley",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-14-contrapulso-encuentro-de-cuerdas-persucion-y-nuevas-generaciones-foto-cedida-Corcudec.jpg",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-7-tribunales-de-justicia-foto-isidoro.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-05T17:40:20.738Z",
@@ -423,20 +438,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/05/grau-sindicatos-criticas-plan-fortalecimiento-industrial.html",
-   "titulo": "Sector sindical se suma a críticas de exministro Grau al tratamiento del Plan de Fortalecimiento Industrial",
-   "resumen": "Dirigentes del Biobío cuestionaron la falta de continuidad de la iniciativa. Por otro lado, llamaron a dejar atrás las disputas políticas en pos de concretar inversiones y recuperar el empleo regional.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/siderurgica-huachipato.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T08:40:18.161Z",
-   "visto": "2026-12-05T08:40:18.161Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/05/d-camara-despedira-temporada-2026-encuentro-cuerdas-y-percusion-contrapulso.html",
    "titulo": "D-Cámara despedirá temporada 2026 con el encuentro de cuerdas y percusión “Contrapulso”",
    "resumen": "El último concierto de cámara del año reunirá a músicos de la Orquesta Sinfónica UdeC y estudiantes del Conservatorio Laurencia Contreras, en un programa que incluye el estreno de una obra del compositor chileno Fernando García y de Víctor Jara. Entradas en…",
@@ -504,6 +505,20 @@
    "visto": "2026-12-05T08:40:18.161Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/05/grau-sindicatos-criticas-plan-fortalecimiento-industrial.html",
+   "titulo": "Sector sindical se suma a críticas de exministro Grau al tratamiento del Plan de Fortalecimiento Industrial",
+   "resumen": "Dirigentes del Biobío cuestionaron la falta de continuidad de la iniciativa. Por otro lado, llamaron a dejar atrás las disputas políticas en pos de concretar inversiones y recuperar el empleo regional.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/siderurgica-huachipato.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-05T08:40:18.161Z",
+   "visto": "2026-12-05T08:40:18.161Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
@@ -1703,20 +1718,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/tarifa-verano-essbio-biobio-nuevo-limite-30-m3-calculadora.html",
-   "titulo": "CALCULADORA | ¿Cuánto subirá tu cuenta del agua en el Biobío? Así impacta el nuevo cobro punta sobre los 30 m³",
-   "resumen": "La tarifa de verano de Essbio en el Biobío bajó el límite de sobreconsumo a 30 m³. Conoce cuánto subirá tu cuenta y usa nuestra calculadora para proyectar tu boleta.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-medidor-de-agua-foto-isidoro.JPG-e1796328371167.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T20:20:20.445Z",
-   "visto": "2026-12-03T20:20:20.445Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -3215,21 +3216,6 @@
    "visto": "2026-11-30T19:10:21.446Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/30/alcalde-de-tome-italo-caceres-agradece-inicio-de-sumario-de-contraloria-por-cuatro-multas-anuladas.shtml",
-   "titulo": "Alcalde de Tomé, Italo Cáceres, agradece inicio de sumario de Contraloría por cuatro multas anuladas",
-   "resumen": "Siguen las repercusiones por el sumario que ordenó la Contraloría contra el alcalde de Tome, Italo Cáceres,...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7037609-redes-sociales-1.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-11-30T18:55:24.000Z",
-   "visto": "2026-11-30T19:00:31.925Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
