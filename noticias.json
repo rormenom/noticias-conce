@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T21:40:17.870Z",
+ "generado": "2026-12-05T22:00:26.037Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 148,
-    "leidas": 62,
+    "enlaces": 149,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 5,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/05/levantaran-un-cft-estatal-en-coronel-el-2027",
+   "titulo": "Levantarán un CFT Estatal en Coronel el 2027",
+   "resumen": "Un paso histórico para la educación superior se concretó en Coronel tras un convenio entre la Municipalidad de Coronel y el rector del CFT estatal Biobío, René Lagos, un acuerdo que permitirá la llegada de la institución, todo proyectado para el 2027. Esta…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/CTF-CORONEL.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-05T22:00:26.037Z",
+   "visto": "2026-12-05T22:00:26.037Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/05/refuerzan-fiscalizaciones-vehiculares-por-fin-de-semana-largo",
    "titulo": "Refuerzan fiscalizaciones vehiculares por fin de semana largo",
@@ -1676,20 +1690,6 @@
    "visto": "2026-12-03T22:30:33.271Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/talcahuano-regulariza-deudas-previsionales-educacion.html",
-   "titulo": "Talcahuano regulariza deudas previsionales de trabajadores de la educación",
-   "resumen": "Mediante un mecanismo excepcional coordinado con la Tesorería General de la República y la Subdere, el municipio transfirió $1.478 millones directamente a las AFP. El Colegio de Profesores hizo hincapié en corregir el financiamiento de la educación pública.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-municipalidad-talcahuano-foto-isidoro.JPG.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T22:00:29.254Z",
-   "visto": "2026-12-03T22:00:29.254Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
