@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T21:00:25.842Z",
+ "generado": "2026-12-05T21:10:26.881Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 148,
-    "leidas": 62,
+    "enlaces": 149,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,29 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 34,
-    "leidas": 5,
+    "enlaces": 35,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/05/suspenden-festival-feriosa-por-colapso-de-escenario-que-dejo-5-lesionados-en-concepcion",
+   "titulo": "Cancelan el Festival Feriosa en Concepción tras desplomarse el escenario y dejar cinco heridos",
+   "resumen": "La producción del Festival Feriosa, programado entre el 4 y el 6 de diciembre en el Parque Bicentenario de Concepción, informó que el evento fue suspendido tras el derrumbe del escenario, que dejó a cinco personas lesionadas. En un comunicado, la organización…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/festival-feriosa-suspension-escenario.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-05T21:10:26.881Z",
+   "visto": "2026-12-05T21:10:26.881Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/05/suspenden-festival-feriosa-por-colapso-de-escenario-que-dejo-5-lesionados-en-concepcion.shtml",
    "titulo": "Suspenden Festival Feriosa por colapso de escenario que dejó 5 lesionados en Concepción",
