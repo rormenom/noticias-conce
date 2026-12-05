@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T18:20:19.360Z",
+ "generado": "2026-12-05T18:40:19.834Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
+    "enlaces": 55,
     "leidas": 4,
     "errores": 0,
     "robots": 0
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
+    "enlaces": 151,
     "leidas": 62,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,35 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/05/locatarios-de-penco-temen-que-reconstruccion-se-frene-tras-salida-de-ivan-poduje.html",
+   "titulo": "Locatarios de Penco temen que reconstrucción se frene tras salida de Iván Poduje",
+   "resumen": "El ahora exministro de Vivienda y Urbanismo era una de las figuras clave del plan tras los incendios de inicios de este año.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/ivan-poduje-ministro-vivienda.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-05T18:40:19.834Z",
+   "visto": "2026-12-05T18:40:19.834Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/05/colapso-de-escenario-en-festival-feriosa-de-concepcion-deja-numero-aun-indeterminado-de-lesionados.shtml",
+   "titulo": "Colapso de escenario en Festival Feriosa de Concepción deja cinco lesionados",
+   "resumen": "El colapso del escenario del Festival Feriosa en Parque Bicentenario de Concepción dejó una cantidad aún sin determinar de lesionados....",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7044030-ahora-288.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-05T18:31:38.000Z",
+   "visto": "2026-12-05T18:40:19.834Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/05/salida-ivan-poduje-minvu-reconstruccion-obras-pendientes-biobio.html",
    "titulo": "Nueve meses en el Biobío el paso de Iván Poduje por la región y los frentes abiertos tras su salida del Minvu",
@@ -1422,20 +1451,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/operacion-alcatraz-allanamientos-biobio-2.html",
-   "titulo": "Dos gendarmes del Biobío detenidos y 10 domicilios allanados en Operación Alcatraz",
-   "resumen": "El operativo contra una red criminal en Colina II incluyó procedimientos en Concepción y Arauco.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-allanamiento-operacio%CC%81n-alcatraz-foto-ministerio-de-seguridad-pu%CC%81blica.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T08:40:19.648Z",
-   "visto": "2026-12-04T08:40:19.648Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/04/diputados-biobio-redes-sociales-reels.html",
    "titulo": "Parlamentarios del Biobío fijan postura por propuesta para frenar uso de redes sociales en la Sala",
    "resumen": "Diputados y diputadas de distintas bancadas respaldan el poner límites al uso de transmisiones en vivo durante los debates en Sala, apelando al decoro y orden legislativo, aunque persisten matices por excepciones.",
@@ -1488,6 +1503,20 @@
    "visto": "2026-12-04T08:40:19.648Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/operacion-alcatraz-allanamientos-biobio-2.html",
+   "titulo": "Dos gendarmes del Biobío detenidos y 10 domicilios allanados en Operación Alcatraz",
+   "resumen": "El operativo contra una red criminal en Colina II incluyó procedimientos en Concepción y Arauco.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-allanamiento-operacio%CC%81n-alcatraz-foto-ministerio-de-seguridad-pu%CC%81blica.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T08:40:19.648Z",
+   "visto": "2026-12-04T08:40:19.648Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1686,20 +1715,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-03T20:20:20.445Z",
    "visto": "2026-12-03T20:20:20.445Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/03/fuerte-de-santa-juana-ofrecera-recreaciones-historicas-y-visitas-guiadas-gratuitas-durante-el-verano",
-   "titulo": "Santa Juana ofrecerá recreaciones históricas y visitas guiadas gratuitas durante el verano",
-   "resumen": "Con recreaciones históricas, visitas guiadas y actividades destinadas a potenciar el turismo local, la comuna de Santa Juana se prepara para dar inicio a su programación estival, que comenzará el próximo sábado 12 de diciembre. En la Plaza de la Independencia…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-03-at-1.04.03-PM-scaled-e1796328342329.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-03T20:10:21.860Z",
-   "visto": "2026-12-03T20:10:21.860Z",
    "cats": [
     "regional"
    ],
@@ -2059,20 +2074,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/03/ministro-rabat-acusacion-constitucional-senadores-biobio.html",
-   "titulo": "Los coletazos de la fallida AC contra Rabat: senadores del Biobío analizan resultado en la Cámara Baja",
-   "resumen": "Desde la oposición cuestionan las abstenciones y el rol del PDG durante el libelo. En el oficialismo sostienen que la controversia quedó zanjada a nivel parlamentario.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/acusaci%C3%B3n-ministro-rabat.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T08:40:25.452Z",
-   "visto": "2026-12-03T08:40:25.452Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/03/nando-garcia-nuevos-trabajos-discograficos-show-bar-callejon.html",
    "titulo": "Nando García llega con sus nuevos trabajos discográficos bajo el brazo al Bar Callejón",
    "resumen": "La llegada del músico nacional a nuestra ciudad, se enmarca dentro de una gira nacional en que ha presentado su tercer LP “Lover Man” y su reciente EP “Pura Forma”. Las entradas para su show penquista se encuentran disponibles a través de Portaltickets.…",
@@ -2097,6 +2098,20 @@
    "visto": "2026-12-03T08:40:25.452Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/03/ministro-rabat-acusacion-constitucional-senadores-biobio.html",
+   "titulo": "Los coletazos de la fallida AC contra Rabat: senadores del Biobío analizan resultado en la Cámara Baja",
+   "resumen": "Desde la oposición cuestionan las abstenciones y el rol del PDG durante el libelo. En el oficialismo sostienen que la controversia quedó zanjada a nivel parlamentario.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/acusaci%C3%B3n-ministro-rabat.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T08:40:25.452Z",
+   "visto": "2026-12-03T08:40:25.452Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
