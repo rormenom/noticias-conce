@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T17:20:19.291Z",
+ "generado": "2026-12-05T17:30:29.268Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 151,
-    "leidas": 64,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 33,
+    "enlaces": 34,
     "leidas": 5,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,35 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/05/pymes-pesqueras-del-biobio-acusan-crisis-financiera-por-baja-captura-de-jurel-y-piden-apoyo-al-gobierno.html",
+   "titulo": "Pymes pesqueras del Biobío acusan crisis financiera por baja captura de jurel y piden apoyo al Gobierno",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-11-pesca-artesanal-foto-appes-chile.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-05T17:30:29.268Z",
+   "visto": "2026-12-05T17:30:29.268Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/05/primera-edicion-de-viaja-fest-reune-adecena-de-empresas-y-agencias-relacionadas-al-turismo",
+   "titulo": "Primera edición de Viaja Fest reúne a decenas de empresas y agencias relacionadas al turismo",
+   "resumen": "Este fin de semana se está desarrollando la primera edición del Viaja Fest un evento que se enfoca en reunir a decena de empresas y agencias relacionadas al turismo. Se está entregando descuentos importantes y además cuentan diferentes artistas. Esta tarde se…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/VIAJA-FEST.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-05T17:30:29.268Z",
+   "visto": "2026-12-05T17:30:29.268Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/05/denuncia-de-acoso-laboral-complica-a-ubb-indagan-a-3-funcionarios-y-defensa-pide-suspender-a-rector",
    "titulo": "UBB investiga a tres funcionarios por acoso laboral y la defensa solicita suspender al rector",
@@ -280,6 +309,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/05/chiguayante-interdiccion-discapacidad-cobertura-salud.html",
+   "titulo": "Vecino de Chiguayante alerta por cobertura de salud de hija interdicta y abre debate sobre la ley",
+   "resumen": "Padre de joven síndrome de Down cuestiona límite de cobertura en seguro catastrófico, mientras académicos de la UdeC y la UCSC analizan los alcances de la figura judicial.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-tribunales-de-justicia-foto-isidoro.JPG.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-05T08:40:18.161Z",
+   "visto": "2026-12-05T08:40:18.161Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/05/appes-chile-crisis-financiera-cuota-jurel-biobio.html",
    "titulo": "Pymes pesqueras del Biobío acusan crisis financiera por baja captura de jurel y piden apoyo al Gobierno",
    "resumen": "Diez plantas procesadoras comprometieron más de $1.800 millones en subastas para consumo humano, pero afirman que solo accedieron a menos del 10 % de la cuota.",
@@ -305,20 +348,6 @@
    "visto": "2026-12-05T08:40:18.161Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/05/chiguayante-interdiccion-discapacidad-cobertura-salud.html",
-   "titulo": "Vecino de Chiguayante alerta por cobertura de salud de hija interdicta y abre debate sobre la ley",
-   "resumen": "Padre de joven síndrome de Down cuestiona límite de cobertura en seguro catastrófico, mientras académicos de la UdeC y la UCSC analizan los alcances de la figura judicial.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-tribunales-de-justicia-foto-isidoro.JPG.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T08:40:18.161Z",
-   "visto": "2026-12-05T08:40:18.161Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -1672,34 +1701,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-03T19:40:20.087Z",
    "visto": "2026-12-03T19:40:20.087Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/biobio-deficit-suelo-habitacional-brecha-viviendas.html",
-   "titulo": "Déficit de suelo habitacional: estudio advierte que Biobío posee la segunda mayor brecha del país",
-   "resumen": "El informe cifra en casi 10 mil las viviendas nuevas que no tendrían cobertura potencial en la región y advierte dificultades para habilitar terrenos.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/deficit-habitacional-suelos-gran-concepcion.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T19:30:25.652Z",
-   "visto": "2026-12-03T19:30:25.652Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/03/formalizan-a-hombre-que-insulto-y-golpeo-a-su-madre-de-77-anos-quedo-con-prohibicion-de-acercarse.shtml",
-   "titulo": "Formalizan a hombre que insultó y golpeó a su madre de 77 años: quedó con prohibición de acercarse",
-   "resumen": "Un hombre fue formalizado por agredir físicamente a su madre, de 77 años, en la comuna de Los Ángeles, región...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7041871-detenido-secuestro-empresario-rancagua.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-03T19:27:31.000Z",
-   "visto": "2026-12-03T19:30:25.652Z",
    "cats": [
     "regional"
    ],
