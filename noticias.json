@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T22:00:26.037Z",
+ "generado": "2026-12-05T22:10:18.975Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 149,
+    "enlaces": 148,
     "leidas": 61,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/05/salida-de-ivan-poduje-alcalde-de-concepcion-advirtio-que-abrio-se-crisis-politica",
+   "titulo": "Salida de Iván Poduje: alcalde de Concepción advirtió que se abrió crisis política",
+   "resumen": "El alcalde de Concepción advirtió que la renuncia de Iván Poduje abrió una crisis política que demanda un cambio de gabinete, cuestionando el trabajo del ministro Hacienda. El también militante del Partido Cristiano adelantó que la colectividad tomará…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/09/hector-munoz.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-05T22:10:18.975Z",
+   "visto": "2026-12-05T22:10:18.975Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/05/levantaran-un-cft-estatal-en-coronel-el-2027",
    "titulo": "Levantarán un CFT Estatal en Coronel el 2027",
@@ -1662,20 +1677,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/03/essbio-mide-la-aplicacion-que-permite-recibir-alertas-por-consumo-de-agua-potable-inusual.html",
-   "titulo": "Essbio MIDE: la aplicación que permite recibir alertas por consumo de agua potable inusual",
-   "resumen": "La sanitaria obtuvo el Premio IniciativaMayor, de SelloMayor e ICARE y el Reconocimiento a la Innovación en Gestión Sustentable (RIGS), de la Cámara Chileno Británica de Comercio por su App Essbio MIDE y la funcionalidad Mensaje Vital, que permite alertar…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/DSC_0448.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T22:40:24.836Z",
-   "visto": "2026-12-03T22:40:24.836Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
