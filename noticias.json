@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T17:30:29.268Z",
+ "generado": "2026-12-05T17:40:20.738Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 21,
-    "leidas": 1,
+    "enlaces": 20,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 151,
-    "leidas": 62,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,70 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/05/sudamericana-o-nada-el-deportes-concepcion-define-todo-en-casa-de-limache.html",
+   "titulo": "Sudamericana o nada: el Deportes Concepción define todo en casa de Limache",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-1-deportes-concepcion-vs-deportes-limache-foto-cedida-deportes-limache.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-05T17:40:20.738Z",
+   "visto": "2026-12-05T17:40:20.738Z",
+   "cats": [
+    "regional",
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/05/sindicatos-se-suman-a-criticas-de-exministro-grau-al-tratamiento-del-plan-de-fortalecimiento-industrial.html",
+   "titulo": "Sindicatos se suman a críticas de exministro Grau al tratamiento del Plan de Fortalecimiento Industrial",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-4-alto-horno-planta-huachipato-foto-siderurgica-huachipato.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-05T17:40:20.738Z",
+   "visto": "2026-12-05T17:40:20.738Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/05/d-camara-cerrara-temporada-2026-con-el-encuentro-de-cuerdas-y-percusion-contrapulso.html",
+   "titulo": "D-Cámara cerrará temporada 2026 con el encuentro de cuerdas y percusión “Contrapulso”",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-14-contrapulso-encuentro-de-cuerdas-persucion-y-nuevas-generaciones-foto-cedida-Corcudec.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-05T17:40:20.738Z",
+   "visto": "2026-12-05T17:40:20.738Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/05/oriundo-de-chiguayante-alerta-por-cobertura-de-salud-de-hija-interdicta-y-abre-debate-sobre-la-ley.html",
+   "titulo": "Oriundo de Chiguayante alerta por cobertura de salud de hija interdicta y abre debate sobre la ley",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-7-tribunales-de-justicia-foto-isidoro.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-05T17:40:20.738Z",
+   "visto": "2026-12-05T17:40:20.738Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/05/pymes-pesqueras-del-biobio-acusan-crisis-financiera-por-baja-captura-de-jurel-y-piden-apoyo-al-gobierno.html",
    "titulo": "Pymes pesqueras del Biobío acusan crisis financiera por baja captura de jurel y piden apoyo al Gobierno",
@@ -965,6 +1022,20 @@
    "local": true
   },
   {
+   "url": "https://www.canal9.cl/episodios/2026/12/04/colision-entre-camion-y-automovil-en-cruce-la-aguada-de-yumbel-deja-dos-fallecidos-y-varios-heridos",
+   "titulo": "Yumbel: colisión entre camión y automóvil en cruce La Aguada de deja dos fallecidos y varios heridos",
+   "resumen": "Dos personas fallecieron y varias más resultaron heridas, incluido un menor de edad, tras una colisión entre un automóvil y un camión de gran tonelaje registrada durante la mañana de este viernes en el cruce La Aguada, en la comuna de Yumbe. El siniestro vial…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Sin-titulo-2-e1796396804913.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-04T15:10:19.334Z",
+   "visto": "2026-12-04T15:10:19.334Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.tvu.cl/prensa/2026/12/04/admision-2027-la-udec-premia-tu-eleccion-con-becas-exclusivas-por-carrera.html",
    "titulo": "Admisión 2027: la UdeC premia tu elección con becas exclusivas por carrera",
    "resumen": "",
@@ -976,20 +1047,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/04/colision-entre-camion-y-automovil-en-cruce-la-aguada-de-yumbel-deja-dos-fallecidos-y-varios-heridos",
-   "titulo": "Yumbel: colisión entre camión y automóvil en cruce La Aguada de deja dos fallecidos y varios heridos",
-   "resumen": "Dos personas fallecieron y varias más resultaron heridas, incluido un menor de edad, tras una colisión entre un automóvil y un camión de gran tonelaje registrada durante la mañana de este viernes en el cruce La Aguada, en la comuna de Yumbe. El siniestro vial…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Sin-titulo-2-e1796396804913.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-04T15:10:19.334Z",
-   "visto": "2026-12-04T15:10:19.334Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -1635,20 +1692,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/03/mop-biobio-cortafuegos-prevencion-incendios-rutas.html",
-   "titulo": "MOP interviene 876 kilómetros de rutas del Biobío para prevenir incendios forestaltes",
-   "resumen": "Las labores, ejecutadas por la Dirección de Vialidad y sociedades concesionarias durante 2026, registran un 75% de avance y buscan reducir los riesgos de propagación de incendios, proteger a las comunidades y mantener la seguridad y conectividad vial de la…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/roce-2.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T19:50:20.494Z",
-   "visto": "2026-12-03T19:50:20.494Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/03/plan-piloto-concepcion-bid-exportacion-servicios.html",
    "titulo": "Ministro Quiroz anuncia crédito tributario de 20% para regiones y plan piloto en Concepción",
    "resumen": "Durante su exposición en EREDE 2026, el ministro de Hacienda, Jorge Quiroz, detalló un crédito tributario de 20% a las remuneraciones para empresas exportadoras de servicios que inviertan en regiones —frente al 15% de Santiago— y confirmó el inicio de una…",
@@ -1675,34 +1718,6 @@
    "cats": [
     "cultura",
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/03/formalizan-a-hombre-que-insulto-y-golpeo-a-su-madre-de-77-anos-quedo-con-prohibicion-de-acercarse",
-   "titulo": "Formalizan a hombre acusado de insultar y agredir a su madre de 77 años; no podrá acercarse a ella",
-   "resumen": "Un hombre fue formalizado en la comuna de Los Ángeles, por agredir a su madre, de 77 años. El episodio ocurrió el martes por la tarde, después de una discusión en la que la insultó y acabó haciéndola caer. Los pedidos de ayuda de la mujer alertaron a los…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/detenido-secuestro-empresario-rancagua.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-03T19:50:20.494Z",
-   "visto": "2026-12-03T19:50:20.494Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/03/municipalidad-de-santa-juana-cuestiona-bajas-penas-solicitadas-por-fiscalia-por-incendio-de-2023-2",
-   "titulo": "Municipalidad de Santa Juana cuestiona bajas penas solicitadas por Fiscalía por incendio de 2023",
-   "resumen": "Querellantes por algunas de las víctimas del incendio de Santa Ana, entre ellos la Municipalidad de Santa Juana, región del Bío Bío, pedirán penas más altas que las solicitadas por la Fiscalía en su acusación. El argumento es que los 5 años de cárcel que…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/incendio-santa-ana.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-03T19:40:20.087Z",
-   "visto": "2026-12-03T19:40:20.087Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -3186,20 +3201,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/11/30/carreras-alta-empleabilidad-udec.html",
-   "titulo": "Vocaciones con futuro: las carreras menos conocidas de la UdeC con alta empleabilidad",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/04/Campus-de-la-Universidad-de-Concepci%C3%B3n.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T17:40:25.690Z",
-   "visto": "2026-11-30T17:40:25.690Z",
-   "cats": [
-    "tecnologia"
    ],
    "local": true
   }
