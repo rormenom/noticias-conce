@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T16:40:23.000Z",
+ "generado": "2026-12-05T17:00:30.103Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 65,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/05/paciente-con-ela-realizo-su-matrimonio-en-hospital-regional-de-concepcion",
+   "titulo": "Paciente con ELA realizó su matrimonio en Hospital Regional de Concepción",
+   "resumen": "Cristian y Jennifer dieron el “si, acepto” ante Dios y la Ley en la capilla hospitalaria de Hospital Regional de Concepción, aunque la pareja tenía proyectado contraer matrimonio para el 6 de febrero, el avance de la Esclerosis Lateral Amiotrófica de Cristian…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/MATRIMONIO-PACIENTE-ELA.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-05T17:00:30.103Z",
+   "visto": "2026-12-05T17:00:30.103Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/05/denuncia-de-acoso-laboral-complica-a-ubb-indagan-a-3-funcionarios-y-defensa-pide-suspender-a-rector.shtml",
+   "titulo": "Denuncia de acoso laboral complica a UBB: indagan a 3 funcionarios y defensa pide suspender a rector",
+   "resumen": "La Universidad del Bío Bío (UBB) inició un sumario por presunto acoso laboral contra el director de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7043944-denuncia-por-ley-karin-en-la-ubb-1200x633.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-05T16:58:38.000Z",
+   "visto": "2026-12-05T17:00:30.103Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/05/roban-a-equipos-especiales-a-bomberos-de-arauco",
    "titulo": "Roban a equipos especiales a Bomberos de Arauco",
@@ -1706,20 +1734,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/03/municipalidad-de-santa-juana-cuestiona-bajas-penas-solicitadas-por-fiscalia-por-incendio-de-2023.shtml",
-   "titulo": "Municipalidad de Santa Juana cuestiona bajas penas solicitadas por Fiscalía por incendio de 2023",
-   "resumen": "Querellantes por algunas de las víctimas del incendio de Santa Ana, entre ellos la Municipalidad de Santa Juana,...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7041873-incendio-santa-ana.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-03T18:46:19.000Z",
-   "visto": "2026-12-03T18:50:20.175Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/03/agrupacion-ambiental-rechaza-festival-punk-en-laguna-quinenco-alertan-afectacion-a-aves-y-ecosistema.shtml",
    "titulo": "Agrupación ambiental rechaza festival punk en Laguna Quiñenco: alertan afectación a aves y ecosistema",
    "resumen": "La agrupación ambiental Parque para Quiñenco emitió una alerta por la realización de un festival de...",
@@ -3198,20 +3212,6 @@
    "visto": "2026-11-30T17:20:22.787Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/11/30/nano-diaz-nos-queda-una-posibilidad-para-cumplir-el-sueno.html",
-   "titulo": "“Nano” Díaz: “Nos queda una posibilidad para cumplir el sueño”",
-   "resumen": "Técnico lila fue tajante en asegurar que fueron \"un desastre\" ante Universidad de Chile, alabó a Larrivey en su último juego en Collao y aseguró que contra Limache buscarán el boleto a una Sudamericana.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Fernando-D%C3%ADaz-e1796057468328.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-11-30T17:00:32.581Z",
-   "visto": "2026-11-30T17:00:32.581Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
