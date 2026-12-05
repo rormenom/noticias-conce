@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T18:10:19.640Z",
+ "generado": "2026-12-05T18:20:19.360Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 63,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/05/salida-ivan-poduje-minvu-reconstruccion-obras-pendientes-biobio.html",
+   "titulo": "Nueve meses en el Biobío el paso de Iván Poduje por la región y los frentes abiertos tras su salida del Minvu",
+   "resumen": "El Presidente José Antonio Kast solicitó la renuncia al ahora exministro de Vivienda luego de que este cuestionara públicamente las cifras de ejecución presupuestaria de la Dipres. Su partida cierra un ciclo marcado por 12 visitas a la región, una alta…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/05/Ministro-de-Vivienda-y-Urbanismo-Iv%C3%A1n-Poduje.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-05T18:20:19.360Z",
+   "visto": "2026-12-05T18:20:19.360Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/05/sudamericana-o-nada-el-deportes-concepcion-define-todo-en-casa-de-limache.html",
    "titulo": "Sudamericana o nada: el Deportes Concepción define todo en casa de Limache",
@@ -380,21 +394,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/05/appes-chile-crisis-financiera-cuota-jurel-biobio.html",
-   "titulo": "Pymes pesqueras del Biobío acusan crisis financiera por baja captura de jurel y piden apoyo al Gobierno",
-   "resumen": "Diez plantas procesadoras comprometieron más de $1.800 millones en subastas para consumo humano, pero afirman que solo accedieron a menos del 10 % de la cuota.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-02-at-16.17.43-2.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T08:40:18.161Z",
-   "visto": "2026-12-05T08:40:18.161Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/05/grau-sindicatos-criticas-plan-fortalecimiento-industrial.html",
    "titulo": "Sector sindical se suma a críticas de exministro Grau al tratamiento del Plan de Fortalecimiento Industrial",
    "resumen": "Dirigentes del Biobío cuestionaron la falta de continuidad de la iniciativa. Por otro lado, llamaron a dejar atrás las disputas políticas en pos de concretar inversiones y recuperar el empleo regional.",
@@ -419,6 +418,21 @@
    "visto": "2026-12-05T08:40:18.161Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/05/appes-chile-crisis-financiera-cuota-jurel-biobio.html",
+   "titulo": "Pymes pesqueras del Biobío acusan crisis financiera por baja captura de jurel y piden apoyo al Gobierno",
+   "resumen": "Diez plantas procesadoras comprometieron más de $1.800 millones en subastas para consumo humano, pero afirman que solo accedieron a menos del 10 % de la cuota.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-02-at-16.17.43-2.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-05T08:40:18.161Z",
+   "visto": "2026-12-05T08:40:18.161Z",
+   "cats": [
+    "regional",
+    "politica"
    ],
    "local": true
   },
