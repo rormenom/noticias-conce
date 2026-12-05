@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T21:10:26.881Z",
+ "generado": "2026-12-05T21:20:20.379Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 35,
+    "enlaces": 36,
     "leidas": 6,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/05/refuerzan-fiscalizaciones-vehiculares-por-fin-de-semana-largo",
+   "titulo": "Refuerzan fiscalizaciones vehiculares por fin de semana largo",
+   "resumen": "El operativo se desarrolló en la Ruta 150 en Penco, donde equipos de SENDA y Carabineros realizaron fiscalizaciones previo al fin de semana largo. Durante el procedimiento se efectuaron 170 alcotest y 10 narcotest, sin resultados positivos por consumo de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2025/12/OPERATIVO-SENDA.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-05T21:20:20.379Z",
+   "visto": "2026-12-05T21:20:20.379Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/05/suspenden-festival-feriosa-por-colapso-de-escenario-que-dejo-5-lesionados-en-concepcion",
    "titulo": "Cancelan el Festival Feriosa en Concepción tras desplomarse el escenario y dejar cinco heridos",
@@ -1704,20 +1718,6 @@
    "visto": "2026-12-03T21:50:20.141Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/03/al-menos-un-lesionado-tras-colision-con-posterior-volcamiento-en-puente-juan-pablo-ii-en-concepcion",
-   "titulo": "Una persona resulta lesionada en choque seguido de volcamiento en el puente Juan Pablo II de Concepción",
-   "resumen": "La tarde de este miércoles se produjo un accidente de tránsito en el Puente Juan Pablo II en Concepción. Se reportaría una persona lesionada. Las causas del hecho están siendo investigadas. Tres vehículos chocaron en dirección a San Pedro de la Paz, y uno de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/ahora-c9.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-03T21:20:20.044Z",
-   "visto": "2026-12-03T21:20:20.044Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
