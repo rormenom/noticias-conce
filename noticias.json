@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T00:40:24.524Z",
+ "generado": "2026-12-06T01:10:18.175Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 55,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 148,
+    "enlaces": 149,
     "leidas": 60,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 7,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/05/es-una-tragedia-preocupacion-en-el-bio-bio-por-salida-de-poduje-y-futuro-de-la-reconstruccion.shtml",
+   "titulo": "\"Es una tragedia\": preocupación en el Bío Bío por salida de Poduje y futuro de la reconstrucción",
+   "resumen": "Preocupación y críticas generó en la región del Bío Bío la salida de Iván Poduje del Ministerio de Vivienda y...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7044164-es-una-tragedia-preocupacion-en-el-bio-bio-por-salida-de-poduje-y-futuro-de-la-reconstruccion.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-06T01:08:19.000Z",
+   "visto": "2026-12-06T01:10:18.175Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/05/concepcion-anuncian-cortes-de-transito-en-laguna-lo-galindo-por-corrida-familiar.shtml",
    "titulo": "Concepción: anuncian cortes de tránsito en Laguna Lo Galindo por corrida familiar",
@@ -477,6 +491,20 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-05T15:00:00.000Z",
    "visto": "2026-12-06T00:40:24.524Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/05/en-medio-de-protesta-tres-naves-desvian-su-ruta-sin-entrar-al-puerto-de-san-vicente.html",
+   "titulo": "En medio de protesta: tres naves desvían su ruta sin entrar al puerto de San Vicente",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-12-puerto-san-vicente-foto-carolina.jpg-e1795652849870.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-05T15:00:00.000Z",
+   "visto": "2026-12-06T01:10:18.175Z",
    "cats": [
     "regional"
    ],
@@ -1662,34 +1690,6 @@
    "visto": "2026-12-04T08:40:19.648Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/operacion-alcatraz-allanamientos-biobio-2.html",
-   "titulo": "Dos gendarmes del Biobío detenidos y 10 domicilios allanados en Operación Alcatraz",
-   "resumen": "El operativo contra una red criminal en Colina II incluyó procedimientos en Concepción y Arauco.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-allanamiento-operacio%CC%81n-alcatraz-foto-ministerio-de-seguridad-pu%CC%81blica.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T08:40:19.648Z",
-   "visto": "2026-12-04T08:40:19.648Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/04/hacienda-anuncia-plan-piloto-para-exportar-servicios-en-el-biobio/",
-   "titulo": "Hacienda anuncia plan piloto para exportar servicios en el Biobío",
-   "resumen": "En la versión número 38 del Encuentro Regional de la Empresa.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/jorge-quiroz-ministro-erede-2026-768x512.webp",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-04T07:14:50.000Z",
-   "visto": "2026-12-04T11:30:31.690Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
