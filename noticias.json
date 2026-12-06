@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T00:10:20.496Z",
+ "generado": "2026-12-06T00:16:17.660Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -36,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 55,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -62,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 147,
-    "leidas": 62,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -452,6 +452,20 @@
    "visto": "2026-12-05T15:30:24.123Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/el-leon-se-quedo-sin-copa-y-huachipato-cerro-con-igualdad.html",
+   "titulo": "El “León” se quedó sin copa y Huachipato cerró con igualdad",
+   "resumen": "Deportes Concepción debía ganar en Limache y esperar que se cayera alguno de los de arriba, pero no pudo hacer la tarea propia y el 0-1 ante los tomateros les borró el sueño de jugar un torneo internacional el 2027.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/jorge-henriquez.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-05T15:00:00.000Z",
+   "visto": "2026-12-06T00:16:17.660Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -1872,20 +1886,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/santi-gomez-hay-que-bajarles-el-goleo-vienen-de-promediar-90-puntos.html",
-   "titulo": "Santi Gómez: “Hay que bajarles el goleo, vienen de promediar 90 puntos”",
-   "resumen": "Técnico del básquetbol UdeC habló de las semifinales de la Liga que parten este viernes ante Leones, mismo rival con el que arrancará la llave femenina esta tarde.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Diego-Low-Basquet-UdeC-1.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T17:20:20.936Z",
-   "visto": "2026-12-03T17:20:20.936Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/03/principales-panoramas-culturales-proximos-dias-gran-concepcion-7-2.html",
    "titulo": "Aquí los principales panoramas culturales para los próximos días en el Gran Concepción",
    "resumen": "Música de diversos estilos y para todos los gustos, y mucho más, es lo que trae la agenda de panoramas culturales para los primeros días de diciembre en nuestra ciudad.",
@@ -1896,6 +1896,20 @@
    "visto": "2026-12-03T17:20:20.936Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/santi-gomez-hay-que-bajarles-el-goleo-vienen-de-promediar-90-puntos.html",
+   "titulo": "Santi Gómez: “Hay que bajarles el goleo, vienen de promediar 90 puntos”",
+   "resumen": "Técnico del básquetbol UdeC habló de las semifinales de la Liga que parten este viernes ante Leones, mismo rival con el que arrancará la llave femenina esta tarde.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Diego-Low-Basquet-UdeC-1.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T17:20:20.936Z",
+   "visto": "2026-12-03T17:20:20.936Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -3190,21 +3204,6 @@
    "visto": "2026-12-01T19:40:22.162Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/incendio-en-laboratorio-de-la-universidad-de-concepcion-fue-controlado-sin-personas-lesionadas/",
-   "titulo": "Incendio en laboratorio de la Universidad de Concepción fue controlado sin personas lesionadas",
-   "resumen": "Alrededor de las 19:00 horas de este lunes 30 de […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/11/gea-udec-768x405.jpg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-01T00:11:19.000Z",
-   "visto": "2026-12-01T00:20:21.652Z",
-   "cats": [
-    "regional",
-    "tecnologia"
    ],
    "local": true
   }
