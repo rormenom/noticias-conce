@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T21:30:26.572Z",
+ "generado": "2026-12-06T21:40:19.869Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
-    "leidas": 65,
+    "enlaces": 149,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 5,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/06/prision-preventiva-para-hombre-acusado-de-apunalar-a-su-hijo-de-12-anos-con-tea-en-chiguayante",
+   "titulo": "Ordenan prisión preventiva para hombre acusado de apuñalar a su hijo TEA de 12 años en Chiguayante",
+   "resumen": "La noticia fue reportada por John Vallejos. Este domingo se ratificó la prisión preventiva del hombre imputado por apuñalar a su hijo de 12 años, quien tiene trastorno del espectro autista (TEA), en la comuna de Chiguayante, región del Bío Bío. La Fiscalía lo…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/prision-preventiva-para-hombre-acusado-de-apunalar-a-su-hijo-de-12-anos-con-tea-en-chiguayante.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-06T21:40:19.869Z",
+   "visto": "2026-12-06T21:40:19.869Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/06/larrivey-analizo-su-futuro-tras-dejar-deportes-concepcion-abrio-la-puerta-a-iniciar-carrera-como-dt",
+   "titulo": "Larrivey evalúa su futuro tras salir de Deportes Concepción y no descarta convertirse en entrenador",
+   "resumen": "Joaquín Larrivey puso fin a su etapa en Deportes Concepción luego de la última fecha de la Liga de Primera y entregó algunas pistas sobre sus próximos pasos en el fútbol. Después del partido frente a Deportes Limache, resultado que aseguró al equipo tomatero…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/larrivey-analizo-su-futuro-tras-dejar-deportes-concepcion_-abrio-la-puerta-a-iniciar-carrera-como-dt.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-06T21:40:19.869Z",
+   "visto": "2026-12-06T21:40:19.869Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/06/de-las-caletas-de-arauco-a-malasia-y-corea-impulsan-proyecto-de-extraccion-de-anguila-en-el-bio-bio.shtml",
    "titulo": "De las caletas de Arauco a Malasia y Corea: impulsan proyecto de extracción de anguila en el Bío Bío",
@@ -1402,20 +1430,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/04/sismo-de-magnitud-4-0-sacude-a-la-zona-centro-sur-del-pais-epicentro-fue-en-el-bio-bio",
-   "titulo": "Temblor de magnitud 4,3 se registra en la zona centro-sur, con epicentro en la Región del Biobío",
-   "resumen": "Un temblor de baja intensidad se registró la mañana de este viernes en la zona centro sur del país. El Centro Sismológico Nacional (CSN) informó que el sismo ocurrió a las 11:47 horas y tuvo una magnitud de 4.3. El movimiento tuvo su epicentro 17 kilómetros…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/sismo-6.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-04T16:30:25.766Z",
-   "visto": "2026-12-04T16:30:25.766Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/04/udec-se-niega-a-la-b-pide-desafiliacion-de-limache-y-cobresal-en-denuncias-al-tribunal-de-disciplina",
    "titulo": "UdeC exige la desafiliación de Limache y Cobresal ante el Tribunal de Disciplina",
    "resumen": "La UdeC no acepta el descenso. El equipo penquista perdió la categoría en términos matemáticos tras caer ante Unión La Calera el pasado 29 de noviembre, pero este viernes presentó oficialmente denuncias contra Deportes Limache y Cobresal ante el Tribunal de…",
@@ -1426,6 +1440,20 @@
    "visto": "2026-12-04T16:30:25.766Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/04/sismo-de-magnitud-4-0-sacude-a-la-zona-centro-sur-del-pais-epicentro-fue-en-el-bio-bio",
+   "titulo": "Temblor de magnitud 4,3 se registra en la zona centro-sur, con epicentro en la Región del Biobío",
+   "resumen": "Un temblor de baja intensidad se registró la mañana de este viernes en la zona centro sur del país. El Centro Sismológico Nacional (CSN) informó que el sismo ocurrió a las 11:47 horas y tuvo una magnitud de 4.3. El movimiento tuvo su epicentro 17 kilómetros…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/sismo-6.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-04T16:30:25.766Z",
+   "visto": "2026-12-04T16:30:25.766Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1781,20 +1809,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-04T13:00:35.605Z",
    "visto": "2026-12-04T13:00:35.605Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/pronostico-tiempo-biobio-lluvia-viento-sabado.html",
-   "titulo": "Sistema frontal dejará hasta 30 mm de lluvia en la cordillera del Biobío y rachas de viento de 60 km/h este sábado",
-   "resumen": "La Dirección Meteorológica de Chile (DMC) proyecta chubascos aislados y temperaturas máximas de 21 °C para la jornada sabatina.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-lluvia-en-concepcion-foto-carolina-e1796386178434.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T12:20:20.960Z",
-   "visto": "2026-12-04T12:20:20.960Z",
    "cats": [
     "regional"
    ],
