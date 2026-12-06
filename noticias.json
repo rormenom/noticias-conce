@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T20:00:28.249Z",
+ "generado": "2026-12-06T20:40:19.331Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 147,
+    "enlaces": 148,
     "leidas": 63,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/06/organizacion-cataloga-la-vuelta-internacional-del-biobio-como-un-exito-rotundo.html",
+   "titulo": "Organización cataloga la Vuelta Internacional del Biobío como un éxito rotundo",
+   "resumen": "El mexicano José Muñiz se quedó con el primer lugar, el ecuatoriano Santiago Montenegro la plata y el podio lo cerró el chileno Cristóbal Baeza.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-06-at-11.49.13-AM-1.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-06T20:40:19.331Z",
+   "visto": "2026-12-06T20:40:19.331Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/06/cumbre-chile-sobre-ruedas-2026-reunira-al-transporte-de-carga-del-centro-sur-en-los-angeles.html",
    "titulo": "Cumbre “Chile Sobre Ruedas 2026” reunirá al transporte de carga del centro sur en Los Ángeles",
@@ -961,20 +975,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/sudamericana-o-nada-el-leon-define-todo-en-casa-de-limache.html",
-   "titulo": "Sudamericana o nada: el “León” define todo en casa de Limache",
-   "resumen": "D. Concepción necesita ganar como visita y esperar algunos resultados para intentar meterse entre los 7 primeros del campeonato. Paralelamente, Huachipato podría darle una mano ante Ñublense.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-deportes-concepcion-vs-deportes-limache-foto-cedida.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T08:40:18.161Z",
-   "visto": "2026-12-05T08:40:18.161Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/05/d-camara-despedira-temporada-2026-encuentro-cuerdas-y-percusion-contrapulso.html",
    "titulo": "D-Cámara despedirá temporada 2026 con el encuentro de cuerdas y percusión “Contrapulso”",
    "resumen": "El último concierto de cámara del año reunirá a músicos de la Orquesta Sinfónica UdeC y estudiantes del Conservatorio Laurencia Contreras, en un programa que incluye el estreno de una obra del compositor chileno Fernando García y de Víctor Jara. Entradas en…",
@@ -999,6 +999,20 @@
    "visto": "2026-12-05T08:40:18.161Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/sudamericana-o-nada-el-leon-define-todo-en-casa-de-limache.html",
+   "titulo": "Sudamericana o nada: el “León” define todo en casa de Limache",
+   "resumen": "D. Concepción necesita ganar como visita y esperar algunos resultados para intentar meterse entre los 7 primeros del campeonato. Paralelamente, Huachipato podría darle una mano ante Ñublense.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-deportes-concepcion-vs-deportes-limache-foto-cedida.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-05T08:40:18.161Z",
+   "visto": "2026-12-05T08:40:18.161Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -2990,49 +3004,6 @@
    "visto": "2026-12-01T21:30:30.096Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/01/seminario-literatura-udec-concepcion.html",
-   "titulo": "Posgrados literarios de la UdeC celebran aniversario con debate abierto",
-   "resumen": "Encuentro en la UdeC aborda memoria, dictadura y ecocrítica este miércoles en Concepción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2020/09/Literatura-e1599776264178.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T20:40:19.837Z",
-   "visto": "2026-12-01T20:40:19.837Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/01/contienen-incendio-galeria-lido.html",
-   "titulo": "VIDEO | Bomberos contienen incendio en subterráneo de Galería Lido en Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/GALER%C3%8DA-LIDO-e1796157317985.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-01T20:40:19.837Z",
-   "visto": "2026-12-01T20:40:19.837Z",
-   "cats": [
-    "regional",
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/01/de-la-ranita-de-darwin-al-pudu-expertos-presentaron-libro-que-recorre-la-biodiversidad-de-nahuelbuta/",
-   "titulo": "Expertos presentaron libro que recorre la biodiversidad de Nahuelbuta",
-   "resumen": "Cerca de 700 especies de plantas vasculares, 108 aves, más de 20 mamíferos, 17 anfibios y siete reptiles forman parte de la biodiversidad de Nahuelbuta. Esa riqueza natural es protagonista de una publicación impulsada por la UCSC junto a ARAUCO, que busca…",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/guia-de-biodiversidad-de-Nahuelbuta-768x514.png",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-01T20:33:56.000Z",
-   "visto": "2026-12-01T20:50:21.564Z",
-   "cats": [
-    "cultura"
    ],
    "local": true
   }
