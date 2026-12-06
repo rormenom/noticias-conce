@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T22:50:19.626Z",
+ "generado": "2026-12-06T23:00:34.229Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -72,8 +72,8 @@
    "url": "https://www.canal9.cl/",
    "ok": true,
    "diag": {
-    "paginas": 3,
-    "enlaces": 36,
+    "paginas": 2,
+    "enlaces": 24,
     "leidas": 6,
     "errores": 0,
     "robots": 0
@@ -82,10 +82,10 @@
  ],
  "items": [
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/06/pensiones-de-alimentos-suman-cerca-de-367-millones-en-pagos-por-orden-judicial-en-la-region.html",
-   "titulo": "Pensiones de alimentos suman cerca de $367 millones en pagos por orden judicial en la región",
+   "url": "https://www.tvu.cl/prensa/2026/12/06/el-campanil-se-despide-de-primera-division-goleado-por-la-uc.html",
+   "titulo": "El Campanil se despide de Primera División goleado por la UC",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-6-Cristian-Alarcon-juez-de-familia-foto-captura-de-imagen.jpg",
+   "imagen": "https://assets.tvu.cl/2026/12/WEB-partido-UdeC-vs-UC-foto-Lorena-Vecchio.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-06T22:20:26.547Z",
@@ -96,10 +96,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/06/el-campanil-se-despide-de-primera-division-goleado-por-la-uc.html",
-   "titulo": "El Campanil se despide de Primera División goleado por la UC",
+   "url": "https://www.tvu.cl/prensa/2026/12/06/pensiones-de-alimentos-suman-cerca-de-367-millones-en-pagos-por-orden-judicial-en-la-region.html",
+   "titulo": "Pensiones de alimentos suman cerca de $367 millones en pagos por orden judicial en la región",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/WEB-partido-UdeC-vs-UC-foto-Lorena-Vecchio.jpg",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-6-Cristian-Alarcon-juez-de-familia-foto-captura-de-imagen.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-06T22:20:26.547Z",
@@ -292,20 +292,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/06/un-muerto-y-cuatro-heridos-graves-deja-colision-entre-bus-y-una-camioneta-en-la-ruta-itata-en-penco",
-   "titulo": "Choque entre bus y camioneta en la Ruta Itata, en Penco, deja una persona fallecida y cuatro heridos graves",
-   "resumen": "El reporte fue realizado por John Vallejos. Un automovilista perdió la vida en un accidente de tránsito ocurrido cerca de las 7:30 de esta mañana en la Ruta Itata, en la comuna de Penco, Región del Bío Bío. Además, dos adultos y dos menores de entre 10 y 12…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/un-muerto-y-cuatro-heridos-graves-deja-colision-entre-bus-y-una-camioneta-en-la-ruta-itata-en-penco.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-06T17:20:20.102Z",
-   "visto": "2026-12-06T17:20:20.102Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/06/en-duelo-por-cumplir-agenda-de-la-liga-de-primera-catolica-dio-el-golpe-en-collao-y-derroto-a-la-udec",
    "titulo": "Universidad Católica venció a la UdeC en partido pendiente de la Liga de Primera",
    "resumen": "Universidad Católica puso fin a su campaña 2026 venciendo a la Universidad de Concepción en el Estadio Ester Roa Rebolledo. La ‘Franja’ tomó ventaja con tantos de Justo Giani, a los tres minutos del primer tiempo, y Clemente Montes, apenas iniciado el…",
@@ -316,6 +302,20 @@
    "visto": "2026-12-06T17:20:20.102Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/06/un-muerto-y-cuatro-heridos-graves-deja-colision-entre-bus-y-una-camioneta-en-la-ruta-itata-en-penco",
+   "titulo": "Choque entre bus y camioneta en la Ruta Itata, en Penco, deja una persona fallecida y cuatro heridos graves",
+   "resumen": "El reporte fue realizado por John Vallejos. Un automovilista perdió la vida en un accidente de tránsito ocurrido cerca de las 7:30 de esta mañana en la Ruta Itata, en la comuna de Penco, Región del Bío Bío. Además, dos adultos y dos menores de entre 10 y 12…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/un-muerto-y-cuatro-heridos-graves-deja-colision-entre-bus-y-una-camioneta-en-la-ruta-itata-en-penco.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-06T17:20:20.102Z",
+   "visto": "2026-12-06T17:20:20.102Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
