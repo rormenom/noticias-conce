@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T15:50:24.085Z",
+ "generado": "2026-12-06T16:30:24.672Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 55,
-    "leidas": 3,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 146,
-    "leidas": 61,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/06/un-muerto-y-cuatro-heridos-graves-deja-colision-entre-bus-y-una-camioneta-en-la-ruta-itata-en-penco.shtml",
+   "titulo": "Un muerto y cuatro heridos graves deja colisión entre bus y una camioneta en la Ruta Itata en Penco",
+   "resumen": "La información es de John Vallejos.\nUn conductor fallecido dejó un accidente de tránsito registrado cerca de las 7:30 horas...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7044298-un-muerto-y-cuatro-heridos-graves-deja-colision-entre-bus-y-una-camioneta-en-la-ruta-itata-en-penco.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-06T16:28:12.000Z",
+   "visto": "2026-12-06T16:30:24.672Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/06/reparacion-necesaria-exalcaldesa-de-santa-juana-exige-perseguir-danos-que-dejo-el-incendio-de-2023",
    "titulo": "Exalcaldesa de Santa Juana pide perseguir los daños causados por el incendio de 2023",
@@ -1698,20 +1712,6 @@
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-04T10:50:19.943Z",
-   "visto": "2026-12-04T10:50:19.943Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/04/fijan-fecha-en-que-suprema-se-pronunciara-sobre-recursos-de-nulidad-de-14-condenados-por-caso-grollmus.shtml",
-   "titulo": "Fijan fecha en que Suprema se pronunciará sobre recursos de nulidad de 14 condenados por caso Grollmus",
-   "resumen": "El próximo 23 de diciembre la Corte Suprema comunicará el fallo sobre los recursos de nulidad presentados por la...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7042510-ataque-molino-grollmus-1.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-04T10:49:27.000Z",
    "visto": "2026-12-04T10:50:19.943Z",
    "cats": [
     "regional"
