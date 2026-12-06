@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T14:30:28.012Z",
+ "generado": "2026-12-06T15:10:19.718Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 147,
-    "leidas": 61,
+    "enlaces": 144,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 6,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/06/reparacion-necesaria-exalcaldesa-de-santa-juana-exige-perseguir-danos-que-dejo-el-incendio-de-2023",
+   "titulo": "Exalcaldesa de Santa Juana pide perseguir los daños causados por el incendio de 2023",
+   "resumen": "Ana Albornoz, exalcaldesa de Santa Juana durante los incendios forestales de 2023 que afectaron especialmente a Nacimiento y a esa comuna, valoró la acusación del Ministerio Público en contra de trabajadores de la compañía eléctrica Coelcha. Aunque señaló que…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/reparacion-necesaria__-exalcaldesa-de-santa-juana-exige-perseguir-danos-que-dejo-el-incendio-de-2023.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-06T15:10:19.718Z",
+   "visto": "2026-12-06T15:10:19.718Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/06/reparacion-necesaria-exalcaldesa-de-santa-juana-exige-perseguir-danos-que-dejo-el-incendio-de-2023.shtml",
    "titulo": "\"Reparación necesaria\": exalcaldesa de Santa Juana exige perseguir daños que dejó el incendio de 2023",
@@ -1705,20 +1719,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/04/amplian-hasta-el-domingo-la-detencion-de-padre-acusado-de-apunalar-a-su-hijo-de-12-anos-en-chiguayante",
-   "titulo": "Amplían hasta el domingo la detención de padre acusado de apuñalar a su hijo de 12 años en Chiguayante",
-   "resumen": "Un tribunal amplió hasta el domingo la detención de un hombre de 37 años acusado de atacar a su hijo de 12 en el cerro Manquimavida, comuna de Chiguayante. El imputado volverá ante el juez ese día a las 10:30 horas. La resolución se adoptó en el control de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/detenido-robar-casa-madre-.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-04T10:40:22.456Z",
-   "visto": "2026-12-04T10:40:22.456Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/04/ministro-quiroz-llega-tarde-a-erede-en-el-bio-bio-y-se-retira-por-la-cocina-sin-hablar-con-la-prensa",
    "titulo": "Ministro Quiroz llega tarde a EREDE en el Bío Bío y se retira por la cocina sin hablar con la prensa",
    "resumen": "El ministro de Hacienda, Jorge Quiroz, llegó tarde al Encuentro Empresarial Regional en el Bío Bío, enfocado en los desafíos de la zona, y no alcanzó a presenciar las observaciones de los panelistas. Posteriormente, se retiró por la cocina sin dar…",
@@ -3140,21 +3140,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/01/comite-de-ministros-rechaza-reclamaciones-a-tierras-raras-en-penco-y-confirma-calificacion-favorable.shtml",
-   "titulo": "Comité de Ministros rechaza reclamaciones a tierras raras en Penco y confirma calificación favorable",
-   "resumen": "El Comité de Ministros rechazó diversas reclamaciones de organizaciones sociales contra el proyecto de tierras raras ubicado en la comuna...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7038616-archiv-aclara-por-proyecto-de-tierras-raras-penco.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-01T15:07:57.000Z",
-   "visto": "2026-12-01T15:10:27.548Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
