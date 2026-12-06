@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T01:10:18.175Z",
+ "generado": "2026-12-06T01:20:18.873Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 55,
-    "leidas": 4,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 149,
-    "leidas": 60,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -483,20 +483,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/05/concepcion-anuncian-cortes-de-transito-en-laguna-lo-galindo-por-corrida-familiar",
-   "titulo": "Concepción restringirá el tránsito en Laguna Lo Galindo por una corrida familiar",
-   "resumen": "Las autoridades comunales comunicaron que habrá una interrupción del tránsito en el sector de Laguna Lo Galindo debido a la Corrida Familiar Lagunas de Concepción. La Municipalidad precisó que el corte comenzará este sábado 5 de diciembre a las 15:00 horas y…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/lagunas-de-concepcion-cortes.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-05T15:00:00.000Z",
-   "visto": "2026-12-06T00:40:24.524Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/05/en-medio-de-protesta-tres-naves-desvian-su-ruta-sin-entrar-al-puerto-de-san-vicente.html",
    "titulo": "En medio de protesta: tres naves desvían su ruta sin entrar al puerto de San Vicente",
    "resumen": "",
@@ -505,6 +491,20 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-05T15:00:00.000Z",
    "visto": "2026-12-06T01:10:18.175Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/05/concepcion-anuncian-cortes-de-transito-en-laguna-lo-galindo-por-corrida-familiar",
+   "titulo": "Concepción restringirá el tránsito en Laguna Lo Galindo por una corrida familiar",
+   "resumen": "Las autoridades comunales comunicaron que habrá una interrupción del tránsito en el sector de Laguna Lo Galindo debido a la Corrida Familiar Lagunas de Concepción. La Municipalidad precisó que el corte comenzará este sábado 5 de diciembre a las 15:00 horas y…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/lagunas-de-concepcion-cortes.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-05T15:00:00.000Z",
+   "visto": "2026-12-06T00:40:24.524Z",
    "cats": [
     "regional"
    ],
