@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T17:20:20.102Z",
+ "generado": "2026-12-06T17:30:25.672Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 55,
-    "leidas": 0,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 8,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/06/waterman-y-su-fin-de-temporada-con-el-campanil-necesito-irme-a-panama-y-desconectarme.html",
+   "titulo": "Waterman y su fin de temporada con el Campanil: “Necesito irme a Panamá y desconectarme”",
+   "resumen": "Tras el fin de la temporada 2026, el delantero de la UdeC dio indicios de que dejará el club.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/05/cecilio-waterman.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-06T17:30:25.672Z",
+   "visto": "2026-12-06T17:30:25.672Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/06/un-muerto-y-cuatro-heridos-graves-deja-colision-entre-bus-y-una-camioneta-en-la-ruta-itata-en-penco",
    "titulo": "Choque entre bus y camioneta en la Ruta Itata, en Penco, deja una persona fallecida y cuatro heridos graves",
