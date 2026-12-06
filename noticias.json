@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T01:30:22.406Z",
+ "generado": "2026-12-06T01:40:20.395Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 55,
-    "leidas": 4,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 149,
-    "leidas": 60,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/deportes/mas-deportes/2026/12/05/vuelta-ciclista-del-bio-bio-hector-quintana-encabeza-historico-podio-100-chileno-en-la-etapa-4.shtml",
+   "titulo": "Vuelta Ciclista del Bío Bío: Héctor Quintana encabeza histórico podio 100% chileno en la Etapa 4",
+   "resumen": "Con un marco multitudinario de público en la meta y en las siete comunas que unió el trazado costero (Lebu,...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7044186-tomsonbrass-17.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-06T01:36:21.000Z",
+   "visto": "2026-12-06T01:40:20.395Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/05/es-una-tragedia-preocupacion-en-el-bio-bio-por-salida-de-poduje-y-futuro-de-la-reconstruccion.shtml",
    "titulo": "\"Es una tragedia\": preocupación en el Bío Bío por salida de Poduje y futuro de la reconstrucción",
@@ -483,6 +497,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/05/autoridad-sanitaria-decreta-cierre-preventivo-de-playas-boca-lebu-y-playa-larga-por-presencia-de-fragata-portuguesa.html",
+   "titulo": "Autoridad Sanitaria decreta cierre preventivo de playas Boca Lebu y Playa Larga por presencia de Fragata Portuguesa",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2023/01/Pag-10.-Playa-Lebu-Enrique-Pe%C3%B1a-Morales-e1674638271972.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-05T15:00:00.000Z",
+   "visto": "2026-12-06T01:30:22.406Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/05/en-medio-de-protesta-tres-naves-desvian-su-ruta-sin-entrar-al-puerto-de-san-vicente.html",
    "titulo": "En medio de protesta: tres naves desvían su ruta sin entrar al puerto de San Vicente",
    "resumen": "",
@@ -505,20 +533,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-05T15:00:00.000Z",
    "visto": "2026-12-06T00:40:24.524Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/05/autoridad-sanitaria-decreta-cierre-preventivo-de-playas-boca-lebu-y-playa-larga-por-presencia-de-fragata-portuguesa.html",
-   "titulo": "Autoridad Sanitaria decreta cierre preventivo de playas Boca Lebu y Playa Larga por presencia de Fragata Portuguesa",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2023/01/Pag-10.-Playa-Lebu-Enrique-Pe%C3%B1a-Morales-e1674638271972.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T15:00:00.000Z",
-   "visto": "2026-12-06T01:30:22.406Z",
    "cats": [
     "regional"
    ],
