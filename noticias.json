@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T10:50:22.830Z",
+ "generado": "2026-12-06T11:10:20.448Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 148,
-    "leidas": 60,
+    "enlaces": 151,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 7,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
@@ -609,20 +609,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/05/autoridad-sanitaria-decreta-cierre-preventivo-de-playas-boca-lebu-y-playa-larga-por-presencia-de-fragata-portuguesa.html",
-   "titulo": "Autoridad Sanitaria decreta cierre preventivo de playas Boca Lebu y Playa Larga por presencia de Fragata Portuguesa",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2023/01/Pag-10.-Playa-Lebu-Enrique-Pe%C3%B1a-Morales-e1674638271972.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T15:00:00.000Z",
-   "visto": "2026-12-06T01:30:22.406Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/05/en-medio-de-protesta-tres-naves-desvian-su-ruta-sin-entrar-al-puerto-de-san-vicente.html",
    "titulo": "En medio de protesta: tres naves desvían su ruta sin entrar al puerto de San Vicente",
    "resumen": "",
@@ -631,6 +617,20 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-05T15:00:00.000Z",
    "visto": "2026-12-06T01:10:18.175Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/05/autoridad-sanitaria-decreta-cierre-preventivo-de-playas-boca-lebu-y-playa-larga-por-presencia-de-fragata-portuguesa.html",
+   "titulo": "Autoridad Sanitaria decreta cierre preventivo de playas Boca Lebu y Playa Larga por presencia de Fragata Portuguesa",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2023/01/Pag-10.-Playa-Lebu-Enrique-Pe%C3%B1a-Morales-e1674638271972.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-05T15:00:00.000Z",
+   "visto": "2026-12-06T01:30:22.406Z",
    "cats": [
     "regional"
    ],
