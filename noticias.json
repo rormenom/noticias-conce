@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-06T00:16:17.660Z",
+ "generado": "2026-12-06T00:40:24.524Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 55,
-    "leidas": 4,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 147,
-    "leidas": 61,
+    "enlaces": 148,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -75,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 5,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
@@ -466,6 +465,20 @@
    "visto": "2026-12-06T00:16:17.660Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/05/concepcion-anuncian-cortes-de-transito-en-laguna-lo-galindo-por-corrida-familiar",
+   "titulo": "Concepción restringirá el tránsito en Laguna Lo Galindo por una corrida familiar",
+   "resumen": "Las autoridades comunales comunicaron que habrá una interrupción del tránsito en el sector de Laguna Lo Galindo debido a la Corrida Familiar Lagunas de Concepción. La Municipalidad precisó que el corte comenzará este sábado 5 de diciembre a las 15:00 horas y…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/lagunas-de-concepcion-cortes.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-05T15:00:00.000Z",
+   "visto": "2026-12-06T00:40:24.524Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1025,20 +1038,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/04/detienen-a-hombre-acusado-de-abuso-sexual-a-mujer-en-dependencias-de-la-udec",
-   "titulo": "Arrestan a hombre señalado por agredir sexualmente a una mujer en instalaciones de la UdeC",
-   "resumen": "Un sujeto de 56 años fue arrestado por su presunta responsabilidad en un abuso sexual contra una mujer dentro de la Universidad de Concepción (UdeC). De acuerdo con los primeros antecedentes recopilados por Radio Bío Bío, el incidente tuvo lugar la noche del…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/detenido-abuso-sexual.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-04T16:30:25.766Z",
-   "visto": "2026-12-04T16:30:25.766Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/04/sismo-de-magnitud-4-0-sacude-a-la-zona-centro-sur-del-pais-epicentro-fue-en-el-bio-bio",
    "titulo": "Temblor de magnitud 4,3 se registra en la zona centro-sur, con epicentro en la Región del Biobío",
    "resumen": "Un temblor de baja intensidad se registró la mañana de este viernes en la zona centro sur del país. El Centro Sismológico Nacional (CSN) informó que el sismo ocurrió a las 11:47 horas y tuvo una magnitud de 4.3. El movimiento tuvo su epicentro 17 kilómetros…",
@@ -1063,6 +1062,20 @@
    "visto": "2026-12-04T16:30:25.766Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/04/detienen-a-hombre-acusado-de-abuso-sexual-a-mujer-en-dependencias-de-la-udec",
+   "titulo": "Arrestan a hombre señalado por agredir sexualmente a una mujer en instalaciones de la UdeC",
+   "resumen": "Un sujeto de 56 años fue arrestado por su presunta responsabilidad en un abuso sexual contra una mujer dentro de la Universidad de Concepción (UdeC). De acuerdo con los primeros antecedentes recopilados por Radio Bío Bío, el incidente tuvo lugar la noche del…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/detenido-abuso-sexual.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-04T16:30:25.766Z",
+   "visto": "2026-12-04T16:30:25.766Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1675,20 +1688,6 @@
    "fuenteId": "conquistador",
    "fecha": "2026-12-04T07:14:50.000Z",
    "visto": "2026-12-04T11:30:31.690Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/04/realizaran-operativo-masivo-de-entrega-de-tag-en-centro-comercial-de-chillan/",
-   "titulo": "Realizarán operativo masivo de entrega de TAG en centro comercial de Chillan",
-   "resumen": "Previo a vacaciones de verano. la instancia está programada entre el 7 y el 18 de diciembre.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/dispositivo-TAG-vivo-Outlet-Chillan-768x432.png",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-04T07:00:25.000Z",
-   "visto": "2026-12-04T11:40:20.624Z",
    "cats": [
     "regional"
    ],
