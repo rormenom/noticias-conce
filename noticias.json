@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T08:30:23.805Z",
+ "generado": "2026-12-06T08:40:20.363Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 55,
-    "leidas": 5,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 148,
-    "leidas": 59,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,76 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/06/biobio-pensiones-de-alimentos-suman-cerca-de-367-millones-en-pagos-por-orden-judicial.html",
+   "titulo": "Biobío: pensiones de alimentos suman cerca de $367 millones en pagos por orden judicial",
+   "resumen": "Una implementación desafiante, pero satisfactoria definen desde el Juzgado de Familia de Concepción respecto de la ley de registro de deudores que ha permitido entregar los dineros correspondientes a más de 60 mil niños, niñas y adolescentes de la Región.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-Cristian-Alarcon-juez-de-familia-foto-captura-de-imagen.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-06T08:40:20.363Z",
+   "visto": "2026-12-06T08:40:20.363Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/06/estamos-vacios-sin-hacer-nada-el-drama-de-los-trabajadores-por-la-crisis-del-jurel-en-el-biobio.html",
+   "titulo": "“Estamos vacíos, sin hacer nada”: el drama de los trabajadores por la crisis del jurel en el Biobío",
+   "resumen": "Operarios de plantas procesadoras relatan la incertidumbre laboral tras un año casi sin producción. Gremios del sector llaman a flexibilizar las condiciones de las cuotas subastadas debido a las adversas condiciones oceanográficas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-crisis-del-jurel-en-el-Biob%C3%ADo-foto-Appes-Chile.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-06T08:40:20.363Z",
+   "visto": "2026-12-06T08:40:20.363Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/06/senado-llego-propuesta-para-consejo-de-la-agencia-de-proteccion-de-datos-personales.html",
+   "titulo": "Senado: Llegó propuesta para consejo de la Agencia de Protección de Datos Personales",
+   "resumen": "La Cámara Alta abrió un espacio de participación en el que la ciudadanía puede hacer llegar sus opiniones sobre los candidatos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-propuesta-para-consejo-de-la-Agencia-de-Protecci%C3%B3n-de-Datos-Personales-foto-Claudio-Cavalieri-senado.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-06T08:40:20.363Z",
+   "visto": "2026-12-06T08:40:20.363Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/06/cambios-a-la-ley-ricarte-soto-apuntan-a-falta-de-recursos.html",
+   "titulo": "Cambios a la ley Ricarte Soto: apuntan a falta de recursos",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-cambios-a-la-Ley-Ricarte-Soto-foto-Claudio-Cavalieri-Senado.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-06T08:40:20.363Z",
+   "visto": "2026-12-06T08:40:20.363Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/06/udec-se-despide-de-la-temporada-y-su-breve-paso-por-primera-division.html",
+   "titulo": "UdeC se despide de la temporada y su breve paso por Primera División",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/UC-vs-UdeC.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-06T08:40:20.363Z",
+   "visto": "2026-12-06T08:40:20.363Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/06/desempleo-recortes-presupuestarios-y-rearticulacion-en-el-biobio-la-mirada-critica-del-ps-al-ejecutivo.html",
    "titulo": "Desempleo, recortes presupuestarios y rearticulación en el Biobío: la mirada crítica del PS al Ejecutivo",
@@ -638,20 +708,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/sudamericana-o-nada-el-leon-define-todo-en-casa-de-limache.html",
-   "titulo": "Sudamericana o nada: el “León” define todo en casa de Limache",
-   "resumen": "D. Concepción necesita ganar como visita y esperar algunos resultados para intentar meterse entre los 7 primeros del campeonato. Paralelamente, Huachipato podría darle una mano ante Ñublense.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-deportes-concepcion-vs-deportes-limache-foto-cedida.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T08:40:18.161Z",
-   "visto": "2026-12-05T08:40:18.161Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/05/chiguayante-interdiccion-discapacidad-cobertura-salud.html",
    "titulo": "Vecino de Chiguayante alerta por cobertura de salud de hija interdicta y abre debate sobre la ley",
    "resumen": "Padre de joven síndrome de Down cuestiona límite de cobertura en seguro catastrófico, mientras académicos de la UdeC y la UCSC analizan los alcances de la figura judicial.",
@@ -695,6 +751,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/concepcion-y-san-pedro-seran-sede-de-masivas-corridas-este-fin-de-semana.html",
+   "titulo": "Concepción y San Pedro serán sede de masivas corridas este fin de semana",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-vuelta-al-biobio-foto-sidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-05T08:40:18.161Z",
+   "visto": "2026-12-05T08:40:18.161Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/basquetbol-formativo-udec-en-lo-mas-alto-de-la-liga-promesas.html",
    "titulo": "Básquetbol formativo UdeC en lo más alto de la Liga Promesas",
    "resumen": "Tradicional torneo formativo de la zona se juega en tres series y ya definió sus campeones en el masculino. Campanil levantó el título en la Sub 15 y fue el mejor en la sumatoria general.",
@@ -709,10 +779,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/concepcion-y-san-pedro-seran-sede-de-masivas-corridas-este-fin-de-semana.html",
-   "titulo": "Concepción y San Pedro serán sede de masivas corridas este fin de semana",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-vuelta-al-biobio-foto-sidoro.jpg",
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/sudamericana-o-nada-el-leon-define-todo-en-casa-de-limache.html",
+   "titulo": "Sudamericana o nada: el “León” define todo en casa de Limache",
+   "resumen": "D. Concepción necesita ganar como visita y esperar algunos resultados para intentar meterse entre los 7 primeros del campeonato. Paralelamente, Huachipato podría darle una mano ante Ñublense.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-deportes-concepcion-vs-deportes-limache-foto-cedida.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-05T08:40:18.161Z",
@@ -1694,20 +1764,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/04/los-numeros-de-zapata-ortiz-y-ramos-en-esta-temporada-2026.html",
-   "titulo": "Los números de Zapata, Ortiz y Ramos en esta temporada 2026",
-   "resumen": "Técnicos de Vial, Naval y Lota Schwager tuvieron rendimientos sobre el 50 por ciento. ¿Les alcanzará para continuar?",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-15-Fernandez-Vial-vs-Puente-Alto-foto-carolina.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T08:40:19.648Z",
-   "visto": "2026-12-04T08:40:19.648Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/04/feria-del-libro-udec-reunira-destacadas-figuras-literatura-nacional-y-contempla-diversas-actividades-gratuitas.html",
    "titulo": "Feria del Libro UdeC reunirá a destacadas figuras de la literatura nacional  y contempla diversas actividades gratuitas",
    "resumen": "Durante tres jornadas -del 15 al 17 de enero- los prados centrales de la Universidad de Concepción recibirán una nueva edición de este evento literario estival -en el marco de la Escuela de Verano UdeC 2027 “El Tiempo”-con presentaciones de diversos autores…",
@@ -1732,6 +1788,20 @@
    "visto": "2026-12-04T08:40:19.648Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/04/los-numeros-de-zapata-ortiz-y-ramos-en-esta-temporada-2026.html",
+   "titulo": "Los números de Zapata, Ortiz y Ramos en esta temporada 2026",
+   "resumen": "Técnicos de Vial, Naval y Lota Schwager tuvieron rendimientos sobre el 50 por ciento. ¿Les alcanzará para continuar?",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-15-Fernandez-Vial-vs-Puente-Alto-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T08:40:19.648Z",
+   "visto": "2026-12-04T08:40:19.648Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
