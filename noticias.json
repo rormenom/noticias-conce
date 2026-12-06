@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T21:40:19.869Z",
+ "generado": "2026-12-06T22:20:26.547Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 19,
-    "leidas": 0,
+    "enlaces": 20,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 149,
-    "leidas": 64,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,83 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 6,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/06/desempleo-recortes-presupuestarios-y-rearticulacion-en-la-region-la-mirada-critica-del-ps-al-ejecutivo.html",
+   "titulo": "Desempleo, recortes presupuestarios y rearticulación en la región: la mirada crítica del PS al Ejecutivo",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-1-Karina-Delfino-Mussa-alcaldesa-de-Quinta-Normal-foto-Edgardo-Mora-copia.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-06T22:20:26.547Z",
+   "visto": "2026-12-06T22:20:26.547Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/06/organizacion-califica-la-vuelta-internacional-del-biobio-como-un-exito-rotundo.html",
+   "titulo": "Organización califica la Vuelta Internacional del Biobío como un éxito rotundo",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-1-vuelta-ciclista-del-Biob%C3%ADo-foto-gore-biob%C3%ADo.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-06T22:20:26.547Z",
+   "visto": "2026-12-06T22:20:26.547Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/06/pensiones-de-alimentos-suman-cerca-de-367-millones-en-pagos-por-orden-judicial-en-la-region.html",
+   "titulo": "Pensiones de alimentos suman cerca de $367 millones en pagos por orden judicial en la región",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-6-Cristian-Alarcon-juez-de-familia-foto-captura-de-imagen.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-06T22:20:26.547Z",
+   "visto": "2026-12-06T22:20:26.547Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/06/estamos-vacios-sin-hacer-nada-el-drama-de-los-trabajadores-por-la-crisis-del-jurel-en-la-region.html",
+   "titulo": "“Estamos vacíos, sin hacer nada”: el drama de los trabajadores por la crisis del jurel en la región",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-12-crisis-del-jurel-en-el-Biob%C3%ADo-foto-Appes-Chile.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-06T22:20:26.547Z",
+   "visto": "2026-12-06T22:20:26.547Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/06/el-campanil-se-despide-de-primera-division-goleado-por-la-uc.html",
+   "titulo": "El Campanil se despide de Primera División goleado por la UC",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/WEB-partido-UdeC-vs-UC-foto-Lorena-Vecchio.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-06T22:20:26.547Z",
+   "visto": "2026-12-06T22:20:26.547Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/06/prision-preventiva-para-hombre-acusado-de-apunalar-a-su-hijo-de-12-anos-con-tea-en-chiguayante",
    "titulo": "Ordenan prisión preventiva para hombre acusado de apuñalar a su hijo TEA de 12 años en Chiguayante",
@@ -620,6 +690,20 @@
    "local": true
   },
   {
+   "url": "https://www.tvu.cl/prensa/2026/12/05/d-camara-cerrara-temporada-2026-con-el-encuentro-de-cuerdas-y-percusion-contrapulso.html",
+   "titulo": "D-Cámara cerrará temporada 2026 con el encuentro de cuerdas y percusión “Contrapulso”",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-14-contrapulso-encuentro-de-cuerdas-persucion-y-nuevas-generaciones-foto-cedida-Corcudec.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-05T17:40:20.738Z",
+   "visto": "2026-12-05T17:40:20.738Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.tvu.cl/prensa/2026/12/05/sindicatos-se-suman-a-criticas-de-exministro-grau-al-tratamiento-del-plan-de-fortalecimiento-industrial.html",
    "titulo": "Sindicatos se suman a críticas de exministro Grau al tratamiento del Plan de Fortalecimiento Industrial",
    "resumen": "",
@@ -663,14 +747,14 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/05/d-camara-cerrara-temporada-2026-con-el-encuentro-de-cuerdas-y-percusion-contrapulso.html",
-   "titulo": "D-Cámara cerrará temporada 2026 con el encuentro de cuerdas y percusión “Contrapulso”",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-14-contrapulso-encuentro-de-cuerdas-persucion-y-nuevas-generaciones-foto-cedida-Corcudec.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-05T17:40:20.738Z",
-   "visto": "2026-12-05T17:40:20.738Z",
+   "url": "https://www.canal9.cl/episodios/2026/12/05/primera-edicion-de-viaja-fest-reune-adecena-de-empresas-y-agencias-relacionadas-al-turismo",
+   "titulo": "Primera edición de Viaja Fest reúne a decenas de empresas y agencias relacionadas al turismo",
+   "resumen": "Este fin de semana se está desarrollando la primera edición del Viaja Fest un evento que se enfoca en reunir a decena de empresas y agencias relacionadas al turismo. Se está entregando descuentos importantes y además cuentan diferentes artistas. Esta tarde se…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/VIAJA-FEST.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-05T17:30:29.268Z",
+   "visto": "2026-12-05T17:30:29.268Z",
    "cats": [
     "regional"
    ],
@@ -688,20 +772,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/05/primera-edicion-de-viaja-fest-reune-adecena-de-empresas-y-agencias-relacionadas-al-turismo",
-   "titulo": "Primera edición de Viaja Fest reúne a decenas de empresas y agencias relacionadas al turismo",
-   "resumen": "Este fin de semana se está desarrollando la primera edición del Viaja Fest un evento que se enfoca en reunir a decena de empresas y agencias relacionadas al turismo. Se está entregando descuentos importantes y además cuentan diferentes artistas. Esta tarde se…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/VIAJA-FEST.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-05T17:30:29.268Z",
-   "visto": "2026-12-05T17:30:29.268Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -1744,20 +1814,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/04/caso-hdr-corte-de-apelaciones-de-concepcion-revisa-prision-preventiva-de-dueno-de-automotora-acusado-de-estafa-reiterada",
-   "titulo": "Corte de Apelaciones de Concepción revisa prisión preventiva de dueño de automotora acusado de estafa reiterada",
-   "resumen": "Durante la mañana de este viernes, la Corte de Apelaciones de Concepción revisará la medida cautelar de prisión preventiva decretada contra Reinaldo Lara, dueño de la automotora HDR, quien permanece imputado por el delito de estafa reiterada. La revisión se…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-04-at-10.41.17-e1796392019274.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-04T13:50:21.608Z",
-   "visto": "2026-12-04T13:50:21.608Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.radioudec.cl/un-mes-despues-juan-pablo-mellado-fue-ratificado-como-delegado-presidencial-regional-del-biobio/",
    "titulo": "Un mes después: Juan Pablo Mellado fue ratificado como delegado presidencial regional del Biobío",
    "resumen": "Este viernes 4 de diciembre, el Presidente Kast nombró como […]",
@@ -1768,48 +1824,6 @@
    "visto": "2026-12-04T13:40:21.529Z",
    "cats": [
     "politica",
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/04/concepcion-lanza-plan-operativo-navidad-con-seguridad-revisa-horarios-de-comercio",
-   "titulo": "Concepción lanza plan operativo \"Navidad con Seguridad\": revisa horarios de comercio",
-   "resumen": "Con un despliegue conjunto en la Plaza Independencia de Concepción, autoridades locales, Carabineros y representantes del comercio dieron el vamos al plan operativo «Navidad con Seguridad». La iniciativa busca resguardar a los transeúntes y locatarios frente…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-04-at-10.04.29-e1796389555667.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-04T13:10:19.382Z",
-   "visto": "2026-12-04T13:10:19.382Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/04/organizan-la-primera-feria-del-compostaje-de-concepcion",
-   "titulo": "Fundación El Árbol y Red de Compostaje Comunitario organizan la primera Feria del compostaje de Concepción",
-   "resumen": "Este viernes 4 de diciembre, desde las 12:00 horas, en la Facultad de Química de la Universidad de Concepción, se realizará la primera Feria del Compostaje, organizada por la Fundación El Árbol y la Red de Compostaje Comunitario del Gran Concepción,…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/AFICHE-e1796389514292.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-04T13:10:19.382Z",
-   "visto": "2026-12-04T13:10:19.382Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/04/nicolas-grau-economia-biobio-plan-fortalecimiento-quiroz.html",
-   "titulo": "Exministro Nicolás Grau: “Biobío es la Región que está más lejos de su potencial y debiera estar punteando la tabla”",
-   "resumen": "En entrevista con el programa Nuestra Pauta de Radio UdeC, el exministro de Hacienda y Economía analizó el escenario productivo del Biobío.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ministro-nicolas-grau-foto-isidoro--e1796388454656.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T13:00:35.605Z",
-   "visto": "2026-12-04T13:00:35.605Z",
-   "cats": [
     "regional"
    ],
    "local": true
