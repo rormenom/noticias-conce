@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T16:40:21.099Z",
+ "generado": "2026-12-07T16:50:21.132Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 60,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 8,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/07/san-pedro-de-la-paz-celebro-sus-31-anos-con-corrida-familiar",
+   "titulo": "San Pedro de la Paz celebró sus 31 años con corrida familiar",
+   "resumen": "Con una corrida familiar en el Parque Laguna Grande, la Municipalidad de San Pedro de la Paz dio inicio a las actividades de celebración de su 31° aniversario. La jornada contempló circuitos de 1K, 2K y 5K, y reunió a familias completas, niños, mascotas y…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-07-at-13.44.17.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-07T16:50:21.132Z",
+   "visto": "2026-12-07T16:50:21.132Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/07/paes-ingreso-especial-udec.html",
    "titulo": "Más allá de la PAES: conoce las vías de ingreso especial que ofrece la UdeC para admisión 2027",
@@ -1520,20 +1534,6 @@
    "visto": "2026-12-05T11:10:22.995Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/05/hombre-muere-en-camioneta-incendiada-en-hualpen-vecinos-habrian-intentado-rescatarlo",
-   "titulo": "Un hombre fallece dentro de una camioneta incendiada en Hualpén pese a los intentos de rescate de vecinos",
-   "resumen": "Un hombre de 69 años murió dentro de una camioneta que se incendió en la población Peñuelas 2 de Hualpén. La Policía de Investigaciones (PDI) indaga las circunstancias del hecho. Los primeros peritajes realizados por la policía civil no detectaron indicios de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/hualpen.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-05T09:30:25.602Z",
-   "visto": "2026-12-05T09:30:25.602Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
