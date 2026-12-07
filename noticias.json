@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T14:40:20.264Z",
+ "generado": "2026-12-07T14:50:19.929Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 20,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 58,
+    "enlaces": 156,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 12,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/07/feriado-del-8-de-diciembre-como-funcionara-el-comercio-este-martes.html",
+   "titulo": "Feriado del 8 de diciembre: ¿cómo funcionará el comercio este martes?",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2025/12/Compras-navide%C3%B1as-Navidad-comercio-Concepci%C3%B3n-e1766521208841.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-07T14:50:19.929Z",
+   "visto": "2026-12-07T14:50:19.929Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/07/chivilingo-joven-de-18-anos-fue-asesinado-a-disparos-en-la-via-publica-en-lota",
    "titulo": "Chivilingo: joven de 18 años fue asesinado a disparos en plena vía pública en Lota",
@@ -295,20 +309,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/prevencion-de-incendios-forestales-drones-termicos-toman-mas-protagonismo-en-medidas-de-vigilancia.html",
-   "titulo": "Prevención de incendios forestales: drones térmicos toman más protagonismo en medidas de vigilancia",
-   "resumen": "Mientras municipios como Penco y Mulchén ya operan con estas herramientas aéreas para detectar focos de calor en días críticos, comunas como Florida, Coronel y Quilaco refuerzan cortafuegos, patrullajes y trabajo con brigadas a la espera de sumar este…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-drones-t%C3%A9rmicos-foto-cedida.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T08:40:20.980Z",
-   "visto": "2026-12-07T08:40:20.980Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/07/talcahuano-y-penco-la-incertidumbre-por-los-proyectos-de-reconstruccion-tras-la-salida-de-poduje-desde-el-minvu.html",
    "titulo": "Talcahuano y Penco: la incertidumbre por los proyectos de reconstrucción tras la salida de Poduje desde el Minvu",
    "resumen": "Dirigentes plantean dudas sobre la continuidad de iniciativas en curso relacionadas tanto al 27/F como a los incendios forestales de enero pasado.",
@@ -319,6 +319,20 @@
    "visto": "2026-12-07T08:40:20.980Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/prevencion-de-incendios-forestales-drones-termicos-toman-mas-protagonismo-en-medidas-de-vigilancia.html",
+   "titulo": "Prevención de incendios forestales: drones térmicos toman más protagonismo en medidas de vigilancia",
+   "resumen": "Mientras municipios como Penco y Mulchén ya operan con estas herramientas aéreas para detectar focos de calor en días críticos, comunas como Florida, Coronel y Quilaco refuerzan cortafuegos, patrullajes y trabajo con brigadas a la espera de sumar este…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-drones-t%C3%A9rmicos-foto-cedida.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-07T08:40:20.980Z",
+   "visto": "2026-12-07T08:40:20.980Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -421,10 +435,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/06/organizacion-califica-la-vuelta-internacional-del-biobio-como-un-exito-rotundo.html",
-   "titulo": "Organización califica la Vuelta Internacional del Biobío como un éxito rotundo",
+   "url": "https://www.tvu.cl/prensa/2026/12/06/estamos-vacios-sin-hacer-nada-el-drama-de-los-trabajadores-por-la-crisis-del-jurel-en-la-region.html",
+   "titulo": "“Estamos vacíos, sin hacer nada”: el drama de los trabajadores por la crisis del jurel en la región",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-1-vuelta-ciclista-del-Biob%C3%ADo-foto-gore-biob%C3%ADo.jpg",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-12-crisis-del-jurel-en-el-Biob%C3%ADo-foto-Appes-Chile.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-06T22:20:26.547Z",
@@ -435,10 +449,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/06/estamos-vacios-sin-hacer-nada-el-drama-de-los-trabajadores-por-la-crisis-del-jurel-en-la-region.html",
-   "titulo": "“Estamos vacíos, sin hacer nada”: el drama de los trabajadores por la crisis del jurel en la región",
+   "url": "https://www.tvu.cl/prensa/2026/12/06/organizacion-califica-la-vuelta-internacional-del-biobio-como-un-exito-rotundo.html",
+   "titulo": "Organización califica la Vuelta Internacional del Biobío como un éxito rotundo",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-12-crisis-del-jurel-en-el-Biob%C3%ADo-foto-Appes-Chile.jpg",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-1-vuelta-ciclista-del-Biob%C3%ADo-foto-gore-biob%C3%ADo.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-06T22:20:26.547Z",
@@ -1730,20 +1744,6 @@
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-04T19:00:31.824Z",
-   "visto": "2026-12-04T19:00:31.824Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/04/persisten-fallas-en-pago-electronico-de-micros-en-el-gran-concepcion-conductores-cubren-validadores.shtml",
-   "titulo": "Persisten fallas en pago eléctronico de micros en el Gran Concepción: Conductores cubren validadores",
-   "resumen": "Siguen los inconvenientes con el sistema de pago electrónico en el transporte público del Gran Concepción. Conductores señalaron que...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7043310-persisten-fallas-en-pago-electronico-de-micros-en-el-gran-concepcion_-conductores-cubren-validadores.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-04T18:50:45.000Z",
    "visto": "2026-12-04T19:00:31.824Z",
    "cats": [
     "regional"
