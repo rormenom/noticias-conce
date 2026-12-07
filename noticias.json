@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T14:50:19.929Z",
+ "generado": "2026-12-07T15:10:21.385Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 55,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 20,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 59,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 10,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/pronostico-biobio-lluvias-fin-semana-regreso-calor.html",
+   "titulo": "Biobío: DMC anuncia lluvias desde el jueves y un sistema frontal más activo para el fin de semana",
+   "resumen": "Se registrarán precipitaciones débiles desde el jueves y un sistema frontal más activo durante el sábado y domingo.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pronostico-clima-concepcion-lluvias.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-07T15:10:21.385Z",
+   "visto": "2026-12-07T15:10:21.385Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/07/desafio-navidad-iniciativa-solidaria-busca-llevara-alegria-a-150-familias-vulnerables-de-san-pedro-de-la-paz",
+   "titulo": "Desafío Navidad: Iniciativa solidaria busca llevará alegría a 150 familias vulnerables de San Pedro de la Paz",
+   "resumen": "La campaña solidaria Desafío Navidad necesita el último esfuerzo para conseguir 30 cajitas navideñas y así llegar a la meta de 150 que irán destinadas a igual número de familias vulnerables de San Pedro de la Paz, beneficiando con ello a más de 500 personas.…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/restore-DESAFIO-NAVIDAD.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-07T15:10:21.385Z",
+   "visto": "2026-12-07T15:10:21.385Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/07/feriado-del-8-de-diciembre-como-funcionara-el-comercio-este-martes.html",
    "titulo": "Feriado del 8 de diciembre: ¿cómo funcionará el comercio este martes?",
@@ -435,10 +463,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/06/estamos-vacios-sin-hacer-nada-el-drama-de-los-trabajadores-por-la-crisis-del-jurel-en-la-region.html",
-   "titulo": "“Estamos vacíos, sin hacer nada”: el drama de los trabajadores por la crisis del jurel en la región",
+   "url": "https://www.tvu.cl/prensa/2026/12/06/organizacion-califica-la-vuelta-internacional-del-biobio-como-un-exito-rotundo.html",
+   "titulo": "Organización califica la Vuelta Internacional del Biobío como un éxito rotundo",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-12-crisis-del-jurel-en-el-Biob%C3%ADo-foto-Appes-Chile.jpg",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-1-vuelta-ciclista-del-Biob%C3%ADo-foto-gore-biob%C3%ADo.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-06T22:20:26.547Z",
@@ -449,10 +477,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/06/organizacion-califica-la-vuelta-internacional-del-biobio-como-un-exito-rotundo.html",
-   "titulo": "Organización califica la Vuelta Internacional del Biobío como un éxito rotundo",
+   "url": "https://www.tvu.cl/prensa/2026/12/06/estamos-vacios-sin-hacer-nada-el-drama-de-los-trabajadores-por-la-crisis-del-jurel-en-la-region.html",
+   "titulo": "“Estamos vacíos, sin hacer nada”: el drama de los trabajadores por la crisis del jurel en la región",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-1-vuelta-ciclista-del-Biob%C3%ADo-foto-gore-biob%C3%ADo.jpg",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-12-crisis-del-jurel-en-el-Biob%C3%ADo-foto-Appes-Chile.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-06T22:20:26.547Z",
@@ -1383,20 +1411,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/05/chiguayante-interdiccion-discapacidad-cobertura-salud.html",
-   "titulo": "Vecino de Chiguayante alerta por cobertura de salud de hija interdicta y abre debate sobre la ley",
-   "resumen": "Padre de joven síndrome de Down cuestiona límite de cobertura en seguro catastrófico, mientras académicos de la UdeC y la UCSC analizan los alcances de la figura judicial.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-tribunales-de-justicia-foto-isidoro.JPG.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T08:40:18.161Z",
-   "visto": "2026-12-05T08:40:18.161Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/05/grau-sindicatos-criticas-plan-fortalecimiento-industrial.html",
    "titulo": "Sector sindical se suma a críticas de exministro Grau al tratamiento del Plan de Fortalecimiento Industrial",
    "resumen": "Dirigentes del Biobío cuestionaron la falta de continuidad de la iniciativa. Por otro lado, llamaron a dejar atrás las disputas políticas en pos de concretar inversiones y recuperar el empleo regional.",
@@ -1478,6 +1492,20 @@
    "visto": "2026-12-05T08:40:18.161Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/05/chiguayante-interdiccion-discapacidad-cobertura-salud.html",
+   "titulo": "Vecino de Chiguayante alerta por cobertura de salud de hija interdicta y abre debate sobre la ley",
+   "resumen": "Padre de joven síndrome de Down cuestiona límite de cobertura en seguro catastrófico, mientras académicos de la UdeC y la UCSC analizan los alcances de la figura judicial.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-tribunales-de-justicia-foto-isidoro.JPG.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-05T08:40:18.161Z",
+   "visto": "2026-12-05T08:40:18.161Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1719,34 +1747,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/04/apunalan-en-la-carcel-a-los-hermanos-antihuen-condenados-por-triple-crimen-de-carabineros-en-canete",
-   "titulo": "Los hermanos Antihuén, condenados por el triple crimen de carabineros en Cañete, fueron apuñalados en prisión.",
-   "resumen": "Los hermanos Tomás, Yeferson y Felipe Antihuen Santi, sentenciados a presidio perpetuo calificado por el asesinato de tres carabineros en Cañete, sufrieron lesiones con armas cortopunzantes durante un hecho violento ocurrido en el Complejo Penitenciario Bío…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/apunalan-en-la-carcel-a-los-hermanos-antihuen-condenados-por-triple-crimen-de-carabineros-en-canete.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-04T19:00:31.824Z",
-   "visto": "2026-12-04T19:00:31.824Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/04/al-menos-un-fallecido-deja-grave-accidente-de-transito-en-bypass-penco-lirquen",
-   "titulo": "Accidente grave en el bypass Penco-Lirquén deja al menos una persona fallecida",
-   "resumen": "Una persona murió la tarde de este viernes en un accidente de tránsito entre un vehículo menor y un camión en la Ruta 150, cerca de Penco, en la región del Bío Bío. Según los primeros antecedentes, la víctima se desplazaba en el vehículo menor y falleció en…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-42.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-04T19:00:31.824Z",
-   "visto": "2026-12-04T19:00:31.824Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -2881,20 +2881,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/02/gaston-saavedra-y-fernandez-vial-se-debe-sancionar-a-quienes-causaron-el-dano.html",
-   "titulo": "Gastón Saavedra y Fernández Vial: “Se debe sancionar a quienes causaron el daño”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/comisi%C3%B3n-senado.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-02T15:10:24.032Z",
-   "visto": "2026-12-02T15:10:24.032Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
