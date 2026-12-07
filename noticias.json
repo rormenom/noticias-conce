@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T16:00:32.953Z",
+ "generado": "2026-12-07T16:10:26.836Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 58,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,35 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/07/concepcion-millonaria-indemnizacion-a-carabinero-que-recibio-disparo-accidental-en-primera-comisaria",
+   "titulo": "Carabinero recibirá millonaria indemnización tras sufrir un disparo accidental en Concepción",
+   "resumen": "El Estado tendrá que indemnizar con 35 millones de pesos a un carabinero de la Primera Comisaría de Concepción, quien en 2021 sufrió heridas graves cuando se disparó accidentalmente el arma particular de un compañero de esa unidad policial. De acuerdo con la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/ahora-c9.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-07T16:10:26.836Z",
+   "visto": "2026-12-07T16:10:26.836Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/municipio-de-concepcion-anuncia-cortes-de-transito-por-peregrinacion-al-cerro-la-virgen.shtml",
+   "titulo": "Municipio de Concepción anuncia cortes de tránsito por peregrinación al cerro La Virgen",
+   "resumen": "Este martes 08 de diciembre se conmemora el día de la Inmaculada Concepción, con peregrinación al cerro La Virgen, ubicado...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7045218-concep-1200x633.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-07T16:02:16.000Z",
+   "visto": "2026-12-07T16:10:26.836Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/inmaculada-concepcion-cortes-transito.html",
    "titulo": "Inmaculada Concepción en el Cerro La Virgen: revisa el detalle de los cortes y desvíos de tránsito en Concepción",
@@ -1594,20 +1623,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/05/chiguayante-interdiccion-discapacidad-cobertura-salud.html",
-   "titulo": "Vecino de Chiguayante alerta por cobertura de salud de hija interdicta y abre debate sobre la ley",
-   "resumen": "Padre de joven síndrome de Down cuestiona límite de cobertura en seguro catastrófico, mientras académicos de la UdeC y la UCSC analizan los alcances de la figura judicial.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-tribunales-de-justicia-foto-isidoro.JPG.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T08:40:18.161Z",
-   "visto": "2026-12-05T08:40:18.161Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/sudamericana-o-nada-el-leon-define-todo-en-casa-de-limache.html",
    "titulo": "Sudamericana o nada: el “León” define todo en casa de Limache",
    "resumen": "D. Concepción necesita ganar como visita y esperar algunos resultados para intentar meterse entre los 7 primeros del campeonato. Paralelamente, Huachipato podría darle una mano ante Ñublense.",
@@ -1660,20 +1675,6 @@
    "visto": "2026-12-04T22:10:20.581Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/hermanos-antihuen-agresion-carcel.html",
-   "titulo": "Agreden en la cárcel a los hermanos Antihuén, condenados por triple homicidio a carabineros en Cañete",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-11.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T21:50:20.047Z",
-   "visto": "2026-12-04T21:50:20.047Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -2866,34 +2867,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/02/hockey-wessex-hace-historia-con-oro-y-plata-a-nivel-nacional.html",
-   "titulo": "Hockey Wessex hace historia con oro y plata a nivel nacional",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/hockey-wessex.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-02T16:10:24.380Z",
-   "visto": "2026-12-02T16:10:24.380Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/02/vuelve-el-ciclismo-internacional-al-biobio-con-historica-competencia-de-ruta/",
-   "titulo": "Vuelve el ciclismo internacional al Biobío con histórica competencia de ruta",
-   "resumen": "La competencia comenzó este miércoles en Concepción y reunirá a equipos nacionales y extranjeros en cinco etapas que recorrerán las provincias de Concepción, Arauco y Biobío. El evento contempla más de 660 kilómetros de recorrido y se extenderá hasta el…",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/largada-oficial-vuelta-ciclismo-biobio-2026-768x511.jpg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-02T16:09:07.000Z",
-   "visto": "2026-12-02T21:20:23.841Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
