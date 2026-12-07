@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T16:30:26.988Z",
+ "generado": "2026-12-07T16:40:21.099Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 20,
-    "leidas": 0,
+    "enlaces": 21,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
+    "enlaces": 156,
     "leidas": 60,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 10,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/07/paes-ingreso-especial-udec.html",
+   "titulo": "Más allá de la PAES: conoce las vías de ingreso especial que ofrece la UdeC para admisión 2027",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/09/pag-7-jornada-Paes-UdeC-foto-carolina-1.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-07T16:40:21.099Z",
+   "visto": "2026-12-07T16:40:21.099Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/07/paes-vias-ingreso-especial-udec.html",
+   "titulo": "Más allá de la PAES: conoce las vías de ingreso especial que ofrece la UdeC para admisión 2027",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/11/pag-6-rindiendo-la-Paes-foto-carolina.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-07T16:40:21.099Z",
+   "visto": "2026-12-07T16:40:21.099Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/07/concepcion-millonaria-indemnizacion-a-carabinero-que-recibio-disparo-accidental-en-primera-comisaria",
    "titulo": "Carabinero recibirá millonaria indemnización tras sufrir un disparo accidental en Concepción",
