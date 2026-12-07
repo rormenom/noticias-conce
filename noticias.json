@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T15:30:28.619Z",
+ "generado": "2026-12-07T15:40:24.737Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 55,
-    "leidas": 0,
+    "enlaces": 56,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 60,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 10,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/homologacion-santuario-el-natri-biobio.html",
+   "titulo": "Inician proceso para recategorizar el Santuario de la Naturaleza El Natri en el Biobío: revisa cómo participar",
+   "resumen": "Personas naturales y jurídicas de la zona pueden revisar el expediente y remitir sus observaciones de forma digital o presencial en la Seremi del Biobío.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/vista-SN-desde-la-lanalhue-500kb-e1796657359141.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-07T15:40:24.737Z",
+   "visto": "2026-12-07T15:40:24.737Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/07/la-lucha-libre-se-toma-concepcion-supremacia-llega-gratis-y-con-grandes-combates",
+   "titulo": "¡La lucha libre se toma concepción! \"Supremacía\" llega gratis y con grandes combates",
+   "resumen": "Con 22 años, Oliver Kaiser, apodado «El Golden Boy», es uno de los campeones más jóvenes en la historia de la lucha libre del sur de Chile. Ahora debe defender su cinturón en Supremacía, el evento más grande de la promoción penquista Acción Sin Límites (ASL),…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/lucha.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-07T15:40:24.737Z",
+   "visto": "2026-12-07T15:40:24.737Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/parricidio-frustrado-en-chiguayante-padre-apunalo-a-su-hijo-con-tea-y-luego-cubrio-su-cuerpo.shtml",
    "titulo": "Parricidio frustrado en Chiguayante: Padre apuñaló a su hijo con TEA y luego cubrió su cuerpo",
@@ -1693,20 +1721,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/04/pdi-desarticula-banda-narco-vinculada-a-balacera-en-monte-aguila-y-homicidio-de-padre-en-tome",
-   "titulo": "PDI desbarata grupo narco relacionado con tiroteo en Monte Águila y asesinato de un padre en Tomé",
-   "resumen": "La PDI arrestó a siete personas que formarían parte de una organización criminal dedicada al narcotráfico en la región del Bío Bío y que estaría relacionada con distintos episodios de violencia en Monte Águila y Tomé. La indagatoria permitió decomisar drogas,…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-43.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-04T19:30:26.327Z",
-   "visto": "2026-12-04T19:30:26.327Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/04/mas-de-4-horas-de-pedaleo-john-borstelmann-festejo-en-tercera-etapa.html",
    "titulo": "Más de 4 horas de pedaleo: John Borstelmann festejó en tercera etapa",
    "resumen": "Estadounidense fue el mejor en tercera etapa de la Vuelta Al Biobío, que ahora vivirá sus últimas dos jornadas de competencia.",
@@ -1717,20 +1731,6 @@
    "visto": "2026-12-04T19:30:26.327Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/04/persisten-fallas-en-pago-electronico-de-micros-en-el-gran-concepcion-conductores-cubren-validadores",
-   "titulo": "Micros del Gran Concepción siguen con fallas en el pago electrónico y conductores deben cubrir validadores",
-   "resumen": "Persisten las dificultades con el pago electrónico en el transporte público del Gran Concepción. Conductores reportaron que algunos validadores están fuera de servicio, y la Seremi de Transportes pidió a la empresa responsable reforzar sus equipos de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/persisten-fallas-en-pago-electronico-de-micros-en-el-gran-concepcion_-conductores-cubren-validadores.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-04T19:30:26.327Z",
-   "visto": "2026-12-04T19:30:26.327Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -2894,21 +2894,6 @@
    "visto": "2026-12-02T16:00:30.724Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/02/pese-a-falta-de-quorum-concejalas-de-los-angeles-insisten-en-llevar-al-alcalde-jose-perez-al-ter-por-apuestas-en-casinos",
-   "titulo": "Pese a falta de quórum: concejalas de Los Ángeles insisten en llevar al alcalde José Pérez al TER por apuestas en casinos",
-   "resumen": "Pese a que Contraloría confirmó la concurrencia del alcalde de Los Ángeles, José Pérez Arriagada, a casinos de juego para realizar apuestas, el Concejo Municipal no reunió las firmas necesarias para presentar un requerimiento ante el Tribunal Electoral…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Diseno-sin-titulo-3.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-02T15:40:26.738Z",
-   "visto": "2026-12-02T15:40:26.738Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
