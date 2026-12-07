@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T12:20:28.868Z",
+ "generado": "2026-12-07T12:40:23.030Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 151,
-    "leidas": 61,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 9,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/07/bio-bio-y-la-araucania-se-conectaran-con-argentina-mediante-piloto-ferroviario-trasladara-insumos-de-mineria-y-avena",
+   "titulo": "Bío Bío y La Araucanía se conectarán con Argentina mediante piloto ferroviario: trasladará insumos de minería y avena",
+   "resumen": "La maniobra está programada para el próximo 16 de diciembre y contempla el traslado ferroviario de 10 contenedores con insumos de minería desde el Puerto de Lirquén hasta Victoria en la Región de la Araucanía. Allí, habrá un cambio de modalidad y será un…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/OIP.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-07T12:40:23.030Z",
+   "visto": "2026-12-07T12:40:23.030Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/captan-pelea-con-poco-espiritu-navideno-y-hasta-con-nino-incluido-en-caravana-coca-cola-de-concepcion.shtml",
    "titulo": "Captan pelea con poco espíritu navideño y hasta con niño incluido en caravana Coca-Cola de Concepción",
@@ -1750,20 +1764,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/04/bomberos-de-concepcion-organizan-campanas-navidenas-reciben-donaciones-de-dulces",
-   "titulo": "Bomberos de Concepción organizan campañas navideñas: Reciben donaciones de dulces",
-   "resumen": "El próximo domingo 20 de diciembre, bomberos de la primera, tercera, quinta y octava compañía de Bomberos de Concepción saldrán desde sus cuarteles a recorres sus sectores entregando dulces. Para ello, cada unidad inició una campaña de recolección de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/OCTAVA-COMPANIA-BOMBEROS.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-04T16:10:22.242Z",
-   "visto": "2026-12-04T16:10:22.242Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
