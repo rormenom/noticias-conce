@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T15:10:21.385Z",
+ "generado": "2026-12-07T15:20:21.181Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 55,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 58,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/07/fiscalizacion-en-puente-juan-pablo-ii-autoridades-proyectan-10-anos-mas-de-vida-util",
+   "titulo": "Fiscalización en Puente Juan Pablo II: autoridades proyectan 10 años más de vida útil",
+   "resumen": "Autoridades de Transportes y Obras Públicas realizaron un operativo de fiscalización en los accesos del Puente Juan Pablo II, en el Gran Concepción, para verificar el cumplimiento de la prohibición de tránsito de camiones y buses de gran envergadura. Durante…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Sin-titulo-3.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-07T15:20:21.181Z",
+   "visto": "2026-12-07T15:20:21.181Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/pronostico-biobio-lluvias-fin-semana-regreso-calor.html",
    "titulo": "Biobío: DMC anuncia lluvias desde el jueves y un sistema frontal más activo para el fin de semana",
