@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-07T12:50:21.110Z",
+ "generado": "2026-12-07T13:20:19.292Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -60,7 +61,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
+    "enlaces": 153,
     "leidas": 61,
     "errores": 0,
     "robots": 0
@@ -629,20 +630,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/06/biobio-pensiones-de-alimentos-suman-cerca-de-367-millones-en-pagos-por-orden-judicial.html",
-   "titulo": "Biobío: pensiones de alimentos suman cerca de $367 millones en pagos por orden judicial",
-   "resumen": "Una implementación desafiante, pero satisfactoria definen desde el Juzgado de Familia de Concepción respecto de la ley de registro de deudores que ha permitido entregar los dineros correspondientes a más de 60 mil niños, niñas y adolescentes de la Región.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-Cristian-Alarcon-juez-de-familia-foto-captura-de-imagen.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-06T08:40:20.363Z",
-   "visto": "2026-12-06T08:40:20.363Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/06/estamos-vacios-sin-hacer-nada-el-drama-de-los-trabajadores-por-la-crisis-del-jurel-en-el-biobio.html",
    "titulo": "“Estamos vacíos, sin hacer nada”: el drama de los trabajadores por la crisis del jurel en el Biobío",
    "resumen": "Operarios de plantas procesadoras relatan la incertidumbre laboral tras un año casi sin producción. Gremios del sector llaman a flexibilizar las condiciones de las cuotas subastadas debido a las adversas condiciones oceanográficas.",
@@ -667,6 +654,20 @@
    "visto": "2026-12-06T08:40:20.363Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/06/biobio-pensiones-de-alimentos-suman-cerca-de-367-millones-en-pagos-por-orden-judicial.html",
+   "titulo": "Biobío: pensiones de alimentos suman cerca de $367 millones en pagos por orden judicial",
+   "resumen": "Una implementación desafiante, pero satisfactoria definen desde el Juzgado de Familia de Concepción respecto de la ley de registro de deudores que ha permitido entregar los dineros correspondientes a más de 60 mil niños, niñas y adolescentes de la Región.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-Cristian-Alarcon-juez-de-familia-foto-captura-de-imagen.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-06T08:40:20.363Z",
+   "visto": "2026-12-06T08:40:20.363Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -2897,21 +2898,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/02/briones-pdg-dice-que-se-abstuvo-en-ac-contra-rabat-para-no-entrar-en-pelea-entre-izquierda-y-derecha",
-   "titulo": "Diputado Briones (PDG) explica que se abstuvo en la AC contra Rabat para no alinearse en la disputa política",
-   "resumen": "El diputado del Partido de la Gente, Patricio Briones, explicó por qué se abstuvo en la acusación constitucional contra el ministro de Justicia, Fernando Rabat: dijo que no quiso participar en una disputa entre la izquierda y la derecha. Por su parte, la…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-17.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-02T13:20:21.204Z",
-   "visto": "2026-12-02T13:20:21.204Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
