@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T19:50:22.687Z",
+ "generado": "2026-12-07T20:00:29.894Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
+    "enlaces": 156,
     "leidas": 57,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 11,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/07/coronel-buscan-reabrir-investigacion-por-1-200-millones-sin-respaldo-durante-gestion-de-leonidas-romero",
+   "titulo": "Coronel: buscan reabrir investigación por $1.200 millones no justificados durante gestión de Leonidas Romero",
+   "resumen": "La Municipalidad de Coronel y el Consejo de Defensa del Estado (CDE) solicitaron reabrir la investigación por una eventual malversación de caudales públicos durante la administración del exalcalde Leonidas Romero, luego de que el Ministerio Público comunicara…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/leonidas-romero.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-07T20:00:29.894Z",
+   "visto": "2026-12-07T20:00:29.894Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/07/tren-camion-biobio-neuquen.html",
    "titulo": "Avena e insumos industriales: las cargas que probarán nueva conexión entre Biobío y Argentina",
@@ -1506,20 +1520,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/05/denuncia-de-acoso-laboral-complica-a-ubb-indagan-a-3-funcionarios-y-defensa-pide-suspender-a-rector",
-   "titulo": "UBB investiga a tres funcionarios por acoso laboral y la defensa solicita suspender al rector",
-   "resumen": "La Universidad del Bío Bío (UBB) abrió un sumario por una denuncia de presunto acoso laboral contra el director de Extensión, Rodrigo Villalobos, y otros dos funcionarios. La decisión se produjo después de que la Corte de Apelaciones de Concepción acogiera un…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/denuncia-por-ley-karin-en-la-ubb.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-05T17:20:19.291Z",
-   "visto": "2026-12-05T17:20:19.291Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
