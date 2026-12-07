@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T17:30:25.814Z",
+ "generado": "2026-12-07T18:00:39.216Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 62,
+    "enlaces": 158,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 35,
+    "enlaces": 34,
     "leidas": 8,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/07/guia-practicas-comunicacion-corporativa.html",
+   "titulo": "Lanzan guía gratuita que reúne 17 buenas prácticas de comunicación para el mundo corporativo",
+   "resumen": "La publicación, de acceso público y gratuito, recoge experiencias de empresas, instituciones públicas y organizaciones de la sociedad civil que han desarrollado iniciativas comunicacionales para fortalecer sus culturas de integridad.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/1796212171729.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-07T18:00:39.216Z",
+   "visto": "2026-12-07T18:00:39.216Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/07/katty-gajardo-la-mujer-que-rompio-barreras-en-el-rubro-funerario-26-anos-de-historia-y-emprendimiento-en-talcahuano",
    "titulo": "Katty Gajardo, la mujer que rompió barreras en el rubro funerario: 26 años de historia y emprendimiento en Talcahuano",
@@ -1491,20 +1505,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-05T15:00:00.000Z",
    "visto": "2026-12-06T01:30:22.406Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/05/en-medio-de-protesta-tres-naves-desvian-su-ruta-sin-entrar-al-puerto-de-san-vicente.html",
-   "titulo": "En medio de protesta: tres naves desvían su ruta sin entrar al puerto de San Vicente",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-12-puerto-san-vicente-foto-carolina.jpg-e1795652849870.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T15:00:00.000Z",
-   "visto": "2026-12-06T01:10:18.175Z",
    "cats": [
     "regional"
    ],
