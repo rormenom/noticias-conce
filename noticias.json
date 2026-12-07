@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T19:40:20.208Z",
+ "generado": "2026-12-07T19:50:22.687Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 55,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 13,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/07/tren-camion-biobio-neuquen.html",
+   "titulo": "Avena e insumos industriales: las cargas que probarán nueva conexión entre Biobío y Argentina",
+   "resumen": "El piloto contempla un recorrido de 710 kilómetros y combinará transporte ferroviario y terrestre.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-07-at-4.27.43-PM-e1796672960884.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-07T19:50:22.687Z",
+   "visto": "2026-12-07T19:50:22.687Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/adulta-mayor-muere-atropellada-bus-chiguayante.html",
    "titulo": "Adulta mayor muere tras ser atropellada por un bus de la línea Vía Universo en Chiguayante: chofer quedó detenido",
@@ -2348,21 +2362,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/03/plan-piloto-concepcion-bid-exportacion-servicios.html",
-   "titulo": "Ministro Quiroz anuncia crédito tributario de 20% para regiones y plan piloto en Concepción",
-   "resumen": "Durante su exposición en EREDE 2026, el ministro de Hacienda, Jorge Quiroz, detalló un crédito tributario de 20% a las remuneraciones para empresas exportadoras de servicios que inviertan en regiones —frente al 15% de Santiago— y confirmó el inicio de una…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/plan-piloto-concepcion-bid-exportacion-servicios-carolina-echague-0-e1796327091357.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T19:50:20.494Z",
-   "visto": "2026-12-03T19:50:20.494Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/03/bohr-fx-estrena-i-was-the-trouble-cancion-electronica-fusion-ciencia.html",
    "titulo": "BOHR FX estrena “I Was the Trouble” una canción electrónica que se entrelaza con la ciencia",
    "resumen": "Entre luces y bajos, hace unas semanas atrás BOHR FX estrenó su nuevo single junto a su respectivo videoclip, protagonizado por el científico ficticio Kyle Bohr.",
@@ -2374,6 +2373,21 @@
    "cats": [
     "cultura",
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/03/plan-piloto-concepcion-bid-exportacion-servicios.html",
+   "titulo": "Ministro Quiroz anuncia crédito tributario de 20% para regiones y plan piloto en Concepción",
+   "resumen": "Durante su exposición en EREDE 2026, el ministro de Hacienda, Jorge Quiroz, detalló un crédito tributario de 20% a las remuneraciones para empresas exportadoras de servicios que inviertan en regiones —frente al 15% de Santiago— y confirmó el inicio de una…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/plan-piloto-concepcion-bid-exportacion-servicios-carolina-echague-0-e1796327091357.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T19:50:20.494Z",
+   "visto": "2026-12-03T19:50:20.494Z",
+   "cats": [
+    "regional",
+    "politica"
    ],
    "local": true
   },
@@ -2838,21 +2852,6 @@
    "visto": "2026-12-02T20:50:22.343Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/02/concepcion-arriesga-pago-de-400-millones-o-extender-concesion-de-estacionamientos-subterraneos-por-demandas-de-saba",
-   "titulo": "Estacionamientos subterráneos: Saba exige $400 millones al municipio de Concepción o extender concesión por 18 meses",
-   "resumen": "La empresa busca que el municipio compense la disminución de sus ingresos durante la pandemia. Desde la administración municipal rechazan ambas alternativas y cuestionan los argumentos de la concesionaria. A la espera de una sentencia se encuentra una de las…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Imagen1_ID5003-3264x1840-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-02T19:50:25.534Z",
-   "visto": "2026-12-02T19:50:25.534Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
