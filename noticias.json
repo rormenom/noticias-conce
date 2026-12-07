@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T14:10:23.211Z",
+ "generado": "2026-12-07T14:20:29.052Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 55,
-    "leidas": 2,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
-    "leidas": 58,
+    "enlaces": 155,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -224,20 +224,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/prevencion-de-incendios-forestales-drones-termicos-toman-mas-protagonismo-en-medidas-de-vigilancia.html",
-   "titulo": "Prevención de incendios forestales: drones térmicos toman más protagonismo en medidas de vigilancia",
-   "resumen": "Mientras municipios como Penco y Mulchén ya operan con estas herramientas aéreas para detectar focos de calor en días críticos, comunas como Florida, Coronel y Quilaco refuerzan cortafuegos, patrullajes y trabajo con brigadas a la espera de sumar este…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-drones-t%C3%A9rmicos-foto-cedida.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T08:40:20.980Z",
-   "visto": "2026-12-07T08:40:20.980Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/07/talcahuano-y-penco-la-incertidumbre-por-los-proyectos-de-reconstruccion-tras-la-salida-de-poduje-desde-el-minvu.html",
    "titulo": "Talcahuano y Penco: la incertidumbre por los proyectos de reconstrucción tras la salida de Poduje desde el Minvu",
    "resumen": "Dirigentes plantean dudas sobre la continuidad de iniciativas en curso relacionadas tanto al 27/F como a los incendios forestales de enero pasado.",
@@ -248,6 +234,20 @@
    "visto": "2026-12-07T08:40:20.980Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/prevencion-de-incendios-forestales-drones-termicos-toman-mas-protagonismo-en-medidas-de-vigilancia.html",
+   "titulo": "Prevención de incendios forestales: drones térmicos toman más protagonismo en medidas de vigilancia",
+   "resumen": "Mientras municipios como Penco y Mulchén ya operan con estas herramientas aéreas para detectar focos de calor en días críticos, comunas como Florida, Coronel y Quilaco refuerzan cortafuegos, patrullajes y trabajo con brigadas a la espera de sumar este…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-drones-t%C3%A9rmicos-foto-cedida.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-07T08:40:20.980Z",
+   "visto": "2026-12-07T08:40:20.980Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
