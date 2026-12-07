@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T20:50:19.582Z",
+ "generado": "2026-12-07T21:00:29.608Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 12,
+    "leidas": 13,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/07/incertidumbre-entre-familias-afectadas-por-socavon-en-arauco-ante-salida-de-poduje-del-minvu-temen-retrasos-en-las-obras",
+   "titulo": "Incertidumbre entre familias afectadas por socavón en Arauco ante salida de Poduje: temen retrasos en las obras",
+   "resumen": "La salida de Iván Poduje del Ministerio de Vivienda y Urbanismo (Minvu) abrió un nuevo escenario de incertidumbre para las 310 familias del sector El Mirador, en la comuna de Arauco, afectadas por el socavón generado tras un sistema frontal durante el…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Diseno-sin-titulo.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-07T21:00:29.608Z",
+   "visto": "2026-12-07T21:00:29.608Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/comites-de-vivienda-de-penco-y-talcahuano-lamentan-salida-de-poduje-y-esperan-que-se-cumplan-promesas.shtml",
+   "titulo": "Comités de vivienda de Penco y Talcahuano lamentan salida de Poduje y esperan que se cumplan promesas",
+   "resumen": "Dirigentes de comités de vivienda de Penco y Talcahuano lamentaron la salida de Iván Poduje del Ministerio de Vivienda y...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7045778-foto-contexto-nota-bbcl-60.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-07T20:55:27.000Z",
+   "visto": "2026-12-07T21:00:29.608Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/chile-y-argentina-realizan-ceremonia-de-apertura-del-paso-fronterizo-pichachen.html",
    "titulo": "Chile y Argentina: realizan ceremonia de apertura del Paso Fronterizo Pichachén",
@@ -1461,20 +1489,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/05/reprograman-corso-de-flores-carnaval-talcahuano-2026-domingo.html",
-   "titulo": "Se suspende: cierre del Carnaval de Talcahuano 2026 es reprogramado por lluvias",
-   "resumen": "Por las lluvias y una posible tormenta eléctrica, Talcahuano reprogramó el cierre de su carnaval para este domingo 6 de diciembre. Conoce el lugar y los shows confirmados.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-05-at-16.13.15.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T19:50:19.940Z",
-   "visto": "2026-12-05T19:50:19.940Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
