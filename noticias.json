@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T23:40:24.406Z",
+ "generado": "2026-12-07T00:20:22.025Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 151,
-    "leidas": 66,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 4,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
@@ -889,20 +889,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/el-leon-se-quedo-sin-copa-y-huachipato-cerro-con-igualdad.html",
-   "titulo": "El “León” se quedó sin copa y Huachipato cerró con igualdad",
-   "resumen": "Deportes Concepción debía ganar en Limache y esperar que se cayera alguno de los de arriba, pero no pudo hacer la tarea propia y el 0-1 ante los tomateros les borró el sueño de jugar un torneo internacional el 2027.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/jorge-henriquez.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T15:00:00.000Z",
-   "visto": "2026-12-06T00:16:17.660Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/05/en-medio-de-protesta-tres-naves-desvian-su-ruta-sin-entrar-al-puerto-de-san-vicente.html",
    "titulo": "En medio de protesta: tres naves desvían su ruta sin entrar al puerto de San Vicente",
    "resumen": "",
@@ -927,6 +913,20 @@
    "visto": "2026-12-06T01:30:22.406Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/el-leon-se-quedo-sin-copa-y-huachipato-cerro-con-igualdad.html",
+   "titulo": "El “León” se quedó sin copa y Huachipato cerró con igualdad",
+   "resumen": "Deportes Concepción debía ganar en Limache y esperar que se cayera alguno de los de arriba, pero no pudo hacer la tarea propia y el 0-1 ante los tomateros les borró el sueño de jugar un torneo internacional el 2027.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/jorge-henriquez.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-05T15:00:00.000Z",
+   "visto": "2026-12-06T00:16:17.660Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
