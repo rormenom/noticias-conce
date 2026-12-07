@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-07T13:30:24.266Z",
+ "generado": "2026-12-07T14:00:31.941Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
-    "leidas": 58,
+    "enlaces": 155,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -75,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 12,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
@@ -197,20 +196,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/07/talcahuano-y-penco-la-incertidumbre-por-los-proyectos-de-reconstruccion-tras-la-salida-de-poduje-desde-el-minvu.html",
-   "titulo": "Talcahuano y Penco: la incertidumbre por los proyectos de reconstrucción tras la salida de Poduje desde el Minvu",
-   "resumen": "Dirigentes plantean dudas sobre la continuidad de iniciativas en curso relacionadas tanto al 27/F como a los incendios forestales de enero pasado.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-ministro-Iv%C3%A1n-Poduje-con-vecinos-del-Conjunto-R%C3%ADos-de-Chile-de-Lirqu%C3%A9n-foto-carolina.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T08:40:20.980Z",
-   "visto": "2026-12-07T08:40:20.980Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/prevencion-de-incendios-forestales-drones-termicos-toman-mas-protagonismo-en-medidas-de-vigilancia.html",
    "titulo": "Prevención de incendios forestales: drones térmicos toman más protagonismo en medidas de vigilancia",
    "resumen": "Mientras municipios como Penco y Mulchén ya operan con estas herramientas aéreas para detectar focos de calor en días críticos, comunas como Florida, Coronel y Quilaco refuerzan cortafuegos, patrullajes y trabajo con brigadas a la espera de sumar este…",
@@ -221,6 +206,20 @@
    "visto": "2026-12-07T08:40:20.980Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/07/talcahuano-y-penco-la-incertidumbre-por-los-proyectos-de-reconstruccion-tras-la-salida-de-poduje-desde-el-minvu.html",
+   "titulo": "Talcahuano y Penco: la incertidumbre por los proyectos de reconstrucción tras la salida de Poduje desde el Minvu",
+   "resumen": "Dirigentes plantean dudas sobre la continuidad de iniciativas en curso relacionadas tanto al 27/F como a los incendios forestales de enero pasado.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-ministro-Iv%C3%A1n-Poduje-con-vecinos-del-Conjunto-R%C3%ADos-de-Chile-de-Lirqu%C3%A9n-foto-carolina.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-07T08:40:20.980Z",
+   "visto": "2026-12-07T08:40:20.980Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
