@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T22:00:31.038Z",
+ "generado": "2026-12-07T22:20:19.521Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -47,7 +47,7 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 21,
+    "enlaces": 20,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,42 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 12,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/07/mascota-juegos-mundiales-olimpiadas-especiales.html",
+   "titulo": "Cuatro son del Biobío: inician votaciones para la mascota oficial de los Juegos Mundiales de Olimpiadas Especiales Santiago 2027",
+   "resumen": "El público podrá votar por su candidata favorita en santiago2027.org hasta el 17 de diciembre, y el diseño ganador será anunciado en enero de 2027.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/DuocUC_Mascotas_23.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-07T22:20:19.521Z",
+   "visto": "2026-12-07T22:20:19.521Z",
+   "cats": [
+    "deportes",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/incertidumbre-entre-afectados-por-socavon-en-arauco-ante-salida-de-poduje-temen-retrasos-en-las-obras.shtml",
+   "titulo": "Incertidumbre entre afectados por socavón en Arauco ante salida de Poduje: temen retrasos en las obras",
+   "resumen": "La salida de Iván Poduje del Ministerio de Vivienda y Urbanismo (Minvu) generó preocupación entre las 310 familias del sector...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7045878-foto-contexto-nota-bbcl-63.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-07T22:19:15.000Z",
+   "visto": "2026-12-07T22:20:19.521Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/cinco-toneladas-basura-carnaval-talcahuano.html",
    "titulo": "Casi cinco toneladas de basura dejó el cierre del Carnaval de Talcahuano 2026 en las calles de la comuna",
@@ -1027,10 +1056,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/06/estamos-vacios-sin-hacer-nada-el-drama-de-los-trabajadores-por-la-crisis-del-jurel-en-la-region.html",
-   "titulo": "“Estamos vacíos, sin hacer nada”: el drama de los trabajadores por la crisis del jurel en la región",
+   "url": "https://www.tvu.cl/prensa/2026/12/06/desempleo-recortes-presupuestarios-y-rearticulacion-en-la-region-la-mirada-critica-del-ps-al-ejecutivo.html",
+   "titulo": "Desempleo, recortes presupuestarios y rearticulación en la región: la mirada crítica del PS al Ejecutivo",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-12-crisis-del-jurel-en-el-Biob%C3%ADo-foto-Appes-Chile.jpg",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-1-Karina-Delfino-Mussa-alcaldesa-de-Quinta-Normal-foto-Edgardo-Mora-copia.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-06T22:20:26.547Z",
@@ -1041,10 +1070,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/06/pensiones-de-alimentos-suman-cerca-de-367-millones-en-pagos-por-orden-judicial-en-la-region.html",
-   "titulo": "Pensiones de alimentos suman cerca de $367 millones en pagos por orden judicial en la región",
+   "url": "https://www.tvu.cl/prensa/2026/12/06/estamos-vacios-sin-hacer-nada-el-drama-de-los-trabajadores-por-la-crisis-del-jurel-en-la-region.html",
+   "titulo": "“Estamos vacíos, sin hacer nada”: el drama de los trabajadores por la crisis del jurel en la región",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-6-Cristian-Alarcon-juez-de-familia-foto-captura-de-imagen.jpg",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-12-crisis-del-jurel-en-el-Biob%C3%ADo-foto-Appes-Chile.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-06T22:20:26.547Z",
@@ -1069,10 +1098,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/06/desempleo-recortes-presupuestarios-y-rearticulacion-en-la-region-la-mirada-critica-del-ps-al-ejecutivo.html",
-   "titulo": "Desempleo, recortes presupuestarios y rearticulación en la región: la mirada crítica del PS al Ejecutivo",
+   "url": "https://www.tvu.cl/prensa/2026/12/06/pensiones-de-alimentos-suman-cerca-de-367-millones-en-pagos-por-orden-judicial-en-la-region.html",
+   "titulo": "Pensiones de alimentos suman cerca de $367 millones en pagos por orden judicial en la región",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-1-Karina-Delfino-Mussa-alcaldesa-de-Quinta-Normal-foto-Edgardo-Mora-copia.jpg",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-6-Cristian-Alarcon-juez-de-familia-foto-captura-de-imagen.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-06T22:20:26.547Z",
@@ -1504,20 +1533,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/05/refuerzan-fiscalizaciones-vehiculares-por-fin-de-semana-largo",
-   "titulo": "Refuerzan fiscalizaciones vehiculares por fin de semana largo",
-   "resumen": "El operativo se desarrolló en la Ruta 150 en Penco, donde equipos de SENDA y Carabineros realizaron fiscalizaciones previo al fin de semana largo. Durante el procedimiento se efectuaron 170 alcotest y 10 narcotest, sin resultados positivos por consumo de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2025/12/OPERATIVO-SENDA.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-05T21:20:20.379Z",
-   "visto": "2026-12-05T21:20:20.379Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/05/suspenden-festival-feriosa-por-colapso-de-escenario-que-dejo-5-lesionados-en-concepcion",
    "titulo": "Cancelan el Festival Feriosa en Concepción tras desplomarse el escenario y dejar cinco heridos",
    "resumen": "La producción del Festival Feriosa, programado entre el 4 y el 6 de diciembre en el Parque Bicentenario de Concepción, informó que el evento fue suspendido tras el derrumbe del escenario, que dejó a cinco personas lesionadas. En un comunicado, la organización…",
@@ -1780,20 +1795,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/basquetbol-formativo-udec-en-lo-mas-alto-de-la-liga-promesas.html",
-   "titulo": "Básquetbol formativo UdeC en lo más alto de la Liga Promesas",
-   "resumen": "Tradicional torneo formativo de la zona se juega en tres series y ya definió sus campeones en el masculino. Campanil levantó el título en la Sub 15 y fue el mejor en la sumatoria general.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/sub-15-UdeC.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T08:40:18.161Z",
-   "visto": "2026-12-05T08:40:18.161Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/05/la-esquina-rosada-reunira-hoy-a-destacados-proyectos-de-la-musica-actual-nacional-y-local.html",
    "titulo": "La Esquina Rosada reunirá hoy a destacados proyectos de la música actual nacional y local",
    "resumen": "",
@@ -1818,6 +1819,20 @@
    "visto": "2026-12-05T08:40:18.161Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/basquetbol-formativo-udec-en-lo-mas-alto-de-la-liga-promesas.html",
+   "titulo": "Básquetbol formativo UdeC en lo más alto de la Liga Promesas",
+   "resumen": "Tradicional torneo formativo de la zona se juega en tres series y ya definió sus campeones en el masculino. Campanil levantó el título en la Sub 15 y fue el mejor en la sumatoria general.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/sub-15-UdeC.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-05T08:40:18.161Z",
+   "visto": "2026-12-05T08:40:18.161Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
