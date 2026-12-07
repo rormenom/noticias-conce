@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T11:30:27.075Z",
+ "generado": "2026-12-07T11:40:19.830Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
+    "enlaces": 152,
     "leidas": 61,
     "errores": 0,
     "robots": 0
@@ -236,6 +236,20 @@
    "local": true
   },
   {
+   "url": "https://www.tvu.cl/prensa/2026/12/06/estamos-vacios-sin-hacer-nada-el-drama-de-los-trabajadores-por-la-crisis-del-jurel-en-la-region.html",
+   "titulo": "“Estamos vacíos, sin hacer nada”: el drama de los trabajadores por la crisis del jurel en la región",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-12-crisis-del-jurel-en-el-Biob%C3%ADo-foto-Appes-Chile.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-06T22:20:26.547Z",
+   "visto": "2026-12-06T22:20:26.547Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.tvu.cl/prensa/2026/12/06/pensiones-de-alimentos-suman-cerca-de-367-millones-en-pagos-por-orden-judicial-en-la-region.html",
    "titulo": "Pensiones de alimentos suman cerca de $367 millones en pagos por orden judicial en la región",
    "resumen": "",
@@ -254,20 +268,6 @@
    "titulo": "El Campanil se despide de Primera División goleado por la UC",
    "resumen": "",
    "imagen": "https://assets.tvu.cl/2026/12/WEB-partido-UdeC-vs-UC-foto-Lorena-Vecchio.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-06T22:20:26.547Z",
-   "visto": "2026-12-06T22:20:26.547Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/06/estamos-vacios-sin-hacer-nada-el-drama-de-los-trabajadores-por-la-crisis-del-jurel-en-la-region.html",
-   "titulo": "“Estamos vacíos, sin hacer nada”: el drama de los trabajadores por la crisis del jurel en la región",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-12-crisis-del-jurel-en-el-Biob%C3%ADo-foto-Appes-Chile.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-06T22:20:26.547Z",
@@ -2923,21 +2923,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-02T12:00:32.133Z",
    "visto": "2026-12-02T12:00:32.133Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/02/region-del-bio-bio-cumplio-mas-de-un-mes-sin-un-delegado-presidencial-titular.shtml",
-   "titulo": "Región del Bío Bío cumplió más de un mes sin un delegado presidencial titular",
-   "resumen": "Algunos apuestan por la continuidad y ratificación del delegado de la Provincia Bío Bío, Juan Pablo Mellado, en el cargo, mientras que otros esperan que el gobierno tome pronto una decisión.",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7039717-delegacion-presidencial-bio-bio.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-02T11:40:12.000Z",
-   "visto": "2026-12-02T11:40:20.338Z",
    "cats": [
     "regional",
     "politica"
