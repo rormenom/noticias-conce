@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T21:10:22.136Z",
+ "generado": "2026-12-07T21:20:20.339Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 12,
+    "leidas": 13,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/07/comites-de-vivienda-de-penco-y-talcahuano-lamentan-salida-de-poduje-y-esperan-que-se-cumplan-promesas",
+   "titulo": "Comités habitacionales de Penco y Talcahuano lamentan la salida de Poduje y piden cumplir los compromisos",
+   "resumen": "Representantes de comités habitacionales de Penco y Talcahuano expresaron su pesar por la salida de Iván Poduje del Ministerio de Vivienda y Urbanismo (Minvu), tras los compromisos que el exsecretario de Estado asumió con ambas comunidades. No obstante,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-60.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-07T21:20:20.339Z",
+   "visto": "2026-12-07T21:20:20.339Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/07/lebu-state-of-mind-nuevo-ep-jambo-huracanboy-y-jotahbeats.html",
    "titulo": "“Lebu State Of Mind”: el nuevo EP de Jambo Huracanboy y Jotahbeats",
