@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T21:20:20.339Z",
+ "generado": "2026-12-07T21:50:23.231Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 0,
+    "enlaces": 57,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 13,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/cinco-toneladas-basura-carnaval-talcahuano.html",
+   "titulo": "Casi cinco toneladas de basura dejó el cierre del Carnaval de Talcahuano 2026 en las calles de la comuna",
+   "resumen": "El operativo de limpieza de la Dirección de Aseo y Ornato comenzó a las 07:00 horas de este lunes y se extendió por cuatro horas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/casi-cinco-toneladas-basura-carnaval-talcahuano.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-07T21:50:23.231Z",
+   "visto": "2026-12-07T21:50:23.231Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/07/comites-de-vivienda-de-penco-y-talcahuano-lamentan-salida-de-poduje-y-esperan-que-se-cumplan-promesas",
    "titulo": "Comités habitacionales de Penco y Talcahuano lamentan la salida de Poduje y piden cumplir los compromisos",
