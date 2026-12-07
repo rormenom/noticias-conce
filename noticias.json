@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T14:00:31.941Z",
+ "generado": "2026-12-07T14:10:23.211Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 55,
-    "leidas": 0,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 60,
+    "enlaces": 154,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/07/ipc-noviembre-alzas-bajas-fiestas-fin-de-ano.html",
+   "titulo": "IPC sube 0,6%: carne, gas y vestuario encarecen fin de año, mientras bajan vinos y cervezas",
+   "resumen": "EL INE informó que la inflación acumuló un 5,0% en lo que va de 2026 y un 4,8% en doce meses.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ipc-noviembre-alzas-bajas-fiestas-fin-de-ano-foto-carolina-e1796651771145.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-07T14:10:23.211Z",
+   "visto": "2026-12-07T14:10:23.211Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/os9-de-carabineros-captura-a-marcelo-becker-el-estafador-de-tinder.shtml",
+   "titulo": "OS9 de Carabineros captura a Marcelo Becker, el \"estafador de Tinder\"",
+   "resumen": "Carabineros lo detuvo este lunes en San Pedro de la Paz, en un domicilio que se mantenía bajo reserva. El Cuarto Juzgado de Garantía de Santiago había ordenado su captura en una causa por giro doloso de cheque. La querella acusa a Becker de entregar un…",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7045040-ahora-288.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-07T14:04:32.000Z",
+   "visto": "2026-12-07T14:10:23.211Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/07/captan-pelea-con-poco-espiritu-navideno-y-hasta-con-nino-incluido-en-caravana-coca-cola-de-concepcion",
    "titulo": "Registran altercado durante caravana navideña de Coca-Cola en Concepción, con un niño presente",
@@ -602,6 +630,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/06/cantera-nomade-reune-70-ceramistas-latinoamericanos-concepcion.html",
+   "titulo": "“Cantera Nómade” reúne a más de 70 ceramistas de nuestro continente en Concepción",
+   "resumen": "El II Encuentro Latinoamericano de Ceramistas se desarrolla desde la jornada de ayer hasta este próximo 8 de diciembre en el barrio Collao, con talleres, demostraciones, recitales, actividades comunitarias y la participación de exponentes de Chile, Argentina…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-tema-domingo-cedida-Cantera-N%C3%B3made.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-06T15:00:00.000Z",
+   "visto": "2026-12-07T14:10:23.211Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/06/reparacion-necesaria-exalcaldesa-de-santa-juana-exige-perseguir-danos-que-dejo-el-incendio-de-2023.shtml",
    "titulo": "\"Reparación necesaria\": exalcaldesa de Santa Juana exige perseguir daños que dejó el incendio de 2023",
    "resumen": "Ana Albornoz, quien fuera alcaldesa de Santa Juana cuando el incendio forestal de 2023 en la Región del Bío...",
@@ -658,6 +700,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/06/biobio-pensiones-de-alimentos-suman-cerca-de-367-millones-en-pagos-por-orden-judicial.html",
+   "titulo": "Biobío: pensiones de alimentos suman cerca de $367 millones en pagos por orden judicial",
+   "resumen": "Una implementación desafiante, pero satisfactoria definen desde el Juzgado de Familia de Concepción respecto de la ley de registro de deudores que ha permitido entregar los dineros correspondientes a más de 60 mil niños, niñas y adolescentes de la Región.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-Cristian-Alarcon-juez-de-familia-foto-captura-de-imagen.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-06T08:40:20.363Z",
+   "visto": "2026-12-06T08:40:20.363Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/06/estamos-vacios-sin-hacer-nada-el-drama-de-los-trabajadores-por-la-crisis-del-jurel-en-el-biobio.html",
    "titulo": "“Estamos vacíos, sin hacer nada”: el drama de los trabajadores por la crisis del jurel en el Biobío",
    "resumen": "Operarios de plantas procesadoras relatan la incertidumbre laboral tras un año casi sin producción. Gremios del sector llaman a flexibilizar las condiciones de las cuotas subastadas debido a las adversas condiciones oceanográficas.",
@@ -682,20 +738,6 @@
    "visto": "2026-12-06T08:40:20.363Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/06/biobio-pensiones-de-alimentos-suman-cerca-de-367-millones-en-pagos-por-orden-judicial.html",
-   "titulo": "Biobío: pensiones de alimentos suman cerca de $367 millones en pagos por orden judicial",
-   "resumen": "Una implementación desafiante, pero satisfactoria definen desde el Juzgado de Familia de Concepción respecto de la ley de registro de deudores que ha permitido entregar los dineros correspondientes a más de 60 mil niños, niñas y adolescentes de la Región.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-Cristian-Alarcon-juez-de-familia-foto-captura-de-imagen.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-06T08:40:20.363Z",
-   "visto": "2026-12-06T08:40:20.363Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -1711,20 +1753,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/04/autoridades-del-bio-bio-destacan-designacion-de-mellado-como-delegado-pese-al-tiempo-transcurrido.shtml",
-   "titulo": "Autoridades del Bío Bío destacan designación de Mellado como delegado pese al tiempo transcurrido",
-   "resumen": "Fue a través de un comunicado temprano este viernes que se confirmó lo que desde la semana pasada se venía...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7043249-cedida-9.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-04T17:55:40.000Z",
-   "visto": "2026-12-04T18:00:33.535Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/04/no-sera-en-conce-delegacion-presidencial-le-cierra-la-puerta-a-final-de-copa-chile.html",
    "titulo": "No será en Conce: Delegación Presidencial le cierra la puerta a final de Copa Chile",
    "resumen": "",
@@ -1750,20 +1778,6 @@
    "visto": "2026-12-04T16:30:25.766Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/04/sismo-de-magnitud-4-0-sacude-a-la-zona-centro-sur-del-pais-epicentro-fue-en-el-bio-bio",
-   "titulo": "Temblor de magnitud 4,3 se registra en la zona centro-sur, con epicentro en la Región del Biobío",
-   "resumen": "Un temblor de baja intensidad se registró la mañana de este viernes en la zona centro sur del país. El Centro Sismológico Nacional (CSN) informó que el sismo ocurrió a las 11:47 horas y tuvo una magnitud de 4.3. El movimiento tuvo su epicentro 17 kilómetros…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/sismo-6.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-04T16:30:25.766Z",
-   "visto": "2026-12-04T16:30:25.766Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -2543,20 +2557,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/03/nando-garcia-nuevos-trabajos-discograficos-show-bar-callejon.html",
-   "titulo": "Nando García llega con sus nuevos trabajos discográficos bajo el brazo al Bar Callejón",
-   "resumen": "La llegada del músico nacional a nuestra ciudad, se enmarca dentro de una gira nacional en que ha presentado su tercer LP “Lover Man” y su reciente EP “Pura Forma”. Las entradas para su show penquista se encuentran disponibles a través de Portaltickets.…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cr%C3%A9dito-@rockaxisoficial-e1796259244927.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T08:40:25.452Z",
-   "visto": "2026-12-03T08:40:25.452Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/03/aulas-locales-oceano-escolares-dron-marino.html",
    "titulo": "De aulas locales a cuidar el océano: escolares crean dron marino para detectar escape de salmones",
    "resumen": "",
@@ -2567,6 +2567,20 @@
    "visto": "2026-12-03T08:40:25.452Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/03/nando-garcia-nuevos-trabajos-discograficos-show-bar-callejon.html",
+   "titulo": "Nando García llega con sus nuevos trabajos discográficos bajo el brazo al Bar Callejón",
+   "resumen": "La llegada del músico nacional a nuestra ciudad, se enmarca dentro de una gira nacional en que ha presentado su tercer LP “Lover Man” y su reciente EP “Pura Forma”. Las entradas para su show penquista se encuentran disponibles a través de Portaltickets.…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cr%C3%A9dito-@rockaxisoficial-e1796259244927.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-03T08:40:25.452Z",
+   "visto": "2026-12-03T08:40:25.452Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
