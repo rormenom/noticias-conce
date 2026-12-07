@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T20:20:20.455Z",
+ "generado": "2026-12-07T20:40:19.720Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 56,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 13,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/cicletada-navidena-plaza-peru.html",
+   "titulo": "Concepción: convocan a “Cicletada Navideña” en Plaza Perú",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-14.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-07T20:40:19.720Z",
+   "visto": "2026-12-07T20:40:19.720Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/caso-puerto-coronel-sufre-nuevo-retraso-preparacion-del-juicio-oral-se-aplaza-hasta-abril.shtml",
+   "titulo": "Caso Puerto Coronel sufre nuevo retraso: preparación del juicio oral se aplaza hasta abril",
+   "resumen": "El Juzgado de Garantía reprogramó para abril la preparación del juicio oral en el caso Puerto Coronel, luego de acoger...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7045759-caso-puerto-coronel-eduardo-hartwing-boris-chamorro-pedia-dinero.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-07T20:35:09.000Z",
+   "visto": "2026-12-07T20:40:19.720Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/07/concejales-de-tome-exigen-explicaciones-al-alcalde-tras-investigacion-de-contraloria-por-anulacion-de-multas-de-transito",
    "titulo": "Concejales de Tomé exigen explicaciones al alcalde tras investigación de Contraloría por anulación de multas de tránsito",
@@ -1510,20 +1538,6 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/05/oriundo-de-chiguayante-alerta-por-cobertura-de-salud-de-hija-interdicta-y-abre-debate-sobre-la-ley.html",
-   "titulo": "Oriundo de Chiguayante alerta por cobertura de salud de hija interdicta y abre debate sobre la ley",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-7-tribunales-de-justicia-foto-isidoro.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-05T17:40:20.738Z",
-   "visto": "2026-12-05T17:40:20.738Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.tvu.cl/prensa/2026/12/05/pymes-pesqueras-del-biobio-acusan-crisis-financiera-por-baja-captura-de-jurel-y-piden-apoyo-al-gobierno.html",
    "titulo": "Pymes pesqueras del Biobío acusan crisis financiera por baja captura de jurel y piden apoyo al Gobierno",
    "resumen": "",
@@ -2853,20 +2867,6 @@
    "visto": "2026-12-02T20:50:22.343Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/deportes/mas-deportes/2026/12/02/chileno-francisco-kotsakis-se-adjudico-etapa-1-de-la-vuelta-ciclista-internacional-del-bio-bio-2026.shtml",
-   "titulo": "Chileno Francisco Kotsakis se adjudicó Etapa 1 de la Vuelta Ciclista Internacional del Bío Bío 2026",
-   "resumen": "Después de siete años sin competencias masculinas de ruta por etapas inscritas en el calendario mundial en nuestro país -y...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7040722-vuelta-bio-bio-ciclismo-etapa-1.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-02T20:40:50.000Z",
-   "visto": "2026-12-02T20:50:22.343Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
