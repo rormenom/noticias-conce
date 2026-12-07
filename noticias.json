@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T21:50:23.231Z",
+ "generado": "2026-12-07T22:00:31.038Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 57,
+    "enlaces": 154,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -562,6 +562,20 @@
    "local": true
   },
   {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/07/casen-ya-llego-a-mas-de-2-696-viviendas-en-biobio-en-su-primer-mes-de-aplicacion/",
+   "titulo": "CASEN ya llegó a más de 2.696 viviendas en Biobío en su primer mes de aplicación",
+   "resumen": "Siendo la tercera región con mayor encuestaje del instrumento.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/PHOTO-2026-12-07-12-32-45-768x512.jpg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-07T15:33:22.000Z",
+   "visto": "2026-12-07T22:00:31.038Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/parricidio-frustrado-en-chiguayante-padre-apunalo-a-su-hijo-con-tea-y-luego-cubrio-su-cuerpo.shtml",
    "titulo": "Parricidio frustrado en Chiguayante: Padre apuñaló a su hijo con TEA y luego cubrió su cuerpo",
    "resumen": "Nuevos antecedentes se conocieron del ataque con arma blanca que perpetró un padre contra su hijo de 12 años con...",
@@ -939,6 +953,20 @@
    "visto": "2026-12-07T08:40:20.980Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/07/jacob-decar-gano-la-ultima-etapa-de-la-vuelta-ciclista-del-biobio/",
+   "titulo": "Jacob Decar ganó la última etapa de la Vuelta Ciclista del Biobío",
+   "resumen": "El mexicano José Muñiz se coronó campeón.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/Jacob-Decar-Ganador-Etapa-Final-Vuelta-Biobio-300x200.webp",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-07T07:53:52.000Z",
+   "visto": "2026-12-07T22:00:31.038Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
