@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T15:00:39.416Z",
+ "generado": "2026-12-08T15:40:22.461Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 60,
+    "enlaces": 58,
     "leidas": 1,
     "errores": 0,
     "robots": 0
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
+    "enlaces": 155,
     "leidas": 57,
     "errores": 0,
     "robots": 0
@@ -2762,21 +2762,6 @@
    "cats": [
     "deportes",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/03/trabajadores-de-la-seremi-de-salud-protestan-en-concepcion-por-la-no-renovacion-de-34-contratos",
-   "titulo": "Concepción: trabajadores de la Seremi de Salud protestan en la no renovación de 34 contratos",
-   "resumen": "Integrantes de la Asociación de Funcionarios de la Autoridad Sanitaria (AFAS) se manifestaron en las afueras del edificio del Servicio de Salud Concepción, ubicado en la avenida O’Higgins, en pleno centro penquista. La movilización responde a la no renovación…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-03-at-12.29.44-e1796311831234.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-03T15:40:22.107Z",
-   "visto": "2026-12-03T15:40:22.107Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
