@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T17:20:32.101Z",
+ "generado": "2026-12-08T18:20:22.139Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
+    "enlaces": 152,
     "leidas": 57,
     "errores": 0,
     "robots": 0
@@ -183,20 +183,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/08/los-numeros-de-un-leon-y-un-acero-fuera-de-copas.html",
-   "titulo": "Los números de un León y un acero fuera de copas",
-   "resumen": "D. Concepción tuvo 4 técnicos, a Larrivey como goleador y terminó a 3 puntos de torneos internacionales, mientras que Huachipato fue un equipo de rachas, que cerró con una unidad menos que los lilas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-foto-principal-deportes-concepcion-vs-colo-colo-foto-isidoro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-08T08:40:23.729Z",
-   "visto": "2026-12-08T08:40:23.729Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/otto-septima-compania-bomberos-concepcion-rescate.html",
    "titulo": "Otto: el cachorro que llegó a la Séptima Compañía a entregar su cariño y trabajo",
    "resumen": "Tras la muerte de Emma, una perrita que acompañó durante más de 11 años a los voluntarios, el pastor alemán de cuatro meses se convirtió en un nuevo integrante de la familia bomberil.",
@@ -207,6 +193,20 @@
    "visto": "2026-12-08T08:40:23.729Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/08/los-numeros-de-un-leon-y-un-acero-fuera-de-copas.html",
+   "titulo": "Los números de un León y un acero fuera de copas",
+   "resumen": "D. Concepción tuvo 4 técnicos, a Larrivey como goleador y terminó a 3 puntos de torneos internacionales, mientras que Huachipato fue un equipo de rachas, que cerró con una unidad menos que los lilas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-foto-principal-deportes-concepcion-vs-colo-colo-foto-isidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T08:40:23.729Z",
+   "visto": "2026-12-08T08:40:23.729Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -2661,21 +2661,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/03/quiroz-dice-que-ahora-hay-senales-de-recuperacion-economica-pese-a-posible-cierre-de-2026-en-rojo",
-   "titulo": "En EREDE: ministro Quiroz anuncia señales de recuperación económica, aunque 2026 podría terminar con cifras negativas",
-   "resumen": "El ministro de Hacienda, Jorge Quiroz, asistió a la nueva edición del Encuentro Regional de la Empresa (EREDE) 2026, realizada en la región del Bío Bío. En su presentación de cierre del encuentro, el titular de las finanzas públicas afirmó que los indicios de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/quiroz-dice-que-_ahora_-hay-senales-de-recuperacion-economica-pese-a-posible-caida-en-2026.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-03T18:20:21.266Z",
-   "visto": "2026-12-03T18:20:21.266Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
