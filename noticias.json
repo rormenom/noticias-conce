@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T13:40:22.449Z",
+ "generado": "2026-12-08T13:50:22.158Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 0,
+    "enlaces": 58,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 58,
+    "enlaces": 155,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/chivilingo-homicidio-arma-de-fuego.html",
+   "titulo": "Chivilingo: hombre de 18 años fue asesinado con arma de fuego",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/IMG_7451.JPG.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T13:50:22.158Z",
+   "visto": "2026-12-08T13:50:22.158Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/subsidio-arreglos-hogar-postulacion.html",
    "titulo": "“Tu Casa a tu Pinta 2.0”: este miércoles vence plazo para postular a subsidio de arreglos del hogar",
@@ -153,20 +167,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/08/los-numeros-de-un-leon-y-un-acero-fuera-de-copas.html",
-   "titulo": "Los números de un León y un acero fuera de copas",
-   "resumen": "D. Concepción tuvo 4 técnicos, a Larrivey como goleador y terminó a 3 puntos de torneos internacionales, mientras que Huachipato fue un equipo de rachas, que cerró con una unidad menos que los lilas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-foto-principal-deportes-concepcion-vs-colo-colo-foto-isidoro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-08T08:40:23.729Z",
-   "visto": "2026-12-08T08:40:23.729Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/08/proyectos-vivienda-penco-talcahuano.html",
    "titulo": "Tras salida de Poduje, confirman continuidad de proyectos de reconstrucción en Penco y Talcahuano",
    "resumen": "Municipios y Serviu confirmaron que las iniciativas comprometidas mantienen sus plazos.",
@@ -177,6 +177,20 @@
    "visto": "2026-12-08T08:40:23.729Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/08/los-numeros-de-un-leon-y-un-acero-fuera-de-copas.html",
+   "titulo": "Los números de un León y un acero fuera de copas",
+   "resumen": "D. Concepción tuvo 4 técnicos, a Larrivey como goleador y terminó a 3 puntos de torneos internacionales, mientras que Huachipato fue un equipo de rachas, que cerró con una unidad menos que los lilas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-foto-principal-deportes-concepcion-vs-colo-colo-foto-isidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T08:40:23.729Z",
+   "visto": "2026-12-08T08:40:23.729Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -1485,20 +1499,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-06T15:10:19.718Z",
    "visto": "2026-12-06T15:10:19.718Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/06/estamos-vacios-sin-hacer-nada-el-drama-de-los-trabajadores-por-la-crisis-del-jurel-en-el-biobio.html",
-   "titulo": "“Estamos vacíos, sin hacer nada”: el drama de los trabajadores por la crisis del jurel en el Biobío",
-   "resumen": "Operarios de plantas procesadoras relatan la incertidumbre laboral tras un año casi sin producción. Gremios del sector llaman a flexibilizar las condiciones de las cuotas subastadas debido a las adversas condiciones oceanográficas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-crisis-del-jurel-en-el-Biob%C3%ADo-foto-Appes-Chile.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-06T15:00:00.000Z",
-   "visto": "2026-12-08T12:40:20.846Z",
    "cats": [
     "regional"
    ],
