@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T18:30:26.707Z",
+ "generado": "2026-12-08T18:40:28.427Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
-    "leidas": 57,
+    "enlaces": 151,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 12,
+    "leidas": 13,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/08/nina-de-13-anos-perido-el-bazo-tras-colapso-de-estructura-en-festival-feriosa-de-concepcion",
+   "titulo": "Colapso en el Festival Feriosa de Concepción dejó a una niña de 13 años sin bazo",
+   "resumen": "La adolescente de trece años permanece en la UCI luego de que el sábado una estructura del escenario se desplomara sobre ella durante el Festival Feriosa, realizado en el Parque Bicentenario. El evento fue suspendido tras el accidente, que dejó cuatro…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/feriosa-menor-13-anos.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-08T18:40:28.427Z",
+   "visto": "2026-12-08T18:40:28.427Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/08/nina-de-13-anos-perido-el-bazo-tras-colapso-de-estructura-en-festival-feriosa-de-concepcion.shtml",
    "titulo": "Niña de 13 años peridó el bazo tras colapso de estructura en Festival Feriosa de Concepción",
@@ -211,20 +226,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/08/proyectos-vivienda-penco-talcahuano.html",
-   "titulo": "Tras salida de Poduje, confirman continuidad de proyectos de reconstrucción en Penco y Talcahuano",
-   "resumen": "Municipios y Serviu confirmaron que las iniciativas comprometidas mantienen sus plazos.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-demolicion-mirador-del-pacifico-en-talcahuano-foto-isidoro.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-08T08:40:23.729Z",
-   "visto": "2026-12-08T08:40:23.729Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/08/trenes-biobio-puertos-aumento-pasajeros.html",
    "titulo": "Más pasajeros en trenes: puertos del Biobío piden reforzar infraestructura para la carga",
    "resumen": "EFE proyecta multiplicar por 2,5 los usuarios hacia 2031 y los puertos plantean nuevos desafíos.",
@@ -235,6 +236,20 @@
    "visto": "2026-12-08T08:40:23.729Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/08/proyectos-vivienda-penco-talcahuano.html",
+   "titulo": "Tras salida de Poduje, confirman continuidad de proyectos de reconstrucción en Penco y Talcahuano",
+   "resumen": "Municipios y Serviu confirmaron que las iniciativas comprometidas mantienen sus plazos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-demolicion-mirador-del-pacifico-en-talcahuano-foto-isidoro.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T08:40:23.729Z",
+   "visto": "2026-12-08T08:40:23.729Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
@@ -1419,20 +1434,6 @@
    "visto": "2026-12-06T18:50:20.965Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/06/prision-preventiva-para-hombre-acusado-de-apunalar-a-su-hijo-de-12-anos-con-tea-en-chiguayante.shtml",
-   "titulo": "Prisión preventiva para hombre acusado de apuñalar a su hijo de 12 años con TEA en Chiguayante",
-   "resumen": "La información es de John Vallejos.\nEste domingo se confirmó la prisión preventiva para el hombre acusado de apuñalar a...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7044394-ahora-288.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-06T17:46:31.000Z",
-   "visto": "2026-12-06T17:50:20.464Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
