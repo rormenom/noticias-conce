@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T12:00:32.715Z",
+ "generado": "2026-12-08T12:30:25.010Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 58,
+    "enlaces": 157,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/puente-juan-pablo-ii-tonelaje-camiones.html",
+   "titulo": "Puente Juan Pablo II: refuerzan fiscalización de tonelaje de camiones",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-07-at-8.21.23-PM.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T12:30:25.010Z",
+   "visto": "2026-12-08T12:30:25.010Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/08/abogado-de-lesionados-en-feriosa-anuncia-acciones-legales-contra-productora-y-municipio-de-concepcion.shtml",
    "titulo": "Abogado de lesionados en Feriosa anuncia acciones legales contra productora y municipio de Concepción",
@@ -153,20 +167,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/08/la-ciudad-se-parte-en-dos-cerrara-ano-funcion-sala-principal-teatro-biobio.html",
-   "titulo": "“La ciudad se parte en dos” cerrará el año con función en la sala principal de Teatro Biobío",
-   "resumen": "El proceso formativo, que víncula música y artes escénicas de la Compañía Escuela BAJ Biobío, realizará esta última presentación con entrada liberada. Dirigida por Electra Hernández, su guión se basa en las experiencias de vida de quienes configuran el elenco…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-BAJ-Biob%C3%ADo.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-08T08:40:23.729Z",
-   "visto": "2026-12-08T08:40:23.729Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/08/castro-quiere-a-un-tiburon-ramos-que-ya-maneja-otras-ofertas.html",
    "titulo": "Castro quiere a un “Tiburón” Ramos que ya maneja otras ofertas",
    "resumen": "Técnico minero analizó la campaña 2026, sus posibilidades de continuar en Lota Schwager y también estos cuatro años donde ha visto al club crecer desde la Tercera B hasta su regreso a Segunda Profesional.",
@@ -177,6 +177,20 @@
    "visto": "2026-12-08T08:40:23.729Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/08/la-ciudad-se-parte-en-dos-cerrara-ano-funcion-sala-principal-teatro-biobio.html",
+   "titulo": "“La ciudad se parte en dos” cerrará el año con función en la sala principal de Teatro Biobío",
+   "resumen": "El proceso formativo, que víncula música y artes escénicas de la Compañía Escuela BAJ Biobío, realizará esta última presentación con entrada liberada. Dirigida por Electra Hernández, su guión se basa en las experiencias de vida de quienes configuran el elenco…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-BAJ-Biob%C3%ADo.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T08:40:23.729Z",
+   "visto": "2026-12-08T08:40:23.729Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
@@ -690,12 +704,12 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/homologacion-santuario-el-natri-biobio.html",
-   "titulo": "Inician proceso para recategorizar el Santuario de la Naturaleza El Natri en el Biobío: revisa cómo participar",
-   "resumen": "Personas naturales y jurídicas de la zona pueden revisar el expediente y remitir sus observaciones de forma digital o presencial en la Seremi del Biobío.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/vista-SN-desde-la-lanalhue-500kb-e1796657359141.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
+   "url": "https://www.canal9.cl/episodios/2026/12/07/la-lucha-libre-se-toma-concepcion-supremacia-llega-gratis-y-con-grandes-combates",
+   "titulo": "¡La lucha libre se toma concepción! \"Supremacía\" llega gratis y con grandes combates",
+   "resumen": "Con 22 años, Oliver Kaiser, apodado «El Golden Boy», es uno de los campeones más jóvenes en la historia de la lucha libre del sur de Chile. Ahora debe defender su cinturón en Supremacía, el evento más grande de la promoción penquista Acción Sin Límites (ASL),…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/lucha.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
    "fecha": "2026-12-07T15:40:24.737Z",
    "visto": "2026-12-07T15:40:24.737Z",
    "cats": [
@@ -704,12 +718,12 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/07/la-lucha-libre-se-toma-concepcion-supremacia-llega-gratis-y-con-grandes-combates",
-   "titulo": "¡La lucha libre se toma concepción! \"Supremacía\" llega gratis y con grandes combates",
-   "resumen": "Con 22 años, Oliver Kaiser, apodado «El Golden Boy», es uno de los campeones más jóvenes en la historia de la lucha libre del sur de Chile. Ahora debe defender su cinturón en Supremacía, el evento más grande de la promoción penquista Acción Sin Límites (ASL),…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/lucha.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/homologacion-santuario-el-natri-biobio.html",
+   "titulo": "Inician proceso para recategorizar el Santuario de la Naturaleza El Natri en el Biobío: revisa cómo participar",
+   "resumen": "Personas naturales y jurídicas de la zona pueden revisar el expediente y remitir sus observaciones de forma digital o presencial en la Seremi del Biobío.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/vista-SN-desde-la-lanalhue-500kb-e1796657359141.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-07T15:40:24.737Z",
    "visto": "2026-12-07T15:40:24.737Z",
    "cats": [
@@ -1529,20 +1543,6 @@
    "visto": "2026-12-06T08:40:20.363Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/06/estamos-vacios-sin-hacer-nada-el-drama-de-los-trabajadores-por-la-crisis-del-jurel-en-el-biobio.html",
-   "titulo": "“Estamos vacíos, sin hacer nada”: el drama de los trabajadores por la crisis del jurel en el Biobío",
-   "resumen": "Operarios de plantas procesadoras relatan la incertidumbre laboral tras un año casi sin producción. Gremios del sector llaman a flexibilizar las condiciones de las cuotas subastadas debido a las adversas condiciones oceanográficas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-crisis-del-jurel-en-el-Biob%C3%ADo-foto-Appes-Chile.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-06T08:40:20.363Z",
-   "visto": "2026-12-06T08:40:20.363Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
