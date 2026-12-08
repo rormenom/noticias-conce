@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T16:10:21.607Z",
+ "generado": "2026-12-08T16:40:20.851Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
+    "enlaces": 152,
     "leidas": 57,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/08/nina-de-13-anos-perido-el-bazo-tras-colapso-de-estructura-en-festival-feriosa-de-concepcion.shtml",
+   "titulo": "Niña de 13 años peridó el bazo tras colapso de estructura en Festival Feriosa de Concepción",
+   "resumen": "Sigue hospitalizada en la UCI la menor de trece años a quien el sábado le cayó la estructura de un...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7046263-feriosa-menor-13-anos.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-08T16:36:40.000Z",
+   "visto": "2026-12-08T16:40:20.851Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/profesor-mulchen-global-teacher-prize.html",
    "titulo": "Entre los 50 mejores del mundo: profesor de Mulchén es nominado al Global Teacher Prize 2027",
@@ -168,20 +183,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/otto-septima-compania-bomberos-concepcion-rescate.html",
-   "titulo": "Otto: el cachorro que llegó a la Séptima Compañía a entregar su cariño y trabajo",
-   "resumen": "Tras la muerte de Emma, una perrita que acompañó durante más de 11 años a los voluntarios, el pastor alemán de cuatro meses se convirtió en un nuevo integrante de la familia bomberil.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-perro-en-cuerpo-de-bonberos-foto-matas-del-rio-c-1.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-08T08:40:23.729Z",
-   "visto": "2026-12-08T08:40:23.729Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/08/los-numeros-de-un-leon-y-un-acero-fuera-de-copas.html",
    "titulo": "Los números de un León y un acero fuera de copas",
    "resumen": "D. Concepción tuvo 4 técnicos, a Larrivey como goleador y terminó a 3 puntos de torneos internacionales, mientras que Huachipato fue un equipo de rachas, que cerró con una unidad menos que los lilas.",
@@ -192,6 +193,20 @@
    "visto": "2026-12-08T08:40:23.729Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/otto-septima-compania-bomberos-concepcion-rescate.html",
+   "titulo": "Otto: el cachorro que llegó a la Séptima Compañía a entregar su cariño y trabajo",
+   "resumen": "Tras la muerte de Emma, una perrita que acompañó durante más de 11 años a los voluntarios, el pastor alemán de cuatro meses se convirtió en un nuevo integrante de la familia bomberil.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-perro-en-cuerpo-de-bonberos-foto-matas-del-rio-c-1.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T08:40:23.729Z",
+   "visto": "2026-12-08T08:40:23.729Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1474,20 +1489,6 @@
    "visto": "2026-12-06T17:20:20.102Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/06/un-muerto-y-cuatro-heridos-graves-deja-colision-entre-bus-y-una-camioneta-en-la-ruta-itata-en-penco",
-   "titulo": "Choque entre bus y camioneta en la Ruta Itata, en Penco, deja una persona fallecida y cuatro heridos graves",
-   "resumen": "El reporte fue realizado por John Vallejos. Un automovilista perdió la vida en un accidente de tránsito ocurrido cerca de las 7:30 de esta mañana en la Ruta Itata, en la comuna de Penco, Región del Bío Bío. Además, dos adultos y dos menores de entre 10 y 12…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/un-muerto-y-cuatro-heridos-graves-deja-colision-entre-bus-y-una-camioneta-en-la-ruta-itata-en-penco.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-06T17:20:20.102Z",
-   "visto": "2026-12-06T17:20:20.102Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
