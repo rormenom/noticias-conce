@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T03:10:20.159Z",
+ "generado": "2026-12-08T08:40:23.729Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 0,
+    "enlaces": 56,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 58,
+    "leidas": 52,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,111 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 12,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/otto-septima-compania-bomberos-concepcion-rescate.html",
+   "titulo": "Otto: el cachorro que llegó a la Séptima Compañía a entregar su cariño y trabajo",
+   "resumen": "Tras la muerte de Emma, una perrita que acompañó durante más de 11 años a los voluntarios, el pastor alemán de cuatro meses se convirtió en un nuevo integrante de la familia bomberil.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-perro-en-cuerpo-de-bonberos-foto-matas-del-rio-c-1.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T08:40:23.729Z",
+   "visto": "2026-12-08T08:40:23.729Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/08/los-numeros-de-un-leon-y-un-acero-fuera-de-copas.html",
+   "titulo": "Los números de un León y un acero fuera de copas",
+   "resumen": "D. Concepción tuvo 4 técnicos, a Larrivey como goleador y terminó a 3 puntos de torneos internacionales, mientras que Huachipato fue un equipo de rachas, que cerró con una unidad menos que los lilas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-foto-principal-deportes-concepcion-vs-colo-colo-foto-isidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T08:40:23.729Z",
+   "visto": "2026-12-08T08:40:23.729Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/08/trenes-biobio-puertos-aumento-pasajeros.html",
+   "titulo": "Más pasajeros en trenes: puertos del Biobío piden reforzar infraestructura para la carga",
+   "resumen": "EFE proyecta multiplicar por 2,5 los usuarios hacia 2031 y los puertos plantean nuevos desafíos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-Puerto-San-Vicente-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T08:40:23.729Z",
+   "visto": "2026-12-08T08:40:23.729Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/08/proyectos-vivienda-penco-talcahuano.html",
+   "titulo": "Tras salida de Poduje, confirman continuidad de proyectos de reconstrucción en Penco y Talcahuano",
+   "resumen": "Municipios y Serviu confirmaron que las iniciativas comprometidas mantienen sus plazos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-demolicion-mirador-del-pacifico-en-talcahuano-foto-isidoro.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T08:40:23.729Z",
+   "visto": "2026-12-08T08:40:23.729Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/08/la-ciudad-se-parte-en-dos-cerrara-ano-funcion-sala-principal-teatro-biobio.html",
+   "titulo": "“La ciudad se parte en dos” cerrará el año con función en la sala principal de Teatro Biobío",
+   "resumen": "El proceso formativo, que víncula música y artes escénicas de la Compañía Escuela BAJ Biobío, realizará esta última presentación con entrada liberada. Dirigida por Electra Hernández, su guión se basa en las experiencias de vida de quienes configuran el elenco…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-BAJ-Biob%C3%ADo.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T08:40:23.729Z",
+   "visto": "2026-12-08T08:40:23.729Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/08/castro-quiere-a-un-tiburon-ramos-que-ya-maneja-otras-ofertas.html",
+   "titulo": "Castro quiere a un “Tiburón” Ramos que ya maneja otras ofertas",
+   "resumen": "Técnico minero analizó la campaña 2026, sus posibilidades de continuar en Lota Schwager y también estos cuatro años donde ha visto al club crecer desde la Tercera B hasta su regreso a Segunda Profesional.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-17-Renato-Ramos-DT-Lota-Schwager-foto-facebook-deportes-lota-schwager.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T08:40:23.729Z",
+   "visto": "2026-12-08T08:40:23.729Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/08/tendedero-de-arte-inauguro-muestra-anual-de-sus-estudiantes-compuesta-por-120-obras.html",
+   "titulo": "Tendedero de Arte inauguró muestra anual de sus estudiantes compuesta por 120 obras",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Tendedero-de-Arte.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T08:40:23.729Z",
+   "visto": "2026-12-08T08:40:23.729Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/caso-convenios-y-reprogramacion-de-audiencias-justicia-tambien-aplaza-la-arista-fundacion-bonhomia.shtml",
    "titulo": "Caso Convenios y reprogramación de audiencias: justicia también aplaza la arista Fundación Bonhomía",
@@ -944,20 +1042,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/prevencion-de-incendios-forestales-drones-termicos-toman-mas-protagonismo-en-medidas-de-vigilancia.html",
-   "titulo": "Prevención de incendios forestales: drones térmicos toman más protagonismo en medidas de vigilancia",
-   "resumen": "Mientras municipios como Penco y Mulchén ya operan con estas herramientas aéreas para detectar focos de calor en días críticos, comunas como Florida, Coronel y Quilaco refuerzan cortafuegos, patrullajes y trabajo con brigadas a la espera de sumar este…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-drones-t%C3%A9rmicos-foto-cedida.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T08:40:20.980Z",
-   "visto": "2026-12-07T08:40:20.980Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/07/escasez-de-empresas-y-baja-escolaridad-mantienen-falta-de-empleo-estable-en-zonas-rurales-del-biobio.html",
    "titulo": "Escasez de empresas y baja escolaridad mantienen falta de empleo estable en zonas rurales del Biobío",
    "resumen": "Jefes comunales alertan que las inversiones energéticas y obras públicas suelen generar cupos acotados o traer firmas externas, escenario ante el cual el Ministerio de Economía apuesta por impulsar el turismo, la construcción en madera y el fomento forestal.",
@@ -996,6 +1080,20 @@
    "visto": "2026-12-07T08:40:20.980Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/prevencion-de-incendios-forestales-drones-termicos-toman-mas-protagonismo-en-medidas-de-vigilancia.html",
+   "titulo": "Prevención de incendios forestales: drones térmicos toman más protagonismo en medidas de vigilancia",
+   "resumen": "Mientras municipios como Penco y Mulchén ya operan con estas herramientas aéreas para detectar focos de calor en días críticos, comunas como Florida, Coronel y Quilaco refuerzan cortafuegos, patrullajes y trabajo con brigadas a la espera de sumar este…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-drones-t%C3%A9rmicos-foto-cedida.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-07T08:40:20.980Z",
+   "visto": "2026-12-07T08:40:20.980Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1504,34 +1602,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/05/es-una-tragedia-preocupacion-en-el-bio-bio-por-salida-de-poduje-y-futuro-de-la-reconstruccion.shtml",
-   "titulo": "\"Es una tragedia\": preocupación en el Bío Bío por salida de Poduje y futuro de la reconstrucción",
-   "resumen": "Preocupación y críticas generó en la región del Bío Bío la salida de Iván Poduje del Ministerio de Vivienda y...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7044164-es-una-tragedia-preocupacion-en-el-bio-bio-por-salida-de-poduje-y-futuro-de-la-reconstruccion.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-06T01:08:19.000Z",
-   "visto": "2026-12-06T01:10:18.175Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/05/concepcion-anuncian-cortes-de-transito-en-laguna-lo-galindo-por-corrida-familiar.shtml",
-   "titulo": "Concepción: anuncian cortes de tránsito en Laguna Lo Galindo por corrida familiar",
-   "resumen": "Las autoridades locales anunciaron un corte de tránsito en el sector de Laguna Lo Galindo a causa de la Corrida...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7044140-lagunas-de-concepcion-cortes.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-05T23:31:47.000Z",
-   "visto": "2026-12-05T23:40:19.379Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/05/salida-de-ivan-poduje-alcalde-de-concepcion-advirtio-que-abrio-se-crisis-politica",
    "titulo": "Salida de Iván Poduje: alcalde de Concepción advirtió que se abrió crisis política",
    "resumen": "El alcalde de Concepción advirtió que la renuncia de Iván Poduje abrió una crisis política que demanda un cambio de gabinete, cuestionando el trabajo del ministro Hacienda. El también militante del Partido Cristiano adelantó que la colectividad tomará…",
@@ -1795,20 +1865,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/concepcion-y-san-pedro-seran-sede-de-masivas-corridas-este-fin-de-semana.html",
-   "titulo": "Concepción y San Pedro serán sede de masivas corridas este fin de semana",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-vuelta-al-biobio-foto-sidoro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T08:40:18.161Z",
-   "visto": "2026-12-05T08:40:18.161Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/05/la-esquina-rosada-reunira-hoy-a-destacados-proyectos-de-la-musica-actual-nacional-y-local.html",
    "titulo": "La Esquina Rosada reunirá hoy a destacados proyectos de la música actual nacional y local",
    "resumen": "",
@@ -1833,6 +1889,20 @@
    "visto": "2026-12-05T08:40:18.161Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/concepcion-y-san-pedro-seran-sede-de-masivas-corridas-este-fin-de-semana.html",
+   "titulo": "Concepción y San Pedro serán sede de masivas corridas este fin de semana",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-vuelta-al-biobio-foto-sidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-05T08:40:18.161Z",
+   "visto": "2026-12-05T08:40:18.161Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -2360,20 +2430,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/04/feria-del-libro-udec-reunira-destacadas-figuras-literatura-nacional-y-contempla-diversas-actividades-gratuitas.html",
-   "titulo": "Feria del Libro UdeC reunirá a destacadas figuras de la literatura nacional  y contempla diversas actividades gratuitas",
-   "resumen": "Durante tres jornadas -del 15 al 17 de enero- los prados centrales de la Universidad de Concepción recibirán una nueva edición de este evento literario estival -en el marco de la Escuela de Verano UdeC 2027 “El Tiempo”-con presentaciones de diversos autores…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cr%C3%A9dito-Eterna-Cadencia.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T08:40:19.648Z",
-   "visto": "2026-12-04T08:40:19.648Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/04/udec-alberga-las-primeras-jornadas-chilenas-de-robotica-e-inteligencia-artificial.html",
    "titulo": "UdeC alberga las primeras Jornadas Chilenas de Robótica e Inteligencia Artificial",
    "resumen": "Estos 3 y 4 de diciembre se realizó el evento liderada por el Departamento de Ingeniería Informática y Ciencias de la Computación y la IEEE Sección Centro y Sur de Chile.",
@@ -2384,6 +2440,20 @@
    "visto": "2026-12-04T08:40:19.648Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/04/feria-del-libro-udec-reunira-destacadas-figuras-literatura-nacional-y-contempla-diversas-actividades-gratuitas.html",
+   "titulo": "Feria del Libro UdeC reunirá a destacadas figuras de la literatura nacional  y contempla diversas actividades gratuitas",
+   "resumen": "Durante tres jornadas -del 15 al 17 de enero- los prados centrales de la Universidad de Concepción recibirán una nueva edición de este evento literario estival -en el marco de la Escuela de Verano UdeC 2027 “El Tiempo”-con presentaciones de diversos autores…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cr%C3%A9dito-Eterna-Cadencia.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-04T08:40:19.648Z",
+   "visto": "2026-12-04T08:40:19.648Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
@@ -2867,90 +2937,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/03/aulas-locales-oceano-escolares-dron-marino.html",
-   "titulo": "De aulas locales a cuidar el océano: escolares crean dron marino para detectar escape de salmones",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/primera-p%C3%A1gina-e1796259376722.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T08:40:25.452Z",
-   "visto": "2026-12-03T08:40:25.452Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/03/nando-garcia-nuevos-trabajos-discograficos-show-bar-callejon.html",
-   "titulo": "Nando García llega con sus nuevos trabajos discográficos bajo el brazo al Bar Callejón",
-   "resumen": "La llegada del músico nacional a nuestra ciudad, se enmarca dentro de una gira nacional en que ha presentado su tercer LP “Lover Man” y su reciente EP “Pura Forma”. Las entradas para su show penquista se encuentran disponibles a través de Portaltickets.…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cr%C3%A9dito-@rockaxisoficial-e1796259244927.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T08:40:25.452Z",
-   "visto": "2026-12-03T08:40:25.452Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/03/ministro-rabat-acusacion-constitucional-senadores-biobio.html",
-   "titulo": "Los coletazos de la fallida AC contra Rabat: senadores del Biobío analizan resultado en la Cámara Baja",
-   "resumen": "Desde la oposición cuestionan las abstenciones y el rol del PDG durante el libelo. En el oficialismo sostienen que la controversia quedó zanjada a nivel parlamentario.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/acusaci%C3%B3n-ministro-rabat.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T08:40:25.452Z",
-   "visto": "2026-12-03T08:40:25.452Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/opcion-para-naval-en-segunda-en-la-liguilla-tuvimos-los-mismos-puntos-que-malleco.html",
-   "titulo": "¿Opción para Naval en Segunda?: “En la liguilla tuvimos los mismos puntos que Malleco”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/05/Naval-vs-Cabrero.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T08:40:25.452Z",
-   "visto": "2026-12-03T08:40:25.452Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/03/biofoto-desplegara-sexta-version-durante-fin-de-semana-biblioteca-municipal-de-concepcion.html",
-   "titulo": "Biofoto desplegará sexta versión durante el fin de semana en Biblioteca Municipal de Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Biofoto-e1796259197218.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T08:40:25.452Z",
-   "visto": "2026-12-03T08:40:25.452Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/la-bandera-de-los-odesur-para-biobio-creo-firmemente-que-el-talento-no-tiene-domicilio.html",
-   "titulo": "La bandera de los Odesur para Biobío: “Creo firmemente que el talento no tiene domicilio”",
-   "resumen": "Subsecretaria del Deporte, María Paz Ríos, es de Chillán, fue lanzadora de jabalina y sabe lo que es moverse a Santiago por falta de oportunidades. Por eso habla con orgullo de este hito deportivo para el 2030.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/maria-paz-rios.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T08:40:25.452Z",
-   "visto": "2026-12-03T08:40:25.452Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
