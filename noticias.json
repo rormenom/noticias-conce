@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T22:20:19.521Z",
+ "generado": "2026-12-08T00:20:20.947Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
-    "leidas": 58,
+    "enlaces": 155,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/caso-convenios-y-reprogramacion-de-audiencias-justicia-tambien-aplaza-la-arista-fundacion-bonhomia.shtml",
+   "titulo": "Caso Convenios y reprogramación de audiencias: justicia también aplaza la arista Fundación Bonhomía",
+   "resumen": "En el marco de lo que ha sido la tónica en las causas por delitos económicos y corrupción en la...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7045904-archiv-ig-por-caso-convenios-y-reprogramacion-de-audiencias-justicia-tambien-aplaza-la-arista-fundacion-bonhomia.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-08T00:13:30.000Z",
+   "visto": "2026-12-08T00:20:20.947Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/07/mascota-juegos-mundiales-olimpiadas-especiales.html",
    "titulo": "Cuatro son del Biobío: inician votaciones para la mascota oficial de los Juegos Mundiales de Olimpiadas Especiales Santiago 2027",
@@ -1515,20 +1529,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/05/levantaran-un-cft-estatal-en-coronel-el-2027",
-   "titulo": "Levantarán un CFT Estatal en Coronel el 2027",
-   "resumen": "Un paso histórico para la educación superior se concretó en Coronel tras un convenio entre la Municipalidad de Coronel y el rector del CFT estatal Biobío, René Lagos, un acuerdo que permitirá la llegada de la institución, todo proyectado para el 2027. Esta…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/CTF-CORONEL.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-05T22:00:26.037Z",
-   "visto": "2026-12-05T22:00:26.037Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
