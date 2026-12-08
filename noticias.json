@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T10:20:22.041Z",
+ "generado": "2026-12-08T12:00:32.715Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
+    "enlaces": 155,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/08/abogado-de-lesionados-en-feriosa-anuncia-acciones-legales-contra-productora-y-municipio-de-concepcion.shtml",
+   "titulo": "Abogado de lesionados en Feriosa anuncia acciones legales contra productora y municipio de Concepción",
+   "resumen": "El festival Feriosa que se desarrollaba en el Parque Bicentenario en Concepción tuvo un final abrupto, esto luego que la...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7046133-restore-feriosa-1200x633-1.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-08T11:56:33.000Z",
+   "visto": "2026-12-08T12:00:32.715Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/08/trenes-biobio-puertos-aumento-pasajeros.html",
    "titulo": "Más pasajeros en trenes: puertos del Biobío piden reforzar infraestructura para la carga",
@@ -1542,20 +1557,6 @@
    "visto": "2026-12-06T08:40:20.363Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/06/biobio-pensiones-de-alimentos-suman-cerca-de-367-millones-en-pagos-por-orden-judicial.html",
-   "titulo": "Biobío: pensiones de alimentos suman cerca de $367 millones en pagos por orden judicial",
-   "resumen": "Una implementación desafiante, pero satisfactoria definen desde el Juzgado de Familia de Concepción respecto de la ley de registro de deudores que ha permitido entregar los dineros correspondientes a más de 60 mil niños, niñas y adolescentes de la Región.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-Cristian-Alarcon-juez-de-familia-foto-captura-de-imagen.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-06T08:40:20.363Z",
-   "visto": "2026-12-06T08:40:20.363Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
