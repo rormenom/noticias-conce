@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T12:50:21.357Z",
+ "generado": "2026-12-08T13:10:21.234Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 0,
+    "enlaces": 57,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 157,
-    "leidas": 58,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/subsidio-arreglos-hogar-postulacion.html",
+   "titulo": "“Tu Casa a tu Pinta 2.0”: este miércoles vence plazo para postular a subsidio de arreglos del hogar",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/07/pag-4-entrega-de-casas-en-Hualqui-foto-isidoro-e1783646235176.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T13:10:21.234Z",
+   "visto": "2026-12-08T13:10:21.234Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/puente-juan-pablo-ii-tonelaje-camiones.html",
    "titulo": "Puente Juan Pablo II: refuerzan fiscalización de tonelaje de camiones",
@@ -1501,20 +1515,6 @@
    "visto": "2026-12-07T14:10:23.211Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/06/reparacion-necesaria-exalcaldesa-de-santa-juana-exige-perseguir-danos-que-dejo-el-incendio-de-2023.shtml",
-   "titulo": "\"Reparación necesaria\": exalcaldesa de Santa Juana exige perseguir daños que dejó el incendio de 2023",
-   "resumen": "Ana Albornoz, quien fuera alcaldesa de Santa Juana cuando el incendio forestal de 2023 en la Región del Bío...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7044240-reparacion-necesaria__-exalcaldesa-de-santa-juana-exige-perseguir-danos-que-dejo-el-incendio-de-2023.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-06T11:55:07.000Z",
-   "visto": "2026-12-06T12:00:31.507Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
