@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T19:40:21.724Z",
+ "generado": "2026-12-08T19:50:22.792Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
-    "leidas": 56,
+    "enlaces": 152,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -226,10 +226,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/otto-septima-compania-bomberos-concepcion-rescate.html",
-   "titulo": "Otto: el cachorro que llegó a la Séptima Compañía a entregar su cariño y trabajo",
-   "resumen": "Tras la muerte de Emma, una perrita que acompañó durante más de 11 años a los voluntarios, el pastor alemán de cuatro meses se convirtió en un nuevo integrante de la familia bomberil.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-perro-en-cuerpo-de-bonberos-foto-matas-del-rio-c-1.jpeg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/08/trenes-biobio-puertos-aumento-pasajeros.html",
+   "titulo": "Más pasajeros en trenes: puertos del Biobío piden reforzar infraestructura para la carga",
+   "resumen": "EFE proyecta multiplicar por 2,5 los usuarios hacia 2031 y los puertos plantean nuevos desafíos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-Puerto-San-Vicente-foto-carolina.jpg.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-08T08:40:23.729Z",
@@ -240,10 +240,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/08/trenes-biobio-puertos-aumento-pasajeros.html",
-   "titulo": "Más pasajeros en trenes: puertos del Biobío piden reforzar infraestructura para la carga",
-   "resumen": "EFE proyecta multiplicar por 2,5 los usuarios hacia 2031 y los puertos plantean nuevos desafíos.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-Puerto-San-Vicente-foto-carolina.jpg.jpeg",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/otto-septima-compania-bomberos-concepcion-rescate.html",
+   "titulo": "Otto: el cachorro que llegó a la Séptima Compañía a entregar su cariño y trabajo",
+   "resumen": "Tras la muerte de Emma, una perrita que acompañó durante más de 11 años a los voluntarios, el pastor alemán de cuatro meses se convirtió en un nuevo integrante de la familia bomberil.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-perro-en-cuerpo-de-bonberos-foto-matas-del-rio-c-1.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-08T08:40:23.729Z",
@@ -2585,36 +2585,6 @@
    "fuenteId": "radioudec",
    "fecha": "2026-12-03T20:30:59.000Z",
    "visto": "2026-12-03T20:40:21.824Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/03/bohr-fx-estrena-i-was-the-trouble-cancion-electronica-fusion-ciencia.html",
-   "titulo": "BOHR FX estrena “I Was the Trouble” una canción electrónica que se entrelaza con la ciencia",
-   "resumen": "Entre luces y bajos, hace unas semanas atrás BOHR FX estrenó su nuevo single junto a su respectivo videoclip, protagonizado por el científico ficticio Kyle Bohr.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/BOHR_FX_PRESS_PHOTO_01.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T19:50:20.494Z",
-   "visto": "2026-12-03T19:50:20.494Z",
-   "cats": [
-    "cultura",
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/03/plan-piloto-concepcion-bid-exportacion-servicios.html",
-   "titulo": "Ministro Quiroz anuncia crédito tributario de 20% para regiones y plan piloto en Concepción",
-   "resumen": "Durante su exposición en EREDE 2026, el ministro de Hacienda, Jorge Quiroz, detalló un crédito tributario de 20% a las remuneraciones para empresas exportadoras de servicios que inviertan en regiones —frente al 15% de Santiago— y confirmó el inicio de una…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/plan-piloto-concepcion-bid-exportacion-servicios-carolina-echague-0-e1796327091357.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T19:50:20.494Z",
-   "visto": "2026-12-03T19:50:20.494Z",
    "cats": [
     "regional",
     "politica"
