@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T00:20:20.947Z",
+ "generado": "2026-12-08T00:40:19.601Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 59,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 11,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
@@ -669,6 +669,20 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-07T15:10:21.385Z",
    "visto": "2026-12-07T15:10:21.385Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/07/caso-convenios-y-reprogramacion-de-audiencias-justicia-tambien-aplaza-la-arista-fundacion-bonhomia",
+   "titulo": "La justicia posterga las audiencias de la arista Fundación Bonhomía en el Caso Convenios",
+   "resumen": "En línea con lo ocurrido en otras causas por delitos económicos y corrupción en la región del Bío Bío, en Concepción las defensas de los imputados en la arista Fundación Bonhomía del caso Convenios consiguieron aplazar la preparación del juicio, pese al…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/archiv-ig-por-caso-convenios-y-reprogramacion-de-audiencias-justicia-tambien-aplaza-la-arista-fundacion-bonhomia.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-07T15:00:00.000Z",
+   "visto": "2026-12-08T00:40:19.601Z",
    "cats": [
     "regional"
    ],
