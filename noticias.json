@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T18:40:28.427Z",
+ "generado": "2026-12-08T19:00:31.333Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 56,
     "leidas": 1,
     "errores": 0,
     "robots": 0
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 56,
+    "enlaces": 150,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 13,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
@@ -240,20 +240,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/08/proyectos-vivienda-penco-talcahuano.html",
-   "titulo": "Tras salida de Poduje, confirman continuidad de proyectos de reconstrucción en Penco y Talcahuano",
-   "resumen": "Municipios y Serviu confirmaron que las iniciativas comprometidas mantienen sus plazos.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-demolicion-mirador-del-pacifico-en-talcahuano-foto-isidoro.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-08T08:40:23.729Z",
-   "visto": "2026-12-08T08:40:23.729Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/08/castro-quiere-a-un-tiburon-ramos-que-ya-maneja-otras-ofertas.html",
    "titulo": "Castro quiere a un “Tiburón” Ramos que ya maneja otras ofertas",
    "resumen": "Técnico minero analizó la campaña 2026, sus posibilidades de continuar en Lota Schwager y también estos cuatro años donde ha visto al club crecer desde la Tercera B hasta su regreso a Segunda Profesional.",
@@ -264,6 +250,20 @@
    "visto": "2026-12-08T08:40:23.729Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/08/proyectos-vivienda-penco-talcahuano.html",
+   "titulo": "Tras salida de Poduje, confirman continuidad de proyectos de reconstrucción en Penco y Talcahuano",
+   "resumen": "Municipios y Serviu confirmaron que las iniciativas comprometidas mantienen sus plazos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-demolicion-mirador-del-pacifico-en-talcahuano-foto-isidoro.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T08:40:23.729Z",
+   "visto": "2026-12-08T08:40:23.729Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
@@ -2618,35 +2618,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/03/gobierno-llama-a-adultos-mayores-de-nuble-a-solicitar-el-fin-del-pago-de-contribuciones/",
-   "titulo": "Gobierno llama a adultos mayores de Ñuble a solicitar el fin del pago de contribuciones",
-   "resumen": "Antes del 31 De diciembre",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/adultos-mayores-ñuble-constribuciones--768x576.jpg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-03T19:00:58.000Z",
-   "visto": "2026-12-03T22:10:21.447Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/03/fernandez-vial-rebajan-sancion-un-ano.html",
-   "titulo": "Fernández Vial: rebajan sanción a un año, pero agotarán instancias para competir en 2027",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Fern%C3%A1ndez-Vial-e1795732102452.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-03T19:00:29.476Z",
-   "visto": "2026-12-03T19:00:29.476Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
