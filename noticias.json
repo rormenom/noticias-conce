@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T08:40:23.729Z",
+ "generado": "2026-12-08T08:50:20.692Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 7,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 52,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 11,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/08/trenes-biobio-puertos-aumento-pasajeros.html",
+   "titulo": "Más pasajeros en trenes: puertos del Biobío piden reforzar infraestructura para la carga",
+   "resumen": "EFE proyecta multiplicar por 2,5 los usuarios hacia 2031 y los puertos plantean nuevos desafíos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-Puerto-San-Vicente-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T08:40:23.729Z",
+   "visto": "2026-12-08T08:40:23.729Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/otto-septima-compania-bomberos-concepcion-rescate.html",
    "titulo": "Otto: el cachorro que llegó a la Séptima Compañía a entregar su cariño y trabajo",
@@ -106,20 +120,6 @@
    "visto": "2026-12-08T08:40:23.729Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/08/trenes-biobio-puertos-aumento-pasajeros.html",
-   "titulo": "Más pasajeros en trenes: puertos del Biobío piden reforzar infraestructura para la carga",
-   "resumen": "EFE proyecta multiplicar por 2,5 los usuarios hacia 2031 y los puertos plantean nuevos desafíos.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-Puerto-San-Vicente-foto-carolina.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-08T08:40:23.729Z",
-   "visto": "2026-12-08T08:40:23.729Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
