@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T12:40:20.846Z",
+ "generado": "2026-12-08T12:50:21.357Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 157,
-    "leidas": 57,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -1477,20 +1477,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/06/cantera-nomade-reune-70-ceramistas-latinoamericanos-concepcion.html",
-   "titulo": "“Cantera Nómade” reúne a más de 70 ceramistas de nuestro continente en Concepción",
-   "resumen": "El II Encuentro Latinoamericano de Ceramistas se desarrolla desde la jornada de ayer hasta este próximo 8 de diciembre en el barrio Collao, con talleres, demostraciones, recitales, actividades comunitarias y la participación de exponentes de Chile, Argentina…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-tema-domingo-cedida-Cantera-N%C3%B3made.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-06T15:00:00.000Z",
-   "visto": "2026-12-07T14:10:23.211Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/06/estamos-vacios-sin-hacer-nada-el-drama-de-los-trabajadores-por-la-crisis-del-jurel-en-el-biobio.html",
    "titulo": "“Estamos vacíos, sin hacer nada”: el drama de los trabajadores por la crisis del jurel en el Biobío",
    "resumen": "Operarios de plantas procesadoras relatan la incertidumbre laboral tras un año casi sin producción. Gremios del sector llaman a flexibilizar las condiciones de las cuotas subastadas debido a las adversas condiciones oceanográficas.",
@@ -1501,6 +1487,20 @@
    "visto": "2026-12-08T12:40:20.846Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/06/cantera-nomade-reune-70-ceramistas-latinoamericanos-concepcion.html",
+   "titulo": "“Cantera Nómade” reúne a más de 70 ceramistas de nuestro continente en Concepción",
+   "resumen": "El II Encuentro Latinoamericano de Ceramistas se desarrolla desde la jornada de ayer hasta este próximo 8 de diciembre en el barrio Collao, con talleres, demostraciones, recitales, actividades comunitarias y la participación de exponentes de Chile, Argentina…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-tema-domingo-cedida-Cantera-N%C3%B3made.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-06T15:00:00.000Z",
+   "visto": "2026-12-07T14:10:23.211Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
