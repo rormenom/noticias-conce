@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T19:50:21.039Z",
+ "generado": "2026-12-09T20:10:20.904Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 61,
+    "enlaces": 155,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 9,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/09/fifa-pone-bajo-la-lupa-traspaso-en-cobresal-y-complica-a-mineros-udec-y-la-calera-en-alerta",
+   "titulo": "FIFA investiga un traspaso de Cobresal y enciende las alertas de UdeC y La Calera",
+   "resumen": "Un nuevo problema administrativo podría remecer al fútbol chileno. La FIFA notificó oficialmente a la ANFP y le pidió aclarar el traspaso del uruguayo Agustín Nadruz desde Cobresal a Sarmiento de Junín, una operación que podría generar efectos en el ámbito…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/fifa-cobresal-carta-nadruz-problema.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-09T20:10:20.904Z",
+   "visto": "2026-12-09T20:10:20.904Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/encuentran-muerta-a-mujer-de-22-anos-con-un-impacto-de-bala-en-la-cabeza-en-lota.shtml",
+   "titulo": "Encuentran muerta a mujer de 22 años con un impacto de bala en Lota",
+   "resumen": "Una mujer de 22 años fue encontrada fallecida en el frontis de su domicilio, en el sector Ferrocarril de Lota,...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7047757-ahora-288.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-09T20:06:37.000Z",
+   "visto": "2026-12-09T20:10:20.904Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/09/delincuentes-armados-asaltan-a-matrimonio-de-adultos-mayores-en-concepcion-avaluo-es-de-65-millones",
    "titulo": "Delincuentes armados roban $65 millones a una pareja de adultos mayores en Concepción",
@@ -1427,20 +1455,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-07T19:09:12.000Z",
    "visto": "2026-12-07T19:10:20.190Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/demolicion-mirador-pacifico-talcahuano.html",
-   "titulo": "Talcahuano: Serviu ratifica demolición de lotes 6 y 8 de Mirador del Pacífico tras salida de Poduje",
-   "resumen": "La salida del exministro generó dudas sobre la continuidad de proyectos comprometidos en la zona.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/08/pag-6-mirador-del-pacifica-foto-isidoro.jpg-e1796669529171.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T19:00:30.894Z",
-   "visto": "2026-12-07T19:00:30.894Z",
    "cats": [
     "regional"
    ],
