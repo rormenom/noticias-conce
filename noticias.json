@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T13:10:22.503Z",
+ "generado": "2026-12-09T13:20:20.483Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 66,
+    "enlaces": 158,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -313,6 +313,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/09/vozinha-y-mono-sanchez-dejaron-a-araya-sin-trofeo-en-la-gala-crack.html",
+   "titulo": "Vozinha y “Mono” Sánchez dejaron a Araya sin trofeo en la Gala Crack",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-19.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T08:40:21.153Z",
+   "visto": "2026-12-09T08:40:21.153Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/09/emprendedora-concepcion-artesania-alpaca-milan.html",
    "titulo": "La médico que lleva el tejido artesanal en alpaca a las pasarelas de la alta costura internacional",
    "resumen": "Lorena Salazar aprendió a tejer a los cinco años observando a las mujeres de su hogar. Hoy, sin apoyo estatal ni privado, prepara su debut en la semana de la moda italiana para febrero de 2027 con su marca Kuy-kuy.",
@@ -324,20 +338,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/09/vozinha-y-mono-sanchez-dejaron-a-araya-sin-trofeo-en-la-gala-crack.html",
-   "titulo": "Vozinha y “Mono” Sánchez dejaron a Araya sin trofeo en la Gala Crack",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-19.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T08:40:21.153Z",
-   "visto": "2026-12-09T08:40:21.153Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   },
@@ -1360,6 +1360,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/07/ipc-noviembre-alzas-bajas-fiestas-fin-de-ano.html",
+   "titulo": "IPC sube 0,6%: carne, gas y vestuario encarecen fin de año, mientras bajan vinos y cervezas",
+   "resumen": "EL INE informó que la inflación acumuló un 5,0% en lo que va de 2026 y un 4,8% en doce meses.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ipc-noviembre-alzas-bajas-fiestas-fin-de-ano-foto-carolina-e1796651771145.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-07T15:00:00.000Z",
+   "visto": "2026-12-09T13:20:20.483Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.tvu.cl/prensa/2026/12/07/feriado-del-8-de-diciembre-como-funcionara-el-comercio-este-martes.html",
    "titulo": "Feriado del 8 de diciembre: ¿cómo funcionará el comercio este martes?",
    "resumen": "",
@@ -1439,20 +1453,6 @@
    "fuenteId": "conquistador",
    "fecha": "2026-12-07T14:25:25.000Z",
    "visto": "2026-12-07T20:50:19.582Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/joven-es-asesinado-a-disparos-a-un-costado-de-la-ruta-160-en-lota.shtml",
-   "titulo": "Joven es asesinado a disparos a un costado de la Ruta 160 en Lota",
-   "resumen": "Un joven de aproximadamente 18 años fue asesinado a disparos en plena vía pública a un costado de la Ruta...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7045055-homicidio-joven-lota.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-07T14:21:57.000Z",
-   "visto": "2026-12-07T14:30:24.647Z",
    "cats": [
     "regional"
    ],
