@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T15:30:27.516Z",
+ "generado": "2026-12-09T15:40:22.258Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
-    "leidas": 59,
+    "enlaces": 156,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 8,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/09/viajas-en-micro-por-el-gran-concepcion-buscan-conocer-tu-opinion-sobre-la-llegada-del-pago-electronico",
+   "titulo": "¿Viajas en micro por el Gran Concepción? Buscan conocer tu opinión sobre la llegada del pago electrónico",
+   "resumen": "Las personas que se mueven en micro por el Gran Concepción tendrán la oportunidad de decir qué piensan del pago electrónico que llegará al transporte público de la zona. Tres instituciones desarrollarán una encuesta para recoger esa opinión. El estudio lo…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/gran-concepcion_-esta-semana-abren-puntos-de-venta-y-de-atencion-para-el-pago-electronico-de-micros.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-09T15:40:22.258Z",
+   "visto": "2026-12-09T15:40:22.258Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/09/colegios-concepcion-potencia-la-ensenanza-del-ingles-en-estudiantes-desde-la-educacion-parvularia",
    "titulo": "Colegios Concepción impulsa el aprendizaje del inglés desde la educación parvularia",
@@ -1449,20 +1463,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/parricidio-frustrado-en-chiguayante-padre-apunalo-a-su-hijo-con-tea-y-luego-cubrio-su-cuerpo.shtml",
-   "titulo": "Parricidio frustrado en Chiguayante: Padre apuñaló a su hijo con TEA y luego cubrió su cuerpo",
-   "resumen": "Nuevos antecedentes se conocieron del ataque con arma blanca que perpetró un padre contra su hijo de 12 años con...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7045053-parricidio-frustrado-chiguayante-1.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-07T15:27:53.000Z",
-   "visto": "2026-12-07T15:30:28.619Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/07/jugadoras-de-la-universidad-de-concepcion-se-coronaron-campeonas-de-la-liga-de-futbol-femenino-unico-camanchaca",
    "titulo": "Jugadoras de la Universidad de Concepción se coronaron campeonas de la liga de fútbol femenino Único Camanchaca",
    "resumen": "El equipo femenino de la Universidad de Concepción se quedó con el título de la Liga de Fútbol Femenino Único Camanchaca, luego de vencer a Huachipato en una disputada final de clausura que se definió mediante lanzamientos penales en el Club Deportivo Alemán…",
@@ -2364,20 +2364,6 @@
    "cats": [
     "regional",
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/de-argentina-a-espana-estos-son-los-nombres-que-llegaran-a-la-furia-del-libro-de-verano-2026/",
-   "titulo": "De Argentina a España: Estos son los nombres que llegarán a la Furia del Libro de Verano 2026",
-   "resumen": "“Queremos más tiempo para leer» no es solo el lema […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/invitados-collage-La-Furia-768x531.jpg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-04T15:39:31.000Z",
-   "visto": "2026-12-04T15:40:21.590Z",
-   "cats": [
-    "cultura"
    ],
    "local": true
   }
