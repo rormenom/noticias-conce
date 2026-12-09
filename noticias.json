@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T10:50:21.209Z",
+ "generado": "2026-12-09T11:10:19.817Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 65,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 5,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.radioudec.cl/teatro-biobio-gana-el-premio-aporte-urbano-2026-como-mejor-proyecto-de-infraestructura-urbana-del-pais/",
+   "titulo": "Teatro Biobío gana el Premio Aporte Urbano 2026 como mejor proyecto de infraestructura urbana del país",
+   "resumen": "Teatro Biobío, emplazado en la costanera de Concepción, obtuvo el […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/Foto-2-768x614.jpg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-09T11:02:29.000Z",
+   "visto": "2026-12-09T11:10:19.817Z",
+   "cats": [
+    "cultura",
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/ciudadano-extranjero-muere-baleado-en-los-angeles-dos-personas-detenidas-tras-persecucion.shtml",
    "titulo": "Ciudadano extranjero muere baleado en Los Ángeles: dos personas detenidas tras persecución",
@@ -1457,20 +1472,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/prevencion-de-incendios-forestales-drones-termicos-toman-mas-protagonismo-en-medidas-de-vigilancia.html",
-   "titulo": "Prevención de incendios forestales: drones térmicos toman más protagonismo en medidas de vigilancia",
-   "resumen": "Mientras municipios como Penco y Mulchén ya operan con estas herramientas aéreas para detectar focos de calor en días críticos, comunas como Florida, Coronel y Quilaco refuerzan cortafuegos, patrullajes y trabajo con brigadas a la espera de sumar este…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-drones-t%C3%A9rmicos-foto-cedida.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T08:40:20.980Z",
-   "visto": "2026-12-07T08:40:20.980Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.elconquistadorconcepcion.cl/2026/12/07/jacob-decar-gano-la-ultima-etapa-de-la-vuelta-ciclista-del-biobio/",
    "titulo": "Jacob Decar ganó la última etapa de la Vuelta Ciclista del Biobío",
    "resumen": "El mexicano José Muñiz se coronó campeón.",
@@ -2443,36 +2444,6 @@
    "fecha": "2026-12-04T11:20:19.386Z",
    "visto": "2026-12-04T11:20:19.386Z",
    "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/04/kast-nombra-a-juan-pablo-mellado-como-nuevo-delegado-presidencial-regional-del-bio-bio",
-   "titulo": "Kast nombra a Juan Pablo Mellado como nuevo delegado presidencial regional del Bío Bío",
-   "resumen": "El Presidente José Antonio Kast nombró este viernes 4 de diciembre a Juan Pablo Mellado Urrutia como nuevo delegado presidencial regional del Bío Bío. Hasta ahora, Mellado era delegado presidencial provincial de esa zona y, desde el 30 de octubre, ejercía el…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ahora-c9-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-04T11:10:21.632Z",
-   "visto": "2026-12-04T11:10:21.632Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/04/estuvo-mas-de-un-mes-como-subrogante-gobierno-confirma-a-juan-pablo-mellado-como-delegado-del-bio-bio.shtml",
-   "titulo": "Estuvo más de un mes como subrogante: Gobierno confirma a Juan Pablo Mellado como delegado del Bío Bío",
-   "resumen": "La jornada de este viernes, el Gobierno confirmó a Juan Pablo Mellado como titular en el cargo de delegado Presidencial...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7042533-ahora-288.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-04T11:05:26.000Z",
-   "visto": "2026-12-04T11:10:21.632Z",
-   "cats": [
-    "regional",
     "politica"
    ],
    "local": true
