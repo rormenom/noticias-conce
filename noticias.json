@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T20:30:25.812Z",
+ "generado": "2026-12-09T20:50:25.690Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 3,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 57,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 10,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
@@ -470,6 +470,20 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-09T14:40:22.661Z",
    "visto": "2026-12-09T14:40:22.661Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/09/cien-asesores-senior-en-el-biobio-mejoraron-rendimiento-escolar-de-ninos-en-situacion-de-vulneracion-social/",
+   "titulo": "Cien asesores senior en el Biobío mejoraron rendimiento escolar de niños en situación de vulneración social",
+   "resumen": "Voluntariado País de Mayores de Senama.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/assores-seniors-niños-en-vulnerbilidad--768x436.png",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-09T14:36:30.000Z",
+   "visto": "2026-12-09T20:50:25.690Z",
    "cats": [
     "regional"
    ],
@@ -1456,20 +1470,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-07T20:00:29.894Z",
    "visto": "2026-12-07T20:00:29.894Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/07/tren-camion-biobio-neuquen.html",
-   "titulo": "Avena e insumos industriales: las cargas que probarán nueva conexión entre Biobío y Argentina",
-   "resumen": "El piloto contempla un recorrido de 710 kilómetros y combinará transporte ferroviario y terrestre.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-07-at-4.27.43-PM-e1796672960884.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T19:50:22.687Z",
-   "visto": "2026-12-07T19:50:22.687Z",
    "cats": [
     "regional"
    ],
