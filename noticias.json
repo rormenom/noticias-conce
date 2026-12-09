@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T15:40:22.258Z",
+ "generado": "2026-12-09T15:50:21.719Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 58,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 9,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.radioudec.cl/subsidio-electrico-abre-sexta-convocatoria-en-biobio-tras-beneficiar-a-mas-de-208-mil-hogares-en-la-region/",
+   "titulo": "Subsidio Eléctrico abre sexta convocatoria en Biobío tras beneficiar a más de 208 mil hogares en la región",
+   "resumen": "Con el objetivo de aliviar el gasto en electricidad de […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/16-768x576.jpeg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-09T15:42:26.000Z",
+   "visto": "2026-12-09T15:50:21.719Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/09/viajas-en-micro-por-el-gran-concepcion-buscan-conocer-tu-opinion-sobre-la-llegada-del-pago-electronico",
    "titulo": "¿Viajas en micro por el Gran Concepción? Buscan conocer tu opinión sobre la llegada del pago electrónico",
@@ -1449,20 +1463,6 @@
    "local": true
   },
   {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/07/casen-ya-llego-a-mas-de-2-696-viviendas-en-biobio-en-su-primer-mes-de-aplicacion/",
-   "titulo": "CASEN ya llegó a más de 2.696 viviendas en Biobío en su primer mes de aplicación",
-   "resumen": "Siendo la tercera región con mayor encuestaje del instrumento.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/PHOTO-2026-12-07-12-32-45-768x512.jpg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-07T15:33:22.000Z",
-   "visto": "2026-12-07T22:00:31.038Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/07/jugadoras-de-la-universidad-de-concepcion-se-coronaron-campeonas-de-la-liga-de-futbol-femenino-unico-camanchaca",
    "titulo": "Jugadoras de la Universidad de Concepción se coronaron campeonas de la liga de fútbol femenino Único Camanchaca",
    "resumen": "El equipo femenino de la Universidad de Concepción se quedó con el título de la Liga de Fútbol Femenino Único Camanchaca, luego de vencer a Huachipato en una disputada final de clausura que se definió mediante lanzamientos penales en el Club Deportivo Alemán…",
@@ -2349,21 +2349,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/04/chorlos-nevados-crian-polluelos-chorlo-collar-maule.html",
-   "titulo": "Investigadores penquistas descubren que pareja de chorlos nevados incubó y crió polluelos de otra especie",
-   "resumen": "Los cuatro pequeños ejemplares eclosionaron y recibieron cuidados parentales de los adultos, un comportamiento que investigadores de LOEST calificaron como poco común y que podría estar relacionado con la disponibilidad de sitios adecuados para nidificar.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-chorlo-nevado-madre-e-hijo-foto-Katherine-Sanhueza.jpg-e1796398403224.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T15:50:20.947Z",
-   "visto": "2026-12-04T15:50:20.947Z",
-   "cats": [
-    "regional",
-    "tecnologia"
    ],
    "local": true
   }
