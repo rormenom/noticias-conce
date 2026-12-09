@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T12:40:21.820Z",
+ "generado": "2026-12-09T12:50:22.075Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 65,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -298,21 +298,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/09/emprendedora-concepcion-artesania-alpaca-milan.html",
-   "titulo": "La médico que lleva el tejido artesanal en alpaca a las pasarelas de la alta costura internacional",
-   "resumen": "Lorena Salazar aprendió a tejer a los cinco años observando a las mujeres de su hogar. Hoy, sin apoyo estatal ni privado, prepara su debut en la semana de la moda italiana para febrero de 2027 con su marca Kuy-kuy.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-18.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T08:40:21.153Z",
-   "visto": "2026-12-09T08:40:21.153Z",
-   "cats": [
-    "regional",
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/09/vozinha-y-mono-sanchez-dejaron-a-araya-sin-trofeo-en-la-gala-crack.html",
    "titulo": "Vozinha y “Mono” Sánchez dejaron a Araya sin trofeo en la Gala Crack",
    "resumen": "",
@@ -327,16 +312,17 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/cerro-la-virgen-concepcion-inmaculada-comercio.html",
-   "titulo": "Cerca de 16 mil feligreses acudieron a la celebración de la Inmaculada Concepción",
-   "resumen": "Una multitudinaria visita tuvo el Cerro La Virgen, tradicional espacio penquista dedicado a la oración, en particular el 8 de diciembre. Entre los asistentes destacó la incomodidad por el comercio asociado.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-comercio-ambulante-d%C3%ADa-de-la-inmaculada-foto-carolina.jpg.jpeg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/09/emprendedora-concepcion-artesania-alpaca-milan.html",
+   "titulo": "La médico que lleva el tejido artesanal en alpaca a las pasarelas de la alta costura internacional",
+   "resumen": "Lorena Salazar aprendió a tejer a los cinco años observando a las mujeres de su hogar. Hoy, sin apoyo estatal ni privado, prepara su debut en la semana de la moda italiana para febrero de 2027 con su marca Kuy-kuy.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-18.png",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-09T08:40:21.153Z",
    "visto": "2026-12-09T08:40:21.153Z",
    "cats": [
-    "regional"
+    "regional",
+    "cultura"
    ],
    "local": true
   },
@@ -365,6 +351,20 @@
    "visto": "2026-12-09T08:40:21.153Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/cerro-la-virgen-concepcion-inmaculada-comercio.html",
+   "titulo": "Cerca de 16 mil feligreses acudieron a la celebración de la Inmaculada Concepción",
+   "resumen": "Una multitudinaria visita tuvo el Cerro La Virgen, tradicional espacio penquista dedicado a la oración, en particular el 8 de diciembre. Entre los asistentes destacó la incomodidad por el comercio asociado.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-comercio-ambulante-d%C3%ADa-de-la-inmaculada-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T08:40:21.153Z",
+   "visto": "2026-12-09T08:40:21.153Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -612,20 +612,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/08/proyectos-vivienda-penco-talcahuano.html",
-   "titulo": "Tras salida de Poduje, confirman continuidad de proyectos de reconstrucción en Penco y Talcahuano",
-   "resumen": "Municipios y Serviu confirmaron que las iniciativas comprometidas mantienen sus plazos.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-demolicion-mirador-del-pacifico-en-talcahuano-foto-isidoro.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-08T08:40:23.729Z",
-   "visto": "2026-12-08T08:40:23.729Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/08/trenes-biobio-puertos-aumento-pasajeros.html",
    "titulo": "Más pasajeros en trenes: puertos del Biobío piden reforzar infraestructura para la carga",
    "resumen": "EFE proyecta multiplicar por 2,5 los usuarios hacia 2031 y los puertos plantean nuevos desafíos.",
@@ -664,6 +650,20 @@
    "visto": "2026-12-08T08:40:23.729Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/08/proyectos-vivienda-penco-talcahuano.html",
+   "titulo": "Tras salida de Poduje, confirman continuidad de proyectos de reconstrucción en Penco y Talcahuano",
+   "resumen": "Municipios y Serviu confirmaron que las iniciativas comprometidas mantienen sus plazos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-demolicion-mirador-del-pacifico-en-talcahuano-foto-isidoro.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T08:40:23.729Z",
+   "visto": "2026-12-08T08:40:23.729Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
