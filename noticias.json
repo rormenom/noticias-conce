@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T21:30:24.575Z",
+ "generado": "2026-12-09T21:40:20.556Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 61,
+    "enlaces": 152,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/cambios-viales-semaforizacion-plaza-peru.html",
+   "titulo": "Nueva semaforización y demarcaciones: los cambios viales que acompañan la reapertura parcial de Plaza Perú",
+   "resumen": "Abierto el 75% de Plaza Perú, Tránsito detalló el semáforo de tres fases, el fin de pasos de cebra y las vías para peatones y ciclistas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/cambios-viales-semaforizacion-plaza-peru-e1796851135587.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T21:40:20.556Z",
+   "visto": "2026-12-09T21:40:20.556Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/dejan-en-libertad-a-marcelo-bekcer-el-estafador-de-tinder-en-causa-que-involucra-50-millones.shtml",
+   "titulo": "Dejan en libertad a Marcelo Becker, el \"estafador de Tinder\", en causa que involucra $50 millones",
+   "resumen": "Tras ser formalizado por el delito de giro doloso de cheque, la justicia decretó la libertad de Marcelo Becker, luego...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7047905-foto-contexto-nota-bbcl-75.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-09T21:38:16.000Z",
+   "visto": "2026-12-09T21:40:20.556Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/09/colegio-aleman-aplica-expulsiones-por-grave-episodio-de-convivencia-escolar-pdi-esta-con-diligencias",
    "titulo": "Colegio Alemán de San Pedro de la Paz expulsa a estudiantes tras grave incidente; PDI realiza diligencias",
@@ -1441,34 +1469,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-07T20:50:19.582Z",
    "visto": "2026-12-07T20:50:19.582Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/cicletada-navidena-plaza-peru.html",
-   "titulo": "Concepción: convocan a “Cicletada Navideña” en Plaza Perú",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-14.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T20:40:19.720Z",
-   "visto": "2026-12-07T20:40:19.720Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/caso-puerto-coronel-sufre-nuevo-retraso-preparacion-del-juicio-oral-se-aplaza-hasta-abril.shtml",
-   "titulo": "Caso Puerto Coronel sufre nuevo retraso: preparación del juicio oral se aplaza hasta abril",
-   "resumen": "El Juzgado de Garantía reprogramó para abril la preparación del juicio oral en el caso Puerto Coronel, luego de acoger...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7045759-caso-puerto-coronel-eduardo-hartwing-boris-chamorro-pedia-dinero.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-07T20:35:09.000Z",
-   "visto": "2026-12-07T20:40:19.720Z",
    "cats": [
     "regional"
    ],
