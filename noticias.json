@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-09T14:40:22.661Z",
+ "generado": "2026-12-09T14:50:21.699Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "HTTP 503",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -62,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 61,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,14 +73,42 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 33,
-    "leidas": 7,
+    "enlaces": 32,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/09/rodilla-en-el-cuello-y-golpes-de-puno-acusan-a-dos-carabineros-por-golpiza-a-conductor-en-concepcion",
+   "titulo": "Acusan a dos carabineros de agredir a un conductor con golpes y una rodilla en el cuello en Concepción",
+   "resumen": "Dos funcionarios de Carabineros de la Primera Comisaría de Concepción, cumplen arresto domiciliario total como imputados por agredir a un hombre. Una cámara de vigilancia captó el episodio en pleno centro de la ciudad. La situación tuvo lugar durante la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/golpiza-carabineros-concepcion.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-09T14:50:21.699Z",
+   "visto": "2026-12-09T14:50:21.699Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/casi-un-centenar-de-personas-marchan-por-los-19-condenados-por-el-caso-grollmuss-en-concepcion.shtml",
+   "titulo": "Casi 100 personas marchan en Concepción en apoyo a condenados por violento ataque al Molino Grollmus",
+   "resumen": "Un grupo de entre 60 y 80 personas inició una marcha en la Plaza de Tribunales, en el centro de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7047051-noticia-en-desarrollo-47.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-09T14:43:59.000Z",
+   "visto": "2026-12-09T14:50:21.699Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/plaza-peru-concepcion-entrega-antes-navidad.html",
    "titulo": "Incluida la pileta e iluminación: se entregará la Plaza Perú antes de Navidad",
@@ -1040,6 +1067,20 @@
    "local": true
   },
   {
+   "url": "https://www.canal9.cl/episodios/2026/12/07/asociacion-de-municipios-cordilleranos-celebra-confirmacion-de-juan-pablo-mellado-en-la-dpr-bio-bio",
+   "titulo": "Municipios cordilleranos valoran la ratificación de Juan Pablo Mellado como DPR del Biobío",
+   "resumen": "La asociación integrada por los siete municipios cordilleranos de la provincia del Bío Bío, en la región homónima, valoró la ratificación de Juan Pablo Mellado como delegado presidencial regional. En diálogo con Radio Bío Bío, el alcalde de Quilaco y…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/juan-mellado.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-07T20:20:20.455Z",
+   "visto": "2026-12-07T20:20:20.455Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.canal9.cl/episodios/2026/12/07/concejales-de-tome-exigen-explicaciones-al-alcalde-tras-investigacion-de-contraloria-por-anulacion-de-multas-de-transito",
    "titulo": "Concejales de Tomé exigen explicaciones al alcalde tras investigación de Contraloría por anulación de multas de tránsito",
    "resumen": "Tres de los seis concejales de Tomé manifestaron su preocupación tras la resolución de la Contraloría General de la República, que determinó iniciar un sumario administrativo luego de acreditar que el alcalde Ítalo Cáceres dejó sin efecto cuatro infracciones…",
@@ -1051,20 +1092,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/07/asociacion-de-municipios-cordilleranos-celebra-confirmacion-de-juan-pablo-mellado-en-la-dpr-bio-bio",
-   "titulo": "Municipios cordilleranos valoran la ratificación de Juan Pablo Mellado como DPR del Biobío",
-   "resumen": "La asociación integrada por los siete municipios cordilleranos de la provincia del Bío Bío, en la región homónima, valoró la ratificación de Juan Pablo Mellado como delegado presidencial regional. En diálogo con Radio Bío Bío, el alcalde de Quilaco y…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/juan-mellado.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-07T20:20:20.455Z",
-   "visto": "2026-12-07T20:20:20.455Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -1430,34 +1457,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-07T15:20:21.181Z",
    "visto": "2026-12-07T15:20:21.181Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/pronostico-biobio-lluvias-fin-semana-regreso-calor.html",
-   "titulo": "Biobío: DMC anuncia lluvias desde el jueves y un sistema frontal más activo para el fin de semana",
-   "resumen": "Se registrarán precipitaciones débiles desde el jueves y un sistema frontal más activo durante el sábado y domingo.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pronostico-clima-concepcion-lluvias.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T15:10:21.385Z",
-   "visto": "2026-12-07T15:10:21.385Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/07/desafio-navidad-iniciativa-solidaria-busca-llevara-alegria-a-150-familias-vulnerables-de-san-pedro-de-la-paz",
-   "titulo": "Desafío Navidad: Iniciativa solidaria busca llevará alegría a 150 familias vulnerables de San Pedro de la Paz",
-   "resumen": "La campaña solidaria Desafío Navidad necesita el último esfuerzo para conseguir 30 cajitas navideñas y así llegar a la meta de 150 que irán destinadas a igual número de familias vulnerables de San Pedro de la Paz, beneficiando con ello a más de 500 personas.…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/restore-DESAFIO-NAVIDAD.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-07T15:10:21.385Z",
-   "visto": "2026-12-07T15:10:21.385Z",
    "cats": [
     "regional"
    ],
