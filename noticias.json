@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T12:30:24.315Z",
+ "generado": "2026-12-09T12:40:21.820Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
+    "enlaces": 156,
     "leidas": 65,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/09/reconstruccion-penco-lirquen-compromisos-vivienda.html",
+   "titulo": "Alcalde de Penco Lirquén confirma visita del nuevo ministro de Vivienda a la comuna y asegura continuidad de la reconstrucción",
+   "resumen": "Guillermo Rolando visitará Penco y Lirquén en los próximos días. El alcalde Rodrigo Vera señaló que, tras conversar con el ministro del Interior, Claudio Alvarado, recibió garantías de que se respetarán los compromisos y plazos acordados para las familias…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-demolicion-mirador-del-pacifico-en-talcahuano-foto-isidoro.jpg-850x500-1.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T12:40:21.820Z",
+   "visto": "2026-12-09T12:40:21.820Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/09/declaran-de-alto-riesgo-funeral-de-joven-de-18-anos-asesinado-en-lota-tenia-antecedentes",
    "titulo": "Funeral de joven asesinado en Lota es catalogado de alto riesgo; tenía 18 años y antecedentes",
