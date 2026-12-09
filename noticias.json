@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T15:10:21.953Z",
+ "generado": "2026-12-09T15:30:27.516Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
+    "enlaces": 154,
     "leidas": 59,
     "errores": 0,
     "robots": 0
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 33,
+    "enlaces": 32,
     "leidas": 8,
     "errores": 0,
     "robots": 0
@@ -2378,35 +2378,6 @@
    "visto": "2026-12-04T15:40:21.590Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/04/como-elegir-un-suv-hibrido-para-uso-diario-y-trayectos-largos.html",
-   "titulo": "¿Cómo elegir un SUV híbrido para uso diario y trayectos largos?",
-   "resumen": "Más allá de la ficha técnica, elegir un SUV híbrido para el uso diario y los viajes largos exige evaluar el consumo real según el tipo de ruta, la autonomía con carga completa y el confort tras varias horas al volante.",
-   "imagen": "https://assets.tvu.cl/2026/12/como-elegir-un-suv-hibrido-para-uso-diario-y-trayectos-largos-146142.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-04T15:30:29.522Z",
-   "visto": "2026-12-04T15:30:29.522Z",
-   "cats": [
-    "regional",
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/04/udec-se-niega-a-la-b-pide-desafiliacion-de-limache-y-cobresal-en-denuncias-al-tribunal-de-disciplina.shtml",
-   "titulo": "UdeC se niega a la B: pide desafiliación de Limache y Cobresal en denuncias al Tribunal de Disciplina",
-   "resumen": "La UdeC se niega al descenso. El cuadro penquista, que perdió matemáticamente la categoría en cancha con su derrota ante...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7042966-udec-se-niega-descenso-denuncias-contra-limache-y-cobresal.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-04T15:25:09.000Z",
-   "visto": "2026-12-04T15:30:29.522Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
