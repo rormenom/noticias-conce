@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T17:20:20.677Z",
+ "generado": "2026-12-09T17:30:25.510Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 9,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
@@ -968,6 +968,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/otto-septima-compania-bomberos-concepcion-rescate.html",
+   "titulo": "Otto: el cachorro que llegó a la Séptima Compañía a entregar su cariño y trabajo",
+   "resumen": "Tras la muerte de Emma, una perrita que acompañó durante más de 11 años a los voluntarios, el pastor alemán de cuatro meses se convirtió en un nuevo integrante de la familia bomberil.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-perro-en-cuerpo-de-bonberos-foto-matas-del-rio-c-1.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T08:40:23.729Z",
+   "visto": "2026-12-08T08:40:23.729Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/08/proyectos-vivienda-penco-talcahuano.html",
    "titulo": "Tras salida de Poduje, confirman continuidad de proyectos de reconstrucción en Penco y Talcahuano",
    "resumen": "Municipios y Serviu confirmaron que las iniciativas comprometidas mantienen sus plazos.",
@@ -1034,20 +1048,6 @@
    "visto": "2026-12-08T08:40:23.729Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/otto-septima-compania-bomberos-concepcion-rescate.html",
-   "titulo": "Otto: el cachorro que llegó a la Séptima Compañía a entregar su cariño y trabajo",
-   "resumen": "Tras la muerte de Emma, una perrita que acompañó durante más de 11 años a los voluntarios, el pastor alemán de cuatro meses se convirtió en un nuevo integrante de la familia bomberil.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-perro-en-cuerpo-de-bonberos-foto-matas-del-rio-c-1.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-08T08:40:23.729Z",
-   "visto": "2026-12-08T08:40:23.729Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -2318,21 +2318,6 @@
    "visto": "2026-12-04T18:20:20.661Z",
    "cats": [
     "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/04/no-sera-en-conce-delegacion-presidencial-le-cierra-la-puerta-a-final-de-copa-chile.html",
-   "titulo": "No será en Conce: Delegación Presidencial le cierra la puerta a final de Copa Chile",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/No-ser%C3%A1-en-Conce-Delegaci%C3%B3n-Presidencial-le-cierra-la-puerta-a-final-de-Copa-Chile.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T17:30:26.658Z",
-   "visto": "2026-12-04T17:30:26.658Z",
-   "cats": [
-    "deportes",
     "politica"
    ],
    "local": true
