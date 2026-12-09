@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T09:30:24.318Z",
+ "generado": "2026-12-09T09:40:23.191Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 63,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/alcalde-de-coronel-enfrentara-su-tercera-formalizacion-en-marzo-ahora-por-presunto-contrato-simulado.shtml",
+   "titulo": "Alcalde de Coronel enfrentará su tercera formalización en marzo: ahora por presunto contrato simulado",
+   "resumen": "El alcalde de Coronel, Boris Chamorro, enfrentará una tercera formalización en el mes de marzo del próximo año. Esto, en...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7046628-agenciauno-15.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-09T09:32:56.000Z",
+   "visto": "2026-12-09T09:40:23.191Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/09/unos-16-mil-fieles-llegaron-al-cerro-la-virgen-en-concepcion-por-la-inmaculada-concepcion",
    "titulo": "Unos 16 mil fieles llegaron al Cerro La Virgen en Concepción por la Inmaculada Concepción",
@@ -1463,20 +1478,6 @@
    "fuenteId": "conquistador",
    "fecha": "2026-12-07T07:08:26.000Z",
    "visto": "2026-12-07T10:20:20.486Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/06/esta-con-morfina-madre-de-nina-en-uci-tras-colapso-de-escenario-en-feriosa-anuncia-acciones-legales.shtml",
-   "titulo": "\"Está con morfina\": madre de niña en UCI tras colapso de escenario en Feriosa anuncia acciones legales",
-   "resumen": "Génesis Contreras asistió junto a su hija de 13 años de iniciales A.S., al Festival Feriosa en Concepción, región del...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7044551-esta-con-morfina__-madre-de-nina-en-uci-tras-colapso-de-escenario-en-feriosa-anuncia-acciones-legales.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-07T00:34:25.000Z",
-   "visto": "2026-12-07T00:40:21.499Z",
    "cats": [
     "regional"
    ],
