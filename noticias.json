@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-09T14:30:32.978Z",
+ "generado": "2026-12-09T14:40:22.661Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 503",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -35,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +49,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +61,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
+    "enlaces": 156,
     "leidas": 61,
     "errores": 0,
     "robots": 0
@@ -73,8 +74,8 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 34,
-    "leidas": 9,
+    "enlaces": 33,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
@@ -82,17 +83,31 @@
  ],
  "items": [
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/09/exposicion-de-fotos-y-documentos-rescata-la-historia-de-la-poblacion-aurora-de-chile-en-concepcion",
-   "titulo": "Exposición de fotos y documentos rescata la historia de la población Aurora de Chile, en Concepción",
-   "resumen": "Un barrio levantado por sus propios vecinos en un terreno que antes era un río. Esa es la historia que reconstruye la exposición “…Pero a ti, olvidarte nunca. Retratos de la (e)radicación de la población Aurora de Chile histórica”, que se inaugura este jueves…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/auro.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-09T14:30:32.978Z",
-   "visto": "2026-12-09T14:30:32.978Z",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/plaza-peru-concepcion-entrega-antes-navidad.html",
+   "titulo": "Incluida la pileta e iluminación: se entregará la Plaza Perú antes de Navidad",
+   "resumen": "La Municipalidad de Concepción proyecta habilitar el tradicional espacio penquista tras ejecutar obras de mitigación. La plaza también se incorporará a la programación cultural prevista para enero.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-5-obra-abandonada-en-Plaza-Peru-foto-carolina-e1795034241571.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T14:40:22.661Z",
+   "visto": "2026-12-09T14:40:22.661Z",
    "cats": [
-    "regional",
-    "cultura"
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.radioudec.cl/exposicion-rescata-la-memoria-historica-de-la-poblacion-aurora-de-chile-a-traves-de-fotografias-y-relatos-de-sus-vecinos/",
+   "titulo": "Exposición rescata la memoria histórica de la población Aurora de Chile a través de fotografías y relatos de sus vecinos",
+   "resumen": "La historia de la población Aurora de Chile, sus familias […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/DSC2740_bn-768x512.jpg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-09T14:35:01.000Z",
+   "visto": "2026-12-09T14:40:22.661Z",
+   "cats": [
+    "cultura",
+    "regional"
    ],
    "local": true
   },
@@ -107,6 +122,21 @@
    "visto": "2026-12-09T14:30:32.978Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/09/exposicion-de-fotos-y-documentos-rescata-la-historia-de-la-poblacion-aurora-de-chile-en-concepcion",
+   "titulo": "Exposición de fotos y documentos rescata la historia de la población Aurora de Chile, en Concepción",
+   "resumen": "Un barrio levantado por sus propios vecinos en un terreno que antes era un río. Esa es la historia que reconstruye la exposición “…Pero a ti, olvidarte nunca. Retratos de la (e)radicación de la población Aurora de Chile histórica”, que se inaugura este jueves…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/auro.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-09T14:30:32.978Z",
+   "visto": "2026-12-09T14:30:32.978Z",
+   "cats": [
+    "regional",
+    "cultura"
    ],
    "local": true
   },
@@ -472,20 +502,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/09/biobio-tendra-primera-noche-de-todas-las-artes-actividades-gratuitas-distintos-espacios-culturales.html",
-   "titulo": "Biobío tendrá su primera Noche de Todas las Artes con actividades gratuitas en distintos espacios culturales",
-   "resumen": "La jornada reunirá diversas disciplinas en torno a una programación que tendrá su principal punto de encuentro frente a la Pinacoteca UdeC, con una feria de 24 stands, espectáculos y una intervención audiovisual. Actividades gratuitas y abiertas a toda la…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Actos-Sinest%C3%A9sicos.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T08:40:21.153Z",
-   "visto": "2026-12-09T08:40:21.153Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/cerro-la-virgen-concepcion-inmaculada-comercio.html",
    "titulo": "Cerca de 16 mil feligreses acudieron a la celebración de la Inmaculada Concepción",
    "resumen": "Una multitudinaria visita tuvo el Cerro La Virgen, tradicional espacio penquista dedicado a la oración, en particular el 8 de diciembre. Entre los asistentes destacó la incomodidad por el comercio asociado.",
@@ -496,6 +512,20 @@
    "visto": "2026-12-09T08:40:21.153Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/09/biobio-tendra-primera-noche-de-todas-las-artes-actividades-gratuitas-distintos-espacios-culturales.html",
+   "titulo": "Biobío tendrá su primera Noche de Todas las Artes con actividades gratuitas en distintos espacios culturales",
+   "resumen": "La jornada reunirá diversas disciplinas en torno a una programación que tendrá su principal punto de encuentro frente a la Pinacoteca UdeC, con una feria de 24 stands, espectáculos y una intervención audiovisual. Actividades gratuitas y abiertas a toda la…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Actos-Sinest%C3%A9sicos.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T08:40:21.153Z",
+   "visto": "2026-12-09T08:40:21.153Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
@@ -1428,34 +1458,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-07T15:10:21.385Z",
    "visto": "2026-12-07T15:10:21.385Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/07/ipc-noviembre-alzas-bajas-fiestas-fin-de-ano.html",
-   "titulo": "IPC sube 0,6%: carne, gas y vestuario encarecen fin de año, mientras bajan vinos y cervezas",
-   "resumen": "EL INE informó que la inflación acumuló un 5,0% en lo que va de 2026 y un 4,8% en doce meses.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ipc-noviembre-alzas-bajas-fiestas-fin-de-ano-foto-carolina-e1796651771145.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T15:00:00.000Z",
-   "visto": "2026-12-09T13:20:20.483Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/07/escasez-de-empresas-y-baja-escolaridad-mantienen-falta-de-empleo-estable-en-zonas-rurales-del-biobio.html",
-   "titulo": "Escasez de empresas y baja escolaridad mantienen falta de empleo estable en zonas rurales del Biobío",
-   "resumen": "Jefes comunales alertan que las inversiones energéticas y obras públicas suelen generar cupos acotados o traer firmas externas, escenario ante el cual el Ministerio de Economía apuesta por impulsar el turismo, la construcción en madera y el fomento forestal.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-turismo-rural-foto-Municipalidad-de-Alto-Biob%C3%ADo.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T15:00:00.000Z",
-   "visto": "2026-12-09T11:30:25.852Z",
    "cats": [
     "regional"
    ],
