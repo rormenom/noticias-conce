@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T17:30:25.510Z",
+ "generado": "2026-12-09T18:10:22.433Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 60,
+    "enlaces": 156,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,42 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 10,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/reabren-parcialmente-la-plaza-peru-de-concepcion-tras-serie-de-retrasos-y-plazos-incumplidos.shtml",
+   "titulo": "Reabren parcialmente la Plaza Perú de Concepción tras serie de retrasos y plazos incumplidos",
+   "resumen": "Tras 18 meses de espera y una serie de retrasos y plazos incumplidos, la Plaza Perú de Concepción abrió...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7047419-reabren-parcialmente-la-plaza-peru-de-concepcion-tras-serie-de-retrasos-y-plazos-incumplidos.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-09T18:06:22.000Z",
+   "visto": "2026-12-09T18:10:22.433Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/senador-saavedra-ps-rechaza-regular-casas-de-apuestas-ilegales-y-aseguro-que-buscan-suprimirlas.shtml",
+   "titulo": "Senador Saavedra (PS) apoya prohibir casas de apuestas ilegales y aseguró que buscan suprimirlas",
+   "resumen": "Las casas de apuestas ilegales mantienen abierta la discusión en el Congreso respecto de si deben ser reguladas o no....",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7047450-agenciauno-20.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-09T18:03:33.000Z",
+   "visto": "2026-12-09T18:10:22.433Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/plaza-peru-apertura-obras-mitigacion.html",
    "titulo": "Con paso peatonal y pileta habilitada: Plaza Perú abre en un 75% tras obras de mitigación",
@@ -683,6 +712,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/09/biobio-tendra-primera-noche-de-todas-las-artes-actividades-gratuitas-distintos-espacios-culturales.html",
+   "titulo": "Biobío tendrá su primera Noche de Todas las Artes con actividades gratuitas en distintos espacios culturales",
+   "resumen": "La jornada reunirá diversas disciplinas en torno a una programación que tendrá su principal punto de encuentro frente a la Pinacoteca UdeC, con una feria de 24 stands, espectáculos y una intervención audiovisual. Actividades gratuitas y abiertas a toda la…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Actos-Sinest%C3%A9sicos.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T08:40:21.153Z",
+   "visto": "2026-12-09T08:40:21.153Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/cerro-la-virgen-concepcion-inmaculada-comercio.html",
    "titulo": "Cerca de 16 mil feligreses acudieron a la celebración de la Inmaculada Concepción",
    "resumen": "Una multitudinaria visita tuvo el Cerro La Virgen, tradicional espacio penquista dedicado a la oración, en particular el 8 de diciembre. Entre los asistentes destacó la incomodidad por el comercio asociado.",
@@ -715,20 +758,6 @@
    "titulo": "Obra “Amor en Lota” tendrá función mañana en Sala Independiente",
    "resumen": "",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Disperso-Teatro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T08:40:21.153Z",
-   "visto": "2026-12-09T08:40:21.153Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/09/biobio-tendra-primera-noche-de-todas-las-artes-actividades-gratuitas-distintos-espacios-culturales.html",
-   "titulo": "Biobío tendrá su primera Noche de Todas las Artes con actividades gratuitas en distintos espacios culturales",
-   "resumen": "La jornada reunirá diversas disciplinas en torno a una programación que tendrá su principal punto de encuentro frente a la Pinacoteca UdeC, con una feria de 24 stands, espectáculos y una intervención audiovisual. Actividades gratuitas y abiertas a toda la…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Actos-Sinest%C3%A9sicos.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-09T08:40:21.153Z",
@@ -1430,20 +1459,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/07/san-pedro-de-la-paz-celebro-sus-31-anos-con-corrida-familiar",
-   "titulo": "San Pedro de la Paz celebró sus 31 años con corrida familiar",
-   "resumen": "Con una corrida familiar en el Parque Laguna Grande, la Municipalidad de San Pedro de la Paz dio inicio a las actividades de celebración de su 31° aniversario. La jornada contempló circuitos de 1K, 2K y 5K, y reunió a familias completas, niños, mascotas y…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-07-at-13.44.17.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-07T16:50:21.132Z",
-   "visto": "2026-12-07T16:50:21.132Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
