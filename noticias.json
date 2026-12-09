@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T19:00:32.282Z",
+ "generado": "2026-12-09T19:20:28.259Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
+    "enlaces": 158,
     "leidas": 64,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/09/fifa-pone-bajo-la-lupa-traspaso-en-cobresal-y-complica-a-mineros-udec-y-la-calera-en-alerta.shtml",
+   "titulo": "FIFA pone bajo la lupa traspaso en Cobresal y complica a ’mineros’: UdeC y La Calera en alerta",
+   "resumen": "Un nuevo conflicto administrativo amenaza con sacudir al fútbol chileno. La FIFA envió una comunicación formal a la ANFP para...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7047607-fifa-cobresal-carta-nadruz-problema.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-09T19:16:37.000Z",
+   "visto": "2026-12-09T19:20:28.259Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/delincuentes-armados-asaltan-a-matrimonio-de-adultos-mayores-en-concepcion-avaluo-es-de-65-millones.shtml",
    "titulo": "Delincuentes armados asaltan a matrimonio de adultos mayores en Concepción: avalúo es de $65 millones",
@@ -2259,35 +2273,6 @@
    "visto": "2026-12-04T19:30:26.327Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/04/mop-confirma-negociaciones-ruta-interportuaria.html",
-   "titulo": "Posibles rebajas tarifarias en Ruta Interportuaria: MOP reconoce negociaciones vigentes y evita adelantar plazos",
-   "resumen": "Desde el MOP ratificaron que existen conversaciones en desarrollo, aunque precisaron que todavía no hay medidas definidas ni plazos cerrados.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/mop-confirma-negociaciones-ruta-interportuaria-2-e1796411627680.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T19:20:20.137Z",
-   "visto": "2026-12-04T19:20:20.137Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/04/pdi-desarticula-banda-narco-vinculada-a-balacera-en-monte-aguila-y-homicidio-de-padre-en-tome.shtml",
-   "titulo": "PDI desarticula banda narco vinculada a balacera en Monte Águila y homicidio de padre en Tomé",
-   "resumen": "Detectives de la PDI detuvieron a siete personas que integrarían una organización criminal dedicada al tráfico de drogas en la...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7043376-foto-contexto-nota-bbcl-43.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-04T19:12:59.000Z",
-   "visto": "2026-12-04T19:20:20.137Z",
-   "cats": [
-    "regional",
-    "cultura"
    ],
    "local": true
   }
