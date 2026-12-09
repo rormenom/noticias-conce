@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T13:40:21.184Z",
+ "generado": "2026-12-09T13:50:20.960Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 64,
+    "enlaces": 160,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 6,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/colegios-concepcion-potencia-la-ensenanza-del-ingles-en-estudiantes-desde-la-educacion-parvularia.shtml",
+   "titulo": "Colegios Concepción potencia la enseñanza del inglés en estudiantes desde la educación parvularia",
+   "resumen": "Con un programa de inglés intensivo que comienza en educación parvularia, Colegios Concepción busca desarrollar habilidades comunicativas y preparar a...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7046981-colegios-concepcion.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-09T13:41:48.000Z",
+   "visto": "2026-12-09T13:50:20.960Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/estudiantes-del-biobio-representaran-a-chile-en-cumbre-internacional-de-innovacion-escolar-en-vietnam/",
    "titulo": "Estudiantes del Biobío representarán a Chile en cumbre internacional de innovación escolar en Vietnam",
@@ -1445,20 +1459,6 @@
    "local": true
   },
   {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/07/salud-municipal-de-concepcion-suma-nuevo-mamografo/",
-   "titulo": "Salud municipal de Concepción suma nuevo mamógrafo",
-   "resumen": "En el marco del Plan Nacional de Alerta Oncológica, cuyo objetivo es reducir las listas de espera, se pudo adquirir un nuevo mamógrafo en beneficio de las usuarias de la atención primaria municipal, el cual tuvo un costo de 260 millones de pesos provenientes…",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/mamo-2-768x512.jpeg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-07T14:25:25.000Z",
-   "visto": "2026-12-07T20:50:19.582Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/07/socabio-valora-proxima-eleccion-de-walker-en-la-cpc-el-hombre-correcto-en-el-momento-correcto",
    "titulo": "Socabio destaca la elección de Walker para liderar la CPC y lo considera “el indicado para el momento”",
    "resumen": "La Sociedad Agrícola de Bío Bío (Socabio) expresó su respaldo a Antonio Walker, exministro durante el gobierno de Piñera y actual presidente de la SNA, quien podría encabezar la Confederación de la Producción y del Comercio (CPC), si resulta elegido el 17 de…",
@@ -2461,20 +2461,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/04/mellado-primeras-declaraciones-delegado-biobio.html",
-   "titulo": "Juan Pablo Mellado tras ser ratificado: “Ayer recibí el llamado del Presidente Kast y lo tomo con mucha responsabilidad”",
-   "resumen": "Mellado enfatizó el rol del gabinete regional durante los últimos ocho meses y comprometió una gestión marcada por el trabajo en equipo y la humildad.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/mellado-primeras-declaraciones-delegado-biobio-e1796391840748.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T13:50:21.608Z",
-   "visto": "2026-12-04T13:50:21.608Z",
-   "cats": [
-    "politica"
    ],
    "local": true
   }
