@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T21:00:28.128Z",
+ "generado": "2026-12-09T21:20:27.622Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
-    "leidas": 61,
+    "enlaces": 152,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 9,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/09/colegio-aleman-aplica-expulsiones-por-grave-episodio-de-convivencia-escolar-pdi-esta-con-diligencias",
+   "titulo": "Colegio Alemán de San Pedro de la Paz expulsa a estudiantes tras grave incidente; PDI realiza diligencias",
+   "resumen": "Una crítica situación vinculada a la convivencia escolar mantiene preocupados a padres, apoderados y a toda la comunidad del Colegio Alemán de San Pedro de la Paz, incluidos docentes, trabajadores y directivos, y ha derivado en severas medidas contra algunos…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-74.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-09T21:20:27.622Z",
+   "visto": "2026-12-09T21:20:27.622Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/colegio-aleman-aplica-expulsiones-por-grave-episodio-de-convivencia-escolar-pdi-esta-con-diligencias.shtml",
    "titulo": "Colegio Alemán aplica expulsiones por grave episodio de convivencia escolar: PDI está con diligencias",
@@ -189,6 +203,20 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-09T20:06:37.000Z",
    "visto": "2026-12-09T20:10:20.904Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/09/senapred-declara-alerta-temprana-preventiva-para-nuble-por-evento-meteorologico/",
+   "titulo": "SENAPRED declara alerta temprana preventiva para Ñuble por evento meteorológico",
+   "resumen": "La medida se adoptó ante el pronóstico de precipitaciones, viento y probables tormentas eléctricas durante este sábado 12 de diciembre, con posibilidad de granizos y fuertes rachas de viento.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/tormenta-electrica-ñuble--768x453.png",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-09T19:59:22.000Z",
+   "visto": "2026-12-09T21:20:27.622Z",
    "cats": [
     "regional"
    ],
@@ -1447,20 +1475,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/07/asociacion-de-municipios-cordilleranos-celebra-confirmacion-de-juan-pablo-mellado-en-la-dpr-bio-bio",
-   "titulo": "Municipios cordilleranos valoran la ratificación de Juan Pablo Mellado como DPR del Biobío",
-   "resumen": "La asociación integrada por los siete municipios cordilleranos de la provincia del Bío Bío, en la región homónima, valoró la ratificación de Juan Pablo Mellado como delegado presidencial regional. En diálogo con Radio Bío Bío, el alcalde de Quilaco y…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/juan-mellado.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-07T20:20:20.455Z",
-   "visto": "2026-12-07T20:20:20.455Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/07/concejales-de-tome-exigen-explicaciones-al-alcalde-tras-investigacion-de-contraloria-por-anulacion-de-multas-de-transito",
    "titulo": "Concejales de Tomé exigen explicaciones al alcalde tras investigación de Contraloría por anulación de multas de tránsito",
    "resumen": "Tres de los seis concejales de Tomé manifestaron su preocupación tras la resolución de la Contraloría General de la República, que determinó iniciar un sumario administrativo luego de acreditar que el alcalde Ítalo Cáceres dejó sin efecto cuatro infracciones…",
@@ -2243,20 +2257,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-04T21:30:24.821Z",
    "visto": "2026-12-04T21:30:24.821Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/04/un-estadio-menos-dpr-del-bio-bio-rechaza-solicitud-de-anfp-de-llevar-final-de-copa-chile-al-ester-roa.shtml",
-   "titulo": "Un estadio menos: DPR del Bío Bío rechaza solicitud de ANFP de llevar final de Copa Chile al Ester Roa",
-   "resumen": "La final de la Copa Chile 2026 no se disputará en el Estadio Ester Roa Rebolledo de Concepción, luego de...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7043542-tomsonbrass-7.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-04T21:18:25.000Z",
-   "visto": "2026-12-04T21:20:19.389Z",
    "cats": [
     "deportes"
    ],
