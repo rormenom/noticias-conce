@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T11:20:24.563Z",
+ "generado": "2026-12-09T11:30:25.852Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
@@ -1189,6 +1189,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/07/escasez-de-empresas-y-baja-escolaridad-mantienen-falta-de-empleo-estable-en-zonas-rurales-del-biobio.html",
+   "titulo": "Escasez de empresas y baja escolaridad mantienen falta de empleo estable en zonas rurales del Biobío",
+   "resumen": "Jefes comunales alertan que las inversiones energéticas y obras públicas suelen generar cupos acotados o traer firmas externas, escenario ante el cual el Ministerio de Economía apuesta por impulsar el turismo, la construcción en madera y el fomento forestal.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-turismo-rural-foto-Municipalidad-de-Alto-Biob%C3%ADo.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-07T15:00:00.000Z",
+   "visto": "2026-12-09T11:30:25.852Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.tvu.cl/prensa/2026/12/07/feriado-del-8-de-diciembre-como-funcionara-el-comercio-este-martes.html",
    "titulo": "Feriado del 8 de diciembre: ¿cómo funcionará el comercio este martes?",
    "resumen": "",
@@ -1410,20 +1424,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-07T11:25:50.000Z",
    "visto": "2026-12-07T11:30:27.075Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/07/esta-con-morfina-madre-de-nina-en-uci-tras-colapso-de-escenario-en-feriosa-anuncia-acciones-legales",
-   "titulo": "Madre de niña hospitalizada en UCI tras colapso de escenario en Feriosa anuncia acciones legales",
-   "resumen": "Génesis Contreras fue al Festival Feriosa en Concepción, región del Bío Bío, junto a su hija de 13 años, identificada con las iniciales A.S. Durante una presentación musical, una estructura del escenario se desplomó y cayó sobre ellas y otros asistentes. La…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/esta-con-morfina__-madre-de-nina-en-uci-tras-colapso-de-escenario-en-feriosa-anuncia-acciones-legales.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-07T11:10:20.746Z",
-   "visto": "2026-12-07T11:10:20.746Z",
    "cats": [
     "regional"
    ],
