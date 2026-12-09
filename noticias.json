@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T15:50:21.719Z",
+ "generado": "2026-12-09T16:10:22.304Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 59,
+    "enlaces": 159,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,69 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 8,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/09/asimet-industria-metalmecanica-crecimiento-octubre.html",
+   "titulo": "Industria metalúrgica metalmecánica crece 3,8% en octubre y rompe nueve meses de caídas",
+   "resumen": "El presidente del gremio, Fernando García, sostuvo que el resultado es una señal alentadora, pero advirtió que no debe confundirse un buen registro mensual con una recuperación estructural.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Asimet-..jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T16:10:22.304Z",
+   "visto": "2026-12-09T16:10:22.304Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/09/subsidio-electrico-biobio-apertura-postulaciones.html",
+   "titulo": "Subsidio Eléctrico abre sexta convocatoria tras beneficiar a más de 208 mil hogares en Biobío",
+   "resumen": "Entre el 7 y el 23 de diciembre estarán abiertas las postulaciones a la sexta convocatoria del beneficio, que permitirá a hogares vulnerables y familias con personas electrodependientes acceder a descuentos en sus cuentas de luz durante el primer semestre de…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/12.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T16:10:22.304Z",
+   "visto": "2026-12-09T16:10:22.304Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/09/tras-cuatro-prorrogas-y-mas-de-un-ano-de-cierre-plaza-peru-de-concepcion-reabre-parcialmente",
+   "titulo": "Tras cuatro prórrogas y más de un año de cierre: Plaza Perú de Concepción reabre parcialmente",
+   "resumen": "Tras meses de cuestionamientos, incumplimientos contractuales y reclamos del comercio gastronómico, durante la mañana de este miércoles se retiró parte del cierre perimetral de la Plaza Perú de Concepción, permitiendo nuevamente el tránsito peatonal por uno…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-09-at-11.49.54-AM-scaled-e1796832559633.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-09T16:10:22.304Z",
+   "visto": "2026-12-09T16:10:22.304Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/bus-de-dos-pisos-queda-sobre-barreras-al-evitar-choque-en-autopista-concepcion-talcahuano.shtml",
+   "titulo": "Bus de dos pisos queda sobre barreras al evitar choque en autopista Concepción-Talcahuano",
+   "resumen": "Un bus de dos pisos quedó encaramado sobre barreras New Jersey antes de llegar al Mall del Trébol, en...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7047267-bus-de-dos-pisos-queda-sobre-barreras-al-evitar-choque-en-autopista-concepcion-talcahuano.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-09T16:05:48.000Z",
+   "visto": "2026-12-09T16:10:22.304Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/subsidio-electrico-abre-sexta-convocatoria-en-biobio-tras-beneficiar-a-mas-de-208-mil-hogares-en-la-region/",
    "titulo": "Subsidio Eléctrico abre sexta convocatoria en Biobío tras beneficiar a más de 208 mil hogares en la región",
@@ -585,20 +641,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/09/biobio-tendra-primera-noche-de-todas-las-artes-actividades-gratuitas-distintos-espacios-culturales.html",
-   "titulo": "Biobío tendrá su primera Noche de Todas las Artes con actividades gratuitas en distintos espacios culturales",
-   "resumen": "La jornada reunirá diversas disciplinas en torno a una programación que tendrá su principal punto de encuentro frente a la Pinacoteca UdeC, con una feria de 24 stands, espectáculos y una intervención audiovisual. Actividades gratuitas y abiertas a toda la…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Actos-Sinest%C3%A9sicos.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T08:40:21.153Z",
-   "visto": "2026-12-09T08:40:21.153Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/09/leones-elimino-a-udec-damas-y-los-hombres-van-por-la-revancha.html",
    "titulo": "Leones eliminó a UdeC damas y los hombres van por la revancha",
    "resumen": "Equipo de Nicolás Altalef perdió el tercer partido por un 64-67 que se definió por detalles y ahora es turno de los varones, que deben ganar en la Casa del Deporte para mantenerse con vida en semifinales.",
@@ -617,6 +659,20 @@
    "titulo": "Obra “Amor en Lota” tendrá función mañana en Sala Independiente",
    "resumen": "",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Disperso-Teatro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T08:40:21.153Z",
+   "visto": "2026-12-09T08:40:21.153Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/09/biobio-tendra-primera-noche-de-todas-las-artes-actividades-gratuitas-distintos-espacios-culturales.html",
+   "titulo": "Biobío tendrá su primera Noche de Todas las Artes con actividades gratuitas en distintos espacios culturales",
+   "resumen": "La jornada reunirá diversas disciplinas en torno a una programación que tendrá su principal punto de encuentro frente a la Pinacoteca UdeC, con una feria de 24 stands, espectáculos y una intervención audiovisual. Actividades gratuitas y abiertas a toda la…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Actos-Sinest%C3%A9sicos.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-09T08:40:21.153Z",
@@ -842,20 +898,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/08/trenes-biobio-puertos-aumento-pasajeros.html",
-   "titulo": "Más pasajeros en trenes: puertos del Biobío piden reforzar infraestructura para la carga",
-   "resumen": "EFE proyecta multiplicar por 2,5 los usuarios hacia 2031 y los puertos plantean nuevos desafíos.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-Puerto-San-Vicente-foto-carolina.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-08T08:40:23.729Z",
-   "visto": "2026-12-08T08:40:23.729Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/08/castro-quiere-a-un-tiburon-ramos-que-ya-maneja-otras-ofertas.html",
    "titulo": "Castro quiere a un “Tiburón” Ramos que ya maneja otras ofertas",
    "resumen": "Técnico minero analizó la campaña 2026, sus posibilidades de continuar en Lota Schwager y también estos cuatro años donde ha visto al club crecer desde la Tercera B hasta su regreso a Segunda Profesional.",
@@ -894,6 +936,20 @@
    "visto": "2026-12-08T08:40:23.729Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/08/trenes-biobio-puertos-aumento-pasajeros.html",
+   "titulo": "Más pasajeros en trenes: puertos del Biobío piden reforzar infraestructura para la carga",
+   "resumen": "EFE proyecta multiplicar por 2,5 los usuarios hacia 2031 y los puertos plantean nuevos desafíos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-Puerto-San-Vicente-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T08:40:23.729Z",
+   "visto": "2026-12-08T08:40:23.729Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1401,62 +1457,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-07T16:00:32.953Z",
    "visto": "2026-12-07T16:00:32.953Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/inmaculada-concepcion-cortes-transito.html",
-   "titulo": "Inmaculada Concepción en el Cerro La Virgen: revisa el detalle de los cortes y desvíos de tránsito en Concepción",
-   "resumen": "Los cortes de tránsito serán entre las 20:00 horas de este lunes 7 y las 21:00 horas del martes 8 de diciembre.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/inmaculada-concepci%C3%B3n-cerro-la-virgen-e1796658650469.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T16:00:32.953Z",
-   "visto": "2026-12-07T16:00:32.953Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/concepcion-millonaria-indemnizacion-a-carabinero-que-recibio-disparo-accidental-en-primera-comisaria.shtml",
-   "titulo": "Concepción: millonaria indemnización a carabinero que recibió disparo accidental en Primera Comisaría",
-   "resumen": "Una indemnización de 35 millones de pesos deberá pagar el Estado a un carabinero de la Primera Comisaría de Concepción,...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7045271-ahora-288.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-07T15:53:27.000Z",
-   "visto": "2026-12-07T16:00:32.953Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/homologacion-santuario-el-natri-biobio.html",
-   "titulo": "Inician proceso para recategorizar el Santuario de la Naturaleza El Natri en el Biobío: revisa cómo participar",
-   "resumen": "Personas naturales y jurídicas de la zona pueden revisar el expediente y remitir sus observaciones de forma digital o presencial en la Seremi del Biobío.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/vista-SN-desde-la-lanalhue-500kb-e1796657359141.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T15:40:24.737Z",
-   "visto": "2026-12-07T15:40:24.737Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/07/la-lucha-libre-se-toma-concepcion-supremacia-llega-gratis-y-con-grandes-combates",
-   "titulo": "¡La lucha libre se toma concepción! \"Supremacía\" llega gratis y con grandes combates",
-   "resumen": "Con 22 años, Oliver Kaiser, apodado «El Golden Boy», es uno de los campeones más jóvenes en la historia de la lucha libre del sur de Chile. Ahora debe defender su cinturón en Supremacía, el evento más grande de la promoción penquista Acción Sin Límites (ASL),…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/lucha.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-07T15:40:24.737Z",
-   "visto": "2026-12-07T15:40:24.737Z",
    "cats": [
     "regional"
    ],
@@ -2008,6 +2008,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/05/la-esquina-rosada-reunira-hoy-a-destacados-proyectos-de-la-musica-actual-nacional-y-local.html",
+   "titulo": "La Esquina Rosada reunirá hoy a destacados proyectos de la música actual nacional y local",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cr%C3%A9dito-Ministerio-de-las-Culturas.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-05T08:40:18.161Z",
+   "visto": "2026-12-05T08:40:18.161Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/05/appes-chile-crisis-financiera-cuota-jurel-biobio.html",
    "titulo": "Pymes pesqueras del Biobío acusan crisis financiera por baja captura de jurel y piden apoyo al Gobierno",
    "resumen": "Diez plantas procesadoras comprometieron más de $1.800 millones en subastas para consumo humano, pero afirman que solo accedieron a menos del 10 % de la cuota.",
@@ -2019,20 +2033,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/05/la-esquina-rosada-reunira-hoy-a-destacados-proyectos-de-la-musica-actual-nacional-y-local.html",
-   "titulo": "La Esquina Rosada reunirá hoy a destacados proyectos de la música actual nacional y local",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cr%C3%A9dito-Ministerio-de-las-Culturas.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T08:40:18.161Z",
-   "visto": "2026-12-05T08:40:18.161Z",
-   "cats": [
-    "cultura"
    ],
    "local": true
   },
