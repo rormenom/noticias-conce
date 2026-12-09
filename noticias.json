@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T03:00:32.384Z",
+ "generado": "2026-12-09T03:50:19.530Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 63,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
@@ -283,20 +283,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/otto-septima-compania-bomberos-concepcion-rescate.html",
-   "titulo": "Otto: el cachorro que llegó a la Séptima Compañía a entregar su cariño y trabajo",
-   "resumen": "Tras la muerte de Emma, una perrita que acompañó durante más de 11 años a los voluntarios, el pastor alemán de cuatro meses se convirtió en un nuevo integrante de la familia bomberil.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-perro-en-cuerpo-de-bonberos-foto-matas-del-rio-c-1.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-08T08:40:23.729Z",
-   "visto": "2026-12-08T08:40:23.729Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/08/castro-quiere-a-un-tiburon-ramos-que-ya-maneja-otras-ofertas.html",
    "titulo": "Castro quiere a un “Tiburón” Ramos que ya maneja otras ofertas",
    "resumen": "Técnico minero analizó la campaña 2026, sus posibilidades de continuar en Lota Schwager y también estos cuatro años donde ha visto al club crecer desde la Tercera B hasta su regreso a Segunda Profesional.",
@@ -307,6 +293,20 @@
    "visto": "2026-12-08T08:40:23.729Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/otto-septima-compania-bomberos-concepcion-rescate.html",
+   "titulo": "Otto: el cachorro que llegó a la Séptima Compañía a entregar su cariño y trabajo",
+   "resumen": "Tras la muerte de Emma, una perrita que acompañó durante más de 11 años a los voluntarios, el pastor alemán de cuatro meses se convirtió en un nuevo integrante de la familia bomberil.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-perro-en-cuerpo-de-bonberos-foto-matas-del-rio-c-1.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T08:40:23.729Z",
+   "visto": "2026-12-08T08:40:23.729Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
