@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T11:50:22.467Z",
+ "generado": "2026-12-09T12:00:31.284Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 64,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 6,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/declaran-de-alto-riesgo-funeral-de-joven-de-18-anos-asesinado-en-lota-tenia-antecedentes.shtml",
+   "titulo": "Declaran de \"alto riesgo\" funeral de joven de 18 años asesinado en Lota: tenía antecedentes",
+   "resumen": "El Gobierno decretó de “alto riesgo” el funeral del joven asesinado a disparos en Lota, en la región del...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7046781-pdi-homicidio-joven-lota.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-09T11:58:49.000Z",
+   "visto": "2026-12-09T12:00:31.284Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/09/alcalde-de-coronel-enfrentara-su-tercera-formalizacion-en-marzo-ahora-por-presunto-contrato-simulado",
    "titulo": "Alcalde de Coronel enfrentará su tercera formalización en marzo: ahora por presunto contrato simulado",
@@ -322,6 +336,20 @@
    "visto": "2026-12-09T08:40:21.153Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/09/mas-de-100-motocicletas-fuera-de-circulacion-y-14-detenidos-deja-fiscalizacion-de-transito-en-nuble/",
+   "titulo": "Más de 100 motocicletas fuera de circulación y 14 detenidos deja fiscalización de tránsito en Ñuble",
+   "resumen": "Carabineros ejecutó en Ñuble el servicio denominado “Control Integral de Tránsito para la Fiscalización de Motocicletas”, estrategia orientada a reforzar la seguridad vial mediante controles focalizados en puntos estratégicos de alta circulación vehicular de…",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/Mas-de-100-motocicletas-fuera-de-circulacion-4-695x391-1-300x169.jpeg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-09T07:01:19.000Z",
+   "visto": "2026-12-09T12:00:31.284Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1396,34 +1424,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-07T13:30:24.266Z",
    "visto": "2026-12-07T13:30:24.266Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/07/bio-bio-y-la-araucania-se-conectaran-con-argentina-mediante-piloto-ferroviario-trasladara-insumos-de-mineria-y-avena",
-   "titulo": "Bío Bío y La Araucanía se conectarán con Argentina mediante piloto ferroviario: trasladará insumos de minería y avena",
-   "resumen": "La maniobra está programada para el próximo 16 de diciembre y contempla el traslado ferroviario de 10 contenedores con insumos de minería desde el Puerto de Lirquén hasta Victoria en la Región de la Araucanía. Allí, habrá un cambio de modalidad y será un…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/OIP.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-07T12:40:23.030Z",
-   "visto": "2026-12-07T12:40:23.030Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/captan-pelea-con-poco-espiritu-navideno-y-hasta-con-nino-incluido-en-caravana-coca-cola-de-concepcion.shtml",
-   "titulo": "Captan pelea con poco espíritu navideño y hasta con niño incluido en caravana Coca-Cola de Concepción",
-   "resumen": "Lo que debía ser una jornada marcada por las luces, la música y el ambiente navideño terminó teniendo un episodio...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7044759-bbcl-36.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-07T12:10:21.000Z",
-   "visto": "2026-12-07T12:10:20.147Z",
    "cats": [
     "regional"
    ],
