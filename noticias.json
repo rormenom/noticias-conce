@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-09T09:10:21.353Z",
+ "generado": "2026-12-09T09:20:22.832Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -2472,36 +2473,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/04/ministro-quiroz-llega-tarde-a-erede-en-el-bio-bio-y-se-retira-por-la-cocina-sin-hablar-con-la-prensa",
-   "titulo": "Ministro Quiroz llega tarde a EREDE en el Bío Bío y se retira por la cocina sin hablar con la prensa",
-   "resumen": "El ministro de Hacienda, Jorge Quiroz, llegó tarde al Encuentro Empresarial Regional en el Bío Bío, enfocado en los desafíos de la zona, y no alcanzó a presenciar las observaciones de los panelistas. Posteriormente, se retiró por la cocina sin dar…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-03-at-13.13.00.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-04T09:20:24.064Z",
-   "visto": "2026-12-04T09:20:24.064Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/04/festival-punk-en-humedal-de-coronel-advierten-riesgos-para-las-aves-y-de-incendios",
-   "titulo": "Festival punk en humedal de Coronel: advierten riesgos para las aves y de incendios",
-   "resumen": "La agrupación ambiental Parque para Quiñenco alertó por la realización del Quiñenco Fest, un festival de música punk planificado para el 12 de diciembre junto a la Laguna Quiñenco, en la comuna de Coronel. Los ambientalistas temen un daño directo a las aves y…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/QUINENCO-FEST.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-04T09:20:24.064Z",
-   "visto": "2026-12-04T09:20:24.064Z",
-   "cats": [
-    "regional",
-    "cultura"
    ],
    "local": true
   }
