@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T13:20:20.483Z",
+ "generado": "2026-12-09T13:30:28.822Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 65,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -1318,6 +1318,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/07/ipc-noviembre-alzas-bajas-fiestas-fin-de-ano.html",
+   "titulo": "IPC sube 0,6%: carne, gas y vestuario encarecen fin de año, mientras bajan vinos y cervezas",
+   "resumen": "EL INE informó que la inflación acumuló un 5,0% en lo que va de 2026 y un 4,8% en doce meses.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ipc-noviembre-alzas-bajas-fiestas-fin-de-ano-foto-carolina-e1796651771145.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-07T15:00:00.000Z",
+   "visto": "2026-12-09T13:20:20.483Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/07/escasez-de-empresas-y-baja-escolaridad-mantienen-falta-de-empleo-estable-en-zonas-rurales-del-biobio.html",
    "titulo": "Escasez de empresas y baja escolaridad mantienen falta de empleo estable en zonas rurales del Biobío",
    "resumen": "Jefes comunales alertan que las inversiones energéticas y obras públicas suelen generar cupos acotados o traer firmas externas, escenario ante el cual el Ministerio de Economía apuesta por impulsar el turismo, la construcción en madera y el fomento forestal.",
@@ -1354,20 +1368,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-07T15:00:00.000Z",
    "visto": "2026-12-09T12:20:22.660Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/07/ipc-noviembre-alzas-bajas-fiestas-fin-de-ano.html",
-   "titulo": "IPC sube 0,6%: carne, gas y vestuario encarecen fin de año, mientras bajan vinos y cervezas",
-   "resumen": "EL INE informó que la inflación acumuló un 5,0% en lo que va de 2026 y un 4,8% en doce meses.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ipc-noviembre-alzas-bajas-fiestas-fin-de-ano-foto-carolina-e1796651771145.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T15:00:00.000Z",
-   "visto": "2026-12-09T13:20:20.483Z",
    "cats": [
     "regional"
    ],
