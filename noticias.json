@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T08:40:21.153Z",
+ "generado": "2026-12-09T09:10:21.353Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 7,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 59,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 4,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/09/diputado-rivas-ps-afirma-que-no-apoyara-una-posible-regulacion-de-las-apuestas-ilegales",
+   "titulo": "Diputado Rivas descarta respaldar una eventual regulación de las apuestas ilegales",
+   "resumen": "La discusión sobre las casas de apuestas online ilegales sigue generando tensión. Varios parlamentarios han comenzado a expresar sus posiciones sobre si corresponde legislar en esta materia, que despierta controversia entre la ciudadanía y mantiene al…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/diputado-rivas-ps-afirma-que-no-apoyara-una-posible-regularizacion-de-las-apuestas-ilegales-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-09T09:10:21.353Z",
+   "visto": "2026-12-09T09:10:21.353Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/09/emprendedora-concepcion-artesania-alpaca-milan.html",
    "titulo": "La médico que lleva el tejido artesanal en alpaca a las pasarelas de la alta costura internacional",
@@ -1458,20 +1473,6 @@
    "titulo": "Organización califica la Vuelta Internacional del Biobío como un éxito rotundo",
    "resumen": "",
    "imagen": "https://assets.tvu.cl/2026/12/pag-1-vuelta-ciclista-del-Biob%C3%ADo-foto-gore-biob%C3%ADo.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-06T22:20:26.547Z",
-   "visto": "2026-12-06T22:20:26.547Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/06/desempleo-recortes-presupuestarios-y-rearticulacion-en-la-region-la-mirada-critica-del-ps-al-ejecutivo.html",
-   "titulo": "Desempleo, recortes presupuestarios y rearticulación en la región: la mirada crítica del PS al Ejecutivo",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-1-Karina-Delfino-Mussa-alcaldesa-de-Quinta-Normal-foto-Edgardo-Mora-copia.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-06T22:20:26.547Z",
