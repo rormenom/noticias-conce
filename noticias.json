@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T17:10:22.633Z",
+ "generado": "2026-12-09T17:20:20.677Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 59,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 11,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/plaza-peru-apertura-obras-mitigacion.html",
+   "titulo": "Con paso peatonal y pileta habilitada: Plaza Perú abre en un 75% tras obras de mitigación",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/20261209_115227.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T17:20:20.677Z",
+   "visto": "2026-12-09T17:20:20.677Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/09/fundacion-dar-amor-realiza-campana-para-ofrecer-una-cena-navidena-a-personas-en-situacion-de-calle-en-san-pedro-de-la-paz",
    "titulo": "Fundación Dar Amor realiza campáña para ofrecer una cena navideña a personas en situación de calle en San Pedro de la Paz",
@@ -954,20 +968,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/otto-septima-compania-bomberos-concepcion-rescate.html",
-   "titulo": "Otto: el cachorro que llegó a la Séptima Compañía a entregar su cariño y trabajo",
-   "resumen": "Tras la muerte de Emma, una perrita que acompañó durante más de 11 años a los voluntarios, el pastor alemán de cuatro meses se convirtió en un nuevo integrante de la familia bomberil.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-perro-en-cuerpo-de-bonberos-foto-matas-del-rio-c-1.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-08T08:40:23.729Z",
-   "visto": "2026-12-08T08:40:23.729Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/08/proyectos-vivienda-penco-talcahuano.html",
    "titulo": "Tras salida de Poduje, confirman continuidad de proyectos de reconstrucción en Penco y Talcahuano",
    "resumen": "Municipios y Serviu confirmaron que las iniciativas comprometidas mantienen sus plazos.",
@@ -1034,6 +1034,20 @@
    "visto": "2026-12-08T08:40:23.729Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/otto-septima-compania-bomberos-concepcion-rescate.html",
+   "titulo": "Otto: el cachorro que llegó a la Séptima Compañía a entregar su cariño y trabajo",
+   "resumen": "Tras la muerte de Emma, una perrita que acompañó durante más de 11 años a los voluntarios, el pastor alemán de cuatro meses se convirtió en un nuevo integrante de la familia bomberil.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-perro-en-cuerpo-de-bonberos-foto-matas-del-rio-c-1.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-08T08:40:23.729Z",
+   "visto": "2026-12-08T08:40:23.729Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1444,20 +1458,6 @@
    "visto": "2026-12-07T16:40:21.099Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/07/paes-vias-ingreso-especial-udec.html",
-   "titulo": "Más allá de la PAES: conoce las vías de ingreso especial que ofrece la UdeC para admisión 2027",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/11/pag-6-rindiendo-la-Paes-foto-carolina.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-07T16:40:21.099Z",
-   "visto": "2026-12-07T16:40:21.099Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
