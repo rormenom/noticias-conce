@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T01:50:13.621Z",
+ "generado": "2026-12-09T03:00:32.384Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 62,
+    "enlaces": 154,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/08/diputado-rivas-ps-afirma-que-no-apoyara-una-posible-regulacion-de-las-apuestas-ilegales.shtml",
+   "titulo": "Diputado Rivas (PS) afirma que no apoyará una posible regulación de las apuestas ilegales",
+   "resumen": "El debate por las casas de apuestas online ilegales está encendido y son varios los parlamentarios que ya están fijando...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7046589-diputado-rivas-ps-afirma-que-no-apoyara-una-posible-regularizacion-de-las-apuestas-ilegales-1-1200x633.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-09T02:58:55.000Z",
+   "visto": "2026-12-09T03:00:32.384Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/08/con-bendicion-a-jinetes-y-decenas-de-fieles-celebran-la-inmaculada-concepcion-en-san-carlos-de-puren",
    "titulo": "San Carlos de Purén honra a la Inmaculada Concepción con una bendición de jinetes y fieles",
@@ -1396,20 +1411,6 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/06/pensiones-de-alimentos-suman-cerca-de-367-millones-en-pagos-por-orden-judicial-en-la-region.html",
-   "titulo": "Pensiones de alimentos suman cerca de $367 millones en pagos por orden judicial en la región",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-6-Cristian-Alarcon-juez-de-familia-foto-captura-de-imagen.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-06T22:20:26.547Z",
-   "visto": "2026-12-06T22:20:26.547Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/06/larrivey-analizo-su-futuro-tras-dejar-deportes-concepcion-abrio-la-puerta-a-iniciar-carrera-como-dt",
    "titulo": "Larrivey evalúa su futuro tras salir de Deportes Concepción y no descarta convertirse en entrenador",
    "resumen": "Joaquín Larrivey puso fin a su etapa en Deportes Concepción luego de la última fecha de la Liga de Primera y entregó algunas pistas sobre sus próximos pasos en el fútbol. Después del partido frente a Deportes Limache, resultado que aseguró al equipo tomatero…",
@@ -2499,21 +2500,6 @@
    "fecha": "2026-12-04T08:40:19.648Z",
    "visto": "2026-12-04T08:40:19.648Z",
    "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/03/diputado-ortiz-dc-rechaza-legalizar-casas-de-apuestas-online-y-se-apoya-en-fallo-de-corte-suprema.shtml",
-   "titulo": "Diputado Ortiz (DC) rechaza legalizar casas de apuestas online y se apoya en fallo de Corte Suprema",
-   "resumen": "El diputado y presidente de la Democracia Cristiana (DC), Álvaro Ortiz, manifestó su postura de completo rechazo a las...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7042430-diputado-alvaro-ortiz-es-electo-como-el-nuevo-presidente-de-la-dc.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-04T02:59:22.000Z",
-   "visto": "2026-12-04T03:00:28.391Z",
-   "cats": [
-    "regional",
     "politica"
    ],
    "local": true
