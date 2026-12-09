@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T10:30:25.982Z",
+ "generado": "2026-12-09T10:50:21.209Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
-    "leidas": 64,
+    "enlaces": 153,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,42 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 6,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/ciudadano-extranjero-muere-baleado-en-los-angeles-dos-personas-detenidas-tras-persecucion.shtml",
+   "titulo": "Ciudadano extranjero muere baleado en Los Ángeles: dos personas detenidas tras persecución",
+   "resumen": "Un ciudadano venezolano de 28 años fue asesinado a disparos en Los Ángeles, región del Bío Bío, crimen que...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7046682-casquillo-de-bala.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-09T10:47:54.000Z",
+   "visto": "2026-12-09T10:50:21.209Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/municipio-de-hualpen-pedira-orden-de-demolicion-de-stands-construidos-irregularmente-en-ramuntcho.shtml",
+   "titulo": "Municipio de Hualpén pedirá orden de demolición de stands construidos irregularmente en Ramuntcho",
+   "resumen": "Tras no cumplir con el plazo estipulado para el retiro de estructuras construidas de manera irregular en la playa de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7046676-municipio-solicitara-orden-demolicion-stands-playa-ramuntcho.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-09T10:45:38.000Z",
+   "visto": "2026-12-09T10:50:21.209Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/09/hualpen-pedira-orden-de-demolicion-de-estructuras-irregulares-en-la-playa-de-ramuntcho",
    "titulo": "Hualpén pedirá orden de demolición de estructuras irregulares en la playa de Ramuntcho",
@@ -1442,20 +1471,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/violencia-contra-ninos-con-tea-advierten-insuficientes-apoyos-a-familias-y-falta-de-prevencion.html",
-   "titulo": "Violencia contra niños con TEA: advierten insuficientes apoyos a familias y falta de prevención",
-   "resumen": "El caso de un niño de 12 años agredido por su padre en Chiguayante recuerda el homicidio de otro menor con autismo en Talcahuano, en 2025. Especialistas advierten sobre la vulnerabilidad frente a la violencia.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-Violencia-contra-ni%C3%B1os-con-TEA-ilustraci%C3%B3n-Diario-Concepci%C3%B3n.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T08:40:20.980Z",
-   "visto": "2026-12-07T08:40:20.980Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.elconquistadorconcepcion.cl/2026/12/07/jacob-decar-gano-la-ultima-etapa-de-la-vuelta-ciclista-del-biobio/",
    "titulo": "Jacob Decar ganó la última etapa de la Vuelta Ciclista del Biobío",
    "resumen": "El mexicano José Muñiz se coronó campeón.",
@@ -1466,20 +1481,6 @@
    "visto": "2026-12-07T22:00:31.038Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/07/capacitan-a-30-brigadistas-forestales-del-biobio-en-prevencion-del-hantavirus/",
-   "titulo": "Capacitan a 30 brigadistas forestales del Biobío en prevención del hantavirus",
-   "resumen": "El objetivo es entregarles herramientas y conocimientos para que puedan identificar situaciones de riesgo.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/brigadista-capacitacion-conaf-corma-768x512.jpeg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-07T07:13:55.000Z",
-   "visto": "2026-12-07T11:10:20.746Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
