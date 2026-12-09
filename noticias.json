@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-09T22:50:30.910Z",
+ "generado": "2026-12-09T23:20:20.971Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 507",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -2273,20 +2274,6 @@
    "visto": "2026-12-05T01:10:22.395Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/04/ivan-poduje-kast-remueve-ministro-de-vivienda.html",
-   "titulo": "Tras críticas a Dipres: Presidente Kast remueve del cargo al ministro de Vivienda, Iván Poduje",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/ivan-poduje-ministro-vivienda.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T23:20:21.861Z",
-   "visto": "2026-12-04T23:20:21.861Z",
-   "cats": [
-    "politica"
    ],
    "local": true
   }
