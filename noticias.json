@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T11:10:19.817Z",
+ "generado": "2026-12-09T11:20:24.563Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
+    "enlaces": 152,
     "leidas": 63,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.radioudec.cl/30-brigadistas-forestales-fueron-capacitados-en-prevencion-del-hantavirus/",
+   "titulo": "30 Brigadistas forestales fueron capacitados en prevención del Hantavirus",
+   "resumen": "30 brigadistas forestales de empresas asociadas a la Corporación Chilena […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.24.59-768x512.jpeg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-09T11:18:42.000Z",
+   "visto": "2026-12-09T11:20:24.563Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/teatro-biobio-gana-el-premio-aporte-urbano-2026-como-mejor-proyecto-de-infraestructura-urbana-del-pais/",
    "titulo": "Teatro Biobío gana el Premio Aporte Urbano 2026 como mejor proyecto de infraestructura urbana del país",
@@ -1430,20 +1444,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/07/escasez-de-empresas-y-baja-escolaridad-mantienen-falta-de-empleo-estable-en-zonas-rurales-del-biobio.html",
-   "titulo": "Escasez de empresas y baja escolaridad mantienen falta de empleo estable en zonas rurales del Biobío",
-   "resumen": "Jefes comunales alertan que las inversiones energéticas y obras públicas suelen generar cupos acotados o traer firmas externas, escenario ante el cual el Ministerio de Economía apuesta por impulsar el turismo, la construcción en madera y el fomento forestal.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-turismo-rural-foto-Municipalidad-de-Alto-Biob%C3%ADo.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T08:40:20.980Z",
-   "visto": "2026-12-07T08:40:20.980Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/07/referentes-femeninos-y-experiencias-cientificas-inspiran-a-acortar-brechas-de-genero-en-estudiantes-de-educacion-media.html",
    "titulo": "Referentes femeninos y experiencias científicas inspiran a acortar brechas de género en estudiantes de educación media",
    "resumen": "La actividad reunió a destacadas académicas y referentes del mundo científico, quienes compartieron sus experiencias y trayectorias para motivar a las nuevas generaciones a explorar carreras del área de las ciencias, tecnología, ingeniería y matemática.",
@@ -2431,20 +2431,6 @@
    "cats": [
     "politica",
     "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/04/juan-pablo-mellado-delegado-presidencial-biobio.html",
-   "titulo": "Tras 35 días de subrogancia, Juan Pablo Mellado es ratificado como Delegado Presidencial Regional del Biobío",
-   "resumen": "Mediante un comunicado emitido este viernes 4 de diciembre, la Presidencia confirmó en el cargo titular a quien se desempeñaba como autoridad subrogante desde el pasado 30 de octubre, luego de la renuncia de Julio Anativia.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/juan-pablo-mellado-e1796382755130.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T11:20:19.386Z",
-   "visto": "2026-12-04T11:20:19.386Z",
-   "cats": [
-    "politica"
    ],
    "local": true
   }
