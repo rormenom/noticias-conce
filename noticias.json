@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T16:20:22.566Z",
+ "generado": "2026-12-09T16:30:28.754Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 59,
+    "enlaces": 160,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/sistema-frontal-viento-lluvias-biobio-concepcion.html",
+   "titulo": "DMC emite aviso por viento normal a moderado en el Biobío: Concepción espera lluvias entre jueves y domingo",
+   "resumen": "Modelos meteorológicos proyectan acumulados de entre 10 y 50 mm en sectores costeros, baja de temperaturas y probables tormentas eléctricas en la región.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/lluvia-sistema-frontal-precipitaciones-paraguas-e1796833546253.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T16:30:28.754Z",
+   "visto": "2026-12-09T16:30:28.754Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/09/subsidio-electrico-biobio-apertura-postulaciones.html",
    "titulo": "Subsidio Eléctrico abre sexta convocatoria tras beneficiar a más de 208 mil hogares en Biobío",
@@ -1449,20 +1463,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/07/parricidio-frustrado-en-chiguayante-padre-apunalo-a-su-hijo-con-tea-y-luego-cubrio-su-cuerpo",
-   "titulo": "Nuevos antecedentes de parricidio frustrado en Chiguayante: Padre apuñaló a su hijo con TEA y luego cubrió su cuerpo",
-   "resumen": "Se dieron a conocer nuevos detalles del ataque con arma blanca cometido por un padre contra su hijo de 12 años, quien tiene trastorno del espectro autista (TEA), en Chiguayante. El hombre fue formalizado por parricidio frustrado y quedó sujeto a prisión…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/parricidio-frustrado-chiguayante-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-07T16:00:32.953Z",
-   "visto": "2026-12-07T16:00:32.953Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/07/jugadoras-de-la-universidad-de-concepcion-se-coronaron-campeonas-de-la-liga-de-futbol-femenino-unico-camanchaca",
    "titulo": "Jugadoras de la Universidad de Concepción se coronaron campeonas de la liga de fútbol femenino Único Camanchaca",
    "resumen": "El equipo femenino de la Universidad de Concepción se quedó con el título de la Liga de Fútbol Femenino Único Camanchaca, luego de vencer a Huachipato en una disputada final de clausura que se definió mediante lanzamientos penales en el Club Deportivo Alemán…",
@@ -2320,20 +2320,6 @@
    "cats": [
     "deportes",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/04/udec-se-niega-a-la-b-pide-desafiliacion-de-limache-y-cobresal-en-denuncias-al-tribunal-de-disciplina",
-   "titulo": "UdeC exige la desafiliación de Limache y Cobresal ante el Tribunal de Disciplina",
-   "resumen": "La UdeC no acepta el descenso. El equipo penquista perdió la categoría en términos matemáticos tras caer ante Unión La Calera el pasado 29 de noviembre, pero este viernes presentó oficialmente denuncias contra Deportes Limache y Cobresal ante el Tribunal de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/udec-se-niega-descenso-denuncias-contra-limache-y-cobresal.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-04T16:30:25.766Z",
-   "visto": "2026-12-04T16:30:25.766Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
