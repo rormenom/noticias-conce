@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T18:10:22.433Z",
+ "generado": "2026-12-09T18:20:22.416Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -47,7 +47,7 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 21,
+    "enlaces": 20,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 64,
+    "enlaces": 155,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 6,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/encuentran-abandonadas-mas-de-mil-cedulas-de-identidad-y-cerca-de-100-pasaportes-en-concepcion.shtml",
+   "titulo": "Abandonados en bolsos: Encuentran más de mil cédulas de identidad y 100 pasaportes en Concepción",
+   "resumen": "Más de mil cédulas de identidad y 100 pasaportes fueron hallados abandonados en dos bolsos en Concepción, en la ...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7047414-encuentran-abandonadas-cedulas-identidad-pasaportes-concepcion.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-09T18:10:22.000Z",
+   "visto": "2026-12-09T18:20:22.416Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/reabren-parcialmente-la-plaza-peru-de-concepcion-tras-serie-de-retrasos-y-plazos-incumplidos.shtml",
    "titulo": "Reabren parcialmente la Plaza Perú de Concepción tras serie de retrasos y plazos incumplidos",
@@ -2319,21 +2333,6 @@
    "cats": [
     "cultura",
     "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/04/autoridades-del-bio-bio-destacan-designacion-de-mellado-como-delegado-pese-al-tiempo-transcurrido",
-   "titulo": "Gobernador Giacaman valora la designación de Mellado como delegado presidencial regional, pese a la demora",
-   "resumen": "Un comunicado difundido temprano este viernes ratificó lo que se adelantaba desde la semana pasada: la designación de Juan Pablo Mellado como nuevo delegado presidencial regional del Bío Bío. Mellado indicó que el presidente José Antonio Kast le comunicó la…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/cedida-9.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-04T18:20:20.661Z",
-   "visto": "2026-12-04T18:20:20.661Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
