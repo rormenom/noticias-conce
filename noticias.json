@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T11:40:22.126Z",
+ "generado": "2026-12-09T11:50:22.467Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
-    "leidas": 65,
+    "enlaces": 153,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,42 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 5,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/09/alcalde-de-coronel-enfrentara-su-tercera-formalizacion-en-marzo-ahora-por-presunto-contrato-simulado",
+   "titulo": "Alcalde de Coronel enfrentará su tercera formalización en marzo: ahora por presunto contrato simulado",
+   "resumen": "El alcalde de Coronel, Boris Chamorro, será formalizado por tercera vez en marzo del próximo año, en el marco de una investigación por el delito de contrato simulado. De acuerdo con los antecedentes judiciales, en enero de 2025 el jefe comunal vendió un…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/agenciauno-15.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-09T11:50:22.467Z",
+   "visto": "2026-12-09T11:50:22.467Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/09/ciudadano-extranjero-muere-baleado-en-los-angeles-dos-personas-detenidas-tras-persecucion",
+   "titulo": "Dos detenidos tras una persecución por el homicidio a tiros de un extranjero en Los Ángeles",
+   "resumen": "Un venezolano de 28 años murió baleado en Los Ángeles, región del Bío Bío, en un hecho que terminó con dos personas detenidas. Según informó Radio Bío Bío, la víctima recibió varios disparos y fue llevada de urgencia al hospital de la capital provincial,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/casquillo-de-bala.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-09T11:50:22.467Z",
+   "visto": "2026-12-09T11:50:22.467Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/30-brigadistas-forestales-fueron-capacitados-en-prevencion-del-hantavirus/",
    "titulo": "30 Brigadistas forestales fueron capacitados en prevención del Hantavirus",
@@ -1412,20 +1441,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/07/hombre-de-21-anos-es-baleado-en-chiguayante-y-se-mantiene-grave-en-hospital-de-concepcion",
-   "titulo": "Joven de 21 años resulta baleado en Chiguayante y permanece en estado grave en Concepción",
-   "resumen": "Durante la tarde de este domingo se produjo un tiroteo en el sector de Los Boldos, en la comuna de Chiguayante, región del Bío Bío. El director de Seguridad Municipal, Daniel Carrillo, señaló que alrededor de las 18:00 horas los vecinos informaron sobre…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/restore-baleado-concepcion-1200x633-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-07T11:50:21.839Z",
-   "visto": "2026-12-07T11:50:21.839Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
