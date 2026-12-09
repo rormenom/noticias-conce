@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-09T23:20:20.971Z",
+ "generado": "2026-12-09T23:30:24.423Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "HTTP 507",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -758,6 +757,20 @@
    "visto": "2026-12-09T13:50:20.960Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/09/biobio-se-prepara-para-vivir-la-primera-noche-de-todas-las-artes/",
+   "titulo": "Biobío se prepara para vivir la primera Noche de Todas las Artes",
+   "resumen": "Con actividades gratuitas",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/cedida-Actos-Sinestésicos-850x500-1-768x452.jpg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-09T13:09:03.000Z",
+   "visto": "2026-12-09T23:30:24.423Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
