@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T20:10:20.904Z",
+ "generado": "2026-12-09T20:20:22.135Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 20,
-    "leidas": 0,
+    "enlaces": 19,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
+    "enlaces": 154,
     "leidas": 62,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/09/accesos-apoyos-deportistas-udec-2027.html",
+   "titulo": "Un reconocimiento a su talento y esfuerzo deportivo: los accesos especiales y apoyos que ofrece la UdeC",
+   "resumen": "De cara al proceso de Admisión 2027, la Universidad de Concepción dispone de cupos para deportistas de alto rendimiento y destacadas/os, ofreciendo además reducción de carga académica y facilidades evaluativas para compatibilizar los estudios con la…",
+   "imagen": "https://assets.tvu.cl/2026/12/atletismocuatro-e1796847493378.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-09T20:20:22.135Z",
+   "visto": "2026-12-09T20:20:22.135Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/09/fifa-pone-bajo-la-lupa-traspaso-en-cobresal-y-complica-a-mineros-udec-y-la-calera-en-alerta",
    "titulo": "FIFA investiga un traspaso de Cobresal y enciende las alertas de UdeC y La Calera",
@@ -1441,20 +1455,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-07T19:40:20.208Z",
    "visto": "2026-12-07T19:40:20.208Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/mujer-de-70-anos-muere-tras-ser-atropellada-por-bus-en-chiguayante-habria-cruzado-paso-no-habilitado.shtml",
-   "titulo": "Mujer de 70 años muere tras ser atropellada por bus en Chiguayante: habría cruzado paso no habilitado",
-   "resumen": "Una mujer adulta mayor de 70 años murió tras ser atropellada por un bus de locomoción colectiva en la comuna...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7045593-ahora-288.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-07T19:09:12.000Z",
-   "visto": "2026-12-07T19:10:20.190Z",
    "cats": [
     "regional"
    ],
