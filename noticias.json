@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T14:10:23.695Z",
+ "generado": "2026-12-09T14:20:26.504Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 157,
-    "leidas": 62,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
@@ -386,20 +386,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/09/vozinha-y-mono-sanchez-dejaron-a-araya-sin-trofeo-en-la-gala-crack.html",
-   "titulo": "Vozinha y “Mono” Sánchez dejaron a Araya sin trofeo en la Gala Crack",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-19.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T08:40:21.153Z",
-   "visto": "2026-12-09T08:40:21.153Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/09/emprendedora-concepcion-artesania-alpaca-milan.html",
    "titulo": "La médico que lleva el tejido artesanal en alpaca a las pasarelas de la alta costura internacional",
    "resumen": "Lorena Salazar aprendió a tejer a los cinco años observando a las mujeres de su hogar. Hoy, sin apoyo estatal ni privado, prepara su debut en la semana de la moda italiana para febrero de 2027 con su marca Kuy-kuy.",
@@ -411,6 +397,20 @@
    "cats": [
     "regional",
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/09/vozinha-y-mono-sanchez-dejaron-a-araya-sin-trofeo-en-la-gala-crack.html",
+   "titulo": "Vozinha y “Mono” Sánchez dejaron a Araya sin trofeo en la Gala Crack",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-19.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T08:40:21.153Z",
+   "visto": "2026-12-09T08:40:21.153Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -2449,35 +2449,6 @@
    "visto": "2026-12-04T14:30:27.066Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/04/llega-navijazz-y-la-magia-del-swing-con-el-coro-la-orquesta-sinfonica-udec-y-la-big-band-jazz-concepcion.html",
-   "titulo": "Llega NaviJazz y la magia del swing con el Coro, la Orquesta Sinfónica UdeC y la Big Band Jazz Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Concierto-de-Navidad.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-04T14:20:21.352Z",
-   "visto": "2026-12-04T14:20:21.352Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/04/navijazz-concierto-navideno-corcudec-llegara-a-los-angeles-chillan-y-concepcion.html",
-   "titulo": "NaviJazz: concierto navideño Corcudec llegará a Los Ángeles, Chillán y Concepción",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/Concierto-de-Navidad.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-04T14:20:21.352Z",
-   "visto": "2026-12-04T14:20:21.352Z",
-   "cats": [
-    "regional",
-    "cultura"
    ],
    "local": true
   }
