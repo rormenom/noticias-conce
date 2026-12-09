@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-09T09:20:22.832Z",
+ "generado": "2026-12-09T09:30:24.318Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -82,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/09/unos-16-mil-fieles-llegaron-al-cerro-la-virgen-en-concepcion-por-la-inmaculada-concepcion",
+   "titulo": "Unos 16 mil fieles llegaron al Cerro La Virgen en Concepción por la Inmaculada Concepción",
+   "resumen": "Cerca de 16 mil personas llegaron este martes 8 de diciembre hasta el Santuario del Cerro La Virgen, en Concepción, para participar en la tradicional peregrinación del Día de la Inmaculada Concepción, la fecha en que la Iglesia católica celebra a la Virgen…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-08-at-10.41.47.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-09T09:30:24.318Z",
+   "visto": "2026-12-09T09:30:24.318Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/09/diputado-rivas-ps-afirma-que-no-apoyara-una-posible-regulacion-de-las-apuestas-ilegales",
    "titulo": "Diputado Rivas descarta respaldar una eventual regulación de las apuestas ilegales",
@@ -1464,20 +1477,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-07T00:34:25.000Z",
    "visto": "2026-12-07T00:40:21.499Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/06/organizacion-califica-la-vuelta-internacional-del-biobio-como-un-exito-rotundo.html",
-   "titulo": "Organización califica la Vuelta Internacional del Biobío como un éxito rotundo",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-1-vuelta-ciclista-del-Biob%C3%ADo-foto-gore-biob%C3%ADo.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-06T22:20:26.547Z",
-   "visto": "2026-12-06T22:20:26.547Z",
    "cats": [
     "regional"
    ],
