@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T15:50:29.482Z",
+ "generado": "2026-12-10T16:00:33.131Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
+    "enlaces": 154,
     "leidas": 65,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/pago-electronico-seremi-de-transportes-analiza-extender-marcha-blanca-en-buses-por-fallas-tecnicas",
+   "titulo": "Pago electrónico: seremi de transportes analiza extender marcha blanca en buses por fallas técnicas",
+   "resumen": "La Secretaría Regional Ministerial (Seremi) de Transportes evalúa extender el periodo de marcha blanca del sistema de recaudo electrónico en el transporte público del Gran Concepción, cobertura que incluye a las comunas de Tomé y Santa Juana. Si bien las…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-32.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T16:00:33.131Z",
+   "visto": "2026-12-10T16:00:33.131Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/conoce-los-principales-panoramas-culturales-para-los-proximos-dias-en-el-gran-concepcion.html",
    "titulo": "Conoce los principales panoramas culturales para los próximos días en el Gran Concepción",
