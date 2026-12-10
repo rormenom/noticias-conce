@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T20:40:21.249Z",
+ "generado": "2026-12-10T21:00:12.419Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
-    "leidas": 63,
+    "enlaces": 150,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/10/registro-civil-confirma-que-cedulas-halladas-en-concepcion-fueron-robadas-en-los-angeles-en-2024.shtml",
+   "titulo": "Registro Civil confirma que cédulas halladas en Concepción fueron robadas en Los Ángeles en 2024",
+   "resumen": "El Servicio de Registro Civil e Identificación aclaró que las más de 1.200 cédulas de identidad y cerca de 100...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7049343-foto-contexto-nota-bbcl-84.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-10T20:50:43.000Z",
+   "visto": "2026-12-10T21:00:12.419Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/10/cerebro-conducta-udec-dano-cerebral.html",
    "titulo": "Proyecto Cerebro y Conducta UdeC convoca a participar en investigación sobre salud y daño cerebral",
@@ -1507,20 +1521,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-09T15:40:22.258Z",
    "visto": "2026-12-09T15:40:22.258Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/09/colegios-concepcion-potencia-la-ensenanza-del-ingles-en-estudiantes-desde-la-educacion-parvularia",
-   "titulo": "Colegios Concepción impulsa el aprendizaje del inglés desde la educación parvularia",
-   "resumen": "Mediante un programa intensivo de inglés que se inicia en educación parvularia, Colegios Concepción apunta a fortalecer las habilidades comunicativas de sus alumnos y a prepararlos para participar en un entorno global. La propuesta, desarrollada por la…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/colegios-concepcion.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-09T15:00:35.399Z",
-   "visto": "2026-12-09T15:00:35.399Z",
    "cats": [
     "regional"
    ],
