@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T21:30:26.383Z",
+ "generado": "2026-12-10T21:40:20.920Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 149,
-    "leidas": 63,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/10/planetario-regional-ubb-apertura-marzo.html",
+   "titulo": "Primer Planetario para el Biobío abrirá sus puertas en marzo",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/DSC_1781.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T21:40:20.920Z",
+   "visto": "2026-12-10T21:40:20.920Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/10/registro-civil-confirma-que-cedulas-halladas-en-concepcion-fueron-robadas-en-los-angeles-en-2024",
    "titulo": "Registro Civil vincula cédulas encontradas en Concepción con un robo ocurrido en Los Ángeles en 2024",
