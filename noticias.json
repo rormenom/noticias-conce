@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T23:30:24.423Z",
+ "generado": "2026-12-10T00:10:23.200Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
+    "enlaces": 155,
     "leidas": 61,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/fiscalia-por-alcalde-de-coronel-y-contrato-simulado-con-su-padre-su-fin-era-perjudicar-al-estado.shtml",
+   "titulo": "Fiscalía por alcalde de Coronel y contrato simulado con su padre: Su fin era \"perjudicar al Estado\"",
+   "resumen": "El Ministerio Público se refirió a la formalización que deberá enfrentar el alcalde de Coronel, Boris Chamorro, por el...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7048079-archiv-a-1-por-fiscalia-por-alcalde-de-coronel-y-contrato-simulado-con-su-padre-su-fin-era-perjudicar-al-estado.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-10T00:06:33.000Z",
+   "visto": "2026-12-10T00:10:23.200Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/09/fernandez-vial-nueva-apelacion-anfa.html",
    "titulo": "Tras reducción de sanción: Fernández Vial presenta nueva apelación ante ANFA",
@@ -1525,20 +1540,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-07T20:55:27.000Z",
    "visto": "2026-12-07T21:00:29.608Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/chile-y-argentina-realizan-ceremonia-de-apertura-del-paso-fronterizo-pichachen.html",
-   "titulo": "Chile y Argentina: realizan ceremonia de apertura del Paso Fronterizo Pichachén",
-   "resumen": "La actividad se desarrolló en el sector argentino del complejo fronterizo y reunió a autoridades de ambos países, parlamentarias y representantes de los servicios públicos, quienes relevaron la importancia de la conectividad, la integración binacional y el…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Pichach%C3%A9n.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T20:50:19.582Z",
-   "visto": "2026-12-07T20:50:19.582Z",
    "cats": [
     "regional"
    ],
