@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T19:40:21.565Z",
+ "generado": "2026-12-10T20:00:29.208Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
-    "leidas": 63,
+    "enlaces": 151,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/bne-2-0-nueva-bolsa-nacional-de-empleo-ofrece-mas-de-7-500-vacantes-en-la-region-del-biobio.html",
+   "titulo": "BNE 2.0: nueva Bolsa Nacional de Empleo ofrece más de 7.500 vacantes en el Biobío",
+   "resumen": "La plataforma pública y gratuita, que incorpora inteligencia artificial, registra hoy 7.551 vacantes vigentes en la región, la quinta mayor cifra del país.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/05/pag-12-desocupacion-cesantia-foto-isidoro.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T20:00:29.208Z",
+   "visto": "2026-12-10T20:00:29.208Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/super-de-educacion-indaga-denuncia-en-colegio-aleman-docena-de-escolares-habrian-agredido-a-companero",
+   "titulo": "Superintendencia de Educación investiga denuncia por agresión grupal a alumno en el Colegio Alemán",
+   "resumen": "La Superintendencia de Educación abrió una fiscalización al Colegio Alemán de San Pedro de la Paz, en la región del Bío Bío, luego de la grave agresión que habría sufrido un alumno a manos de cerca de 12 compañeros, todos menores de edad. La investigación…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-83.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T20:00:29.208Z",
+   "visto": "2026-12-10T20:00:29.208Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/10/gore-biobio-proyecta-destinar-el-75-de-su-presupuesto-2027-a-proyectos-de-inversion-regional",
    "titulo": "GORE Biobío proyecta destinar el 75% de su presupuesto 2027 a proyectos de inversión regional",
@@ -735,20 +763,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/10/essbio-inauguro-domos-que-encapsulan-los-malos-olores-de-su-planta-de-tratamiento-en-hualpen",
-   "titulo": "Essbio inauguró domos que encapsulan los malos olores de su planta de tratamiento en Hualpén",
-   "resumen": "Essbio inauguró domos que encapsulan los malos olores de los estanques de su planta de tratamiento de aguas servidas en Hualpén, una solución a un problema que, tras años de molestias, afectaba a los vecinos de la zona. Las estructuras fueron instaladas sobre…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-10-a-las-6.28.11%E2%80%AFa.-m.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-10T09:40:20.807Z",
-   "visto": "2026-12-10T09:40:20.807Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/10/gobernador-asegura-que-festival-rec-va-en-marzo-de-2027-pese-a-que-la-licitacion-no-tuvo-oferentes",
    "titulo": "Gobernador asegura que festival REC va en marzo de 2027, pese a que la licitación no tuvo oferentes",
    "resumen": "El gobernador regional del Bío Bío, Sergio Giacaman, afirmó que el festival gratuito REC no está en riesgo y que se realizará en marzo de 2027, aunque la licitación para producirlo no recibió ofertas en su primer plazo. El cierre oficial de la licitación…",
@@ -761,6 +775,20 @@
     "regional",
     "cultura",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/essbio-inauguro-domos-que-encapsulan-los-malos-olores-de-su-planta-de-tratamiento-en-hualpen",
+   "titulo": "Essbio inauguró domos que encapsulan los malos olores de su planta de tratamiento en Hualpén",
+   "resumen": "Essbio inauguró domos que encapsulan los malos olores de los estanques de su planta de tratamiento de aguas servidas en Hualpén, una solución a un problema que, tras años de molestias, afectaba a los vecinos de la zona. Las estructuras fueron instaladas sobre…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-10-a-las-6.28.11%E2%80%AFa.-m.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T09:40:20.807Z",
+   "visto": "2026-12-10T09:40:20.807Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1478,34 +1506,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-09T15:00:00.000Z",
    "visto": "2026-12-10T13:30:28.426Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/09/rodilla-en-el-cuello-y-golpes-de-puno-acusan-a-dos-carabineros-por-golpiza-a-conductor-en-concepcion",
-   "titulo": "Acusan a dos carabineros de agredir a un conductor con golpes y una rodilla en el cuello en Concepción",
-   "resumen": "Dos funcionarios de Carabineros de la Primera Comisaría de Concepción, cumplen arresto domiciliario total como imputados por agredir a un hombre. Una cámara de vigilancia captó el episodio en pleno centro de la ciudad. La situación tuvo lugar durante la…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/golpiza-carabineros-concepcion.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-09T14:50:21.699Z",
-   "visto": "2026-12-09T14:50:21.699Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/casi-un-centenar-de-personas-marchan-por-los-19-condenados-por-el-caso-grollmuss-en-concepcion.shtml",
-   "titulo": "Casi 100 personas marchan en Concepción en apoyo a condenados por violento ataque al Molino Grollmus",
-   "resumen": "Un grupo de entre 60 y 80 personas inició una marcha en la Plaza de Tribunales, en el centro de...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7047051-noticia-en-desarrollo-47.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-09T14:43:59.000Z",
-   "visto": "2026-12-09T14:50:21.699Z",
    "cats": [
     "regional"
    ],
