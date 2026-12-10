@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T14:50:21.810Z",
+ "generado": "2026-12-10T15:00:30.318Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 0,
+    "enlaces": 57,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 65,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/puente-chacabuco-habilitacion.html",
+   "titulo": "MOP espera habilitar puente Chacabuco antes de Navidad en Concepción",
+   "resumen": "Juntas de dilatación y aspectos de seguridad vial son parte de las labores que restan.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/08/viaducto-chacabuco-pruebas-iluminacion-concepcion-3.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T15:00:30.318Z",
+   "visto": "2026-12-10T15:00:30.318Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/movilh-denuncia-a-hospital-regional-concepcion-no-habrian-realizado-operacion-de-transicion-de-genero",
+   "titulo": "Denuncian prohibición de mastectomía masculinizante en Hospital Regional de Concepción",
+   "resumen": "A través de un comunicado público, el Movimiento de Integración y Liberación Homosexual (Movilh) denunció el caso de un paciente que no pudo concretar una cirugía de mastectomía masculinizante programada para realizarse en el Hospital Clínico Regional Dr.…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/antonio-barreto-sira-1-3-1200x633-1.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T15:00:30.318Z",
+   "visto": "2026-12-10T15:00:30.318Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/10/biobio-lanza-catalogo-de-emprendedores-inclusivos-para-que-empresas-contraten-sus-servicios-y-apoyen-sus-negocios",
    "titulo": "Biobío lanza catálogo de emprendedores inclusivos para que empresas contraten sus servicios y apoyen sus negocios",
@@ -540,20 +568,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/10/mujeres-indigenas-empleo-biobio.html",
-   "titulo": "Discriminación y precariedad: las dificultades laborales de las mujeres indígenas en Biobío",
-   "resumen": "Especialistas apuntan a la ruralidad, la discriminación y la baja escolaridad como barreras.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-mujer-indigena-foto-gobierno-de-chile.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T08:40:20.164Z",
-   "visto": "2026-12-10T08:40:20.164Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/10/anef-dudas-indicador-genero-ejecutivo.html",
    "titulo": "ANEF acusa escaso diálogo del Ejecutivo ante dudas por continuidad del indicador de género",
    "resumen": "La eventual revisión de los PMG para 2027 puso en discusión el alcance de los compromisos de género en el Estado. Recientes declaraciones de la ministra Judith Marín contrastaron con lo informado por DIPRES la semana pasada.",
@@ -564,6 +578,20 @@
    "visto": "2026-12-10T08:40:20.164Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/10/mujeres-indigenas-empleo-biobio.html",
+   "titulo": "Discriminación y precariedad: las dificultades laborales de las mujeres indígenas en Biobío",
+   "resumen": "Especialistas apuntan a la ruralidad, la discriminación y la baja escolaridad como barreras.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-mujer-indigena-foto-gobierno-de-chile.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T08:40:20.164Z",
+   "visto": "2026-12-10T08:40:20.164Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1469,20 +1497,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-09T11:58:49.000Z",
    "visto": "2026-12-09T12:00:31.284Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/09/ciudadano-extranjero-muere-baleado-en-los-angeles-dos-personas-detenidas-tras-persecucion",
-   "titulo": "Dos detenidos tras una persecución por el homicidio a tiros de un extranjero en Los Ángeles",
-   "resumen": "Un venezolano de 28 años murió baleado en Los Ángeles, región del Bío Bío, en un hecho que terminó con dos personas detenidas. Según informó Radio Bío Bío, la víctima recibió varios disparos y fue llevada de urgencia al hospital de la capital provincial,…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/casquillo-de-bala.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-09T11:50:22.467Z",
-   "visto": "2026-12-09T11:50:22.467Z",
    "cats": [
     "regional"
    ],
@@ -2395,20 +2409,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/el-leon-se-quedo-sin-copa-y-huachipato-cerro-con-igualdad.html",
-   "titulo": "El “León” se quedó sin copa y Huachipato cerró con igualdad",
-   "resumen": "Deportes Concepción debía ganar en Limache y esperar que se cayera alguno de los de arriba, pero no pudo hacer la tarea propia y el 0-1 ante los tomateros les borró el sueño de jugar un torneo internacional el 2027.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/jorge-henriquez.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T15:00:00.000Z",
-   "visto": "2026-12-06T00:16:17.660Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
