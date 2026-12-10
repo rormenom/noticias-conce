@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T14:20:24.221Z",
+ "generado": "2026-12-10T14:30:27.669Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 65,
+    "enlaces": 158,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,56 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 5,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/centro-de-concepcion-carabineros-detiene-a-cuatro-sujetos-tras-robo-avaluado-en-hasta-15-millones-en-local-comercial",
+   "titulo": "Centro de Concepción: carabineros detiene a cuatro sujetos tras robo avaluado en hasta $15 millones en local comercial",
+   "resumen": "Personal de Carabineros detuvo a cuatro individuos luego de que sustrajeran mercadería desde un local comercial ubicado en calle Freire, a la altura del 1049, en pleno centro de Concepción. El recinto, dedicado a la comercialización de suplementos…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-10-at-11.06.10-e1796912294221.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T14:30:27.669Z",
+   "visto": "2026-12-10T14:30:27.669Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/senador-saavedra-exige-nombrar-con-urgencia-a-delegado-presidencial-titular-en-provincia-de-bio-bio",
+   "titulo": "Senador Saavedra exige nombrar con urgencia a delegado presidencial titular en provincia de Bío Bío",
+   "resumen": "El senador por la región del Biobío, Gastón Saavedra, manifestó que resulta de suma urgencia que el presidente de la República designe a un delegado presidencial provincial titular para la provincia de Biobío, cargo que actualmente se mantiene bajo…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/gaston-saavedra.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T14:30:27.669Z",
+   "visto": "2026-12-10T14:30:27.669Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/10/cobresal-sale-al-paso-de-carta-de-fifa-por-traspaso-y-acusa-a-udec-y-la-calera-de-presionar-en-medios.shtml",
+   "titulo": "Cobresal sale al paso de carta de FIFA por traspaso y acusa a UdeC y La Calera de presionar en medios",
+   "resumen": "Cobresal salió este jueves al paso de la polémica generada por la transferencia del volante uruguayo Agustín Nadruz a Sarmiento...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7048648-cobresal-fifa-anfp.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-10T14:22:17.000Z",
+   "visto": "2026-12-10T14:30:27.669Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/10/gran-concepcion-diputado-ortiz-y-dirigentas-de-la-zona-piden-aclarar-tarifas-ante-llegada-del-recaudo-electronico",
    "titulo": "Gran Concepción: diputado Ortiz y dirigentas de la zona piden aclarar tarifas ante llegada del recaudo electrónico",
@@ -1473,20 +1516,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/09/hualpen-pedira-orden-de-demolicion-de-estructuras-irregulares-en-la-playa-de-ramuntcho",
-   "titulo": "Hualpén pedirá orden de demolición de estructuras irregulares en la playa de Ramuntcho",
-   "resumen": "La municipalidad de Hualpén pedirá una orden de demolición para las construcciones irregulares levantadas en la playa de Ramuntcho, porque venció el plazo que había fijado para que fueran retiradas y dos de ellas siguen en pie. En este balneario hubo cuatro…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/capturas-por-instalan-stands-de-comercio-en-playa-ramuntcho-y-municipio-de-hualpen-fija-ultimatum-para-demolicion.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-09T10:30:25.982Z",
-   "visto": "2026-12-09T10:30:25.982Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
