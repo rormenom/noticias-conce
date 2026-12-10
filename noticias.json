@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T17:10:21.696Z",
+ "generado": "2026-12-10T17:30:28.858Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 56,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -667,20 +667,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/plaza-peru-concepcion-proteccion-ocho-arboles.html",
-   "titulo": "Reciente apertura: ocho árboles de Plaza Perú serán resguardados del relleno de jardineras",
-   "resumen": "Especialistas cuestionan el contacto de tierra con los troncos de ejemplares que tendrían entre 40 y 55 años. Desde el municipio explicaron que instalaron estructuras de protección para resguardar su aireación.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-foto-portada-principal-plaza-peru-foto-isidro.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T08:40:20.164Z",
-   "visto": "2026-12-10T08:40:20.164Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/10/once-ideal-con-los-mejores-de-la-region-esta-temporada.html",
    "titulo": "Once Ideal con los mejores de la región esta temporada",
    "resumen": "Deportes Concepción es el que más aporta a este equipo ficticio con dibujo de 4-3-3 y tres goleadores fuertes arriba. También elegimos al Mejor Jugador Joven y Técnico del Año en un 2026 de dispares resultados.",
@@ -691,6 +677,20 @@
    "visto": "2026-12-10T08:40:20.164Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/plaza-peru-concepcion-proteccion-ocho-arboles.html",
+   "titulo": "Reciente apertura: ocho árboles de Plaza Perú serán resguardados del relleno de jardineras",
+   "resumen": "Especialistas cuestionan el contacto de tierra con los troncos de ejemplares que tendrían entre 40 y 55 años. Desde el municipio explicaron que instalaron estructuras de protección para resguardar su aireación.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-foto-portada-principal-plaza-peru-foto-isidro.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T08:40:20.164Z",
+   "visto": "2026-12-10T08:40:20.164Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -2464,21 +2464,6 @@
    "cats": [
     "regional",
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/05/pymes-pesqueras-del-biobio-acusan-crisis-financiera-por-baja-captura-de-jurel-y-piden-apoyo-al-gobierno.html",
-   "titulo": "Pymes pesqueras del Biobío acusan crisis financiera por baja captura de jurel y piden apoyo al Gobierno",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-11-pesca-artesanal-foto-appes-chile.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-05T17:30:29.268Z",
-   "visto": "2026-12-05T17:30:29.268Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
