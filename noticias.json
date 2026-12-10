@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T22:10:22.033Z",
+ "generado": "2026-12-10T23:10:25.776Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 149,
-    "leidas": 62,
+    "enlaces": 151,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 6,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/absuelven-a-hombre-por-robo-e-incendio-en-canete-en-primer-juicio-habia-sido-condenado-a-28-anos",
+   "titulo": "Absuelven en Cañete a hombre condenado a 28 años por robo e incendio en un primer juicio",
+   "resumen": "El Tribunal Oral de Cañete absolvió a Carlos Palacio Navarro en el segundo juicio en su contra por un episodio de violencia rural registrado en 2020: el robo con intimidación a una familia y el incendio de una propiedad en el sector de Lloncao. En el primer…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-86.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T23:10:25.776Z",
+   "visto": "2026-12-10T23:10:25.776Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/10/tribunal-constitucional-impuganciones-presupuesto-indh-fondos-espejo.html",
    "titulo": "Presupuesto 2027: TC pone en revisión fondos espejo y exige precisiones al Gobierno por glosas cuestionadas",
@@ -1578,20 +1592,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-09T16:40:20.627Z",
    "visto": "2026-12-09T16:40:20.627Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/sistema-frontal-viento-lluvias-biobio-concepcion.html",
-   "titulo": "DMC emite aviso por viento normal a moderado en el Biobío: Concepción espera lluvias entre jueves y domingo",
-   "resumen": "Modelos meteorológicos proyectan acumulados de entre 10 y 50 mm en sectores costeros, baja de temperaturas y probables tormentas eléctricas en la región.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/lluvia-sistema-frontal-precipitaciones-paraguas-e1796833546253.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T16:30:28.754Z",
-   "visto": "2026-12-09T16:30:28.754Z",
    "cats": [
     "regional"
    ],
