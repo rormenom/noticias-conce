@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T15:20:21.390Z",
+ "generado": "2026-12-10T15:30:26.288Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 149,
-    "leidas": 64,
+    "enlaces": 150,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 33,
+    "enlaces": 34,
     "leidas": 5,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/rachas-de-hasta-80-km-h-emiten-alerta-por-vientos-para-cuatro-regiones-de-la-zona-central",
+   "titulo": "Alertan por vientos de hasta 80 km/h en cuatro regiones de la zona central",
+   "resumen": "Este jueves, la Dirección Meteorológica de Chile anunció una alerta por vientos de intensidad moderada a fuerte para el viernes 11 y el sábado 12 de diciembre en cuatro regiones de la zona central. Según el pronóstico, el evento se deberá al paso de un…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/viento-zona-central-11-de-diciembre.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T15:30:26.288Z",
+   "visto": "2026-12-10T15:30:26.288Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/10/biobio-corredor-neuquen.html",
    "titulo": "Biobío probará corredor logístico con Argentina el próximo 16 de diciembre",
@@ -1484,20 +1498,6 @@
    "visto": "2026-12-09T12:40:21.820Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/09/declaran-de-alto-riesgo-funeral-de-joven-de-18-anos-asesinado-en-lota-tenia-antecedentes",
-   "titulo": "Funeral de joven asesinado en Lota es catalogado de alto riesgo; tenía 18 años y antecedentes",
-   "resumen": "El Gobierno calificó como de “alto riesgo” el funeral del joven que murió baleado en Lota. El fallecido tenía antecedentes penales y era investigado por distintos delitos. La Delegación Presidencial del Bío Bío confirmó esta determinación respecto del joven,…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/pdi-homicidio-joven-lota.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-09T12:30:24.315Z",
-   "visto": "2026-12-09T12:30:24.315Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
