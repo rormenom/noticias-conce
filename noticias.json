@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T13:50:21.208Z",
+ "generado": "2026-12-10T14:10:24.802Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 67,
+    "enlaces": 156,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,28 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 34,
-    "leidas": 3,
+    "enlaces": 33,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/de-grange-adelanta-nuevas-rebajas-del-tag-en-tres-regiones-espero-que-tengamos-una-navitag",
+   "titulo": "De Grange anuncia más descuentos en el TAG para tres regiones y espera lanzar una «NaviTAG»",
+   "resumen": "Próximamente podrían anunciarse nuevas rebajas en las tarifas del TAG en cinco autopistas concesionadas del país. El ministro de Transportes, Louis de Grange, señaló que las negociaciones con las empresas están avanzadas e indicó que ya hay un preacuerdo con…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bbcl-57.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T14:10:24.802Z",
+   "visto": "2026-12-10T14:10:24.802Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/sistema-frontal-montos-lluvia-viento-biobio.html",
    "titulo": "Hasta 40 mm de lluvia en precordillera y rachas de 70 km/h: el detalle por zona del sistema frontal que afectará al Biobío",
@@ -1473,20 +1487,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/09/unos-16-mil-fieles-llegaron-al-cerro-la-virgen-en-concepcion-por-la-inmaculada-concepcion",
-   "titulo": "Unos 16 mil fieles llegaron al Cerro La Virgen en Concepción por la Inmaculada Concepción",
-   "resumen": "Cerca de 16 mil personas llegaron este martes 8 de diciembre hasta el Santuario del Cerro La Virgen, en Concepción, para participar en la tradicional peregrinación del Día de la Inmaculada Concepción, la fecha en que la Iglesia católica celebra a la Virgen…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-08-at-10.41.47.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-09T09:30:24.318Z",
-   "visto": "2026-12-09T09:30:24.318Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
