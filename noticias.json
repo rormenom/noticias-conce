@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T11:10:21.483Z",
+ "generado": "2026-12-10T11:30:26.294Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 66,
+    "enlaces": 161,
+    "leidas": 68,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 4,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -392,6 +392,20 @@
    "visto": "2026-12-10T08:40:20.164Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/10/planetario-de-la-universidad-del-bio-bio-alcanza-un-99-de-avance-y-abrira-sus-puertas-en-marzo/",
+   "titulo": "Planetario de la Universidad del Bío-Bío alcanza un 99% de avance y abrirá sus puertas en marzo",
+   "resumen": "La construcción del Planetario de la Universidad del Bío-Bío, financiada por el Gobierno Regional, ya alcanza un 99% de avance y se pronostica su apertura para el primer trimestre de 2027. Este recinto, el primero de su tipo fuera de la región Metropolitana,…",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/planetario-ubb--768x512.jpg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-10T07:00:35.000Z",
+   "visto": "2026-12-10T11:30:26.294Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1502,20 +1516,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/08/con-bendicion-a-jinetes-y-decenas-de-fieles-celebran-la-inmaculada-concepcion-en-san-carlos-de-puren",
-   "titulo": "San Carlos de Purén honra a la Inmaculada Concepción con una bendición de jinetes y fieles",
-   "resumen": "Como ocurre todos los años, decenas de personas acudieron a San Carlos de Purén para celebrar la fiesta de la Inmaculada Concepción. Los creyentes viajaron a esta localidad, situada 18 kilómetros al sur de Los Ángeles, para cumplir sus ‘mandas’ y ser parte de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bendicion-a-jinetes-y-decenas-de-fieles-marcan-dia-de-la-inmaculada-concepcion-en-san-carlos-de-puren.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-08T21:40:27.015Z",
-   "visto": "2026-12-08T21:40:27.015Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
