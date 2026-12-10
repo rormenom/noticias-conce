@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T19:30:25.920Z",
+ "generado": "2026-12-10T19:40:21.565Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
+    "enlaces": 150,
     "leidas": 63,
     "errores": 0,
     "robots": 0
@@ -73,14 +73,43 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 33,
-    "leidas": 6,
+    "enlaces": 34,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/gore-biobio-proyecta-destinar-el-75-de-su-presupuesto-2027-a-proyectos-de-inversion-regional",
+   "titulo": "GORE Biobío proyecta destinar el 75% de su presupuesto 2027 a proyectos de inversión regional",
+   "resumen": "El Gobierno Regional busca impulsar una cartera de más de 60 proyectos en medio del complejo escenario económico y laboral del Biobío. Sin embargo, advierten que agilizar los procesos de licitación y la tramitación de convenios será fundamental para concretar…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/684910b535492dbacd59d7df_IMG_2926-1024x683-1-e1796931267812.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T19:40:21.565Z",
+   "visto": "2026-12-10T19:40:21.565Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/10/super-de-educacion-indaga-denuncia-en-colegio-aleman-docena-de-escolares-habrian-agredido-a-companero.shtml",
+   "titulo": "Super de Educación indaga denuncia en Colegio Alemán: docena de escolares habrían agredido a compañero",
+   "resumen": "La Superintendencia de Educación inició una fiscalización al Colegio Alemán de San Pedro de la Paz, en la región del...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7049239-foto-contexto-nota-bbcl-83.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-10T19:38:13.000Z",
+   "visto": "2026-12-10T19:40:21.565Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/10/expobiobio-2026-encuentro-empresarial-minerales-logistica.html",
    "titulo": "ExpoBiobío 2026 proyecta a la región hacia una nueva etapa de desarrollo industrial",
@@ -1477,34 +1506,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-09T14:43:59.000Z",
    "visto": "2026-12-09T14:50:21.699Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/plaza-peru-concepcion-entrega-antes-navidad.html",
-   "titulo": "Incluida la pileta e iluminación: se entregará la Plaza Perú antes de Navidad",
-   "resumen": "La Municipalidad de Concepción proyecta habilitar el tradicional espacio penquista tras ejecutar obras de mitigación. La plaza también se incorporará a la programación cultural prevista para enero.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-5-obra-abandonada-en-Plaza-Peru-foto-carolina-e1795034241571.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T14:40:22.661Z",
-   "visto": "2026-12-09T14:40:22.661Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/09/cien-asesores-senior-en-el-biobio-mejoraron-rendimiento-escolar-de-ninos-en-situacion-de-vulneracion-social/",
-   "titulo": "Cien asesores senior en el Biobío mejoraron rendimiento escolar de niños en situación de vulneración social",
-   "resumen": "Voluntariado País de Mayores de Senama.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/assores-seniors-niños-en-vulnerbilidad--768x436.png",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-09T14:36:30.000Z",
-   "visto": "2026-12-09T20:50:25.690Z",
    "cats": [
     "regional"
    ],
