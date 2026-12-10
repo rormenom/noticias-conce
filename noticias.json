@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T11:00:28.532Z",
+ "generado": "2026-12-10T11:10:21.483Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 67,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/venezolano-de-28-anos-muere-baleado-con-22-disparos-en-los-angeles-y-hay-detenidos-por-el-crimen",
+   "titulo": "Venezolano de 28 años muere baleado con 22 disparos en Los Ángeles y hay detenidos por el crimen",
+   "resumen": "Un ciudadano venezolano de 28 años murió la noche del martes en Los Ángeles, región del Bío Bío, luego de recibir 22 disparos cuando se desplazaba por la vía pública en Villa Las Delicias, en el sector de Duqueco. Hay detenidos, a quienes un testigo habría…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/carabineros-mantiene-sumario-y-derivara-a-fiscalia-interna-los-viajes-con-licencia-detectados-por-cgr_censored.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T11:10:21.483Z",
+   "visto": "2026-12-10T11:10:21.483Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/10/concepcion-tendra-el-primer-planetario-fuera-de-santiago-y-abrira-entre-marzo-y-abril-de-2027",
    "titulo": "Concepción tendrá el primer planetario fuera de Santiago y abrirá entre marzo y abril de 2027",
@@ -1506,20 +1520,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/08/con-bendicion-a-jinetes-y-decenas-de-fieles-celebran-la-inmaculada-concepcion-en-san-carlos-de-puren.shtml",
-   "titulo": "Con bendición a jinetes y decenas de fieles celebran la Inmaculada Concepción en San Carlos de Purén",
-   "resumen": "Como cada año, decenas de personas llegaron hasta la localidad de San Carlos de Purén con motivo de la fiesta...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7046418-bendicion-a-jinetes-y-decenas-de-fieles-marcan-dia-de-la-inmaculada-concepcion-en-san-carlos-de-puren-1200x633.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-08T20:54:59.000Z",
-   "visto": "2026-12-08T21:00:32.913Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/08/noche-de-todas-las-artes-ruta-de-la-musica-concepcion-horarios.html",
    "titulo": "Noche de Todas las Artes: actividades culturales gratuitas con epicentro en la Pinacoteca",
    "resumen": "Este viernes 11 de diciembre se realizará la Noche de Todas las Artes y la Ruta de la Música en Concepción. Conoce los horarios, locales y shows gratuitos.",
@@ -2280,20 +2280,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/leones-ha-sido-una-pesadilla-para-el-basquetbol-udec.html",
-   "titulo": "Leones ha sido una pesadilla para el básquetbol UdeC",
-   "resumen": "Las damas van 0-2 abajo en su serie de semifinales, mientras que los varones cayeron por abultado marcador en el primer juego.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/raziyah-farrington-1.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T11:10:22.995Z",
-   "visto": "2026-12-05T11:10:22.995Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
