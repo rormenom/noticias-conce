@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T18:20:23.979Z",
+ "generado": "2026-12-10T18:30:27.938Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
+    "enlaces": 149,
     "leidas": 64,
     "errores": 0,
     "robots": 0
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 5,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
@@ -723,20 +723,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/10/once-ideal-con-los-mejores-de-la-region-esta-temporada.html",
-   "titulo": "Once Ideal con los mejores de la región esta temporada",
-   "resumen": "Deportes Concepción es el que más aporta a este equipo ficticio con dibujo de 4-3-3 y tres goleadores fuertes arriba. También elegimos al Mejor Jugador Joven y Técnico del Año en un 2026 de dispares resultados.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-Christian-Bravo-arquero-Huachipato-foto-cedida-Huachipato.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T08:40:20.164Z",
-   "visto": "2026-12-10T08:40:20.164Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/plaza-peru-concepcion-proteccion-ocho-arboles.html",
    "titulo": "Reciente apertura: ocho árboles de Plaza Perú serán resguardados del relleno de jardineras",
    "resumen": "Especialistas cuestionan el contacto de tierra con los troncos de ejemplares que tendrían entre 40 y 55 años. Desde el municipio explicaron que instalaron estructuras de protección para resguardar su aireación.",
@@ -747,6 +733,20 @@
    "visto": "2026-12-10T08:40:20.164Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/10/once-ideal-con-los-mejores-de-la-region-esta-temporada.html",
+   "titulo": "Once Ideal con los mejores de la región esta temporada",
+   "resumen": "Deportes Concepción es el que más aporta a este equipo ficticio con dibujo de 4-3-3 y tres goleadores fuertes arriba. También elegimos al Mejor Jugador Joven y Técnico del Año en un 2026 de dispares resultados.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-Christian-Bravo-arquero-Huachipato-foto-cedida-Huachipato.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T08:40:20.164Z",
+   "visto": "2026-12-10T08:40:20.164Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
