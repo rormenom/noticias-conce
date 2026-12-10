@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T12:30:27.478Z",
+ "generado": "2026-12-10T12:40:26.069Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
+    "enlaces": 156,
     "leidas": 66,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 4,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/funcionarios-pdi-biobio-colaboran-con-la-llegada-de-hermanos-nanco-perez-al-paso-fronterizo-pino-hachado.html",
+   "titulo": "Funcionarios PDI Biobío colaboran con la llegada de hermanos Ñanco Pérez al Paso Fronterizo Pino Hachado",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Funcionarios-PDI-Biob%C3%ADo-colaboran-con-la-llegada-de-hermanos-%C3%91anco-P%C3%A9rez-al-Paso-Fronterizo-Pino-Hachado.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T12:40:26.069Z",
+   "visto": "2026-12-10T12:40:26.069Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/10/carlos-caszely-se-descompenso-y-fue-internado-en-chillan",
    "titulo": "Carlos Caszely fue hospitalizado en Chillán tras sufrir una descompensación durante la presentación de su libro",
@@ -1545,20 +1559,6 @@
    "visto": "2026-12-09T08:40:21.153Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/09/mas-de-100-motocicletas-fuera-de-circulacion-y-14-detenidos-deja-fiscalizacion-de-transito-en-nuble/",
-   "titulo": "Más de 100 motocicletas fuera de circulación y 14 detenidos deja fiscalización de tránsito en Ñuble",
-   "resumen": "Carabineros ejecutó en Ñuble el servicio denominado “Control Integral de Tránsito para la Fiscalización de Motocicletas”, estrategia orientada a reforzar la seguridad vial mediante controles focalizados en puntos estratégicos de alta circulación vehicular de…",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/Mas-de-100-motocicletas-fuera-de-circulacion-4-695x391-1-300x169.jpeg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-09T07:01:19.000Z",
-   "visto": "2026-12-09T12:00:31.284Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
