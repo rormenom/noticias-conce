@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T15:00:30.318Z",
+ "generado": "2026-12-10T15:10:21.467Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 64,
+    "enlaces": 155,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.radioudec.cl/jefa-de-carrera-de-administracion-publica-y-ciencias-politicas-udec-y-conduccion-del-gobierno-es-interesante-ver-cual-es-la-reaccion-de-la-ciudadania/",
+   "titulo": "Jefa de Carrera de Administración Pública y Ciencias Políticas UdeC y conducción del Gobierno: “Es interesante ver cuál es la reacción de la ciudadanía”",
+   "resumen": "Luego del reciente ajuste ministerial en el Gobierno de José […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/ministros-de-Kast-768x512.webp",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-10T15:02:05.000Z",
+   "visto": "2026-12-10T15:10:21.467Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/puente-chacabuco-habilitacion.html",
    "titulo": "MOP espera habilitar puente Chacabuco antes de Navidad en Concepción",
