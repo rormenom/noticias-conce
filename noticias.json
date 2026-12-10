@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-10T12:00:28.661Z",
+ "generado": "2026-12-10T12:10:21.797Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -285,6 +284,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/10/once-ideal-con-los-mejores-de-la-region-esta-temporada.html",
+   "titulo": "Once Ideal con los mejores de la región esta temporada",
+   "resumen": "Deportes Concepción es el que más aporta a este equipo ficticio con dibujo de 4-3-3 y tres goleadores fuertes arriba. También elegimos al Mejor Jugador Joven y Técnico del Año en un 2026 de dispares resultados.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-Christian-Bravo-arquero-Huachipato-foto-cedida-Huachipato.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T08:40:20.164Z",
+   "visto": "2026-12-10T08:40:20.164Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/10/mujeres-indigenas-empleo-biobio.html",
    "titulo": "Discriminación y precariedad: las dificultades laborales de las mujeres indígenas en Biobío",
    "resumen": "Especialistas apuntan a la ruralidad, la discriminación y la baja escolaridad como barreras.",
@@ -323,20 +336,6 @@
    "visto": "2026-12-10T08:40:20.164Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/10/once-ideal-con-los-mejores-de-la-region-esta-temporada.html",
-   "titulo": "Once Ideal con los mejores de la región esta temporada",
-   "resumen": "Deportes Concepción es el que más aporta a este equipo ficticio con dibujo de 4-3-3 y tres goleadores fuertes arriba. También elegimos al Mejor Jugador Joven y Técnico del Año en un 2026 de dispares resultados.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-Christian-Bravo-arquero-Huachipato-foto-cedida-Huachipato.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T08:40:20.164Z",
-   "visto": "2026-12-10T08:40:20.164Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   },
