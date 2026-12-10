@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T17:40:23.348Z",
+ "generado": "2026-12-10T18:00:31.152Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 66,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/10/nicolas-araya-deportes-concepcion-renovacion.html",
+   "titulo": "Nicolás Araya renueva en un “Conce” que asegura su arco",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/08/Nicol%C3%A1s-Araya.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T18:00:31.152Z",
+   "visto": "2026-12-10T18:00:31.152Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/10/subdere-plazos-recursos-pendientes-plaza-peru.html",
    "titulo": "Sin cronograma oficial para licitar obras definitivas en 2027: detallan estado contractual y financiero de Plaza Perú",
@@ -751,10 +765,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/comala-nuevo-sencillo-banda-penquista-sotavento.html",
-   "titulo": "“Comala” se inscribe como el nuevo sencillo de la banda penquista Sotavento",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Torrencial-Distro.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/ecos-del-sur-mario-wellmann-convierte-recuerdos-centro-sur-chileno-viaje-musical.html",
+   "titulo": "“Ecos del Sur”: Mario Wellmann convierte los recuerdos del centro-sur chileno en un viaje musical",
+   "resumen": "El guitarrista penquista, radicado en Nueva York, acaba de publicar su primer álbum solista, un trabajo de cinco composiciones y cinco interludios que recorre paisajes y memorias personales a través del jazz contemporáneo. Entre el 16 y 17 de diciembre…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-Guillermo-Garc%C3%ADa.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-10T08:40:20.164Z",
@@ -765,10 +779,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/ecos-del-sur-mario-wellmann-convierte-recuerdos-centro-sur-chileno-viaje-musical.html",
-   "titulo": "“Ecos del Sur”: Mario Wellmann convierte los recuerdos del centro-sur chileno en un viaje musical",
-   "resumen": "El guitarrista penquista, radicado en Nueva York, acaba de publicar su primer álbum solista, un trabajo de cinco composiciones y cinco interludios que recorre paisajes y memorias personales a través del jazz contemporáneo. Entre el 16 y 17 de diciembre…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-Guillermo-Garc%C3%ADa.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/comala-nuevo-sencillo-banda-penquista-sotavento.html",
+   "titulo": "“Comala” se inscribe como el nuevo sencillo de la banda penquista Sotavento",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Torrencial-Distro.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-10T08:40:20.164Z",
