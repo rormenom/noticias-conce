@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T10:40:21.457Z",
+ "generado": "2026-12-10T10:50:25.327Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 162,
-    "leidas": 68,
+    "enlaces": 160,
+    "leidas": 67,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 2,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/investigan-como-femicidio-el-asesinato-de-una-joven-de-22-anos-baleada-frente-a-su-casa-en-lota",
+   "titulo": "Investigan como femicidio el asesinato de una joven de 22 años baleada frente a su casa en Lota",
+   "resumen": "Una mujer de 22 años fue asesinada la tarde del miércoles 9 de diciembre en Lota, región del Bío Bío, tras recibir un disparo en el cuello. Su cuerpo fue encontrado en el frontis de su casa, en calle Ferrocarril, del sector Las Vertientes. La Fiscalía…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/03/femicidio-frustrado-casablanca.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T10:50:25.327Z",
+   "visto": "2026-12-10T10:50:25.327Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/10/nuevo-ministro-de-vivienda-visitaria-penco-este-viernes-tras-la-salida-de-ivan-poduje",
    "titulo": "Nuevo ministro de Vivienda visitaría Penco este viernes tras la salida de Iván Poduje",
@@ -1517,20 +1531,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/profesor-mulchen-global-teacher-prize.html",
-   "titulo": "Entre los 50 mejores del mundo: profesor de Mulchén es nominado al Global Teacher Prize 2027",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/17161D524C43456D14160F55534940781F151718524342741111-2000x1125.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-08T14:40:21.742Z",
-   "visto": "2026-12-08T14:40:21.742Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
