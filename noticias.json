@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T21:20:21.070Z",
+ "generado": "2026-12-10T21:30:26.383Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
-    "leidas": 61,
+    "enlaces": 149,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/registro-civil-confirma-que-cedulas-halladas-en-concepcion-fueron-robadas-en-los-angeles-en-2024",
+   "titulo": "Registro Civil vincula cédulas encontradas en Concepción con un robo ocurrido en Los Ángeles en 2024",
+   "resumen": "El Servicio de Registro Civil e Identificación explicó que las más de 1.200 cédulas de identidad y cerca de 100 pasaportes hallados en la vía pública en Concepción fueron robados en 2024 desde su oficina de Los Ángeles, en la región del Bío Bío. En una…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-84.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T21:30:26.383Z",
+   "visto": "2026-12-10T21:30:26.383Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/municipio-proyecto-juegos-inclusivos-parque-ecuador.html",
    "titulo": "Tras reclamo por retiro de columpios inclusivos: municipio penquista explica deterioro y anuncia proyecto para 2027",
@@ -1532,20 +1546,6 @@
    "titulo": "Industria metalúrgica metalmecánica crece 3,8% en octubre y rompe nueve meses de caídas",
    "resumen": "El presidente del gremio, Fernando García, sostuvo que el resultado es una señal alentadora, pero advirtió que no debe confundirse un buen registro mensual con una recuperación estructural.",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/Asimet-..jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T16:10:22.304Z",
-   "visto": "2026-12-09T16:10:22.304Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/09/subsidio-electrico-biobio-apertura-postulaciones.html",
-   "titulo": "Subsidio Eléctrico abre sexta convocatoria tras beneficiar a más de 208 mil hogares en Biobío",
-   "resumen": "Entre el 7 y el 23 de diciembre estarán abiertas las postulaciones a la sexta convocatoria del beneficio, que permitirá a hogares vulnerables y familias con personas electrodependientes acceder a descuentos en sus cuentas de luz durante el primer semestre de…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/12.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-09T16:10:22.304Z",
