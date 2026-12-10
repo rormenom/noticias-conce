@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T08:50:22.169Z",
+ "generado": "2026-12-10T09:00:28.654Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 31,
+    "enlaces": 32,
     "leidas": 7,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,35 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/fiscalia-por-alcalde-de-coronel-y-contrato-simulado-con-su-padre-su-fin-era-perjudicar-al-estado",
+   "titulo": "Fiscalía acusa al alcalde de Coronel de simular un contrato con su padre para perjudicar al Estado",
+   "resumen": "El Ministerio Público explicó los motivos de la formalización que deberá enfrentar el alcalde de Coronel, Boris Chamorro, por el presunto delito de contrato simulado. La investigación apunta a que transfirió su vehículo a su padre, pese a que un tribunal…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/archiv-a-1-por-fiscalia-por-alcalde-de-coronel-y-contrato-simulado-con-su-padre-su-fin-era-perjudicar-al-estado.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T09:00:28.654Z",
+   "visto": "2026-12-10T09:00:28.654Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/dejan-en-libertad-a-marcelo-bekcer-el-estafador-de-tinder-en-causa-que-involucra-50-millones",
+   "titulo": "Liberan a Marcelo Becker, conocido como el «estafador de Tinder», en causa por $50 millones",
+   "resumen": "Marcelo Becker quedó en libertad tras ser formalizado por giro doloso de cheque, luego de que el Cuarto Juzgado de Garantía de Santiago le impusiera las medidas cautelares de firma quincenal y arraigo nacional. Por su parte, la defensa del llamado “estafador…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-75.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T09:00:28.654Z",
+   "visto": "2026-12-10T09:00:28.654Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/10/mujeres-indigenas-empleo-biobio.html",
    "titulo": "Discriminación y precariedad: las dificultades laborales de las mujeres indígenas en Biobío",
@@ -1574,20 +1603,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/caso-convenios-y-reprogramacion-de-audiencias-justicia-tambien-aplaza-la-arista-fundacion-bonhomia.shtml",
-   "titulo": "Caso Convenios y reprogramación de audiencias: justicia también aplaza la arista Fundación Bonhomía",
-   "resumen": "En el marco de lo que ha sido la tónica en las causas por delitos económicos y corrupción en la...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7045904-archiv-ig-por-caso-convenios-y-reprogramacion-de-audiencias-justicia-tambien-aplaza-la-arista-fundacion-bonhomia.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-08T00:13:30.000Z",
-   "visto": "2026-12-08T00:20:20.947Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/07/mascota-juegos-mundiales-olimpiadas-especiales.html",
    "titulo": "Cuatro son del Biobío: inician votaciones para la mascota oficial de los Juegos Mundiales de Olimpiadas Especiales Santiago 2027",
    "resumen": "El público podrá votar por su candidata favorita en santiago2027.org hasta el 17 de diciembre, y el diseño ganador será anunciado en enero de 2027.",
@@ -1599,20 +1614,6 @@
    "cats": [
     "deportes",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/incertidumbre-entre-afectados-por-socavon-en-arauco-ante-salida-de-poduje-temen-retrasos-en-las-obras.shtml",
-   "titulo": "Incertidumbre entre afectados por socavón en Arauco ante salida de Poduje: temen retrasos en las obras",
-   "resumen": "La salida de Iván Poduje del Ministerio de Vivienda y Urbanismo (Minvu) generó preocupación entre las 310 familias del sector...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7045878-foto-contexto-nota-bbcl-63.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-07T22:19:15.000Z",
-   "visto": "2026-12-07T22:20:19.521Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
