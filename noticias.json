@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T11:30:26.294Z",
+ "generado": "2026-12-10T11:40:20.884Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 161,
-    "leidas": 68,
+    "enlaces": 159,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 2,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -404,6 +404,20 @@
    "fuenteId": "conquistador",
    "fecha": "2026-12-10T07:00:35.000Z",
    "visto": "2026-12-10T11:30:26.294Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/10/realizan-reapertura-parcial-de-plaza-peru-de-concepcion-obras-de-mejora-alcanzan-un-75-de-avance/",
+   "titulo": "Realizan reapertura parcial de Plaza Perú de Concepción: obras de mejora alcanzan un 75% de avance",
+   "resumen": "Luego de varios meses de incertidumbre, la Municipalidad de Concepción realizó la reapertura parcial de Plaza Perú. Y es que si bien, aún no están terminadas las obras en su totalidad, los trabajos alcanzan un 75%, en áreas como renovación de baldosas,…",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/reapertura-temporal-plaza-peru-ccp-768x445.png",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-10T06:28:13.000Z",
+   "visto": "2026-12-10T11:40:20.884Z",
    "cats": [
     "regional"
    ],
