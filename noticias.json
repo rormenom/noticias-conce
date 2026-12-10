@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T10:30:29.339Z",
+ "generado": "2026-12-10T10:40:21.457Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 161,
-    "leidas": 67,
+    "enlaces": 162,
+    "leidas": 68,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,42 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 3,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/nuevo-ministro-de-vivienda-visitaria-penco-este-viernes-tras-la-salida-de-ivan-poduje",
+   "titulo": "Nuevo ministro de Vivienda visitaría Penco este viernes tras la salida de Iván Poduje",
+   "resumen": "El nuevo ministro de Vivienda y Urbanismo, Guillermo Rolando, llegaría a Penco a más tardar este viernes 11 de diciembre, según confirmó el alcalde de la comuna, Rodrigo Vera. La visita busca dar certezas sobre la reconstrucción tras los incendios y mantener…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/GUILLERMO-ROLANDO-IVAN-PODUJE.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T10:40:21.457Z",
+   "visto": "2026-12-10T10:40:21.457Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/obras-del-eje-colon-y-los-puentes-perales-y-esmeralda-se-retomarian-recien-en-agosto-de-2027",
+   "titulo": "Obras del eje Colón y los puentes Perales y Esmeralda se retomarían recién en agosto de 2027",
+   "resumen": "Los trabajos del eje Colón y del puente Perales, en Talcahuano, y del puente Esmeralda, en Concepción, se retomarían recién en agosto de 2027, en el mejor de los casos. La causa es que la Contraloría detectó deficiencias en las bases de licitación, el…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/01/PUENTE-PERALES.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T10:40:21.457Z",
+   "visto": "2026-12-10T10:40:21.457Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/10/parlamentarios-del-bio-bio-piden-al-nuevo-ministro-de-vivienda-destrabar-obras-y-reconstruccion",
    "titulo": "Parlamentarios del Bío Bío piden al nuevo ministro de Vivienda destrabar obras y reconstrucción",
@@ -164,6 +193,20 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-10T09:00:28.654Z",
    "visto": "2026-12-10T09:00:28.654Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/10/recibio-mas-de-20-tiros-indagan-homicidio-de-ciudadano-venezolano-en-los-angeles.shtml",
+   "titulo": "Recibió más de 20 tiros: indagan homicidio de ciudadano venezolano en Los Ángeles",
+   "resumen": "Continúan las diligencias para esclarecer el crimen de un ciudadano venezolano, ocurrido la noche del martes en Los Ángeles, ...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7048221-cntxt-pdi-por-recibio-mas-de-20-tiros-indagan-homicidio-de-ciudadano-venezolano-en-los-angeles.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-10T08:55:46.000Z",
+   "visto": "2026-12-10T10:40:21.457Z",
    "cats": [
     "regional"
    ],
@@ -1503,34 +1546,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/chivilingo-homicidio-arma-de-fuego.html",
-   "titulo": "Chivilingo: hombre de 18 años fue asesinado con arma de fuego",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/IMG_7451.JPG.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-08T13:50:22.158Z",
-   "visto": "2026-12-08T13:50:22.158Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/08/subsidio-arreglos-hogar-postulacion.html",
-   "titulo": "“Tu Casa a tu Pinta 2.0”: este miércoles vence plazo para postular a subsidio de arreglos del hogar",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/07/pag-4-entrega-de-casas-en-Hualqui-foto-isidoro-e1783646235176.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-08T13:10:21.234Z",
-   "visto": "2026-12-08T13:10:21.234Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
