@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T13:20:39.977Z",
+ "generado": "2026-12-10T13:30:28.426Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
+    "enlaces": 157,
     "leidas": 66,
     "errores": 0,
     "robots": 0
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 4,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -1032,6 +1032,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/cerro-la-virgen-concepcion-inmaculada-comercio.html",
+   "titulo": "Cerca de 16 mil feligreses acudieron a la celebración de la Inmaculada Concepción",
+   "resumen": "Una multitudinaria visita tuvo el Cerro La Virgen, tradicional espacio penquista dedicado a la oración, en particular el 8 de diciembre. Entre los asistentes destacó la incomodidad por el comercio asociado.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-comercio-ambulante-d%C3%ADa-de-la-inmaculada-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T15:00:00.000Z",
+   "visto": "2026-12-10T13:30:28.426Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.canal9.cl/episodios/2026/12/09/rodilla-en-el-cuello-y-golpes-de-puno-acusan-a-dos-carabineros-por-golpiza-a-conductor-en-concepcion",
    "titulo": "Acusan a dos carabineros de agredir a un conductor con golpes y una rodilla en el cuello en Concepción",
    "resumen": "Dos funcionarios de Carabineros de la Primera Comisaría de Concepción, cumplen arresto domiciliario total como imputados por agredir a un hombre. Una cámara de vigilancia captó el episodio en pleno centro de la ciudad. La situación tuvo lugar durante la…",
@@ -1474,20 +1488,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/recibio-mas-de-20-tiros-indagan-homicidio-de-ciudadano-venezolano-en-los-angeles.shtml",
-   "titulo": "Recibió más de 20 tiros: indagan homicidio de ciudadano venezolano en Los Ángeles",
-   "resumen": "Continúan las diligencias para esclarecer el crimen de un ciudadano venezolano, ocurrido la noche del martes en Los Ángeles, ...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7048221-cntxt-pdi-por-recibio-mas-de-20-tiros-indagan-homicidio-de-ciudadano-venezolano-en-los-angeles.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-09T08:55:46.000Z",
-   "visto": "2026-12-10T03:50:20.646Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
