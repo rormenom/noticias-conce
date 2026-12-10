@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T15:30:26.288Z",
+ "generado": "2026-12-10T15:50:29.482Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
+    "enlaces": 155,
     "leidas": 65,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/conoce-los-principales-panoramas-culturales-para-los-proximos-dias-en-el-gran-concepcion.html",
+   "titulo": "Conoce los principales panoramas culturales para los próximos días en el Gran Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Ciclo-de-cine-alem%C3%A1n-en-TBB-exhibir%C3%A1-%E2%80%9CCleo%E2%80%9D.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T15:50:29.482Z",
+   "visto": "2026-12-10T15:50:29.482Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/10/rachas-de-hasta-80-km-h-emiten-alerta-por-vientos-para-cuatro-regiones-de-la-zona-central",
    "titulo": "Alertan por vientos de hasta 80 km/h en cuatro regiones de la zona central",
