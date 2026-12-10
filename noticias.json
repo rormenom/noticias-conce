@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T16:00:33.131Z",
+ "generado": "2026-12-10T16:20:27.001Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/10/caszely-alta-medica-descompensacion-chillan.html",
+   "titulo": "Después de susto en Chillán: Caszely recibe el alta y retoma con normalidad su estadía tras sufrir descompensación",
+   "resumen": "Según confirmaron fuentes locales, el exdelantero ya abandonó el recinto asistencial y retomó sus actividades habituales en su hotel.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/caszely-alta-medica-descompensacion-chillan-1-e1796918857197.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T16:20:27.001Z",
+   "visto": "2026-12-10T16:20:27.001Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/10/pago-electronico-seremi-de-transportes-analiza-extender-marcha-blanca-en-buses-por-fallas-tecnicas",
    "titulo": "Pago electrónico: seremi de transportes analiza extender marcha blanca en buses por fallas técnicas",
@@ -1635,20 +1649,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/09/leones-elimino-a-udec-damas-y-los-hombres-van-por-la-revancha.html",
-   "titulo": "Leones eliminó a UdeC damas y los hombres van por la revancha",
-   "resumen": "Equipo de Nicolás Altalef perdió el tercer partido por un 64-67 que se definió por detalles y ahora es turno de los varones, que deben ganar en la Casa del Deporte para mantenerse con vida en semifinales.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-20.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T08:40:21.153Z",
-   "visto": "2026-12-09T08:40:21.153Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/09/puente-ferroviario-expresidente-sebastian-pinera.html",
    "titulo": "Puente Ferroviario: propuesta para nombrarlo en honor a Sebastián Piñera suma respaldo político",
    "resumen": "El gobernador Sergio Giacaman retomó las gestiones para homenajear al fallecido expresidente. La propuesta suma apoyos, aunque también plantean abrir la decisión a la ciudadanía.",
@@ -1682,6 +1682,20 @@
    "titulo": "Vozinha y “Mono” Sánchez dejaron a Araya sin trofeo en la Gala Crack",
    "resumen": "",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-19.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T08:40:21.153Z",
+   "visto": "2026-12-09T08:40:21.153Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/09/leones-elimino-a-udec-damas-y-los-hombres-van-por-la-revancha.html",
+   "titulo": "Leones eliminó a UdeC damas y los hombres van por la revancha",
+   "resumen": "Equipo de Nicolás Altalef perdió el tercer partido por un 64-67 que se definió por detalles y ahora es turno de los varones, que deben ganar en la Casa del Deporte para mantenerse con vida en semifinales.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-20.png",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-09T08:40:21.153Z",
