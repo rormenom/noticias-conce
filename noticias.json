@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T16:20:27.001Z",
+ "generado": "2026-12-10T16:30:33.776Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
+    "enlaces": 155,
     "leidas": 65,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/llaman-a-personas-mayores-del-biobio-a-solicitar-exencion-de-contribuciones-antes-del-31-de-este-mes.html",
+   "titulo": "Llaman a personas mayores del Biobío a solicitar exención de contribuciones antes del 31 de este mes",
+   "resumen": "Beneficio permitirá a personas de 65 años o más quedar exentas del pago de contribuciones por su vivienda principal desde 2027.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-14-pago-de-contribuciones-edificios-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T16:30:33.776Z",
+   "visto": "2026-12-10T16:30:33.776Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/10/caszely-alta-medica-descompensacion-chillan.html",
    "titulo": "Después de susto en Chillán: Caszely recibe el alta y retoma con normalidad su estadía tras sufrir descompensación",
@@ -1483,20 +1497,6 @@
    "visto": "2026-12-09T14:00:35.369Z",
    "cats": [
     "tecnologia",
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/colegios-concepcion-potencia-la-ensenanza-del-ingles-en-estudiantes-desde-la-educacion-parvularia.shtml",
-   "titulo": "Colegios Concepción potencia la enseñanza del inglés en estudiantes desde la educación parvularia",
-   "resumen": "Con un programa de inglés intensivo que comienza en educación parvularia, Colegios Concepción busca desarrollar habilidades comunicativas y preparar a...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7046981-colegios-concepcion.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-09T13:41:48.000Z",
-   "visto": "2026-12-09T13:50:20.960Z",
-   "cats": [
     "regional"
    ],
    "local": true
