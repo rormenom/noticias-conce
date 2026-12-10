@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T03:50:20.646Z",
+ "generado": "2026-12-10T08:40:20.164Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 63,
+    "enlaces": 159,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,125 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 7,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/10/mujeres-indigenas-empleo-biobio.html",
+   "titulo": "Discriminación y precariedad: las dificultades laborales de las mujeres indígenas en Biobío",
+   "resumen": "Especialistas apuntan a la ruralidad, la discriminación y la baja escolaridad como barreras.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-mujer-indigena-foto-gobierno-de-chile.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T08:40:20.164Z",
+   "visto": "2026-12-10T08:40:20.164Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/plaza-peru-concepcion-proteccion-ocho-arboles.html",
+   "titulo": "Reciente apertura: ocho árboles de Plaza Perú serán resguardados del relleno de jardineras",
+   "resumen": "Especialistas cuestionan el contacto de tierra con los troncos de ejemplares que tendrían entre 40 y 55 años. Desde el municipio explicaron que instalaron estructuras de protección para resguardar su aireación.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-foto-portada-principal-plaza-peru-foto-isidro.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T08:40:20.164Z",
+   "visto": "2026-12-10T08:40:20.164Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/10/once-ideal-con-los-mejores-de-la-region-esta-temporada.html",
+   "titulo": "Once Ideal con los mejores de la región esta temporada",
+   "resumen": "Deportes Concepción es el que más aporta a este equipo ficticio con dibujo de 4-3-3 y tres goleadores fuertes arriba. También elegimos al Mejor Jugador Joven y Técnico del Año en un 2026 de dispares resultados.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-Christian-Bravo-arquero-Huachipato-foto-cedida-Huachipato.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T08:40:20.164Z",
+   "visto": "2026-12-10T08:40:20.164Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/10/anef-dudas-indicador-genero-ejecutivo.html",
+   "titulo": "ANEF acusa escaso diálogo del Ejecutivo ante dudas por continuidad del indicador de género",
+   "resumen": "La eventual revisión de los PMG para 2027 puso en discusión el alcance de los compromisos de género en el Estado. Recientes declaraciones de la ministra Judith Marín contrastaron con lo informado por DIPRES la semana pasada.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/mujer-funconario.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T08:40:20.164Z",
+   "visto": "2026-12-10T08:40:20.164Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/ecos-del-sur-mario-wellmann-convierte-recuerdos-centro-sur-chileno-viaje-musical.html",
+   "titulo": "“Ecos del Sur”: Mario Wellmann convierte los recuerdos del centro-sur chileno en un viaje musical",
+   "resumen": "El guitarrista penquista, radicado en Nueva York, acaba de publicar su primer álbum solista, un trabajo de cinco composiciones y cinco interludios que recorre paisajes y memorias personales a través del jazz contemporáneo. Entre el 16 y 17 de diciembre…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-Guillermo-Garc%C3%ADa.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T08:40:20.164Z",
+   "visto": "2026-12-10T08:40:20.164Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/10/cuando-el-embarazo-no-llega-ciencia-local-busca-revelar-claves-biologicas-de-la-fertilidad.html",
+   "titulo": "Cuando el embarazo no llega: ciencia local busca revelar claves biológicas de la fertilidad",
+   "resumen": "Investigadores de Melisa Institute crearon plataforma para estudiar procesos a nivel molecular en el ciclo menstrual y responder interrogantes sobre la fecundidad.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-embarazo-foto-freepik.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T08:40:20.164Z",
+   "visto": "2026-12-10T08:40:20.164Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/10/chile-aprende-ia-plan-gratuito-busca-ensenar-a-200-mil-personas-a-usar-la-inteligencia-artificial.html",
+   "titulo": "Chile aprende IA: plan gratuito busca enseñar a 200 mil personas  a usar la inteligencia artificial",
+   "resumen": "Iniciativa es impartida en una alianza entre el Ministerio de CTCI y la academia.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/breve.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T08:40:20.164Z",
+   "visto": "2026-12-10T08:40:20.164Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/comala-nuevo-sencillo-banda-penquista-sotavento.html",
+   "titulo": "“Comala” se inscribe como el nuevo sencillo de la banda penquista Sotavento",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Torrencial-Distro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T08:40:20.164Z",
+   "visto": "2026-12-10T08:40:20.164Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/planetario-de-la-ubb-abrira-sus-puertas-en-marzo-y-sera-uno-de-los-mas-modernos-de-sudamerica/",
    "titulo": "Planetario de la UBB abrirá sus puertas en marzo y será uno de los más modernos de Sudamérica",
@@ -239,20 +351,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/09/ingreso-especial-deportistas-udec-admision-2027.html",
-   "titulo": "Un reconocimiento a su talento y esfuerzo deportivo: los accesos especiales y apoyos que ofrece la UdeC",
-   "resumen": "De cara al proceso de Admisión 2027, la Universidad de Concepción dispone de cupos para deportistas de alto rendimiento y destacadas/os, ofreciendo además reducción de carga académica y facilidades evaluativas para compatibilizar los estudios con la…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/beca-deportiva-e1796847502812.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T20:30:25.812Z",
-   "visto": "2026-12-09T20:30:25.812Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/realizan-labores-preventivas-de-incendios-forestales-en-cerro-cementerio-de-mulchen.html",
    "titulo": "Realizan labores preventivas de incendios forestales en Cerro Cementerio de Mulchén",
    "resumen": "",
@@ -263,6 +361,20 @@
    "visto": "2026-12-09T20:30:25.812Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/09/ingreso-especial-deportistas-udec-admision-2027.html",
+   "titulo": "Un reconocimiento a su talento y esfuerzo deportivo: los accesos especiales y apoyos que ofrece la UdeC",
+   "resumen": "De cara al proceso de Admisión 2027, la Universidad de Concepción dispone de cupos para deportistas de alto rendimiento y destacadas/os, ofreciendo además reducción de carga académica y facilidades evaluativas para compatibilizar los estudios con la…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/beca-deportiva-e1796847502812.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T20:30:25.812Z",
+   "visto": "2026-12-09T20:30:25.812Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
@@ -1050,6 +1162,48 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/09/leones-elimino-a-udec-damas-y-los-hombres-van-por-la-revancha.html",
+   "titulo": "Leones eliminó a UdeC damas y los hombres van por la revancha",
+   "resumen": "Equipo de Nicolás Altalef perdió el tercer partido por un 64-67 que se definió por detalles y ahora es turno de los varones, que deben ganar en la Casa del Deporte para mantenerse con vida en semifinales.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-20.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T08:40:21.153Z",
+   "visto": "2026-12-09T08:40:21.153Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/cerro-la-virgen-concepcion-inmaculada-comercio.html",
+   "titulo": "Cerca de 16 mil feligreses acudieron a la celebración de la Inmaculada Concepción",
+   "resumen": "Una multitudinaria visita tuvo el Cerro La Virgen, tradicional espacio penquista dedicado a la oración, en particular el 8 de diciembre. Entre los asistentes destacó la incomodidad por el comercio asociado.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-comercio-ambulante-d%C3%ADa-de-la-inmaculada-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T08:40:21.153Z",
+   "visto": "2026-12-09T08:40:21.153Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/09/puente-ferroviario-expresidente-sebastian-pinera.html",
+   "titulo": "Puente Ferroviario: propuesta para nombrarlo en honor a Sebastián Piñera suma respaldo político",
+   "resumen": "El gobernador Sergio Giacaman retomó las gestiones para homenajear al fallecido expresidente. La propuesta suma apoyos, aunque también plantean abrir la decisión a la ciudadanía.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/puente-ferroviario.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T08:40:21.153Z",
+   "visto": "2026-12-09T08:40:21.153Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/09/emprendedora-concepcion-artesania-alpaca-milan.html",
    "titulo": "La médico que lleva el tejido artesanal en alpaca a las pasarelas de la alta costura internacional",
    "resumen": "Lorena Salazar aprendió a tejer a los cinco años observando a las mujeres de su hogar. Hoy, sin apoyo estatal ni privado, prepara su debut en la semana de la moda italiana para febrero de 2027 con su marca Kuy-kuy.",
@@ -1079,10 +1233,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/09/biobio-tendra-primera-noche-de-todas-las-artes-actividades-gratuitas-distintos-espacios-culturales.html",
-   "titulo": "Biobío tendrá su primera Noche de Todas las Artes con actividades gratuitas en distintos espacios culturales",
-   "resumen": "La jornada reunirá diversas disciplinas en torno a una programación que tendrá su principal punto de encuentro frente a la Pinacoteca UdeC, con una feria de 24 stands, espectáculos y una intervención audiovisual. Actividades gratuitas y abiertas a toda la…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Actos-Sinest%C3%A9sicos.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/09/obra-amor-en-lota-tendra-funcion-manana-en-sala-independiente.html",
+   "titulo": "Obra “Amor en Lota” tendrá función mañana en Sala Independiente",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Disperso-Teatro.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-09T08:40:21.153Z",
@@ -1093,52 +1247,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/09/puente-ferroviario-expresidente-sebastian-pinera.html",
-   "titulo": "Puente Ferroviario: propuesta para nombrarlo en honor a Sebastián Piñera suma respaldo político",
-   "resumen": "El gobernador Sergio Giacaman retomó las gestiones para homenajear al fallecido expresidente. La propuesta suma apoyos, aunque también plantean abrir la decisión a la ciudadanía.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/puente-ferroviario.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T08:40:21.153Z",
-   "visto": "2026-12-09T08:40:21.153Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/cerro-la-virgen-concepcion-inmaculada-comercio.html",
-   "titulo": "Cerca de 16 mil feligreses acudieron a la celebración de la Inmaculada Concepción",
-   "resumen": "Una multitudinaria visita tuvo el Cerro La Virgen, tradicional espacio penquista dedicado a la oración, en particular el 8 de diciembre. Entre los asistentes destacó la incomodidad por el comercio asociado.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-comercio-ambulante-d%C3%ADa-de-la-inmaculada-foto-carolina.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T08:40:21.153Z",
-   "visto": "2026-12-09T08:40:21.153Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/09/leones-elimino-a-udec-damas-y-los-hombres-van-por-la-revancha.html",
-   "titulo": "Leones eliminó a UdeC damas y los hombres van por la revancha",
-   "resumen": "Equipo de Nicolás Altalef perdió el tercer partido por un 64-67 que se definió por detalles y ahora es turno de los varones, que deben ganar en la Casa del Deporte para mantenerse con vida en semifinales.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-20.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T08:40:21.153Z",
-   "visto": "2026-12-09T08:40:21.153Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/09/obra-amor-en-lota-tendra-funcion-manana-en-sala-independiente.html",
-   "titulo": "Obra “Amor en Lota” tendrá función mañana en Sala Independiente",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Disperso-Teatro.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/09/biobio-tendra-primera-noche-de-todas-las-artes-actividades-gratuitas-distintos-espacios-culturales.html",
+   "titulo": "Biobío tendrá su primera Noche de Todas las Artes con actividades gratuitas en distintos espacios culturales",
+   "resumen": "La jornada reunirá diversas disciplinas en torno a una programación que tendrá su principal punto de encuentro frente a la Pinacoteca UdeC, con una feria de 24 stands, espectáculos y una intervención audiovisual. Actividades gratuitas y abiertas a toda la…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Actos-Sinest%C3%A9sicos.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-09T08:40:21.153Z",
@@ -1505,34 +1617,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/07/cinco-toneladas-basura-carnaval-talcahuano.html",
-   "titulo": "Casi cinco toneladas de basura dejó el cierre del Carnaval de Talcahuano 2026 en las calles de la comuna",
-   "resumen": "El operativo de limpieza de la Dirección de Aseo y Ornato comenzó a las 07:00 horas de este lunes y se extendió por cuatro horas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/casi-cinco-toneladas-basura-carnaval-talcahuano.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T21:50:23.231Z",
-   "visto": "2026-12-07T21:50:23.231Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/07/comites-de-vivienda-de-penco-y-talcahuano-lamentan-salida-de-poduje-y-esperan-que-se-cumplan-promesas",
-   "titulo": "Comités habitacionales de Penco y Talcahuano lamentan la salida de Poduje y piden cumplir los compromisos",
-   "resumen": "Representantes de comités habitacionales de Penco y Talcahuano expresaron su pesar por la salida de Iván Poduje del Ministerio de Vivienda y Urbanismo (Minvu), tras los compromisos que el exsecretario de Estado asumió con ambas comunidades. No obstante,…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-60.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-07T21:20:20.339Z",
-   "visto": "2026-12-07T21:20:20.339Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/07/lebu-state-of-mind-nuevo-ep-jambo-huracanboy-y-jotahbeats.html",
    "titulo": "“Lebu State Of Mind”: el nuevo EP de Jambo Huracanboy y Jotahbeats",
    "resumen": "El músico lebulense se une al productor de Tomé, para presentar cuatro canciones que abordan distintos matices del rap actual. Lanzamiento que viene acompañado del videoclip del sencillo \"Truman Show\".",
@@ -1694,10 +1778,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/07/referentes-femeninos-y-experiencias-cientificas-inspiran-a-acortar-brechas-de-genero-en-estudiantes-de-educacion-media.html",
-   "titulo": "Referentes femeninos y experiencias científicas inspiran a acortar brechas de género en estudiantes de educación media",
-   "resumen": "La actividad reunió a destacadas académicas y referentes del mundo científico, quienes compartieron sus experiencias y trayectorias para motivar a las nuevas generaciones a explorar carreras del área de las ciencias, tecnología, ingeniería y matemática.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-Referentes-femeninos-y-experiencias-cient%C3%ADficas-inspiran-a-estudiantes-de-educaci%C3%B3n-media-foto-Esteban-Paredes-Drake-DirCom-UdeC.jpg",
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/07/alcalinizacion-oceanica-investigadores-advierten-sobre-la-necesidad-de-evaluar-sus-riesgos-ambientales.html",
+   "titulo": "Alcalinización oceánica: investigadores advierten sobre la necesidad de evaluar sus riesgos ambientales",
+   "resumen": "Académicos de la Universidad de Concepción plantean que las tecnologías destinadas a aumentar la capacidad del océano para absorber CO₂ requieren experimentación progresiva, monitoreo independiente y evidencia sobre sus efectos en los ecosistemas marinos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-Alcalinizaci%C3%B3n-oce%C3%A1nica-foto-archivo.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-07T08:40:20.980Z",
@@ -1708,10 +1792,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/07/alcalinizacion-oceanica-investigadores-advierten-sobre-la-necesidad-de-evaluar-sus-riesgos-ambientales.html",
-   "titulo": "Alcalinización oceánica: investigadores advierten sobre la necesidad de evaluar sus riesgos ambientales",
-   "resumen": "Académicos de la Universidad de Concepción plantean que las tecnologías destinadas a aumentar la capacidad del océano para absorber CO₂ requieren experimentación progresiva, monitoreo independiente y evidencia sobre sus efectos en los ecosistemas marinos.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-Alcalinizaci%C3%B3n-oce%C3%A1nica-foto-archivo.jpg",
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/07/referentes-femeninos-y-experiencias-cientificas-inspiran-a-acortar-brechas-de-genero-en-estudiantes-de-educacion-media.html",
+   "titulo": "Referentes femeninos y experiencias científicas inspiran a acortar brechas de género en estudiantes de educación media",
+   "resumen": "La actividad reunió a destacadas académicas y referentes del mundo científico, quienes compartieron sus experiencias y trayectorias para motivar a las nuevas generaciones a explorar carreras del área de las ciencias, tecnología, ingeniería y matemática.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-Referentes-femeninos-y-experiencias-cient%C3%ADficas-inspiran-a-estudiantes-de-educaci%C3%B3n-media-foto-Esteban-Paredes-Drake-DirCom-UdeC.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-07T08:40:20.980Z",
@@ -2174,105 +2258,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-05T09:20:19.907Z",
    "visto": "2026-12-05T09:20:19.907Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/05/la-esquina-rosada-reunira-hoy-a-destacados-proyectos-de-la-musica-actual-nacional-y-local.html",
-   "titulo": "La Esquina Rosada reunirá hoy a destacados proyectos de la música actual nacional y local",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cr%C3%A9dito-Ministerio-de-las-Culturas.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T08:40:18.161Z",
-   "visto": "2026-12-05T08:40:18.161Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/05/appes-chile-crisis-financiera-cuota-jurel-biobio.html",
-   "titulo": "Pymes pesqueras del Biobío acusan crisis financiera por baja captura de jurel y piden apoyo al Gobierno",
-   "resumen": "Diez plantas procesadoras comprometieron más de $1.800 millones en subastas para consumo humano, pero afirman que solo accedieron a menos del 10 % de la cuota.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-02-at-16.17.43-2.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T08:40:18.161Z",
-   "visto": "2026-12-05T08:40:18.161Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/05/grau-sindicatos-criticas-plan-fortalecimiento-industrial.html",
-   "titulo": "Sector sindical se suma a críticas de exministro Grau al tratamiento del Plan de Fortalecimiento Industrial",
-   "resumen": "Dirigentes del Biobío cuestionaron la falta de continuidad de la iniciativa. Por otro lado, llamaron a dejar atrás las disputas políticas en pos de concretar inversiones y recuperar el empleo regional.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/siderurgica-huachipato.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T08:40:18.161Z",
-   "visto": "2026-12-05T08:40:18.161Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/05/d-camara-despedira-temporada-2026-encuentro-cuerdas-y-percusion-contrapulso.html",
-   "titulo": "D-Cámara despedirá temporada 2026 con el encuentro de cuerdas y percusión “Contrapulso”",
-   "resumen": "El último concierto de cámara del año reunirá a músicos de la Orquesta Sinfónica UdeC y estudiantes del Conservatorio Laurencia Contreras, en un programa que incluye el estreno de una obra del compositor chileno Fernando García y de Víctor Jara. Entradas en…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Corcudec.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T08:40:18.161Z",
-   "visto": "2026-12-05T08:40:18.161Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/concepcion-y-san-pedro-seran-sede-de-masivas-corridas-este-fin-de-semana.html",
-   "titulo": "Concepción y San Pedro serán sede de masivas corridas este fin de semana",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-vuelta-al-biobio-foto-sidoro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T08:40:18.161Z",
-   "visto": "2026-12-05T08:40:18.161Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/basquetbol-formativo-udec-en-lo-mas-alto-de-la-liga-promesas.html",
-   "titulo": "Básquetbol formativo UdeC en lo más alto de la Liga Promesas",
-   "resumen": "Tradicional torneo formativo de la zona se juega en tres series y ya definió sus campeones en el masculino. Campanil levantó el título en la Sub 15 y fue el mejor en la sumatoria general.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/sub-15-UdeC.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T08:40:18.161Z",
-   "visto": "2026-12-05T08:40:18.161Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/05/sudamericana-o-nada-el-leon-define-todo-en-casa-de-limache.html",
-   "titulo": "Sudamericana o nada: el “León” define todo en casa de Limache",
-   "resumen": "D. Concepción necesita ganar como visita y esperar algunos resultados para intentar meterse entre los 7 primeros del campeonato. Paralelamente, Huachipato podría darle una mano ante Ñublense.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-deportes-concepcion-vs-deportes-limache-foto-cedida.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T08:40:18.161Z",
-   "visto": "2026-12-05T08:40:18.161Z",
    "cats": [
     "deportes"
    ],
