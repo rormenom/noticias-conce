@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T18:10:21.088Z",
+ "generado": "2026-12-10T18:20:23.979Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
-    "leidas": 66,
+    "enlaces": 151,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/cedulas-pasaportes-abandonados-concepcion-robo-registro-civil.html",
+   "titulo": "Cédulas y pasaportes abandonados en Concepción provienen de robo efectuado en 2024",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/cedulas-pasaportes-abandonados-.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T18:20:23.979Z",
+   "visto": "2026-12-10T18:20:23.979Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/10/ante-fallas-evaluan-extender-marcha-blanca-de-pago-electronico-en-micros-del-gran-concepcion.shtml",
    "titulo": "Ante fallas: Evalúan extender marcha blanca de pago electrónico en micros del Gran Concepción",
@@ -177,6 +191,20 @@
    "visto": "2026-12-10T15:50:29.482Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/10/familias-de-cabrero-y-monte-aguila-recibieron-implementacion-y-mejoras-en-sus-viviendas-gracias-al-programa-habitabilidad/",
+   "titulo": "Familias de Cabrero y Monte Águila recibieron implementación y mejoras en sus viviendas gracias al Programa Habitabilidad",
+   "resumen": "Con inversión superior a $50 millones.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/seremi-mideso-cabrero--768x505.jpeg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-10T15:43:28.000Z",
+   "visto": "2026-12-10T18:20:23.979Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -992,20 +1020,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/realizan-labores-preventivas-de-incendios-forestales-en-cerro-cementerio-de-mulchen.html",
-   "titulo": "Realizan labores preventivas de incendios forestales en Cerro Cementerio de Mulchén",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/limpieza.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T20:30:25.812Z",
-   "visto": "2026-12-09T20:30:25.812Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/09/ingreso-especial-deportistas-udec-admision-2027.html",
    "titulo": "Un reconocimiento a su talento y esfuerzo deportivo: los accesos especiales y apoyos que ofrece la UdeC",
    "resumen": "De cara al proceso de Admisión 2027, la Universidad de Concepción dispone de cupos para deportistas de alto rendimiento y destacadas/os, ofreciendo además reducción de carga académica y facilidades evaluativas para compatibilizar los estudios con la…",
@@ -1016,6 +1030,20 @@
    "visto": "2026-12-09T20:30:25.812Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/realizan-labores-preventivas-de-incendios-forestales-en-cerro-cementerio-de-mulchen.html",
+   "titulo": "Realizan labores preventivas de incendios forestales en Cerro Cementerio de Mulchén",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/limpieza.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T20:30:25.812Z",
+   "visto": "2026-12-09T20:30:25.812Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -2463,20 +2491,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/05/salida-ivan-poduje-minvu-reconstruccion-obras-pendientes-biobio.html",
-   "titulo": "Nueve meses en el Biobío el paso de Iván Poduje por la región y los frentes abiertos tras su salida del Minvu",
-   "resumen": "El Presidente José Antonio Kast solicitó la renuncia al ahora exministro de Vivienda luego de que este cuestionara públicamente las cifras de ejecución presupuestaria de la Dipres. Su partida cierra un ciclo marcado por 12 visitas a la región, una alta…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/05/Ministro-de-Vivienda-y-Urbanismo-Iv%C3%A1n-Poduje.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-05T18:20:19.360Z",
-   "visto": "2026-12-05T18:20:19.360Z",
-   "cats": [
-    "politica"
    ],
    "local": true
   }
