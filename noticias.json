@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T19:00:31.051Z",
+ "generado": "2026-12-10T19:20:26.010Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 0,
+    "enlaces": 57,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 149,
-    "leidas": 64,
+    "enlaces": 150,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/obras-conservacion-puente-juan-pablo-ii-agosto-2027.html",
+   "titulo": "Inversión de $9.579 millones: detallan alcance de las obras de conservación en el Puente Juan Pablo II",
+   "resumen": "El viaducto de 2.208 metros se encuentra siendo sometido a una conservación que registra un 13,14% de avance físico y culminará en agosto de 2027.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/obras-puente-juan-pablo-ii-vida-util-concepcion-e1796929855975.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T19:20:26.010Z",
+   "visto": "2026-12-10T19:20:26.010Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/centro-enlace-biobio-monitoreo-seguridad.html",
    "titulo": "Con $1750 millones aprobados para cámaras y lectores de patentes: ponen en marcha Centro de Enlace regional",
@@ -1493,20 +1507,6 @@
    "visto": "2026-12-09T14:40:22.661Z",
    "cats": [
     "cultura",
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/09/comunidades-indigenas-marchan-por-el-centro-de-concepcion-en-apoyo-a-condenados-por-el-caso-grollmus",
-   "titulo": "Comunidades indígenas marchan por el centro de Concepción en apoyo a condenados por el caso Grollmus",
-   "resumen": "La movilización reúne a cerca de 60 personas y ha generado cortes parciales de tránsito en avenida Paicaví, en dirección a Los Carrera. Durante la mañana de este miércoles, comunidades indígenas se trasladaron hasta el centro de Concepción para manifestarse…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-09-at-11.22.57-AM.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-09T14:30:32.978Z",
-   "visto": "2026-12-09T14:30:32.978Z",
-   "cats": [
     "regional"
    ],
    "local": true
