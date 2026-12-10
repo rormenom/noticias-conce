@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T18:40:25.814Z",
+ "generado": "2026-12-10T18:50:23.260Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 149,
-    "leidas": 64,
+    "enlaces": 148,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,56 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 6,
-    "errores": 0,
-    "robots": 0
+    "leidas": 7,
+    "errores": 1,
+    "robots": 0,
+    "ultimoError": "HTTP 404 (https://www.canal9.cl/episodios/2026/12/10/ante-fallas-evaluan-extender-marcha-blanca-de-pago-electronico-en-micros-del-gran-concepcion)"
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/centro-enlace-biobio-monitoreo-seguridad.html",
+   "titulo": "Con $1750 millones aprobados para cámaras y lectores de patentes: ponen en marcha Centro de Enlace regional",
+   "resumen": "La plataforma articulará información en tiempo real de las 33 comunas mediante el sistema SITIA y las centrales de incendios de Corma.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/centro-enlace-biobio-monitoreo-seguridad-e1796927884914.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T18:50:23.260Z",
+   "visto": "2026-12-10T18:50:23.260Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/ante-fallas-evaluan-extender-marcha-blanca-de-pago-electronico-en-micros-del-gran-concepcion",
+   "titulo": "Fallas obligarían a prolongar la marcha blanca del pago electrónico en buses del Gran Concepción",
+   "resumen": "",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/pago-electronico-micros-gran-concepcion.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T18:50:23.260Z",
+   "visto": "2026-12-10T18:50:23.260Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/jaime-molina-profesor-de-matematicas-de-mulchen-es-elegido-entre-los-50-mejores-docentes-del-mundo",
+   "titulo": "Profesor de Matemáticas de Mulchén figura entre los 50 mejores docentes del mundo",
+   "resumen": "Un docente de Matemáticas de Mulchén alcanzó reconocimiento mundial: Jaime Molina, profesor del Liceo Bicentenario de Excelencia Nuevo Mundo, quedó entre los 50 finalistas del GEMS Education Global Teacher Prize 2027. Este premio reconoce no solo su vocación…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/redes-sociales-liceobenmmulchen.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T18:50:23.260Z",
+   "visto": "2026-12-10T18:50:23.260Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/cedulas-pasaportes-abandonados-concepcion-robo-registro-civil.html",
    "titulo": "Cédulas y pasaportes abandonados en Concepción provienen de robo efectuado en 2024",
@@ -636,20 +679,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/10/essbio-inauguro-domos-que-encapsulan-los-malos-olores-de-su-planta-de-tratamiento-en-hualpen",
-   "titulo": "Essbio inauguró domos que encapsulan los malos olores de su planta de tratamiento en Hualpén",
-   "resumen": "Essbio inauguró domos que encapsulan los malos olores de los estanques de su planta de tratamiento de aguas servidas en Hualpén, una solución a un problema que, tras años de molestias, afectaba a los vecinos de la zona. Las estructuras fueron instaladas sobre…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-10-a-las-6.28.11%E2%80%AFa.-m.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-10T09:40:20.807Z",
-   "visto": "2026-12-10T09:40:20.807Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/10/gobernador-asegura-que-festival-rec-va-en-marzo-de-2027-pese-a-que-la-licitacion-no-tuvo-oferentes",
    "titulo": "Gobernador asegura que festival REC va en marzo de 2027, pese a que la licitación no tuvo oferentes",
    "resumen": "El gobernador regional del Bío Bío, Sergio Giacaman, afirmó que el festival gratuito REC no está en riesgo y que se realizará en marzo de 2027, aunque la licitación para producirlo no recibió ofertas en su primer plazo. El cierre oficial de la licitación…",
@@ -662,6 +691,20 @@
     "regional",
     "cultura",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/essbio-inauguro-domos-que-encapsulan-los-malos-olores-de-su-planta-de-tratamiento-en-hualpen",
+   "titulo": "Essbio inauguró domos que encapsulan los malos olores de su planta de tratamiento en Hualpén",
+   "resumen": "Essbio inauguró domos que encapsulan los malos olores de los estanques de su planta de tratamiento de aguas servidas en Hualpén, una solución a un problema que, tras años de molestias, afectaba a los vecinos de la zona. Las estructuras fueron instaladas sobre…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-10-a-las-6.28.11%E2%80%AFa.-m.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T09:40:20.807Z",
+   "visto": "2026-12-10T09:40:20.807Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -779,34 +822,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/10/cuando-el-embarazo-no-llega-ciencia-local-busca-revelar-claves-biologicas-de-la-fertilidad.html",
-   "titulo": "Cuando el embarazo no llega: ciencia local busca revelar claves biológicas de la fertilidad",
-   "resumen": "Investigadores de Melisa Institute crearon plataforma para estudiar procesos a nivel molecular en el ciclo menstrual y responder interrogantes sobre la fecundidad.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-embarazo-foto-freepik.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T08:40:20.164Z",
-   "visto": "2026-12-10T08:40:20.164Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/10/chile-aprende-ia-plan-gratuito-busca-ensenar-a-200-mil-personas-a-usar-la-inteligencia-artificial.html",
-   "titulo": "Chile aprende IA: plan gratuito busca enseñar a 200 mil personas  a usar la inteligencia artificial",
-   "resumen": "Iniciativa es impartida en una alianza entre el Ministerio de CTCI y la academia.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/breve.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T08:40:20.164Z",
-   "visto": "2026-12-10T08:40:20.164Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/ecos-del-sur-mario-wellmann-convierte-recuerdos-centro-sur-chileno-viaje-musical.html",
    "titulo": "“Ecos del Sur”: Mario Wellmann convierte los recuerdos del centro-sur chileno en un viaje musical",
    "resumen": "El guitarrista penquista, radicado en Nueva York, acaba de publicar su primer álbum solista, un trabajo de cinco composiciones y cinco interludios que recorre paisajes y memorias personales a través del jazz contemporáneo. Entre el 16 y 17 de diciembre…",
@@ -831,6 +846,34 @@
    "visto": "2026-12-10T08:40:20.164Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/10/cuando-el-embarazo-no-llega-ciencia-local-busca-revelar-claves-biologicas-de-la-fertilidad.html",
+   "titulo": "Cuando el embarazo no llega: ciencia local busca revelar claves biológicas de la fertilidad",
+   "resumen": "Investigadores de Melisa Institute crearon plataforma para estudiar procesos a nivel molecular en el ciclo menstrual y responder interrogantes sobre la fecundidad.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-embarazo-foto-freepik.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T08:40:20.164Z",
+   "visto": "2026-12-10T08:40:20.164Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/10/chile-aprende-ia-plan-gratuito-busca-ensenar-a-200-mil-personas-a-usar-la-inteligencia-artificial.html",
+   "titulo": "Chile aprende IA: plan gratuito busca enseñar a 200 mil personas  a usar la inteligencia artificial",
+   "resumen": "Iniciativa es impartida en una alianza entre el Ministerio de CTCI y la academia.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/breve.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T08:40:20.164Z",
+   "visto": "2026-12-10T08:40:20.164Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
@@ -1005,6 +1048,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/09/ingreso-especial-deportistas-udec-admision-2027.html",
+   "titulo": "Un reconocimiento a su talento y esfuerzo deportivo: los accesos especiales y apoyos que ofrece la UdeC",
+   "resumen": "De cara al proceso de Admisión 2027, la Universidad de Concepción dispone de cupos para deportistas de alto rendimiento y destacadas/os, ofreciendo además reducción de carga académica y facilidades evaluativas para compatibilizar los estudios con la…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/beca-deportiva-e1796847502812.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T20:30:25.812Z",
+   "visto": "2026-12-09T20:30:25.812Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/estudiantes-cabrero-innovacion-escolar-vietnam.html",
    "titulo": "Estudiantes de Cabrero representarán a Chile en cumbre de innovación escolar en Vietnam",
    "resumen": "",
@@ -1015,20 +1072,6 @@
    "visto": "2026-12-09T20:30:25.812Z",
    "cats": [
     "regional",
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/09/ingreso-especial-deportistas-udec-admision-2027.html",
-   "titulo": "Un reconocimiento a su talento y esfuerzo deportivo: los accesos especiales y apoyos que ofrece la UdeC",
-   "resumen": "De cara al proceso de Admisión 2027, la Universidad de Concepción dispone de cupos para deportistas de alto rendimiento y destacadas/os, ofreciendo además reducción de carga académica y facilidades evaluativas para compatibilizar los estudios con la…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/beca-deportiva-e1796847502812.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T20:30:25.812Z",
-   "visto": "2026-12-09T20:30:25.812Z",
-   "cats": [
     "tecnologia"
    ],
    "local": true
@@ -1485,20 +1528,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/rodilla-en-el-cuello-y-golpes-de-puno-acusan-a-dos-carabineros-por-golpiza-a-conductor-en-concepcion.shtml",
-   "titulo": "Rodilla en el cuello y golpes de puño: acusan a dos carabineros por golpiza a conductor en Concepción",
-   "resumen": "Dos carabineros de la Primera Comisaría de Concepción -en la región del Bío Bío– están actualmente en arresto domiciliario...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7046932-golpiza-carabineros-concepcion.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-09T14:24:03.000Z",
-   "visto": "2026-12-09T14:30:32.978Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.elconquistadorconcepcion.cl/2026/12/09/55789/",
    "titulo": "Fernández Vial y ANFA: hinchas convocan a marcha tras polémica sanción",
    "resumen": "La controversia entre la Asociación Nacional de Fútbol Amateur y Fernández Vial continúa generando repercusiones. Para este viernes 11 de diciembre, hinchas del cuadro ferroviario convocaron a una marcha en defensa de la institución, cuyo futuro deportivo…",
@@ -1509,20 +1538,6 @@
    "visto": "2026-12-09T22:50:30.910Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/09/preparan-primer-encuentro-de-teatros-universitarios-y-ciudadanos-en-la-ucsc",
-   "titulo": "Preparan primer encuentro de teatros universitarios y ciudadanos en la UCSC",
-   "resumen": "La Universidad Católica de la Santísima Concepción (UCSC) realizará este 10, 11 y 12 de diciembre el primer Encuentro de Teatros Universitarios y Ciudadanos, una iniciativa que reunirá a compañías de distintas instituciones y organizaciones del Gran…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/teatro-ucsc.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-09T14:10:23.695Z",
-   "visto": "2026-12-09T14:10:23.695Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
