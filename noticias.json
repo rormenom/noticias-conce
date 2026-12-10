@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T21:00:12.419Z",
+ "generado": "2026-12-10T21:10:22.472Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 150,
-    "leidas": 64,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 6,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/10/tedxbarriouniversitario-women-2026-biobio.html",
+   "titulo": "TEDxBarrioUniversitario Women 2026 reunió a voces de la ciencia y la innovación en Biobío",
+   "resumen": "El encuentro reunió a exponentes de distintas disciplinas en la Universidad de Concepción, con el propósito de visibilizar el talento regional, impulsar nuevas ideas y abrir conversaciones sobre los desafíos de nuestra sociedad.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/foto-1-oficial-TEDx.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T21:10:22.472Z",
+   "visto": "2026-12-10T21:10:22.472Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/hija-de-carlos-caszely-actualizo-estado-de-su-padre-idolo-del-futbol-chileno-sufrio-descompensacion",
+   "titulo": "La hija de Carlos Caszely informó sobre la salud del exfutbolista tras sufrir una descompensación",
+   "resumen": "La leyenda de Colo Colo y La Roja, Carlos Caszely, preocupó por su salud tras sufrir una descompensación la noche del miércoles en Chillán. El exfutbolista asistía a la presentación del libro ‘Caszely, goles y rebeldía’ en el Teatro Municipal de la ciudad. El…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/carlos-caszely-foto-de-contexto.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T21:10:22.472Z",
+   "visto": "2026-12-10T21:10:22.472Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/10/registro-civil-confirma-que-cedulas-halladas-en-concepcion-fueron-robadas-en-los-angeles-en-2024.shtml",
    "titulo": "Registro Civil confirma que cédulas halladas en Concepción fueron robadas en Los Ángeles en 2024",
@@ -2446,21 +2474,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/05/suspenden-festival-feriosa-por-colapso-de-escenario-que-dejo-5-lesionados-en-concepcion",
-   "titulo": "Cancelan el Festival Feriosa en Concepción tras desplomarse el escenario y dejar cinco heridos",
-   "resumen": "La producción del Festival Feriosa, programado entre el 4 y el 6 de diciembre en el Parque Bicentenario de Concepción, informó que el evento fue suspendido tras el derrumbe del escenario, que dejó a cinco personas lesionadas. En un comunicado, la organización…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/festival-feriosa-suspension-escenario.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-05T21:10:26.881Z",
-   "visto": "2026-12-05T21:10:26.881Z",
-   "cats": [
-    "regional",
-    "cultura"
    ],
    "local": true
   }
