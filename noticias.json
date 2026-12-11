@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T03:30:25.268Z",
+ "generado": "2026-12-11T08:30:27.684Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
+    "enlaces": 150,
     "leidas": 60,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/11/diputado-briones-pdg-insta-a-prohibir-casas-de-apuestas-online-regularlas-da-mala-senal-politica.shtml",
+   "titulo": "Diputado Briones (PDG) insta a prohibir casas de apuestas online: \"Regularlas da mala señal política\"",
+   "resumen": "El diputado del Partido de la Gente (PDG), Patricio Briones, cree que es necesario prohibir el acceso a las...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7049741-a-1-archiv-por-diputado-briones-pdg-insta-a-prohibir-casas-de-apuestas-online-regularlas-da-mala-senal-politica.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-11T08:25:08.000Z",
+   "visto": "2026-12-11T08:30:27.684Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/11/suspenden-de-sus-funciones-al-secretario-del-juzgado-de-policia-local-de-coronel-tras-oficio-de-corte.shtml",
    "titulo": "Suspenden de sus funciones al Secretario del Juzgado de Policía Local de Coronel tras oficio de Corte",
@@ -2458,34 +2473,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-06T08:40:20.363Z",
    "visto": "2026-12-06T08:40:20.363Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/06/desempleo-recortes-presupuestarios-y-rearticulacion-en-el-biobio-la-mirada-critica-del-ps-al-ejecutivo.html",
-   "titulo": "Desempleo, recortes presupuestarios y rearticulación en el Biobío: la mirada crítica del PS al Ejecutivo",
-   "resumen": "Karina Delfino, secretaria general del Partido Socialista, abordó distintas materias de la contingencia local y nacional.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-4-Karina-Delfino-Mussa-alcaldesa-de-Quinta-Normal-foto-Edgardo-Mora.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-06T08:30:23.805Z",
-   "visto": "2026-12-06T08:30:23.805Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/06/partio-la-fiesta-del-julio-vergara-con-mas-de-700-ninos-bajo-el-aro.html",
-   "titulo": "Partió la fiesta del “Julio Vergara” con más de 700 niños bajo el aro",
-   "resumen": "Huachipato organiza esta edición número 32 del tradicional evento para menores de 12 años, que trajo chicos y chicas desde el norte hasta las zonas más australes del país para divertirse en 4 días de pura acción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-basket-UdeC-vs-basket-Tome-foto-carolina.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-06T08:30:23.805Z",
-   "visto": "2026-12-06T08:30:23.805Z",
    "cats": [
     "deportes"
    ],
