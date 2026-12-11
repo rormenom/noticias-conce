@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T12:10:21.404Z",
+ "generado": "2026-12-11T12:40:25.846Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 34,
+    "enlaces": 35,
     "leidas": 9,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/11/festival-rec-solo-una-empresa-presento-propuesta-para-adjudicarse-proximas-tres-ediciones-del-evento",
+   "titulo": "Una sola empresa presentó oferta para organizar las próximas tres ediciones del Festival REC",
+   "resumen": "Una sola empresa presentó una oferta para competir por la producción de las ediciones 2027, 2028 y 2029 del Festival REC, por un monto de más de 3.300 millones de pesos. El plazo para que las productoras de eventos enviaran sus propuestas para organizar el…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/festival-rec.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-11T12:40:25.846Z",
+   "visto": "2026-12-11T12:40:25.846Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/11/los-angeles-vehiculo-menor-vuelca-en-avenida-vicuna-mackenna",
    "titulo": "Los Ángeles: vehículo menor vuelca en avenida Vicuña Mackenna",
@@ -1594,20 +1609,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-10T08:40:20.164Z",
    "visto": "2026-12-10T08:40:20.164Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/10/planetario-de-la-universidad-del-bio-bio-alcanza-un-99-de-avance-y-abrira-sus-puertas-en-marzo/",
-   "titulo": "Planetario de la Universidad del Bío-Bío alcanza un 99% de avance y abrirá sus puertas en marzo",
-   "resumen": "La construcción del Planetario de la Universidad del Bío-Bío, financiada por el Gobierno Regional, ya alcanza un 99% de avance y se pronostica su apertura para el primer trimestre de 2027. Este recinto, el primero de su tipo fuera de la región Metropolitana,…",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/planetario-ubb--768x512.jpg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-10T07:00:35.000Z",
-   "visto": "2026-12-10T11:30:26.294Z",
    "cats": [
     "regional"
    ],
