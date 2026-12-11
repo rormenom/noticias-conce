@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T13:30:33.872Z",
+ "generado": "2026-12-11T13:40:22.523Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 2,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
+    "enlaces": 148,
     "leidas": 64,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 4,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/artes-y-cultura/musica/2026/12/11/muere-jorge-gonzalez-evans-tecladista-original-de-los-angeles-negros-a-los-75-anos-de-edad.shtml",
+   "titulo": "Muere Jorge González Evans, tecladista original de Los Ángeles Negros, a los 83 años de edad",
+   "resumen": "Durante la mañana de este viernes se comunicó la muerte del tecladista original de la emblemática banda chilena, Los Ángeles...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7050100-ahora-288.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-11T13:31:33.000Z",
+   "visto": "2026-12-11T13:40:22.523Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/11/morales-vuelve-al-leon-el-conce-ya-tiene-a-su-primer-refuerzo-en-el-mercado-de-pases.html",
    "titulo": "Morales vuelve al León: El Conce ya tiene a su primer refuerzo en el mercado de pases",
@@ -1116,20 +1130,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/10/videos-manifestantes-y-carabineros-se-enfrentan-en-entrada-de-la-udec",
-   "titulo": "VIDEOS | Tensión y enfrentamientos entre manifestantes y carabineros en el acceso a la UdeC",
-   "resumen": "Este jueves se han producido enfrentamientos entre manifestantes y funcionarios de Carabineros en el acceso a la Universidad de Concepción (UdeC), ubicada en el campus central de la región del Bío Bío. Videos grabados por BioBioChile en el lugar muestran…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/ahora-c9.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-10T15:00:00.000Z",
-   "visto": "2026-12-11T00:30:24.717Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/10/mujeres-indigenas-empleo-biobio.html",
    "titulo": "Discriminación y precariedad: las dificultades laborales de las mujeres indígenas en Biobío",
    "resumen": "Especialistas apuntan a la ruralidad, la discriminación y la baja escolaridad como barreras.",
@@ -1138,6 +1138,20 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-10T15:00:00.000Z",
    "visto": "2026-12-11T13:30:33.872Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/videos-manifestantes-y-carabineros-se-enfrentan-en-entrada-de-la-udec",
+   "titulo": "VIDEOS | Tensión y enfrentamientos entre manifestantes y carabineros en el acceso a la UdeC",
+   "resumen": "Este jueves se han producido enfrentamientos entre manifestantes y funcionarios de Carabineros en el acceso a la Universidad de Concepción (UdeC), ubicada en el campus central de la región del Bío Bío. Videos grabados por BioBioChile en el lugar muestran…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/ahora-c9.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T15:00:00.000Z",
+   "visto": "2026-12-11T00:30:24.717Z",
    "cats": [
     "regional"
    ],
