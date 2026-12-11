@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T22:10:19.368Z",
+ "generado": "2026-12-11T23:50:19.245Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 4,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 60,
+    "enlaces": 149,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 6,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/11/rolando-cuestiona-gestion-de-poduje-con-particular-analogia-de-avion-a-punto-de-caer",
+   "titulo": "Rolando critica gestión de Poduje con una analogía sobre un avión al borde de caer",
+   "resumen": "El ministro de Vivienda, Guillermo Rolando, afirmó que la reconstrucción en Penco, una de las comunas más golpeadas por los incendios forestales del verano, seguirá adelante sin demoras pese a la salida de Iván Poduje del ministerio. El nuevo titular de la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/poduje-6.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-11T23:50:19.245Z",
+   "visto": "2026-12-11T23:50:19.245Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/11/videomapping-udec-dibujos-foro.html",
    "titulo": "Tu arte en el Campanil: convocan a dibujantes para ser parte de videomapping en UdeC",
@@ -1466,20 +1480,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-10T18:50:23.260Z",
    "visto": "2026-12-10T18:50:23.260Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/cedulas-pasaportes-abandonados-concepcion-robo-registro-civil.html",
-   "titulo": "Cédulas y pasaportes abandonados en Concepción provienen de robo efectuado en 2024",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/cedulas-pasaportes-abandonados-.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T18:20:23.979Z",
-   "visto": "2026-12-10T18:20:23.979Z",
    "cats": [
     "regional"
    ],
