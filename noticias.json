@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T16:30:33.842Z",
+ "generado": "2026-12-11T16:50:20.517Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 151,
-    "leidas": 67,
+    "leidas": 70,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 2,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -690,6 +690,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/11/carlos-caszely-alta-medica-crisis-futbol.html",
+   "titulo": "Carlos Caszely recibe el alta médica, retoma su agenda y reflexiona sobre la crisis del fútbol chileno",
+   "resumen": "Luego de sufrir una descompensación durante la presentación de su biografía en el Teatro Municipal de la capital de Ñuble, el histórico goleador de 76 años fue evaluado en la Clínica Los Andes. Los exámenes descartaron un cuadro de gravedad y el ídolo regresó…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-carlos-caszely-foto-cedida.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-11T08:40:21.633Z",
+   "visto": "2026-12-11T08:40:21.633Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/11/indap-udec-alianza-agricultura-familiar-biobio.html",
    "titulo": "INDAP y Universidad de Concepción sellan alianza para impulsar la Agricultura Familiar Campesina en el Biobío",
    "resumen": "Ambas instituciones conformarán contrapartes técnicas y definirán un plan de trabajo en un plazo de 30 días, con foco en investigación aplicada, agregación de valor y comercialización para más de 17.300 productores locales.",
@@ -714,20 +728,6 @@
    "visto": "2026-12-11T08:40:21.633Z",
    "cats": [
     "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/11/carlos-caszely-alta-medica-crisis-futbol.html",
-   "titulo": "Carlos Caszely recibe el alta médica, retoma su agenda y reflexiona sobre la crisis del fútbol chileno",
-   "resumen": "Luego de sufrir una descompensación durante la presentación de su biografía en el Teatro Municipal de la capital de Ñuble, el histórico goleador de 76 años fue evaluado en la Clínica Los Andes. Los exámenes descartaron un cuadro de gravedad y el ídolo regresó…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-carlos-caszely-foto-cedida.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-11T08:40:21.633Z",
-   "visto": "2026-12-11T08:40:21.633Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   },
