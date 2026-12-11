@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T19:10:21.181Z",
+ "generado": "2026-12-11T20:00:39.265Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 65,
+    "enlaces": 150,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,56 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/talcahuano-clausuran-casino-clandestino.html",
+   "titulo": "Talcahuano: clausuran casino clandestino con casi 50 máquinas tragamonedas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/HZNFF8TWMAABvxo.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-11T20:00:39.265Z",
+   "visto": "2026-12-11T20:00:39.265Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/11/senapred-biobio-advierte-que-este-verano-sera-uno-de-los-mas-calurosos-en-la-historia-del-pais",
+   "titulo": "Senapred Biobío advierte que este verano será uno de los más calurosos en la historia del país",
+   "resumen": "En un nuevo capítulo de Frente Regional, conversamos con Alejandro Sandoval, director regional de Senapred en el Biobío, con quien abordamos las emergencias registradas durante el invierno, asociadas al fenómeno de El Niño, y los desafíos de la temporada…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/fr.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-11T20:00:39.265Z",
+   "visto": "2026-12-11T20:00:39.265Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.radioudec.cl/ministro-de-vivienda-en-biobio-compromisos-del-gobierno-se-mantienen-para-las-proximas-semanas/",
+   "titulo": "Ministro de Vivienda en Biobío: Compromisos del Gobierno se mantienen para “las próximas semanas”",
+   "resumen": "Este viernes, el recién asumido ministro de Vivienda y Urbanismo, […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/ministro-minvu-penco-768x512.jpeg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-11T19:56:29.000Z",
+   "visto": "2026-12-11T20:00:39.265Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/11/penquistas-evaluan-pago-electronico-marcha-blanca.html",
    "titulo": "Pago electrónico en el Gran Concepción: penquistas valoran rapidez pero advierten filas y fallas en recarga",
@@ -1464,48 +1507,6 @@
    "fuenteId": "conquistador",
    "fecha": "2026-12-10T15:43:28.000Z",
    "visto": "2026-12-10T18:20:23.979Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/10/rachas-de-hasta-80-km-h-emiten-alerta-por-vientos-para-cuatro-regiones-de-la-zona-central",
-   "titulo": "Alertan por vientos de hasta 80 km/h en cuatro regiones de la zona central",
-   "resumen": "Este jueves, la Dirección Meteorológica de Chile anunció una alerta por vientos de intensidad moderada a fuerte para el viernes 11 y el sábado 12 de diciembre en cuatro regiones de la zona central. Según el pronóstico, el evento se deberá al paso de un…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/viento-zona-central-11-de-diciembre.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-10T15:30:26.288Z",
-   "visto": "2026-12-10T15:30:26.288Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/10/biobio-corredor-neuquen.html",
-   "titulo": "Biobío probará corredor logístico con Argentina el próximo 16 de diciembre",
-   "resumen": "Puertos de Lirquén, Coronel y San Vicente participarán del ensayo con destino a Neuquén.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/07/Corredor-entre-Neuqu%C3%A9n-y-Biob%C3%ADo-buscan-transformar-a-Biob%C3%ADo-en-un-eje-log%C3%ADstico-para-el-comercio-con-Asia-4.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T15:20:21.390Z",
-   "visto": "2026-12-10T15:20:21.390Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/10/joven-acusa-que-hospital-de-concepcion-le-nego-mastectomia-masculinizante-por-supuesta-prohibicion",
-   "titulo": "Joven denuncia que Hospital Regional de Concepción rechazó realizarle una mastectomía masculinizante",
-   "resumen": "Un hombre de 23 años denunció que una trabajadora del Hospital Clínico Regional de Concepción le comunicó que el nuevo director del establecimiento había vetado las mastectomías masculinizantes. El Movimiento de Integración y Liberación Homosexual (Movilh)…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/antonio-barreto-sira-1-3-1200x633-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-10T15:20:21.390Z",
-   "visto": "2026-12-10T15:20:21.390Z",
    "cats": [
     "regional"
    ],
