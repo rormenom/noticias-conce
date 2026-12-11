@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T23:10:25.776Z",
+ "generado": "2026-12-11T00:20:23.816Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 59,
+    "enlaces": 150,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 9,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/10/videos-manifestantes-y-carabineros-se-enfrentan-en-entrada-de-la-udec.shtml",
+   "titulo": "VIDEOS | Manifestantes y carabineros se enfrentan en entrada de la UdeC",
+   "resumen": "Enfrentamientos entre manifestantes y personal de Carabineros se han registrado este jueves en el ingreso a la Universidad de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7049620-ahora-288.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-11T00:12:20.000Z",
+   "visto": "2026-12-11T00:20:23.816Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/10/absuelven-a-hombre-por-robo-e-incendio-en-canete-en-primer-juicio-habia-sido-condenado-a-28-anos",
    "titulo": "Absuelven en Cañete a hombre condenado a 28 años por robo e incendio en un primer juicio",
@@ -1578,20 +1592,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-09T17:10:22.633Z",
    "visto": "2026-12-09T17:10:22.633Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/09/bus-de-dos-pisos-queda-sobre-barreras-al-evitar-choque-en-autopista-concepcion-talcahuano",
-   "titulo": "Bus de dos pisos queda sobre barreras tras maniobra para evitar una colisión en la ruta Concepción-Talcahuano",
-   "resumen": "Un bus de dos pisos terminó sobre las barreras New Jersey, antes de alcanzar el Mall del Trébol, en la autopista entre Concepción y Talcahuano. Hasta ahora, no se ha confirmado que haya personas lesionadas. Un auditor contó a La Radio que iba detrás del bus y…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bus-de-dos-pisos-queda-sobre-barreras-al-evitar-choque-en-autopista-concepcion-talcahuano.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-09T16:40:20.627Z",
-   "visto": "2026-12-09T16:40:20.627Z",
    "cats": [
     "regional"
    ],
