@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T08:30:27.684Z",
+ "generado": "2026-12-11T08:40:21.633Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 2,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 150,
-    "leidas": 60,
+    "leidas": 54,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,141 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/11/huachipato-minerales-criticos-eeuu.html",
+   "titulo": "Biobío exportará conocimiento industrial de Huachipato para la producción de minerales críticos en EE.UU",
+   "resumen": "Académicos y autoridades apuntan a las capacidades industriales que conserva el Biobío.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-alto-horno-planta-huachipato-foto-siderurgica-huachipato.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-11T08:40:21.633Z",
+   "visto": "2026-12-11T08:40:21.633Z",
+   "cats": [
+    "regional",
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/11/carlos-caszely-alta-medica-crisis-futbol.html",
+   "titulo": "Carlos Caszely recibe el alta médica, retoma su agenda y reflexiona sobre la crisis del fútbol chileno",
+   "resumen": "Luego de sufrir una descompensación durante la presentación de su biografía en el Teatro Municipal de la capital de Ñuble, el histórico goleador de 76 años fue evaluado en la Clínica Los Andes. Los exámenes descartaron un cuadro de gravedad y el ídolo regresó…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-carlos-caszely-foto-cedida.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-11T08:40:21.633Z",
+   "visto": "2026-12-11T08:40:21.633Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/11/expectativas-nuevo-ministro-minvu-vecinos-lirquen.html",
+   "titulo": "Reconstrucción en Biobío: vecinos de Lirquén fijan expectativas ante el nuevo ministro de Vivienda",
+   "resumen": "En la antesala de la primera visita de Guillermo Rolando al Biobío, los afectados por el Megaincendio de Penco esperan que se mantengan los compromisos habitacionales y la cercanía que Poduje imprimió con las comunidades.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ministro-vivienda-rolando-vecinos-lirquen.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-11T08:40:21.633Z",
+   "visto": "2026-12-11T08:40:21.633Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/11/crisis-climatica-y-exposicion-solar-evidencias-e-inquietudes-sobre-riesgos-para-la-piel.html",
+   "titulo": "Crisis climática y exposición solar: evidencias e inquietudes sobre riesgos para la piel",
+   "resumen": "A los riesgos a la piel robustamente evidenciados de la exposición a la radiación solar, se suman potenciales impactos del cambio climático y olas de calor que deben investigarse.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-ola-de-calor-foto-cc.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-11T08:40:21.633Z",
+   "visto": "2026-12-11T08:40:21.633Z",
+   "cats": [
+    "tecnologia",
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/fuegos-artificiales-campana-coaniquem.html",
+   "titulo": "Fuegos artificiales: prevención y rehabilitación para que el festejo no apague un futuro",
+   "resumen": "A más de 25 años de la Ley 19.680 y con más de tres décadas de campaña preventiva, COANIQUEM advierte que los fuegos artificiales provocan quemaduras de alta complejidad y secuelas que exigen años de tratamiento junto a la familia.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-foto-secundaria-coaniquen-foto-claudio-gonzalez.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-11T08:40:21.633Z",
+   "visto": "2026-12-11T08:40:21.633Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/11/indap-udec-alianza-agricultura-familiar-biobio.html",
+   "titulo": "INDAP y Universidad de Concepción sellan alianza para impulsar la Agricultura Familiar Campesina en el Biobío",
+   "resumen": "Ambas instituciones conformarán contrapartes técnicas y definirán un plan de trabajo en un plazo de 30 días, con foco en investigación aplicada, agregación de valor y comercialización para más de 17.300 productores locales.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-economia-agricultura-foto-cc.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-11T08:40:21.633Z",
+   "visto": "2026-12-11T08:40:21.633Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/11/astronomia-udec-cerrara-el-ciclo-viernes-estelares-2026-con-charla-sobre-las-galaxias.html",
+   "titulo": "Astronomía UdeC cerrará el ciclo Viernes Estelares 2026 con charla sobre las galaxias",
+   "resumen": "La actividad gratuita y abierta a todo público se realizará este 11 de diciembre.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-breve-ciencia-foto-nasa.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-11T08:40:21.633Z",
+   "visto": "2026-12-11T08:40:21.633Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/11/fernando-ubiergo-regresa-por-partida-doble-al-biobio-concepcion-y-lota.html",
+   "titulo": "Fernando Ubiergo regresa por partida doble al Biobío: se presentará en Concepción y Lota",
+   "resumen": "El cantautor llegará este sábado 12 de diciembre al Teatro UdeC, y el domingo 13 al Teatro de Lota, como parte de la gira “50 años no es nada”, con la que celebra cinco décadas de trayectoria musical y revisita las canciones más emblemáticas de su repertorio.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-24.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-11T08:40:21.633Z",
+   "visto": "2026-12-11T08:40:21.633Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/11/edicion-numero-quince-del-concurso-biobio-en-100-palabras-recibio-cerca-de-20-mil-relatos.html",
+   "titulo": "Edición número quince del concurso Biobío en 100 Palabras recibió cerca de 20 mil relatos",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Fundaci%C3%B3n-Plagio.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-11T08:40:21.633Z",
+   "visto": "2026-12-11T08:40:21.633Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/11/diputado-briones-pdg-insta-a-prohibir-casas-de-apuestas-online-regularlas-da-mala-senal-politica.shtml",
    "titulo": "Diputado Briones (PDG) insta a prohibir casas de apuestas online: \"Regularlas da mala señal política\"",
@@ -1133,20 +1261,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/plaza-peru-concepcion-proteccion-ocho-arboles.html",
-   "titulo": "Reciente apertura: ocho árboles de Plaza Perú serán resguardados del relleno de jardineras",
-   "resumen": "Especialistas cuestionan el contacto de tierra con los troncos de ejemplares que tendrían entre 40 y 55 años. Desde el municipio explicaron que instalaron estructuras de protección para resguardar su aireación.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-foto-portada-principal-plaza-peru-foto-isidro.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T08:40:20.164Z",
-   "visto": "2026-12-10T08:40:20.164Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/10/anef-dudas-indicador-genero-ejecutivo.html",
    "titulo": "ANEF acusa escaso diálogo del Ejecutivo ante dudas por continuidad del indicador de género",
    "resumen": "La eventual revisión de los PMG para 2027 puso en discusión el alcance de los compromisos de género en el Estado. Recientes declaraciones de la ministra Judith Marín contrastaron con lo informado por DIPRES la semana pasada.",
@@ -1175,10 +1289,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/ecos-del-sur-mario-wellmann-convierte-recuerdos-centro-sur-chileno-viaje-musical.html",
-   "titulo": "“Ecos del Sur”: Mario Wellmann convierte los recuerdos del centro-sur chileno en un viaje musical",
-   "resumen": "El guitarrista penquista, radicado en Nueva York, acaba de publicar su primer álbum solista, un trabajo de cinco composiciones y cinco interludios que recorre paisajes y memorias personales a través del jazz contemporáneo. Entre el 16 y 17 de diciembre…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-Guillermo-Garc%C3%ADa.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/comala-nuevo-sencillo-banda-penquista-sotavento.html",
+   "titulo": "“Comala” se inscribe como el nuevo sencillo de la banda penquista Sotavento",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Torrencial-Distro.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-10T08:40:20.164Z",
@@ -1189,10 +1303,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/comala-nuevo-sencillo-banda-penquista-sotavento.html",
-   "titulo": "“Comala” se inscribe como el nuevo sencillo de la banda penquista Sotavento",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Torrencial-Distro.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/ecos-del-sur-mario-wellmann-convierte-recuerdos-centro-sur-chileno-viaje-musical.html",
+   "titulo": "“Ecos del Sur”: Mario Wellmann convierte los recuerdos del centro-sur chileno en un viaje musical",
+   "resumen": "El guitarrista penquista, radicado en Nueva York, acaba de publicar su primer álbum solista, un trabajo de cinco composiciones y cinco interludios que recorre paisajes y memorias personales a través del jazz contemporáneo. Entre el 16 y 17 de diciembre…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-Guillermo-Garc%C3%ADa.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-10T08:40:20.164Z",
@@ -1227,6 +1341,20 @@
    "visto": "2026-12-10T08:40:20.164Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/plaza-peru-concepcion-proteccion-ocho-arboles.html",
+   "titulo": "Reciente apertura: ocho árboles de Plaza Perú serán resguardados del relleno de jardineras",
+   "resumen": "Especialistas cuestionan el contacto de tierra con los troncos de ejemplares que tendrían entre 40 y 55 años. Desde el municipio explicaron que instalaron estructuras de protección para resguardar su aireación.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-foto-portada-principal-plaza-peru-foto-isidro.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T08:40:20.164Z",
+   "visto": "2026-12-10T08:40:20.164Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1556,48 +1684,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/delincuentes-armados-asaltan-a-matrimonio-de-adultos-mayores-en-concepcion-avaluo-es-de-65-millones.shtml",
-   "titulo": "Delincuentes armados asaltan a matrimonio de adultos mayores en Concepción: avalúo es de $65 millones",
-   "resumen": "Un matrimonio de adultos mayores fue víctima de un violento asalto en su domicilio, ubicado en el sector Pedro de...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7047505-foto-contexto-nota-bbcl-72.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-09T18:29:39.000Z",
-   "visto": "2026-12-09T18:30:26.345Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/encuentran-abandonadas-mas-de-mil-cedulas-de-identidad-y-cerca-de-100-pasaportes-en-concepcion.shtml",
-   "titulo": "Abandonados en bolsos: Encuentran más de mil cédulas de identidad y 100 pasaportes en Concepción",
-   "resumen": "Más de mil cédulas de identidad y 100 pasaportes fueron hallados abandonados en dos bolsos en Concepción, en la ...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7047414-encuentran-abandonadas-cedulas-identidad-pasaportes-concepcion.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-09T18:10:22.000Z",
-   "visto": "2026-12-09T18:20:22.416Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/reabren-parcialmente-la-plaza-peru-de-concepcion-tras-serie-de-retrasos-y-plazos-incumplidos.shtml",
-   "titulo": "Reabren parcialmente la Plaza Perú de Concepción tras serie de retrasos y plazos incumplidos",
-   "resumen": "Tras 18 meses de espera y una serie de retrasos y plazos incumplidos, la Plaza Perú de Concepción abrió...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7047419-reabren-parcialmente-la-plaza-peru-de-concepcion-tras-serie-de-retrasos-y-plazos-incumplidos.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-09T18:06:22.000Z",
-   "visto": "2026-12-09T18:10:22.433Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/senador-saavedra-ps-rechaza-regular-casas-de-apuestas-ilegales-y-aseguro-que-buscan-suprimirlas.shtml",
    "titulo": "Senador Saavedra (PS) apoya prohibir casas de apuestas ilegales y aseguró que buscan suprimirlas",
    "resumen": "Las casas de apuestas ilegales mantienen abierta la discusión en el Congreso respecto de si deben ser reguladas o no....",
@@ -1849,20 +1935,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/09/vozinha-y-mono-sanchez-dejaron-a-araya-sin-trofeo-en-la-gala-crack.html",
-   "titulo": "Vozinha y “Mono” Sánchez dejaron a Araya sin trofeo en la Gala Crack",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-19.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T08:40:21.153Z",
-   "visto": "2026-12-09T08:40:21.153Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/09/puente-ferroviario-expresidente-sebastian-pinera.html",
    "titulo": "Puente Ferroviario: propuesta para nombrarlo en honor a Sebastián Piñera suma respaldo político",
    "resumen": "El gobernador Sergio Giacaman retomó las gestiones para homenajear al fallecido expresidente. La propuesta suma apoyos, aunque también plantean abrir la decisión a la ciudadanía.",
@@ -1877,17 +1949,16 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/09/emprendedora-concepcion-artesania-alpaca-milan.html",
-   "titulo": "La médico que lleva el tejido artesanal en alpaca a las pasarelas de la alta costura internacional",
-   "resumen": "Lorena Salazar aprendió a tejer a los cinco años observando a las mujeres de su hogar. Hoy, sin apoyo estatal ni privado, prepara su debut en la semana de la moda italiana para febrero de 2027 con su marca Kuy-kuy.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-18.png",
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/09/vozinha-y-mono-sanchez-dejaron-a-araya-sin-trofeo-en-la-gala-crack.html",
+   "titulo": "Vozinha y “Mono” Sánchez dejaron a Araya sin trofeo en la Gala Crack",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-19.png",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-09T08:40:21.153Z",
    "visto": "2026-12-09T08:40:21.153Z",
    "cats": [
-    "regional",
-    "cultura"
+    "deportes"
    ],
    "local": true
   },
@@ -1929,6 +2000,21 @@
    "fecha": "2026-12-09T08:40:21.153Z",
    "visto": "2026-12-09T08:40:21.153Z",
    "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/09/emprendedora-concepcion-artesania-alpaca-milan.html",
+   "titulo": "La médico que lleva el tejido artesanal en alpaca a las pasarelas de la alta costura internacional",
+   "resumen": "Lorena Salazar aprendió a tejer a los cinco años observando a las mujeres de su hogar. Hoy, sin apoyo estatal ni privado, prepara su debut en la semana de la moda italiana para febrero de 2027 con su marca Kuy-kuy.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-18.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T08:40:21.153Z",
+   "visto": "2026-12-09T08:40:21.153Z",
+   "cats": [
+    "regional",
     "cultura"
    ],
    "local": true
@@ -2433,48 +2519,6 @@
    "visto": "2026-12-07T14:10:23.211Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/06/cambios-a-la-ley-ricarte-soto-apuntan-a-falta-de-recursos.html",
-   "titulo": "Cambios a la ley Ricarte Soto: apuntan a falta de recursos",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-cambios-a-la-Ley-Ricarte-Soto-foto-Claudio-Cavalieri-Senado.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-06T08:40:20.363Z",
-   "visto": "2026-12-06T08:40:20.363Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/06/senado-llego-propuesta-para-consejo-de-la-agencia-de-proteccion-de-datos-personales.html",
-   "titulo": "Senado: Llegó propuesta para consejo de la Agencia de Protección de Datos Personales",
-   "resumen": "La Cámara Alta abrió un espacio de participación en el que la ciudadanía puede hacer llegar sus opiniones sobre los candidatos.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-propuesta-para-consejo-de-la-Agencia-de-Protecci%C3%B3n-de-Datos-Personales-foto-Claudio-Cavalieri-senado.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-06T08:40:20.363Z",
-   "visto": "2026-12-06T08:40:20.363Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/06/udec-se-despide-de-la-temporada-y-su-breve-paso-por-primera-division.html",
-   "titulo": "UdeC se despide de la temporada y su breve paso por Primera División",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/UC-vs-UdeC.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-06T08:40:20.363Z",
-   "visto": "2026-12-06T08:40:20.363Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
