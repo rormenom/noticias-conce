@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T17:20:20.781Z",
+ "generado": "2026-12-11T17:30:25.826Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
+    "enlaces": 152,
     "leidas": 69,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/11/movilh-denuncia-prohibicion-de-mastectomias-y-cuestiona-respuesta-del-hospital-de-concepcion",
+   "titulo": "Movilh denuncia prohibición de mastectomías y cuestiona respuesta del hospital de concepción",
+   "resumen": "El encargado de Derechos Humanos del Movimiento de Liberación Homosexual (Movilh), Ramón González, acusó que el Hospital Regional de Concepción prohibió las mastectomías masculinizantes, algo que la dirección del recinto negó. La denuncia surgió del caso de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/movilh.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-11T17:30:25.826Z",
+   "visto": "2026-12-11T17:30:25.826Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/11/mall-plaza-premium-outlet-concepcion-te-invita-a-vivir-la-navidad-con-el-viejito-pascuero",
    "titulo": "Mall Plaza Premium Outlet Concepción te invita a vivir la Navidad con el viejito Pascuero",
@@ -1509,20 +1523,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/10/centro-de-concepcion-carabineros-detiene-a-cuatro-sujetos-tras-robo-avaluado-en-hasta-15-millones-en-local-comercial",
-   "titulo": "Centro de Concepción: carabineros detiene a cuatro sujetos tras robo avaluado en hasta $15 millones en local comercial",
-   "resumen": "Personal de Carabineros detuvo a cuatro individuos luego de que sustrajeran mercadería desde un local comercial ubicado en calle Freire, a la altura del 1049, en pleno centro de Concepción. El recinto, dedicado a la comercialización de suplementos…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-10-at-11.06.10-e1796912294221.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-10T14:30:27.669Z",
-   "visto": "2026-12-10T14:30:27.669Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/10/senador-saavedra-exige-nombrar-con-urgencia-a-delegado-presidencial-titular-en-provincia-de-bio-bio",
    "titulo": "Senador Saavedra exige nombrar con urgencia a delegado presidencial titular en provincia de Bío Bío",
    "resumen": "El senador por la región del Biobío, Gastón Saavedra, manifestó que resulta de suma urgencia que el presidente de la República designe a un delegado presidencial provincial titular para la provincia de Biobío, cargo que actualmente se mantiene bajo…",
@@ -2677,20 +2677,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-06T17:40:19.604Z",
    "visto": "2026-12-06T17:40:19.604Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/06/waterman-y-su-fin-de-temporada-con-el-campanil-necesito-irme-a-panama-y-desconectarme.html",
-   "titulo": "Waterman y su fin de temporada con el Campanil: “Necesito irme a Panamá y desconectarme”",
-   "resumen": "Tras el fin de la temporada 2026, el delantero de la UdeC dio indicios de que dejará el club.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/05/cecilio-waterman.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-06T17:30:25.672Z",
-   "visto": "2026-12-06T17:30:25.672Z",
    "cats": [
     "deportes"
    ],
