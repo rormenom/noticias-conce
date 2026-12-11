@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T12:40:25.846Z",
+ "generado": "2026-12-11T13:10:21.210Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 61,
+    "enlaces": 152,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 9,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/11/contulmo-ministro-arrau-encabeza-reunion-en-macrozona-sur-tras-visitar-a-familia-grollmus",
+   "titulo": "Contulmo: ministro Arrau encabeza reunión en Macrozona Sur tras visitar a familia Grollmus",
+   "resumen": "El secretario de Estado, Martín Arrau, sostuvo un encuentro temprano con Cristian Grollmus en el predio atacado en 2022, instancia donde la víctima valoró la baja en los atentados y pidió mantener el Estado de Excepción. El ministro de Seguridad Pública,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/arrau-descarta-operaciones-militares-en-chile-por-escudo-de-las-americas-22se-respeta-la-soberania22.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-11T13:10:21.210Z",
+   "visto": "2026-12-11T13:10:21.210Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/11/festival-rec-solo-una-empresa-presento-propuesta-para-adjudicarse-proximas-tres-ediciones-del-evento",
    "titulo": "Una sola empresa presentó oferta para organizar las próximas tres ediciones del Festival REC",
@@ -1597,20 +1612,6 @@
    "visto": "2026-12-10T08:40:20.164Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/plaza-peru-concepcion-proteccion-ocho-arboles.html",
-   "titulo": "Reciente apertura: ocho árboles de Plaza Perú serán resguardados del relleno de jardineras",
-   "resumen": "Especialistas cuestionan el contacto de tierra con los troncos de ejemplares que tendrían entre 40 y 55 años. Desde el municipio explicaron que instalaron estructuras de protección para resguardar su aireación.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-foto-portada-principal-plaza-peru-foto-isidro.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T08:40:20.164Z",
-   "visto": "2026-12-10T08:40:20.164Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
