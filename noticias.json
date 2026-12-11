@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T21:00:29.583Z",
+ "generado": "2026-12-11T21:20:22.306Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 3,
+    "enlaces": 57,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 150,
-    "leidas": 63,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/crustasur-equipo-primera-respuesta.html",
+   "titulo": "Ante temporada de incendios forestales: Crustasur conforma Equipo de Primera Respuesta",
+   "resumen": "La iniciativa reúne a 20 trabajadores de distintas áreas de la compañía, quienes fueron capacitados para actuar de manera segura y coordinada ante eventuales emergencias.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/IMG_7234.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-11T21:20:22.306Z",
+   "visto": "2026-12-11T21:20:22.306Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/11/arrau-descarta-que-gobierno-tenga-planes-para-eliminar-estado-de-excepcion-en-macrozona-sur.shtml",
    "titulo": "Arrau descarta que Gobierno tenga planes para eliminar Estado de Excepción en Macrozona Sur",
@@ -1481,20 +1495,6 @@
    "visto": "2026-12-10T16:50:23.653Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/llaman-a-personas-mayores-del-biobio-a-solicitar-exencion-de-contribuciones-antes-del-31-de-este-mes.html",
-   "titulo": "Llaman a personas mayores del Biobío a solicitar exención de contribuciones antes del 31 de este mes",
-   "resumen": "Beneficio permitirá a personas de 65 años o más quedar exentas del pago de contribuciones por su vivienda principal desde 2027.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-14-pago-de-contribuciones-edificios-foto-carolina.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T16:30:33.776Z",
-   "visto": "2026-12-10T16:30:33.776Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
