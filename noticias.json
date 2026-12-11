@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T16:50:20.517Z",
+ "generado": "2026-12-11T17:00:30.103Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -47,7 +47,7 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 19,
+    "enlaces": 18,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 151,
-    "leidas": 70,
+    "leidas": 69,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/11/nuevo-ministro-de-vivienda-visita-penco-y-compromete-respetar-plazos-de-reconstruccion-tras-incendios",
+   "titulo": "Nuevo ministro de Vivienda visita Penco y compromete respetar plazos de reconstrucción tras incendios",
+   "resumen": "A menos de 72 horas de asumir el cargo, Guillermo Rolando realizó su primera visita a regiones en el Biobío, donde ratificó la continuidad de los compromisos adquiridos durante la gestión de Iván Poduje. Entre los próximos hitos se contempla la instalación de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Press-Conference-Amid-Media-Spotlight-e1797007906736.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-11T17:00:30.103Z",
+   "visto": "2026-12-11T17:00:30.103Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/guarda-estos-numeros-y-preparate-llaman-a-la-prevencion-por-sistema-frontal-en-biobio.html",
    "titulo": "Guarda estos números y prepárate: llaman a la prevención por sistema frontal en Biobío",
@@ -2676,20 +2691,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-06T17:20:20.102Z",
    "visto": "2026-12-06T17:20:20.102Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/universidad-catolica/2026/12/06/en-duelo-por-cumplir-agenda-de-la-liga-de-primera-catolica-dio-el-golpe-en-collao-y-derroto-a-la-udec.shtml",
-   "titulo": "En duelo por cumplir agenda de la Liga de Primera: Católica dio el golpe en Collao y derrotó a la UdeC",
-   "resumen": "Universidad Católica cerró su temporada 2026 con triunfo sobre la Universidad de Concepción en el Estadio Ester Roa Rebolledo.\nCon goles...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7044358-en-duelo-por-cumplir-agenda-de-la-liga-de-primera_-catolica-dio-el-golpe-en-collao-y-derroto-a-la-udec-1200x633.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-06T16:59:54.000Z",
-   "visto": "2026-12-06T17:00:29.794Z",
    "cats": [
     "deportes"
    ],
