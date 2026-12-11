@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T11:00:35.054Z",
+ "generado": "2026-12-11T11:10:25.096Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 19,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
-    "leidas": 58,
+    "enlaces": 151,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/11/pdi-detiene-a-10-personas-con-ordenes-vigentes-en-operativo-que-fiscalizo-barberias-de-los-angeles",
+   "titulo": "PDI detiene a 10 personas con órdenes vigentes en operativo que fiscalizó barberías de Los Ángeles",
+   "resumen": "Diez personas quedaron detenidas en Los Ángeles tras un procedimiento de la Policía de Investigaciones (PDI) que buscaba cumplir órdenes de detención aún pendientes. Es decir, resoluciones judiciales que seguían vigentes y no se habían ejecutado. En paralelo,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2025/11/Captura-de-pantalla-2025-11-19-a-las-1.42.45%E2%80%AFp.-m.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-11T11:10:25.096Z",
+   "visto": "2026-12-11T11:10:25.096Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/11/comite-politico-del-bio-bio-vuelve-a-sesionar-tras-casi-nueve-meses-con-partidos-oficialistas",
    "titulo": "Comité Político del Bío Bío vuelve a sesionar tras casi nueve meses con partidos oficialistas",
@@ -1639,20 +1653,6 @@
    "visto": "2026-12-09T21:50:25.747Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/cambios-viales-semaforizacion-plaza-peru.html",
-   "titulo": "Nueva semaforización y demarcaciones: los cambios viales que acompañan la reapertura parcial de Plaza Perú",
-   "resumen": "Abierto el 75% de Plaza Perú, Tránsito detalló el semáforo de tres fases, el fin de pasos de cebra y las vías para peatones y ciclistas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/cambios-viales-semaforizacion-plaza-peru-e1796851135587.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T21:40:20.556Z",
-   "visto": "2026-12-09T21:40:20.556Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
