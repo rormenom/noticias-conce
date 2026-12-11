@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T13:40:22.523Z",
+ "generado": "2026-12-11T13:50:21.912Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 56,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 148,
+    "enlaces": 147,
     "leidas": 64,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,48 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/11/ecoladrillos-fabricados-con-plastico-de-un-solo-uso-el-proyecto-chileno-que-llego-a-dubai",
+   "titulo": "Un proyecto de Bío Bío convierte plásticos desechables en ecoladrillos y llega a Dubái",
+   "resumen": "Fernando Espinoza, profesor de Duoc UC, fue elegido para exponer el proyecto Ecoladrillos en Prototypes for Humanity 2026, evento internacional que tuvo lugar en Dubái. La propuesta busca reutilizar el plástico desechable y transformarlo en materiales…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ecoladrillos-duoc-uc.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-11T13:50:21.912Z",
+   "visto": "2026-12-11T13:50:21.912Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.radioudec.cl/alerta-temprana-preventiva-en-biobio-se-esperan-lluvias-vientos-y-eventuales-tormentas-electricas-este-fin-de-semana/",
+   "titulo": "Alerta Temprana Preventiva en Biobío: Se esperan lluvias, vientos y eventuales tormentas eléctricas este fin de semana",
+   "resumen": "La Dirección Regional de Senapred, en coordinación con la Delegación […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/lluvias-768x432.jpg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-11T13:48:23.000Z",
+   "visto": "2026-12-11T13:50:21.912Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/11/mop-publica-licitaciones-para-ampliar-ruta-150-y-autopista-concepcion-talcahuano.shtml",
+   "titulo": "MOP publica licitaciones para ampliar Ruta 150 y Autopista Concepción-Talcahuano",
+   "resumen": "Hoy, viernes, el Diario Oficial publicó dos licitaciones de la Dirección de Vialidad del Ministerio de Obras Públicas (MOP) para...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7050064-cedidas-3.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-11T13:40:39.000Z",
+   "visto": "2026-12-11T13:50:21.912Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/artes-y-cultura/musica/2026/12/11/muere-jorge-gonzalez-evans-tecladista-original-de-los-angeles-negros-a-los-75-anos-de-edad.shtml",
    "titulo": "Muere Jorge González Evans, tecladista original de Los Ángeles Negros, a los 83 años de edad",
@@ -1513,34 +1555,6 @@
     "regional",
     "cultura",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/10/essbio-inauguro-domos-que-encapsulan-los-malos-olores-de-su-planta-de-tratamiento-en-hualpen",
-   "titulo": "Essbio inauguró domos que encapsulan los malos olores de su planta de tratamiento en Hualpén",
-   "resumen": "Essbio inauguró domos que encapsulan los malos olores de los estanques de su planta de tratamiento de aguas servidas en Hualpén, una solución a un problema que, tras años de molestias, afectaba a los vecinos de la zona. Las estructuras fueron instaladas sobre…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-10-a-las-6.28.11%E2%80%AFa.-m.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-10T09:40:20.807Z",
-   "visto": "2026-12-10T09:40:20.807Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/10/alerta-preventiva-en-el-bio-bio-por-sistema-frontal-con-lluvias-y-vientos-de-hasta-70-km-h",
-   "titulo": "Alerta preventiva en el Bío Bío por sistema frontal con lluvias y vientos de hasta 70 km/h",
-   "resumen": "Durante el fin de semana, la Región del Bío Bío será afectada por un sistema frontal frío que traerá precipitaciones, ráfagas intensas de viento y la posibilidad de tormentas eléctricas. Por esta razón, el Servicio Nacional de Prevención y Respuesta ante…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/gobierno-decreta-suspension-de-clases-y-evacuaciones-preventivas-ante-ingreso-de-nuevo-sistema-frontal.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-10T09:30:29.286Z",
-   "visto": "2026-12-10T09:30:29.286Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
