@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T10:30:27.205Z",
+ "generado": "2026-12-11T10:40:21.035Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 149,
-    "leidas": 57,
+    "enlaces": 150,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 10,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/11/amplian-hasta-el-domingo-la-detencion-de-un-hombre-por-la-muerte-de-una-joven-de-22-anos-en-lota",
+   "titulo": "Amplían hasta el domingo la detención de un hombre por la muerte de una joven de 22 años en Lota",
+   "resumen": "Un hombre de 43 años seguirá detenido hasta las 10:00 de este domingo 13 de diciembre, como sospechoso de matar a una joven de 22 años en Lota. El plazo se extendió porque aún quedan diligencias por completar. El hecho ocurrió durante la tarde del miércoles…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/detenido-robar-casa-madre-.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-11T10:40:21.035Z",
+   "visto": "2026-12-11T10:40:21.035Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/deportes/basquetbol/2026/12/11/resumen-nba-paliza-por-50-puntos-a-cavaliers-y-caida-de-lakers.shtml",
+   "titulo": "Heat ’masacró’ a Cavaliers con histórica paliza de 50 puntos en NBA: Lakers tropezaron sin Doncic",
+   "resumen": "Los Lakers se hundieron este jueves ante los Utah Jazz en Los Angeles sin Luka Doncic, los Cleveland Cavaliers salieron...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7049802-resumen-nba-paliza-por-50-puntos-a-cavaliers-y-caida-de-lakers.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-11T10:31:21.000Z",
+   "visto": "2026-12-11T10:40:21.035Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/11/detienen-a-hombre-de-53-anos-acusado-de-violar-y-agredir-a-su-expareja-en-coronel",
    "titulo": "Arrestan en Coronel a un hombre de 53 años acusado de violar y agredir a su expareja",
@@ -1622,20 +1650,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-09T21:20:27.622Z",
    "visto": "2026-12-09T21:20:27.622Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/colegio-aleman-aplica-expulsiones-por-grave-episodio-de-convivencia-escolar-pdi-esta-con-diligencias.shtml",
-   "titulo": "Colegio Alemán aplica expulsiones por grave episodio de convivencia escolar: PDI está con diligencias",
-   "resumen": "Una grave situación, calificada como de convivencia escolar, tiene consternados a los padres, apoderados y a todo el Colegio Alemán...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7047847-foto-contexto-nota-bbcl-74.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-09T20:56:17.000Z",
-   "visto": "2026-12-09T21:00:28.128Z",
    "cats": [
     "regional"
    ],
