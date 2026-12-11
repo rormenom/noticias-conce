@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T17:40:19.704Z",
+ "generado": "2026-12-11T17:50:21.283Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 69,
+    "enlaces": 150,
+    "leidas": 70,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,29 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 35,
-    "leidas": 1,
+    "enlaces": 34,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/11/corte-penquista-rebaja-cautelar-a-core-imputado-por-violacion-quedo-con-arresto-domiciliario-total.shtml",
+   "titulo": "Corte penquista rebaja cautelar a core imputado por violación: quedó con arresto domiciliario total",
+   "resumen": "Tras cinco meses en prisión preventiva, el consejero regional Alan Bastías abandonó la cárcel para continuar en arresto domiciliario total...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7050702-core-acusado-violacion.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-11T17:48:00.000Z",
+   "visto": "2026-12-11T17:50:21.283Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/11/municipio-de-concepcion-proyecta-reponer-juegos-inclusivos-del-parque-ecuador-buscaran-financiamiento-durante-2027",
    "titulo": "Municipio de Concepción proyecta reponer juegos inclusivos del Parque Ecuador: Buscarán financiamiento durante 2027",
@@ -634,20 +649,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/11/puente-juan-pablo-ii-obras-avanzan-13-y-siguen-sin-permitir-el-paso-de-camiones-de-carga",
-   "titulo": "Puente Juan Pablo II: obras avanzan 13% y siguen sin permitir el paso de camiones de carga",
-   "resumen": "El Ministerio de Obras Públicas (MOP) invertirá más de 9 mil millones de pesos en obras de conservación del puente Juan Pablo II, con el objetivo de extender la vida útil de la estructura por otros 10 años. Los trabajos comenzaron en junio de este año y…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-11-a-las-6.30.21%E2%80%AFa.-m.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-11T09:40:21.230Z",
-   "visto": "2026-12-11T09:40:21.230Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/11/solo-una-empresa-postulo-para-producir-el-festival-rec-en-concepcion-entre-2027-y-2029",
    "titulo": "Sólo una empresa postuló para producir el Festival Rec en Concepción entre 2027 y 2029",
    "resumen": "Sólo una empresa presentó una propuesta para adjudicarse las ediciones 2027, 2028 y 2029 del Festival Rec, que se realiza en Concepción. Se trata de POW Marketing, cuya oferta supera los 3.300 millones de pesos. El plazo para que las productoras de eventos…",
@@ -659,6 +660,20 @@
    "cats": [
     "regional",
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/11/puente-juan-pablo-ii-obras-avanzan-13-y-siguen-sin-permitir-el-paso-de-camiones-de-carga",
+   "titulo": "Puente Juan Pablo II: obras avanzan 13% y siguen sin permitir el paso de camiones de carga",
+   "resumen": "El Ministerio de Obras Públicas (MOP) invertirá más de 9 mil millones de pesos en obras de conservación del puente Juan Pablo II, con el objetivo de extender la vida útil de la estructura por otros 10 años. Los trabajos comenzaron en junio de este año y…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-11-a-las-6.30.21%E2%80%AFa.-m.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-11T09:40:21.230Z",
+   "visto": "2026-12-11T09:40:21.230Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1503,20 +1518,6 @@
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-10T14:50:21.810Z",
-   "visto": "2026-12-10T14:50:21.810Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/10/joven-acusa-que-hospital-de-concepcion-le-nego-mastectomia-masculinizante-por-supuesta-prohibicion.shtml",
-   "titulo": "Joven acusa que Hospital de Concepción le negó mastectomía masculinizante por supuesta prohibición",
-   "resumen": "Un joven de 23 años denunció que una funcionaria del Hospital Clínico Regional de Concepción le informó que el nuevo...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7048666-antonio-barreto-sira-1-3-1200x633-1.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-10T14:41:38.000Z",
    "visto": "2026-12-10T14:50:21.810Z",
    "cats": [
     "regional"
@@ -2650,20 +2651,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-06T18:42:00.000Z",
    "visto": "2026-12-06T18:50:20.965Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/deportes/mas-deportes/2026/12/06/vuelta-internacional-del-bio-bio-jacob-decar-gano-ultima-etapa-y-mexicano-jose-muniz-fue-el-campeon.shtml",
-   "titulo": "Vuelta internacional del Bío Bío: Jacob Decar ganó última etapa y mexicano José Muñiz fue el campeón",
-   "resumen": "Con un gran marco de público frente al Parque Bicentenario, bajó el telón de la Vuelta Ciclista Internacional del Bío...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7044378-vuelta-internacional-del-bio-bio_-mexicano-jose-muniz-se-corono-campeon-y-jacob-decar-gano-el-cierre-1200x633.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-06T17:41:51.000Z",
-   "visto": "2026-12-06T17:50:20.464Z",
    "cats": [
     "deportes"
    ],
