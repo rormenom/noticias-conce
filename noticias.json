@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T21:20:22.306Z",
+ "generado": "2026-12-11T21:30:26.653Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 4,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 19,
-    "leidas": 0,
+    "enlaces": 20,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/11/tome-prevencion-emergencias.html",
+   "titulo": "Tomé refuerza sus medidas de prevención y preparación frente a emergencias",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/focos.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-11T21:30:26.653Z",
+   "visto": "2026-12-11T21:30:26.653Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/crustasur-equipo-primera-respuesta.html",
    "titulo": "Ante temporada de incendios forestales: Crustasur conforma Equipo de Primera Respuesta",
@@ -1451,20 +1466,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-10T18:20:23.979Z",
    "visto": "2026-12-10T18:20:23.979Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/10/ante-fallas-evaluan-extender-marcha-blanca-de-pago-electronico-en-micros-del-gran-concepcion.shtml",
-   "titulo": "Ante fallas: Evalúan extender marcha blanca de pago electrónico en micros del Gran Concepción",
-   "resumen": "Una posible extensión de la marcha blanca del sistema de pago con tarjetas en el transporte público del Gran Concepción...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7049074-pago-electronico-micros-gran-concepcion.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-10T18:01:31.000Z",
-   "visto": "2026-12-10T18:10:21.088Z",
    "cats": [
     "regional"
    ],
