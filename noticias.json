@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-11T18:30:26.249Z",
+ "generado": "2026-12-11T18:40:21.369Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "HTTP 507",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 70,
+    "enlaces": 152,
+    "leidas": 69,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/11/detienen-a-hombre-de-39-anos-por-balacera-que-dejo-a-joven-herido-en-chiguayante.shtml",
+   "titulo": "Detienen a hombre de 39 años por balacera que dejó a joven herido en Chiguayante",
+   "resumen": "Una riña terminó a disparos en la comuna de Chiguayante, región del Bío Bío donde un joven chileno de 21...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7050756-detenido-en-mulchen-1200x633-1.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-11T18:38:25.000Z",
+   "visto": "2026-12-11T18:40:21.369Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/fiscalizan-guirnaldas-comercio-concepcion.html",
    "titulo": "A pocos días de Navidad: fiscalizan certificación de guirnaldas en comercio de Concepción",
@@ -1506,20 +1519,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-10T15:00:00.000Z",
    "visto": "2026-12-11T13:30:33.872Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/10/videos-manifestantes-y-carabineros-se-enfrentan-en-entrada-de-la-udec",
-   "titulo": "VIDEOS | Tensión y enfrentamientos entre manifestantes y carabineros en el acceso a la UdeC",
-   "resumen": "Este jueves se han producido enfrentamientos entre manifestantes y funcionarios de Carabineros en el acceso a la Universidad de Concepción (UdeC), ubicada en el campus central de la región del Bío Bío. Videos grabados por BioBioChile en el lugar muestran…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/ahora-c9.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-10T15:00:00.000Z",
-   "visto": "2026-12-11T00:30:24.717Z",
    "cats": [
     "regional"
    ],
