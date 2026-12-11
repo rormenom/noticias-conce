@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T15:00:28.962Z",
+ "generado": "2026-12-11T15:10:21.369Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 148,
+    "enlaces": 149,
     "leidas": 70,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.radioudec.cl/congreso-internacional-de-salutogenesis-llega-por-primera-vez-a-america-latina/",
+   "titulo": "Congreso Internacional de Salutogénesis llega por primera vez a América Latina",
+   "resumen": "La Universidad de Concepción albergará entre el 13 y el […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/Deportes-vida-sana-Vida-diaria-en-la-UdeC-4-768x512.jpg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-11T15:04:20.000Z",
+   "visto": "2026-12-11T15:10:21.369Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/mop-licita-estudios-ampliacion-rutas-154-150-biobio.html",
    "titulo": "MOP abre licitaciones para estudios de ingeniería de detalle de ampliación en rutas 154 y 150 del Gran Concepción",
@@ -1535,20 +1549,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-10T10:50:59.000Z",
    "visto": "2026-12-10T11:00:28.532Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/10/investigan-como-femicidio-el-asesinato-de-una-joven-de-22-anos-baleada-frente-a-su-casa-en-lota",
-   "titulo": "Investigan como femicidio el asesinato de una joven de 22 años baleada frente a su casa en Lota",
-   "resumen": "Una mujer de 22 años fue asesinada la tarde del miércoles 9 de diciembre en Lota, región del Bío Bío, tras recibir un disparo en el cuello. Su cuerpo fue encontrado en el frontis de su casa, en calle Ferrocarril, del sector Las Vertientes. La Fiscalía…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/03/femicidio-frustrado-casablanca.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-10T10:50:25.327Z",
-   "visto": "2026-12-10T10:50:25.327Z",
    "cats": [
     "regional"
    ],
