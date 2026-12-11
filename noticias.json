@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T00:20:23.816Z",
+ "generado": "2026-12-11T00:30:24.717Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 150,
-    "leidas": 60,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 8,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
@@ -640,6 +640,20 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-10T15:00:30.318Z",
    "visto": "2026-12-10T15:00:30.318Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/10/videos-manifestantes-y-carabineros-se-enfrentan-en-entrada-de-la-udec",
+   "titulo": "VIDEOS | Tensión y enfrentamientos entre manifestantes y carabineros en el acceso a la UdeC",
+   "resumen": "Este jueves se han producido enfrentamientos entre manifestantes y funcionarios de Carabineros en el acceso a la Universidad de Concepción (UdeC), ubicada en el campus central de la región del Bío Bío. Videos grabados por BioBioChile en el lugar muestran…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/ahora-c9.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-10T15:00:00.000Z",
+   "visto": "2026-12-11T00:30:24.717Z",
    "cats": [
     "regional"
    ],
@@ -1578,20 +1592,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-09T17:20:20.677Z",
    "visto": "2026-12-09T17:20:20.677Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/09/fundacion-dar-amor-realiza-campana-para-ofrecer-una-cena-navidena-a-personas-en-situacion-de-calle-en-san-pedro-de-la-paz",
-   "titulo": "Fundación Dar Amor realiza campáña para ofrecer una cena navideña a personas en situación de calle en San Pedro de la Paz",
-   "resumen": "Por tercer año consecutivo, la Fundación Dar Amor de San Pedro de la Paz organizará una jornada de Navidad para personas en situación de calle y familias vulnerables de la comuna. La actividad se realizará el 20 de diciembre, desde las 12:00 horas, en el…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-09-at-11.46.25.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-09T17:10:22.633Z",
-   "visto": "2026-12-09T17:10:22.633Z",
    "cats": [
     "regional"
    ],
