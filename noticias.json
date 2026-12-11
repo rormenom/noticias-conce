@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T18:50:22.394Z",
+ "generado": "2026-12-11T19:10:21.181Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 19,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 151,
-    "leidas": 66,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -388,6 +388,20 @@
    "fuenteId": "radioudec",
    "fecha": "2026-12-11T15:04:20.000Z",
    "visto": "2026-12-11T15:10:21.369Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.radioudec.cl/familias-de-cabrero-y-monte-aguila-recibieron-implementacion-y-mejoras-en-sus-viviendas-gracias-al-programa-habitabilidad/",
+   "titulo": "Familias de Cabrero y Monte Águila recibieron implementación y mejoras en sus viviendas gracias al Programa Habitabilidad",
+   "resumen": "Con una inversión superior a los $50 millones, un total […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-12.42.35-768x505.jpeg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-11T15:01:32.000Z",
+   "visto": "2026-12-11T19:10:21.181Z",
    "cats": [
     "regional"
    ],
@@ -1508,20 +1522,6 @@
    "visto": "2026-12-10T15:10:21.467Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/puente-chacabuco-habilitacion.html",
-   "titulo": "MOP espera habilitar puente Chacabuco antes de Navidad en Concepción",
-   "resumen": "Juntas de dilatación y aspectos de seguridad vial son parte de las labores que restan.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/08/viaducto-chacabuco-pruebas-iluminacion-concepcion-3.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T15:00:30.318Z",
-   "visto": "2026-12-10T15:00:30.318Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
