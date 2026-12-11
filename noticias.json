@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T18:00:29.821Z",
+ "generado": "2026-12-11T18:20:31.625Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
+    "enlaces": 151,
     "leidas": 69,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/fiscalizan-guirnaldas-comercio-concepcion.html",
+   "titulo": "A pocos días de Navidad: fiscalizan certificación de guirnaldas en comercio de Concepción",
+   "resumen": "Las autoridades regionales inspeccionaron establecimientos comerciales, donde se retiraron de la venta guirnaldas y productos navideños sin certificación",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/21.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-11T18:20:31.625Z",
+   "visto": "2026-12-11T18:20:31.625Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/vacuna-contra-sarampion-biobio.html",
    "titulo": "Vacuna contra el sarampión: segunda dosis alcanza 68% de cobertura en Biobío",
@@ -1505,20 +1519,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-10T15:00:00.000Z",
    "visto": "2026-12-11T00:30:24.717Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/semaforos-pasos-cebra-congestion-plaza-peru.html",
-   "titulo": "VIDEO | Apertura parcial de Plaza Perú: advierten congestión vehicular por cruces y semáforos",
-   "resumen": "Usuarios alertan por los extensos tiempos de espera vehicular y la cercanía entre pasos peatonales.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/semaforos-pasos-cebra-congestion-plaza-peru-e1796934476384.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T15:00:00.000Z",
-   "visto": "2026-12-11T15:30:26.224Z",
    "cats": [
     "regional"
    ],
