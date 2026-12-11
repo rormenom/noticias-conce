@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T15:40:21.268Z",
+ "generado": "2026-12-11T16:00:31.352Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 19,
-    "leidas": 0,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
-    "leidas": 69,
+    "enlaces": 151,
+    "leidas": 67,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,62 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/11/la-udec-valora-tu-merito-academico-y-artistico-conoce-las-vias-de-ingreso-especial-y-becas-que-reconocen-tu-talento.html",
+   "titulo": "La UdeC valora tu mérito académico y artístico: conoce las vías de ingreso especial y becas que reconocen tu talento",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/02/pag-1-Vida-diaria-en-UdeC-foto-Esteban-Paredes-Drake-Dircom-UdeC.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-11T16:00:31.352Z",
+   "visto": "2026-12-11T16:00:31.352Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/11/nueva-regulacion-vial-en-plaza-peru-despierta-alerta-por-tacos.html",
+   "titulo": "Nueva regulación vial en Plaza Perú despierta alerta por tacos",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/IMG_5942.MOV.00_00_06_08.Imagen-fija001.jpg.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-11T16:00:31.352Z",
+   "visto": "2026-12-11T16:00:31.352Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/11/la-udec-valora-tu-merito-academico-y-artistico-conoce-las-vias-de-ingreso-especial-y-becas-que-reconocen-tu-talento.html",
+   "titulo": "La UdeC valora tu mérito académico y artístico: conoce las vías de ingreso especial y becas que reconocen tu talento",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Arco-medicina-campus-Udec-2.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-11T16:00:31.352Z",
+   "visto": "2026-12-11T16:00:31.352Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/deportes/basquetbol/2026/12/11/gracias-a-un-letal-pereira-udec-y-los-leones-estiran-semi-de-lnb-a-decisivo-quinto-juego-en-quilpue.shtml",
+   "titulo": "Gracias a un letal Pereira: UdeC y Los Leones estiran semi de LNB a decisivo quinto juego en Quilpué",
+   "resumen": "La Liga Nacional de Básquetbol (LNB) llega a su recta final con la disputa de sus semifinales, siendo la más...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7050323-udec-vs-colegio-los-leones.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-11T15:54:39.000Z",
+   "visto": "2026-12-11T16:00:31.352Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/semaforos-pasos-cebra-congestion-plaza-peru.html",
    "titulo": "VIDEO | Apertura parcial de Plaza Perú: advierten congestión vehicular por cruces y semáforos",
@@ -1522,20 +1578,6 @@
    "cats": [
     "deportes",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/10/venezolano-de-28-anos-muere-baleado-con-22-disparos-en-los-angeles-y-hay-detenidos-por-el-crimen",
-   "titulo": "Venezolano de 28 años muere baleado con 22 disparos en Los Ángeles y hay detenidos por el crimen",
-   "resumen": "Un ciudadano venezolano de 28 años murió la noche del martes en Los Ángeles, región del Bío Bío, luego de recibir 22 disparos cuando se desplazaba por la vía pública en Villa Las Delicias, en el sector de Duqueco. Hay detenidos, a quienes un testigo habría…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/carabineros-mantiene-sumario-y-derivara-a-fiscalia-interna-los-viajes-con-licencia-detectados-por-cgr_censored.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-10T11:10:21.483Z",
-   "visto": "2026-12-10T11:10:21.483Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
