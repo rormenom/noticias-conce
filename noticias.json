@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T16:00:31.352Z",
+ "generado": "2026-12-11T16:10:20.651Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 19,
-    "leidas": 2,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 67,
+    "enlaces": 150,
+    "leidas": 69,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,48 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/mtt-desincronizacion-semaforo-plaza-peru.html",
+   "titulo": "Semáforo frente a Plaza Perú no está sincronizado: MTT evaluará ajustes según flujo real",
+   "resumen": "El cruce opera con parámetros iniciales gestionados excepcionalmente por el municipio y aún no está enlazado con los semáforos de Ongolmo ni Janequeo.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/mtt-desincronizacion-semaforo-plaza-peru-manuel-mena-e1797004665152.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-11T16:10:20.651Z",
+   "visto": "2026-12-11T16:10:20.651Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/11/navidad-con-amor-suspende-por-primera-vez-en-25-anos-su-entrega-de-comida-a-personas-vulnerables.shtml",
+   "titulo": "Navidad con Amor suspende por primera vez en 25 años su entrega de comida a personas vulnerables",
+   "resumen": "Luego de 25 años consecutivos entregando compañía y alimentos a personas en situación de vulnerabilidad durante Nochebuena, el equipo de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7050471-foto-contexto-nota-bbcl-91.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-11T16:09:10.000Z",
+   "visto": "2026-12-11T16:10:20.651Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/11/la-udec-valora-tu-merito-academico-y-artistico-conoce-las-vias-de-ingreso-especial-y-becas-que-reconocen-tu-talento.html",
+   "titulo": "La UdeC valora tu mérito académico y artístico: conoce las vías de ingreso especial y becas que reconocen tu talento",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Arco-medicina-campus-Udec-2.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-11T16:00:31.352Z",
+   "visto": "2026-12-11T16:00:31.352Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/11/la-udec-valora-tu-merito-academico-y-artistico-conoce-las-vias-de-ingreso-especial-y-becas-que-reconocen-tu-talento.html",
    "titulo": "La UdeC valora tu mérito académico y artístico: conoce las vías de ingreso especial y becas que reconocen tu talento",
@@ -106,20 +148,6 @@
    "visto": "2026-12-11T16:00:31.352Z",
    "cats": [
     "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/11/la-udec-valora-tu-merito-academico-y-artistico-conoce-las-vias-de-ingreso-especial-y-becas-que-reconocen-tu-talento.html",
-   "titulo": "La UdeC valora tu mérito académico y artístico: conoce las vías de ingreso especial y becas que reconocen tu talento",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Arco-medicina-campus-Udec-2.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-11T16:00:31.352Z",
-   "visto": "2026-12-11T16:00:31.352Z",
-   "cats": [
-    "tecnologia"
    ],
    "local": true
   },
@@ -1510,20 +1538,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/funcionarios-pdi-biobio-colaboran-con-la-llegada-de-hermanos-nanco-perez-al-paso-fronterizo-pino-hachado.html",
-   "titulo": "Funcionarios PDI Biobío colaboran con la llegada de hermanos Ñanco Pérez al Paso Fronterizo Pino Hachado",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Funcionarios-PDI-Biob%C3%ADo-colaboran-con-la-llegada-de-hermanos-%C3%91anco-P%C3%A9rez-al-Paso-Fronterizo-Pino-Hachado.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T12:40:26.069Z",
-   "visto": "2026-12-10T12:40:26.069Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/10/carlos-caszely-se-descompenso-y-fue-internado-en-chillan",
    "titulo": "Carlos Caszely fue hospitalizado en Chillán tras sufrir una descompensación durante la presentación de su libro",
    "resumen": "El histórico exfutbolista Carlos Caszely fue llevado de urgencia a una clínica de Chillán después de sufrir una descompensación. Este miércoles, tras la presentación del libro “Caszely. Goles y rebeldía” en el Teatro Municipal de la capital del Ñuble, el…",
@@ -1535,20 +1549,6 @@
    "cats": [
     "deportes",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/10/comunidad-logistica-talcahuano-presidente-santibanez.html",
-   "titulo": "Gerente General de SVTI es el nuevo presidente de la Comunidad Logística de Talcahuano",
-   "resumen": "En los comicios de la Sesión Ampliada Nº32 se escogió a Juan Pablo Santibáñez como sucesor de Pablo Passeron. Además, se revisaron los avances de las mesas técnicas y se reconoció a un trabajador por sus 55 años de trayectoria en el rubro.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Juan-Pablo-Santib%C3%A1%C3%B1ez-2.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T12:20:22.982Z",
-   "visto": "2026-12-10T12:20:22.982Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
