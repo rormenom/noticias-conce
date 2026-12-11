@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T09:40:21.230Z",
+ "generado": "2026-12-11T10:30:27.205Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 19,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 149,
-    "leidas": 58,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 34,
+    "enlaces": 35,
     "leidas": 10,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/11/detienen-a-hombre-de-53-anos-acusado-de-violar-y-agredir-a-su-expareja-en-coronel",
+   "titulo": "Arrestan en Coronel a un hombre de 53 años acusado de violar y agredir a su expareja",
+   "resumen": "Un hombre de 53 años fue arrestado por el delito de violación, tras ser acusado de agredir física y sexualmente a su expareja en Coronel, región del Bío Bío. Según los antecedentes preliminares, el hecho habría ocurrido la noche del miércoles, cuando una…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/contexto-agenciauno.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-11T10:30:27.205Z",
+   "visto": "2026-12-11T10:30:27.205Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/11/armada-advierte-por-marejadas-en-nueve-regiones-revisa-las-zonas-afectadas-este-fin-de-semana",
+   "titulo": "Armada alerta por marejadas en nueve regiones durante este fin de semana: conoce las zonas afectadas",
+   "resumen": "La Armada de Chile anunció un aviso de marejadas para el litoral de las regiones de Atacama, Coquimbo, Valparaíso, O’Higgins, Maule, Ñuble, Bío Bío, La Araucanía y Los Ríos, desde Chañaral hasta Faro Corona, así como para el Archipiélago Juan Fernández. La…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bbcl-63.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-11T10:30:27.205Z",
+   "visto": "2026-12-11T10:30:27.205Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/11/puente-juan-pablo-ii-obras-avanzan-13-y-siguen-sin-permitir-el-paso-de-camiones-de-carga",
    "titulo": "Puente Juan Pablo II: obras avanzan 13% y siguen sin permitir el paso de camiones de carga",
@@ -1639,20 +1667,6 @@
    "cats": [
     "regional",
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/realizan-labores-preventivas-de-incendios-forestales-en-cerro-cementerio-de-mulchen.html",
-   "titulo": "Realizan labores preventivas de incendios forestales en Cerro Cementerio de Mulchén",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/limpieza.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T20:30:25.812Z",
-   "visto": "2026-12-09T20:30:25.812Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
