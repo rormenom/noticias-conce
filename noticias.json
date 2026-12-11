@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T14:20:21.498Z",
+ "generado": "2026-12-11T14:40:21.905Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 19,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 148,
-    "leidas": 66,
+    "enlaces": 146,
+    "leidas": 67,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 3,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/mop-licita-estudios-ampliacion-rutas-154-150-biobio.html",
+   "titulo": "MOP abre licitaciones para estudios de ingeniería de detalle de ampliación en rutas 154 y 150 del Gran Concepción",
+   "resumen": "Ambos contratos consideran un plazo de 600 días y abrirán sus ofertas económicas en febrero de 2027.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-ruta-150-foto-isdioro-e1796999320348.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-11T14:40:21.905Z",
+   "visto": "2026-12-11T14:40:21.905Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/11/agenda-ministros-vivienda-seguridad-biobio.html",
    "titulo": "Doble despliegue ministerial en el Biobío: titulares de Vivienda y Seguridad encabezan agendas en la región este viernes",
