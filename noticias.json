@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T01:40:26.185Z",
+ "generado": "2026-12-11T03:30:25.268Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
+    "enlaces": 151,
     "leidas": 60,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/11/suspenden-de-sus-funciones-al-secretario-del-juzgado-de-policia-local-de-coronel-tras-oficio-de-corte.shtml",
+   "titulo": "Suspenden de sus funciones al Secretario del Juzgado de Policía Local de Coronel tras oficio de Corte",
+   "resumen": "El secretario del Juzgado de Policía Local de Coronel, Cristian Pinto, fue suspendido de sus funciones durante 30 días,...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7049734-capturas-rrss-por-suspenden-de-sus-funciones-al-secretario-del-juzgado-de-policia-local-de-coronel-tras-oficio-de-corte.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-11T03:24:21.000Z",
+   "visto": "2026-12-11T03:30:25.268Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/10/videos-manifestantes-y-carabineros-se-enfrentan-en-entrada-de-la-udec.shtml",
    "titulo": "VIDEOS | Manifestantes y carabineros se enfrentan en entrada de la UdeC",
@@ -1580,20 +1594,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/plaza-peru-apertura-obras-mitigacion.html",
-   "titulo": "Con paso peatonal y pileta habilitada: Plaza Perú abre en un 75% tras obras de mitigación",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/20261209_115227.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T17:20:20.677Z",
-   "visto": "2026-12-09T17:20:20.677Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
