@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T13:10:21.210Z",
+ "generado": "2026-12-11T13:20:22.097Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
-    "leidas": 63,
+    "enlaces": 151,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,42 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 35,
-    "leidas": 7,
+    "enlaces": 36,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/11/san-pedro-de-la-paz-dos-estudiantes-resultaron-atropelladas-por-bus-de-locomocion-colectiva",
+   "titulo": "San Pedro de la Paz: dos estudiantes resultaron atropelladas por bus de locomoción colectiva",
+   "resumen": "El accidente ocurrió en la intersección de calles Los Peumos con Los Mañíos. Ambas adolescentes, de 14 y 15 años, fueron asistidas en el lugar por personal del SAMU tras ser impactadas cuando la máquina realizaba un viraje. Dos estudiantes secundarias…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-11-at-08.44.36-2-e1796994886595.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-11T13:20:22.097Z",
+   "visto": "2026-12-11T13:20:22.097Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/11/bio-bio-advierte-rafagas-de-hasta-80-km-h-y-posible-desarrollo-de-tornados-ante-sistema-frontal",
+   "titulo": "Bío Bío: Advierte ráfagas de hasta 80 km/h y posible desarrollo de tornados ante sistema frontal",
+   "resumen": "La actualización de la Dirección Meteorológica de Chile proyecta precipitaciones de hasta 40 milímetros para mañana sábado, además de caída de granizos en los valles interiores de la región. La Delegación Presidencial Regional del Biobío entregó un balance…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/rm-queda-en-alerta-preventiva-tras-fuertes-lluvias_-comunas-precordilleranas-siguen-_amarillas_.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-11T13:20:22.097Z",
+   "visto": "2026-12-11T13:20:22.097Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/11/contulmo-ministro-arrau-encabeza-reunion-en-macrozona-sur-tras-visitar-a-familia-grollmus",
    "titulo": "Contulmo: ministro Arrau encabeza reunión en Macrozona Sur tras visitar a familia Grollmus",
@@ -1504,20 +1532,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/10/recibio-mas-de-20-tiros-indagan-homicidio-de-ciudadano-venezolano-en-los-angeles.shtml",
-   "titulo": "Recibió más de 20 tiros: indagan homicidio de ciudadano venezolano en Los Ángeles",
-   "resumen": "Continúan las diligencias para esclarecer el crimen de un ciudadano venezolano, ocurrido la noche del martes en Los Ángeles, ...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7048221-cntxt-pdi-por-recibio-mas-de-20-tiros-indagan-homicidio-de-ciudadano-venezolano-en-los-angeles.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-10T08:55:46.000Z",
-   "visto": "2026-12-10T10:40:21.457Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/10/once-ideal-con-los-mejores-de-la-region-esta-temporada.html",
    "titulo": "Once Ideal con los mejores de la región esta temporada",
    "resumen": "Deportes Concepción es el que más aporta a este equipo ficticio con dibujo de 4-3-3 y tres goleadores fuertes arriba. También elegimos al Mejor Jugador Joven y Técnico del Año en un 2026 de dispares resultados.",
@@ -1542,20 +1556,6 @@
    "visto": "2026-12-10T08:40:20.164Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/10/mujeres-indigenas-empleo-biobio.html",
-   "titulo": "Discriminación y precariedad: las dificultades laborales de las mujeres indígenas en Biobío",
-   "resumen": "Especialistas apuntan a la ruralidad, la discriminación y la baja escolaridad como barreras.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-mujer-indigena-foto-gobierno-de-chile.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T08:40:20.164Z",
-   "visto": "2026-12-10T08:40:20.164Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
