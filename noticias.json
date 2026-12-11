@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T00:30:24.717Z",
+ "generado": "2026-12-11T00:50:21.673Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 150,
-    "leidas": 59,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 9,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
@@ -1834,6 +1834,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/09/vozinha-y-mono-sanchez-dejaron-a-araya-sin-trofeo-en-la-gala-crack.html",
+   "titulo": "Vozinha y “Mono” Sánchez dejaron a Araya sin trofeo en la Gala Crack",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-19.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T08:40:21.153Z",
+   "visto": "2026-12-09T08:40:21.153Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/09/puente-ferroviario-expresidente-sebastian-pinera.html",
    "titulo": "Puente Ferroviario: propuesta para nombrarlo en honor a Sebastián Piñera suma respaldo político",
    "resumen": "El gobernador Sergio Giacaman retomó las gestiones para homenajear al fallecido expresidente. La propuesta suma apoyos, aunque también plantean abrir la decisión a la ciudadanía.",
@@ -1859,20 +1873,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/09/vozinha-y-mono-sanchez-dejaron-a-araya-sin-trofeo-en-la-gala-crack.html",
-   "titulo": "Vozinha y “Mono” Sánchez dejaron a Araya sin trofeo en la Gala Crack",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-19.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T08:40:21.153Z",
-   "visto": "2026-12-09T08:40:21.153Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   },
