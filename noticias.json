@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T08:50:26.663Z",
+ "generado": "2026-12-12T10:10:20.347Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 3,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 59,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 8,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/12/detienen-a-venezolano-acusado-de-incendiar-una-casa-y-efectuar-disparos-por-una-deuda-en-los-angeles",
+   "titulo": "Arrestan a venezolano acusado de incendiar una vivienda y disparar",
+   "resumen": "Un venezolano de 44 años fue arrestado luego de ser señalado como responsable de disparar e incendiar una casa en una zona rural del norte de Los Ángeles, en la región del Bío Bío. El hecho habría sido motivado por una supuesta deuda de dinero. El incidente…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/venezolano.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-12T10:10:20.347Z",
+   "visto": "2026-12-12T10:10:20.347Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/12/mujeres-empleo-biobio-cuidados.html",
    "titulo": "Maternidad y cuidados: las barreras que complican el empleo femenino en Biobío",
@@ -1566,20 +1580,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/10/super-de-educacion-indaga-denuncia-en-colegio-aleman-docena-de-escolares-habrian-agredido-a-companero.shtml",
-   "titulo": "Super de Educación indaga denuncia en Colegio Alemán: docena de escolares habrían agredido a compañero",
-   "resumen": "La Superintendencia de Educación inició una fiscalización al Colegio Alemán de San Pedro de la Paz, en la región del...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7049239-foto-contexto-nota-bbcl-83.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-10T19:38:13.000Z",
-   "visto": "2026-12-10T19:40:21.565Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
