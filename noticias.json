@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T08:00:27.037Z",
+ "generado": "2026-12-12T08:40:20.128Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 3,
+    "enlaces": 58,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,167 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 8,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/pago-electronico-gran-concepcion-marcha-blanca.html",
+   "titulo": "Pago electrónico en Gran Concepción: entre la satisfacción, las fallas en las máquinas, los rechazos y la próxima encuesta",
+   "resumen": "Con el fin del cobro efectivo fijado para el 1 de marzo de 2027, el sistema avanza en su etapa de prueba hasta el 28 de febrero. Mientras CEDEUS y la UdeC despliegan una encuesta para medir la percepción ciudadana, pasajeros y choferes relatan los contrastes…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-trajeta-en-buses-foto-isidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/12/mujeres-empleo-biobio-cuidados.html",
+   "titulo": "Maternidad y cuidados: las barreras que complican el empleo femenino en Biobío",
+   "resumen": "Desempleo femenino regional alcanza 10,6% y la informalidad sigue presionando al mercado laboral.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-retail-foto-isidoro.JPG.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/12/estudiantes-artes-visuales-udec-presentan-afectos-corpografias-san-pedro-de-la-paz.html",
+   "titulo": "Estudiantes de Artes Visuales UdeC presentan “Afectos – Corpografías” en San Pedro de la Paz",
+   "resumen": "A través de la gráfica, escultura e instalación, las propuestas exploran el cuerpo, la memoria y los vínculos humanos en una exposición que integra el ciclo “FICCIONES”. Muestra que se da en el marco de una alianza entre la casa de estudios superiores y la…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Corporaci%C3%B3n-Cultural-de-San-Pedro-de-la-Paz.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/slep-andalien-costa-supresion-horas-docentes-2027.html",
+   "titulo": "Profesores alertan de supresión de más de 3 mil horas docentes en el SLEP Andalién Costa",
+   "resumen": "El gremio entregó un oficio a la Seremi de Educación para manifestar su preocupación por los ajustes anunciados para 2027. Desde la dirección del SLEP afirmaron que el 15 de diciembre darán a conocer el contenido del Plan Anual Local.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-profesores-del-bio-bio-cecilia-bastias.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/12/15-empresas-sello-pro-integridad.html",
+   "titulo": "15 empresas del sector eléctrico se unen al Sello Pro-Integridad para enfrentar desafíos de la industria",
+   "resumen": "El Sello Pro-Integridad, impulsado por Fundación Generación Empresarial y Chile Transparente, también conformó su Consejo Consultivo, con representantes de organismos públicos, gremios, academia y expertos, que contribuirán a definir criterios de evaluación…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/fortalecer-la-integridad-en-el-sector-electrico.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/dia-aeronautica-nacional-dagoberto-godoy-biobio.html",
+   "titulo": "Día de la Aeronáutica Nacional: el legado del vuelo de Dagoberto Godoy y la historia aérea en el Biobío",
+   "resumen": "Cada 12 de diciembre se recuerda la hazaña del teniente Dagoberto Godoy, quien en 1918 cruzó por primera vez la cordillera en avión.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/dia-aeronautica-nacional-dagoberto-godoy-biobio.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/12/reconstruccion-lirquen-vipla-rios-chile-ministro-rolando.html",
+   "titulo": "Reconstrucción en Lirquén: ministro Rolando ratifica plazos para Vipla y Ríos de Chile",
+   "resumen": "En su primera visita al Biobío, el secretario de Estado confirmó que las demoliciones en Vipla y la primera piedra en Ríos de Chile comenzarán el 18 y el 28 de diciembre respectivamente. Para este último, sigue pendiente el decreto de expropiación.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ministro-de-vivienda-gullermo-rolando.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/12/homenaje-a-paradeportistas-del-biobio-que-destacaron-en-juegos-de-la-araucania.html",
+   "titulo": "Homenaje a paradeportistas del Biobío que destacaron en Juegos de la Araucanía",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Desayuno-deportistas-Para-Araucan%C3%ADa.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/12/el-nido-cerrara-primera-gira-por-chile-con-concierto-hoy-templo-crapula.html",
+   "titulo": "El Nido cerrará su primera gira por Chile con concierto hoy en Templo Crápula",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-El-Nido.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/12/salud-mental-en-alerta-aumenta-la-preocupacion-por-el-futuro-depresion-e-insomnio-en-el-sur.html",
+   "titulo": "Salud mental en alerta: aumenta la preocupación por el futuro, depresión e insomnio en el sur",
+   "resumen": "Recientemente se revelaron los resultados del Termómetro de Salud Mental. evidenciando gran deterioro el último año.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-foto-princiapl-salud-mental-foto-freepik.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/12/escolares-de-concepcion-y-udec-instalan-arbol-liquido-que-mejora-el-aire-en-entornos-urbanos.html",
+   "titulo": "Escolares de Concepción y UdeC instalan árbol líquido que mejora el aire en entornos urbanos",
+   "resumen": "Un fotorreactor basado en microoalgas es la solución tecnológica y ecoamigable desarrollada.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/11-foto-secundaria-%C3%ADrbol-l%C2%A1quido-equipo-foto-cedida.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/11/seguridad-en-los-80-y-90-arrau-contesta-a-toha-y-pone-foco-en-los-homicidios-del-gobierno-de-boric.shtml",
    "titulo": "Seguridad en los 80 y 90: Arrau contesta a Tohá y pone foco en los homicidios del gobierno de Boric",
@@ -990,21 +1144,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/11/huachipato-minerales-criticos-eeuu.html",
-   "titulo": "Biobío exportará conocimiento industrial de Huachipato para la producción de minerales críticos en EE.UU",
-   "resumen": "Académicos y autoridades apuntan a las capacidades industriales que conserva el Biobío.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-alto-horno-planta-huachipato-foto-siderurgica-huachipato.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-11T08:40:21.633Z",
-   "visto": "2026-12-11T08:40:21.633Z",
-   "cats": [
-    "regional",
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/11/expectativas-nuevo-ministro-minvu-vecinos-lirquen.html",
    "titulo": "Reconstrucción en Biobío: vecinos de Lirquén fijan expectativas ante el nuevo ministro de Vivienda",
    "resumen": "En la antesala de la primera visita de Guillermo Rolando al Biobío, los afectados por el Megaincendio de Penco esperan que se mantengan los compromisos habitacionales y la cercanía que Poduje imprimió con las comunidades.",
@@ -1015,20 +1154,6 @@
    "visto": "2026-12-11T08:40:21.633Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/11/carlos-caszely-alta-medica-crisis-futbol.html",
-   "titulo": "Carlos Caszely recibe el alta médica, retoma su agenda y reflexiona sobre la crisis del fútbol chileno",
-   "resumen": "Luego de sufrir una descompensación durante la presentación de su biografía en el Teatro Municipal de la capital de Ñuble, el histórico goleador de 76 años fue evaluado en la Clínica Los Andes. Los exámenes descartaron un cuadro de gravedad y el ídolo regresó…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-carlos-caszely-foto-cedida.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-11T08:40:21.633Z",
-   "visto": "2026-12-11T08:40:21.633Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   },
@@ -1047,16 +1172,45 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/fuegos-artificiales-campana-coaniquem.html",
-   "titulo": "Fuegos artificiales: prevención y rehabilitación para que el festejo no apague un futuro",
-   "resumen": "A más de 25 años de la Ley 19.680 y con más de tres décadas de campaña preventiva, COANIQUEM advierte que los fuegos artificiales provocan quemaduras de alta complejidad y secuelas que exigen años de tratamiento junto a la familia.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-foto-secundaria-coaniquen-foto-claudio-gonzalez.jpg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/11/huachipato-minerales-criticos-eeuu.html",
+   "titulo": "Biobío exportará conocimiento industrial de Huachipato para la producción de minerales críticos en EE.UU",
+   "resumen": "Académicos y autoridades apuntan a las capacidades industriales que conserva el Biobío.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-alto-horno-planta-huachipato-foto-siderurgica-huachipato.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-11T08:40:21.633Z",
    "visto": "2026-12-11T08:40:21.633Z",
    "cats": [
-    "regional"
+    "regional",
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/11/carlos-caszely-alta-medica-crisis-futbol.html",
+   "titulo": "Carlos Caszely recibe el alta médica, retoma su agenda y reflexiona sobre la crisis del fútbol chileno",
+   "resumen": "Luego de sufrir una descompensación durante la presentación de su biografía en el Teatro Municipal de la capital de Ñuble, el histórico goleador de 76 años fue evaluado en la Clínica Los Andes. Los exámenes descartaron un cuadro de gravedad y el ídolo regresó…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-carlos-caszely-foto-cedida.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-11T08:40:21.633Z",
+   "visto": "2026-12-11T08:40:21.633Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/11/fernando-ubiergo-regresa-por-partida-doble-al-biobio-concepcion-y-lota.html",
+   "titulo": "Fernando Ubiergo regresa por partida doble al Biobío: se presentará en Concepción y Lota",
+   "resumen": "El cantautor llegará este sábado 12 de diciembre al Teatro UdeC, y el domingo 13 al Teatro de Lota, como parte de la gira “50 años no es nada”, con la que celebra cinco décadas de trayectoria musical y revisita las canciones más emblemáticas de su repertorio.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-24.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-11T08:40:21.633Z",
+   "visto": "2026-12-11T08:40:21.633Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
@@ -1075,16 +1229,16 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/11/fernando-ubiergo-regresa-por-partida-doble-al-biobio-concepcion-y-lota.html",
-   "titulo": "Fernando Ubiergo regresa por partida doble al Biobío: se presentará en Concepción y Lota",
-   "resumen": "El cantautor llegará este sábado 12 de diciembre al Teatro UdeC, y el domingo 13 al Teatro de Lota, como parte de la gira “50 años no es nada”, con la que celebra cinco décadas de trayectoria musical y revisita las canciones más emblemáticas de su repertorio.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-24.png",
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/11/astronomia-udec-cerrara-el-ciclo-viernes-estelares-2026-con-charla-sobre-las-galaxias.html",
+   "titulo": "Astronomía UdeC cerrará el ciclo Viernes Estelares 2026 con charla sobre las galaxias",
+   "resumen": "La actividad gratuita y abierta a todo público se realizará este 11 de diciembre.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-breve-ciencia-foto-nasa.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-11T08:40:21.633Z",
    "visto": "2026-12-11T08:40:21.633Z",
    "cats": [
-    "cultura"
+    "tecnologia"
    ],
    "local": true
   },
@@ -1104,16 +1258,16 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/11/astronomia-udec-cerrara-el-ciclo-viernes-estelares-2026-con-charla-sobre-las-galaxias.html",
-   "titulo": "Astronomía UdeC cerrará el ciclo Viernes Estelares 2026 con charla sobre las galaxias",
-   "resumen": "La actividad gratuita y abierta a todo público se realizará este 11 de diciembre.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-breve-ciencia-foto-nasa.jpg",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/fuegos-artificiales-campana-coaniquem.html",
+   "titulo": "Fuegos artificiales: prevención y rehabilitación para que el festejo no apague un futuro",
+   "resumen": "A más de 25 años de la Ley 19.680 y con más de tres décadas de campaña preventiva, COANIQUEM advierte que los fuegos artificiales provocan quemaduras de alta complejidad y secuelas que exigen años de tratamiento junto a la familia.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-foto-secundaria-coaniquen-foto-claudio-gonzalez.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-11T08:40:21.633Z",
    "visto": "2026-12-11T08:40:21.633Z",
    "cats": [
-    "tecnologia"
+    "regional"
    ],
    "local": true
   },
@@ -1430,76 +1584,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/10/expobiobio-2026-encuentro-empresarial-minerales-logistica.html",
-   "titulo": "ExpoBiobío 2026 proyecta a la región hacia una nueva etapa de desarrollo industrial",
-   "resumen": "El encuentro reunirá a empresas, inversionistas, especialistas internacionales y emprendimientos tecnológicos en dos jornadas orientadas a conectar las capacidades regionales con nuevas oportunidades de inversión, innovación y desarrollo productivo.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-1-4-e1796930687177.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T19:30:25.920Z",
-   "visto": "2026-12-10T19:30:25.920Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/obras-conservacion-puente-juan-pablo-ii-agosto-2027.html",
-   "titulo": "Inversión de $9.579 millones: detallan alcance de las obras de conservación en el Puente Juan Pablo II",
-   "resumen": "El viaducto de 2.208 metros se encuentra siendo sometido a una conservación que registra un 13,14% de avance físico y culminará en agosto de 2027.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/obras-puente-juan-pablo-ii-vida-util-concepcion-e1796929855975.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T19:20:26.010Z",
-   "visto": "2026-12-10T19:20:26.010Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/centro-enlace-biobio-monitoreo-seguridad.html",
-   "titulo": "Con $1750 millones aprobados para cámaras y lectores de patentes: ponen en marcha Centro de Enlace regional",
-   "resumen": "La plataforma articulará información en tiempo real de las 33 comunas mediante el sistema SITIA y las centrales de incendios de Corma.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/centro-enlace-biobio-monitoreo-seguridad-e1796927884914.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T18:50:23.260Z",
-   "visto": "2026-12-10T18:50:23.260Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/10/jaime-molina-profesor-de-matematicas-de-mulchen-es-elegido-entre-los-50-mejores-docentes-del-mundo",
-   "titulo": "Profesor de Matemáticas de Mulchén figura entre los 50 mejores docentes del mundo",
-   "resumen": "Un docente de Matemáticas de Mulchén alcanzó reconocimiento mundial: Jaime Molina, profesor del Liceo Bicentenario de Excelencia Nuevo Mundo, quedó entre los 50 finalistas del GEMS Education Global Teacher Prize 2027. Este premio reconoce no solo su vocación…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/redes-sociales-liceobenmmulchen.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-10T18:50:23.260Z",
-   "visto": "2026-12-10T18:50:23.260Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/10/ante-fallas-evaluan-extender-marcha-blanca-de-pago-electronico-en-micros-del-gran-concepcion",
-   "titulo": "Fallas obligarían a prolongar la marcha blanca del pago electrónico en buses del Gran Concepción",
-   "resumen": "",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/pago-electronico-micros-gran-concepcion.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-10T18:50:23.260Z",
-   "visto": "2026-12-10T18:50:23.260Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/10/nicolas-araya-deportes-concepcion-renovacion.html",
    "titulo": "Nicolás Araya renueva en un “Conce” que asegura su arco",
    "resumen": "",
@@ -1777,10 +1861,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/ecos-del-sur-mario-wellmann-convierte-recuerdos-centro-sur-chileno-viaje-musical.html",
-   "titulo": "“Ecos del Sur”: Mario Wellmann convierte los recuerdos del centro-sur chileno en un viaje musical",
-   "resumen": "El guitarrista penquista, radicado en Nueva York, acaba de publicar su primer álbum solista, un trabajo de cinco composiciones y cinco interludios que recorre paisajes y memorias personales a través del jazz contemporáneo. Entre el 16 y 17 de diciembre…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-Guillermo-Garc%C3%ADa.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/comala-nuevo-sencillo-banda-penquista-sotavento.html",
+   "titulo": "“Comala” se inscribe como el nuevo sencillo de la banda penquista Sotavento",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Torrencial-Distro.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-10T08:40:20.164Z",
@@ -1791,10 +1875,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/comala-nuevo-sencillo-banda-penquista-sotavento.html",
-   "titulo": "“Comala” se inscribe como el nuevo sencillo de la banda penquista Sotavento",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Torrencial-Distro.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/ecos-del-sur-mario-wellmann-convierte-recuerdos-centro-sur-chileno-viaje-musical.html",
+   "titulo": "“Ecos del Sur”: Mario Wellmann convierte los recuerdos del centro-sur chileno en un viaje musical",
+   "resumen": "El guitarrista penquista, radicado en Nueva York, acaba de publicar su primer álbum solista, un trabajo de cinco composiciones y cinco interludios que recorre paisajes y memorias personales a través del jazz contemporáneo. Entre el 16 y 17 de diciembre…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-Guillermo-Garc%C3%ADa.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-10T08:40:20.164Z",
@@ -2241,20 +2325,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/09/leones-elimino-a-udec-damas-y-los-hombres-van-por-la-revancha.html",
-   "titulo": "Leones eliminó a UdeC damas y los hombres van por la revancha",
-   "resumen": "Equipo de Nicolás Altalef perdió el tercer partido por un 64-67 que se definió por detalles y ahora es turno de los varones, que deben ganar en la Casa del Deporte para mantenerse con vida en semifinales.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-20.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T08:40:21.153Z",
-   "visto": "2026-12-09T08:40:21.153Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/09/obra-amor-en-lota-tendra-funcion-manana-en-sala-independiente.html",
    "titulo": "Obra “Amor en Lota” tendrá función mañana en Sala Independiente",
    "resumen": "",
@@ -2265,6 +2335,20 @@
    "visto": "2026-12-09T08:40:21.153Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/09/leones-elimino-a-udec-damas-y-los-hombres-van-por-la-revancha.html",
+   "titulo": "Leones eliminó a UdeC damas y los hombres van por la revancha",
+   "resumen": "Equipo de Nicolás Altalef perdió el tercer partido por un 64-67 que se definió por detalles y ahora es turno de los varones, que deben ganar en la Casa del Deporte para mantenerse con vida en semifinales.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-20.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T08:40:21.153Z",
+   "visto": "2026-12-09T08:40:21.153Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -2615,48 +2699,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/07/talcahuano-y-penco-la-incertidumbre-por-los-proyectos-de-reconstruccion-tras-la-salida-de-poduje-desde-el-minvu.html",
-   "titulo": "Talcahuano y Penco: la incertidumbre por los proyectos de reconstrucción tras la salida de Poduje desde el Minvu",
-   "resumen": "Dirigentes plantean dudas sobre la continuidad de iniciativas en curso relacionadas tanto al 27/F como a los incendios forestales de enero pasado.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-ministro-Iv%C3%A1n-Poduje-con-vecinos-del-Conjunto-R%C3%ADos-de-Chile-de-Lirqu%C3%A9n-foto-carolina.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T08:40:20.980Z",
-   "visto": "2026-12-07T08:40:20.980Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/07/alcalinizacion-oceanica-investigadores-advierten-sobre-la-necesidad-de-evaluar-sus-riesgos-ambientales.html",
-   "titulo": "Alcalinización oceánica: investigadores advierten sobre la necesidad de evaluar sus riesgos ambientales",
-   "resumen": "Académicos de la Universidad de Concepción plantean que las tecnologías destinadas a aumentar la capacidad del océano para absorber CO₂ requieren experimentación progresiva, monitoreo independiente y evidencia sobre sus efectos en los ecosistemas marinos.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-Alcalinizaci%C3%B3n-oce%C3%A1nica-foto-archivo.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T08:40:20.980Z",
-   "visto": "2026-12-07T08:40:20.980Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/07/referentes-femeninos-y-experiencias-cientificas-inspiran-a-acortar-brechas-de-genero-en-estudiantes-de-educacion-media.html",
-   "titulo": "Referentes femeninos y experiencias científicas inspiran a acortar brechas de género en estudiantes de educación media",
-   "resumen": "La actividad reunió a destacadas académicas y referentes del mundo científico, quienes compartieron sus experiencias y trayectorias para motivar a las nuevas generaciones a explorar carreras del área de las ciencias, tecnología, ingeniería y matemática.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-Referentes-femeninos-y-experiencias-cient%C3%ADficas-inspiran-a-estudiantes-de-educaci%C3%B3n-media-foto-Esteban-Paredes-Drake-DirCom-UdeC.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T08:40:20.980Z",
-   "visto": "2026-12-07T08:40:20.980Z",
-   "cats": [
-    "tecnologia"
    ],
    "local": true
   }
