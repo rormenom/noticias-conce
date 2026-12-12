@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T16:40:18.651Z",
+ "generado": "2026-12-12T17:00:30.722Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 68,
+    "leidas": 67,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,35 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/corte-transito-concepcion-gran-cicletada-navidena.html",
+   "titulo": "Corte de tránsito en Concepción este domingo por la Gran Cicletada Navideña",
+   "resumen": "Este domingo 13 de diciembre se realizará la Gran Cicletada Navideña en Concepción. Conoce los cortes de tránsito programados, horarios y actividades gratuitas de la jornada.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/JAime-Rendon.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T17:00:30.722Z",
+   "visto": "2026-12-12T17:00:30.722Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/12/ministro-de-seguridad-descarta-desescalada-del-estado-de-excepcion-en-la-macrozona-sur/",
+   "titulo": "Ministro de Seguridad descarta desescalada del estado de excepción en la macrozona sur",
+   "resumen": "La autoridad de Gobierno desarrolló una agenda con distintos alcaldes locales y autoridades policiales, replicando su participación en operativos de seguridad y acudiendo a penales.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/ministro-arrau-en-biobio--768x431.webp",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-12T15:21:55.000Z",
+   "visto": "2026-12-12T17:00:30.722Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/12/ier-udec-proyeccion-pib-biobio-recesion.html",
    "titulo": "Biobío hacia el cierre de 2026: por qué el comercio y los servicios no bastan para evitar una caída del PIB superior al 1%",
@@ -607,20 +636,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/guarda-estos-numeros-y-preparate-llaman-a-la-prevencion-por-sistema-frontal-en-biobio.html",
-   "titulo": "Guarda estos números y prepárate: llaman a la prevención por sistema frontal en Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2025/01/pag-9-marejadas-en-Talcahuano-foto-raphael-e1736905412705.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-11T16:30:33.842Z",
-   "visto": "2026-12-11T16:30:33.842Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/11/navidad-con-amor-suspende-por-primera-vez-en-25-anos-su-entrega-de-comida-a-personas-vulnerables",
    "titulo": "Tras 25 años, Navidad con Amor suspende por primera vez su reparto de comida a personas vulnerables",
    "resumen": "Después de 25 años seguidos compartiendo compañía y comida con personas vulnerables durante Nochebuena, el equipo de Navidad con Amor informó que este año suspenderá su tradicional encuentro en Concepción. Los organizadores dieron a conocer la decisión en sus…",
@@ -641,6 +656,20 @@
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/colegio-aleman.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
+   "fecha": "2026-12-11T16:30:33.842Z",
+   "visto": "2026-12-11T16:30:33.842Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/guarda-estos-numeros-y-preparate-llaman-a-la-prevencion-por-sistema-frontal-en-biobio.html",
+   "titulo": "Guarda estos números y prepárate: llaman a la prevención por sistema frontal en Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2025/01/pag-9-marejadas-en-Talcahuano-foto-raphael-e1736905412705.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-11T16:30:33.842Z",
    "visto": "2026-12-11T16:30:33.842Z",
    "cats": [
@@ -1536,20 +1565,6 @@
    "visto": "2026-12-10T21:10:22.472Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/10/registro-civil-confirma-que-cedulas-halladas-en-concepcion-fueron-robadas-en-los-angeles-en-2024.shtml",
-   "titulo": "Registro Civil confirma que cédulas halladas en Concepción fueron robadas en Los Ángeles en 2024",
-   "resumen": "El Servicio de Registro Civil e Identificación aclaró que las más de 1.200 cédulas de identidad y cerca de 100...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7049343-foto-contexto-nota-bbcl-84.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-10T20:50:43.000Z",
-   "visto": "2026-12-10T21:00:12.419Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
