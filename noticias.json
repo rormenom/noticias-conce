@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T10:10:20.347Z",
+ "generado": "2026-12-12T12:00:27.540Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 60,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 9,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
@@ -2681,21 +2681,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-07T13:30:24.266Z",
    "visto": "2026-12-07T13:30:24.266Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/socabio-valora-proxima-eleccion-de-walker-en-la-cpc-el-hombre-correcto-en-el-momento-correcto.shtml",
-   "titulo": "Socabio valora próxima elección de Walker en la CPC: \"El hombre correcto en el momento correcto\"",
-   "resumen": "La Sociedad Agrícola de Bío Bío (Socabio) valoró que sea Antonio Walker, exministro de Piñera y actual presidente de la...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7044775-stegwalker-1200x633.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-07T11:54:08.000Z",
-   "visto": "2026-12-07T12:00:39.352Z",
    "cats": [
     "regional",
     "politica"
