@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T08:40:20.128Z",
+ "generado": "2026-12-12T08:50:26.663Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 11,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 0,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/12/mujeres-empleo-biobio-cuidados.html",
+   "titulo": "Maternidad y cuidados: las barreras que complican el empleo femenino en Biobío",
+   "resumen": "Desempleo femenino regional alcanza 10,6% y la informalidad sigue presionando al mercado laboral.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-retail-foto-isidoro.JPG.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/pago-electronico-gran-concepcion-marcha-blanca.html",
    "titulo": "Pago electrónico en Gran Concepción: entre la satisfacción, las fallas en las máquinas, los rechazos y la próxima encuesta",
@@ -96,16 +110,16 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/12/mujeres-empleo-biobio-cuidados.html",
-   "titulo": "Maternidad y cuidados: las barreras que complican el empleo femenino en Biobío",
-   "resumen": "Desempleo femenino regional alcanza 10,6% y la informalidad sigue presionando al mercado laboral.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-retail-foto-isidoro.JPG.jpeg",
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/12/reconstruccion-lirquen-vipla-rios-chile-ministro-rolando.html",
+   "titulo": "Reconstrucción en Lirquén: ministro Rolando ratifica plazos para Vipla y Ríos de Chile",
+   "resumen": "En su primera visita al Biobío, el secretario de Estado confirmó que las demoliciones en Vipla y la primera piedra en Ríos de Chile comenzarán el 18 y el 28 de diciembre respectivamente. Para este último, sigue pendiente el decreto de expropiación.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ministro-de-vivienda-gullermo-rolando.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-12T08:40:20.128Z",
    "visto": "2026-12-12T08:40:20.128Z",
    "cats": [
-    "regional"
+    "politica"
    ],
    "local": true
   },
@@ -162,20 +176,6 @@
    "visto": "2026-12-12T08:40:20.128Z",
    "cats": [
     "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/12/reconstruccion-lirquen-vipla-rios-chile-ministro-rolando.html",
-   "titulo": "Reconstrucción en Lirquén: ministro Rolando ratifica plazos para Vipla y Ríos de Chile",
-   "resumen": "En su primera visita al Biobío, el secretario de Estado confirmó que las demoliciones en Vipla y la primera piedra en Ríos de Chile comenzarán el 18 y el 28 de diciembre respectivamente. Para este último, sigue pendiente el decreto de expropiación.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ministro-de-vivienda-gullermo-rolando.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "politica"
    ],
    "local": true
   },
