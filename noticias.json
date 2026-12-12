@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T21:10:19.971Z",
+ "generado": "2026-12-12T21:30:23.752Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 67,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/teleferico-del-cerro-caracol-da-un-nuevo-paso-tras-obtener-recomendacion-satisfactoria.html",
+   "titulo": "Teleférico del Cerro Caracol da un nuevo paso tras obtener Recomendación Satisfactoria",
+   "resumen": "La iniciativa contempla una inversión superior a los $17 mil millones y busca potenciar el turismo, facilitar el acceso al Parque Metropolitano Cerro Caracol y contribuir al desarrollo urbano de Concepción.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/teleferico-2.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T21:30:23.752Z",
+   "visto": "2026-12-12T21:30:23.752Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/12/dos-accidentes-de-transito-dejan-cuatro-heridos-en-la-ruta-5-sur-en-los-angeles.shtml",
    "titulo": "Dos accidentes de tránsito dejan cuatro heridos en la Ruta 5 Sur en Los Ángeles",
@@ -1523,20 +1537,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/10/pronostican-probables-nubes-convectivas-asociadas-a-trombas-marinas-desde-el-maule-a-los-rios",
-   "titulo": "Advierten posible formación de nubes convectivas y trombas marinas entre el Maule y Los Ríos",
-   "resumen": "El Centro Zonal de Meteorología Marina de Talcahuano, por medio de Directemar, informó sobre la posibilidad de que se formen nubes convectivas vinculadas a trombas marinas entre las regiones del Maule y Los Ríos, desde el sábado 12 hasta el domingo 13 de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/trombas-marinas.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-10T21:20:21.070Z",
-   "visto": "2026-12-10T21:20:21.070Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
