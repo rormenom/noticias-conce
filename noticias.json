@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T12:00:27.540Z",
+ "generado": "2026-12-12T12:20:20.829Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 63,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/12/piden-extender-investigacion-por-caso-cristobal-miranda-joven-que-murio-tras-golpiza-en-ano-nuevo.shtml",
+   "titulo": "Piden extender investigación por Caso Cristóbal Miranda, joven que murió tras golpiza en año nuevo",
+   "resumen": "A poco de cumplir un año la indagatoria por la muerte de Cristóbal Miranda, tras una golpiza recibida la madrugada...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7051393-agenciauno-29.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-12T12:10:57.000Z",
+   "visto": "2026-12-12T12:20:20.829Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/12/detienen-a-venezolano-acusado-de-incendiar-una-casa-y-efectuar-disparos-por-una-deuda-en-los-angeles",
    "titulo": "Arrestan a venezolano acusado de incendiar una vivienda y disparar",
