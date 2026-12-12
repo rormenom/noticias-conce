@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T15:00:30.494Z",
+ "generado": "2026-12-12T15:20:20.611Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 148,
-    "leidas": 65,
+    "enlaces": 150,
+    "leidas": 67,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 5,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/12/ier-udec-proyeccion-pib-biobio-recesion.html",
+   "titulo": "Biobío hacia el cierre de 2026: por qué el comercio y los servicios no bastan para evitar una caída del PIB superior al 1%",
+   "resumen": "Aunque el sector terciario ha amortiguado el golpe, la debilidad manufacturera, el desempleo de dos dígitos y el freno en la inversión privada mantienen el escenario económico regional en terreno negativo.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Isidoro-V.-Ier-1.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T15:20:20.611Z",
+   "visto": "2026-12-12T15:20:20.611Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/12/piden-extender-investigacion-por-caso-cristobal-miranda-joven-que-murio-tras-golpiza-en-ano-nuevo",
    "titulo": "Solicitan ampliar investigación por la muerte de Cristóbal Miranda tras una golpiza en Año Nuevo",
@@ -1565,20 +1579,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/bne-2-0-nueva-bolsa-nacional-de-empleo-ofrece-mas-de-7-500-vacantes-en-la-region-del-biobio.html",
-   "titulo": "BNE 2.0: nueva Bolsa Nacional de Empleo ofrece más de 7.500 vacantes en el Biobío",
-   "resumen": "La plataforma pública y gratuita, que incorpora inteligencia artificial, registra hoy 7.551 vacantes vigentes en la región, la quinta mayor cifra del país.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/05/pag-12-desocupacion-cesantia-foto-isidoro.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T20:00:29.208Z",
-   "visto": "2026-12-10T20:00:29.208Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
