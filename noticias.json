@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-12T17:10:22.885Z",
+ "generado": "2026-12-12T17:20:21.137Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 507",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -61,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 68,
+    "leidas": 67,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +75,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 2,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -2624,21 +2625,6 @@
    "visto": "2026-12-07T18:40:19.849Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/07/katty-gajardo-la-mujer-que-rompio-barreras-en-el-rubro-funerario-26-anos-de-historia-y-emprendimiento-en-talcahuano",
-   "titulo": "Katty Gajardo, la mujer que rompió barreras en el rubro funerario: 26 años de historia y emprendimiento en Talcahuano",
-   "resumen": "Al comienzo no había dinero para contratar a nadie, así que tres mujeres hicieron todo. Katty Gajardo, su madre y su hermana limpiaban, atendían y hasta conducían los vehículos de una funeraria nueva, en un rubro que entonces era casi exclusivamente de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/katty.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-07T17:20:19.597Z",
-   "visto": "2026-12-07T17:20:19.597Z",
-   "cats": [
-    "regional",
-    "tecnologia"
    ],
    "local": true
   }
