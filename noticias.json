@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T20:20:18.758Z",
+ "generado": "2026-12-12T20:50:22.088Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 149,
+    "enlaces": 151,
     "leidas": 67,
     "errores": 0,
     "robots": 0
@@ -251,6 +251,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/12/homenaje-a-paradeportistas-del-biobio-que-destacaron-en-juegos-de-la-araucania.html",
+   "titulo": "Homenaje a paradeportistas del Biobío que destacaron en Juegos de la Araucanía",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Desayuno-deportistas-Para-Araucan%C3%ADa.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/12/estudiantes-artes-visuales-udec-presentan-afectos-corpografias-san-pedro-de-la-paz.html",
    "titulo": "Estudiantes de Artes Visuales UdeC presentan “Afectos – Corpografías” en San Pedro de la Paz",
    "resumen": "A través de la gráfica, escultura e instalación, las propuestas exploran el cuerpo, la memoria y los vínculos humanos en una exposición que integra el ciclo “FICCIONES”. Muestra que se da en el marco de una alianza entre la casa de estudios superiores y la…",
@@ -275,20 +289,6 @@
    "visto": "2026-12-12T08:40:20.128Z",
    "cats": [
     "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/12/homenaje-a-paradeportistas-del-biobio-que-destacaron-en-juegos-de-la-araucania.html",
-   "titulo": "Homenaje a paradeportistas del Biobío que destacaron en Juegos de la Araucanía",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Desayuno-deportistas-Para-Araucan%C3%ADa.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   },
