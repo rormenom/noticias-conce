@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T18:20:21.690Z",
+ "generado": "2026-12-12T18:40:19.583Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
+    "enlaces": 151,
     "leidas": 67,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/12/dos-accidentes-de-transito-dejan-cuatro-heridos-en-la-ruta-5-sur-en-los-angeles.shtml",
+   "titulo": "Dos accidentes de tránsito dejan cuatro heridos en la Ruta 5 Sur en Los Ángeles",
+   "resumen": "Dos accidentes de tránsito dejaron cuatro heridos durante la mañana de este sábado en la Ruta 5 Sur en la...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7051588-dos-accidentes-de-transito-dejan-cuatro-heridos-en-la-ruta-5-sur-en-los-angeles-1.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-12T18:35:15.000Z",
+   "visto": "2026-12-12T18:40:19.583Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/corte-transito-concepcion-gran-cicletada-navidena.html",
    "titulo": "Corte de tránsito en Concepción este domingo por la Gran Cicletada Navideña",
@@ -1527,20 +1541,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/10/violento-asalto-en-san-pedro-de-la-paz-mujer-fue-maniatada-durante-robo-en-su-vivienda",
-   "titulo": "Violento asalto en San Pedro de la Paz: mujer fue maniatada durante robo en su vivienda",
-   "resumen": "Preocupación e inseguridad entre los vecinos del sector Los Canelos, en San Pedro de la Paz, generó un violento asalto registrado durante la mañana de este jueves, donde una mujer fue abordada por delincuentes al interior de su domicilio y permaneció…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/6c9aa719-4011-4331-bc94-9b6ca41e2f06-e1796937143872.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-10T21:20:21.070Z",
-   "visto": "2026-12-10T21:20:21.070Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/10/tedxbarriouniversitario-women-2026-biobio.html",
    "titulo": "TEDxBarrioUniversitario Women 2026 reunió a voces de la ciencia y la innovación en Biobío",
    "resumen": "El encuentro reunió a exponentes de distintas disciplinas en la Universidad de Concepción, con el propósito de visibilizar el talento regional, impulsar nuevas ideas y abrir conversaciones sobre los desafíos de nuestra sociedad.",
@@ -2610,20 +2610,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/07/carnaval-africa-america-concepcion.html",
-   "titulo": "Ya hay fecha: 19° Carnaval África en América llega a Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2025/01/africa-1-modificada.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-07T18:40:19.849Z",
-   "visto": "2026-12-07T18:40:19.849Z",
-   "cats": [
-    "cultura"
    ],
    "local": true
   }
