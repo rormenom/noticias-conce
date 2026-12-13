@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T10:50:23.943Z",
+ "generado": "2026-12-13T11:30:28.337Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 62,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/13/proyecto-de-teleferico-turistico-en-cerro-caracol-de-concepcion-obtuvo-resolucion-satisfactoria.shtml",
+   "titulo": "Proyecto de teleférico turístico en Cerro Caracol de Concepción obtuvo Resolución Satisfactoria",
+   "resumen": "El proyecto que busca construir un teleférico turístico en el Cerro Caracol en Concepción, en la región del Bío...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7051860-teleferico.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-13T11:29:51.000Z",
+   "visto": "2026-12-13T11:30:28.337Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/13/detienen-a-carabinero-acusado-de-extraer-dinero-de-cajeros-con-tarjetas-de-detenidos-en-concepcion",
    "titulo": "Arrestan a carabinero sospechoso de retirar dinero de cajeros con tarjetas de detenidos en Concepción",
@@ -1448,20 +1462,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-11T09:38:54.000Z",
    "visto": "2026-12-11T09:40:21.230Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/11/lluvias-de-hasta-40-milimetros-y-vientos-de-80-km-h-se-pronostican-este-fin-de-semana-en-el-bio-bio",
-   "titulo": "Lluvias de hasta 40 milímetros y vientos de 80 km/h se pronostican este fin de semana en el Bío Bío",
-   "resumen": "Quienes viven en el Bío Bío deben prepararse para un fin de semana complicado. Se pronostican precipitaciones que podrían llegar a los 40 milímetros, viento con ráfagas de hasta 80 km/h y posibles tormentas con rayos. Por eso, el Servicio Nacional de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/sistema-frontal-6-de-octubre-lluvias.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-11T09:30:24.764Z",
-   "visto": "2026-12-11T09:30:24.764Z",
    "cats": [
     "regional"
    ],
