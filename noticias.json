@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T13:50:20.663Z",
+ "generado": "2026-12-13T14:00:31.867Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 149,
+    "enlaces": 150,
     "leidas": 62,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/13/proyecto-de-teleferico-turistico-en-cerro-caracol-de-concepcion-obtuvo-resolucion-satisfactoria",
+   "titulo": "Concepción aprueba el proyecto de un teleférico turístico para el Cerro Caracol",
+   "resumen": "La iniciativa para levantar un teleférico turístico en el Cerro Caracol de Concepción, en la región del Bío Bío, recibió una Resolución Satisfactoria. Esto permitirá avanzar con el diseño y los estudios de ingeniería necesarios para desarrollar el proyecto.…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/teleferico.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-13T14:00:31.867Z",
+   "visto": "2026-12-13T14:00:31.867Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/13/joven-medica-penquista-katia-schulten-muere-durante-sus-vacaciones-en-brasil",
    "titulo": "Médica penquista Katia Schulten fallece mientras disfrutaba de sus vacaciones en Brasil",
@@ -2565,21 +2579,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/08/abogado-de-lesionados-en-feriosa-anuncia-acciones-legales-contra-productora-y-municipio-de-concepcion",
-   "titulo": "Representante legal de víctimas de Feriosa prepara demandas contra la productora y el municipio de Concepción",
-   "resumen": "El festival Feriosa, que se llevaba a cabo en el Parque Bicentenario de Concepción, terminó de manera repentina luego de que una estructura del escenario se desplomara sobre varias personas y dejara a algunas con heridas graves. Lee también… Suspenden…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/restore-feriosa-1200x633-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-08T14:00:29.558Z",
-   "visto": "2026-12-08T14:00:29.558Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
