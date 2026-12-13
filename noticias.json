@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T15:20:21.422Z",
+ "generado": "2026-12-13T15:30:24.987Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 55,
-    "leidas": 0,
+    "enlaces": 56,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 147,
-    "leidas": 63,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,55 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/13/excarabinero-arresto-domiciliario-robo-tarjetas-detenidos-concepcion.html",
+   "titulo": "Detienen e imputan a carabinero que habría robado tarjetas en comisaría de Concepción",
+   "resumen": "Un exfuncionario de Carabineros quedó con arresto domiciliario tras ser formalizado por usar tarjetas de detenidos en Concepción. Conoce los detalles del caso.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/JAime-Rendon-1.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-13T15:30:24.987Z",
+   "visto": "2026-12-13T15:30:24.987Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/13/dan-de-baja-a-carabinero-acusado-de-sacar-dinero-de-cajeros-con-tarjetas-de-detenidos",
+   "titulo": "Carabinero es dado de baja tras ser acusado de retirar dinero con tarjetas de detenidos",
+   "resumen": "El carabinero acusado de retirar dinero de cajeros automáticos usando tarjetas de personas detenidas en Concepción, región del Bío Bío, quedó bajo arresto domiciliario y fue desvinculado de la institución. De acuerdo con lo comunicado por el Ministerio…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/carabinero.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-13T15:30:24.987Z",
+   "visto": "2026-12-13T15:30:24.987Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/13/detienen-en-lota-a-dos-hombres-por-robos-a-iglesias-y-una-casa-fiscalia-apela-a-prision-preventiva",
+   "titulo": "Detienen en Lota a dos hombres por robos a iglesias y una casa; Fiscalía apela a prisión preventiva",
+   "resumen": "Dos hombres fueron arrestados en Lota por su presunta participación en robos contra templos religiosos y una casa particular. Según informó Bío Bío, la Fiscalía pidió dejarlos en prisión preventiva, pero esa solicitud fue rechazada, así que apeló y será la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/3-detenidos-en-plena-venta-de-droga-y-un-arma-incautada-deja-patrullaje-de-carabineros-en-rio-bueno-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-13T15:30:24.987Z",
+   "visto": "2026-12-13T15:30:24.987Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/13/dan-de-baja-a-carabinero-acusado-de-sacar-dinero-de-cajeros-con-tarjetas-de-detenidos.shtml",
    "titulo": "Dan de baja a carabinero acusado de sacar dinero de cajeros con tarjetas de detenidos",
@@ -682,6 +724,20 @@
    "visto": "2026-12-11T23:50:19.245Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/11/rolando-cuestiona-gestion-de-poduje-con-particular-analogia-de-avion-a-punto-de-caer.shtml",
+   "titulo": "Rolando responde con particular analogía a polémica entre Poduje Y Quiroz por presupuesto del MINVU",
+   "resumen": "El ministro de Vivienda, Guillermo Rolando, aseguró que la reconstrucción en Penco, comuna duramente afectada por los incendios forestales del...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7051208-poduje-6.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-11T23:29:34.000Z",
+   "visto": "2026-12-13T15:30:24.987Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
@@ -1404,34 +1460,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-11T11:50:19.215Z",
    "visto": "2026-12-11T11:50:19.215Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/11/pdi-detiene-a-10-personas-con-ordenes-vigentes-en-operativo-que-fiscalizo-barberias-de-los-angeles",
-   "titulo": "PDI detiene a 10 personas con órdenes vigentes en operativo que fiscalizó barberías de Los Ángeles",
-   "resumen": "Diez personas quedaron detenidas en Los Ángeles tras un procedimiento de la Policía de Investigaciones (PDI) que buscaba cumplir órdenes de detención aún pendientes. Es decir, resoluciones judiciales que seguían vigentes y no se habían ejecutado. En paralelo,…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2025/11/Captura-de-pantalla-2025-11-19-a-las-1.42.45%E2%80%AFp.-m.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-11T11:10:25.096Z",
-   "visto": "2026-12-11T11:10:25.096Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/11/comite-politico-del-bio-bio-vuelve-a-sesionar-tras-casi-nueve-meses-con-partidos-oficialistas",
-   "titulo": "Comité Político del Bío Bío vuelve a sesionar tras casi nueve meses con partidos oficialistas",
-   "resumen": "El delegado presidencial del Bío Bío, Juan Pablo Mellado, convocó el primer Comité Político Regional de esta administración, que se realizó en la sede de la Delegación Presidencial y reunió a las colectividades oficialistas. Mellado planteó que el mensaje…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/delegacion-presidencial-bio-bio.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-11T11:00:35.054Z",
-   "visto": "2026-12-11T11:00:35.054Z",
    "cats": [
     "regional"
    ],
