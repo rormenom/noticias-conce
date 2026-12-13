@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T20:50:20.834Z",
+ "generado": "2026-12-13T21:00:28.649Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 146,
-    "leidas": 60,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 10,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/13/sismo-de-mediana-magnitud-se-registra-en-las-regiones-del-bio-bio-y-nuble",
+   "titulo": "Sismo de intensidad moderada afecta a las regiones del Biobío y Ñuble",
+   "resumen": "Un sismo de intensidad moderada se produjo la tarde de este domingo en las regiones de Bío Bío y Ñuble. Según informó el Centro Sismológico Nacional de la Universidad de Chile, el temblor se localizó 47 kilómetros al suroeste de Cobquecura, en la región de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/sismo-6-4.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-13T21:00:28.649Z",
+   "visto": "2026-12-13T21:00:28.649Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/13/sismo-de-mediana-magnitud-se-registra-en-las-regiones-del-bio-bio-y-nuble.shtml",
    "titulo": "Sismo de mediana magnitud se registra en las regiones del Bío Bío y Ñuble",
@@ -1430,20 +1444,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-11T14:00:27.595Z",
    "visto": "2026-12-11T14:00:27.595Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/11/ecoladrillos-fabricados-con-plastico-de-un-solo-uso-el-proyecto-chileno-que-llego-a-dubai",
-   "titulo": "Un proyecto de Bío Bío convierte plásticos desechables en ecoladrillos y llega a Dubái",
-   "resumen": "Fernando Espinoza, profesor de Duoc UC, fue elegido para exponer el proyecto Ecoladrillos en Prototypes for Humanity 2026, evento internacional que tuvo lugar en Dubái. La propuesta busca reutilizar el plástico desechable y transformarlo en materiales…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ecoladrillos-duoc-uc.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-11T13:50:21.912Z",
-   "visto": "2026-12-11T13:50:21.912Z",
    "cats": [
     "regional"
    ],
