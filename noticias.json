@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T07:40:21.693Z",
+ "generado": "2026-12-13T08:40:18.025Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 64,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,104 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/13/40-horas-aplazamiento-propuesta-jornada-laboral.html",
+   "titulo": "¿Se aplazarán las 40 horas? Propuesta genera división ante el complejo escenario laboral",
+   "resumen": "Desde el mundo académico y legislativo del Biobío analizan los efectos de postergar la aplicación de la normativa para la reducción de la jornada de trabajo.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/reloj-control-de-asistencia-y-40-horas-laborales.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-13T08:40:18.025Z",
+   "visto": "2026-12-13T08:40:18.025Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/13/un-cardumen-de-colores-una-escultura-de-31-anos-dio-origen-cinco-exposiciones-y-un-proyecto-colectivo.html",
+   "titulo": "“Un Cardumen de Colores”: Una escultura de 31 años que dio origen a cinco exposiciones y un proyecto colectivo",
+   "resumen": "Inspirado en “El Pez Nuestro de Cada Día”, obra emplazada en el borde portuario de Talcahuano desde 1995, el proyecto impulsado por el escultor Augusto Acosta Rada reúne 150 réplicas intervenidas por artistas y estudiantes. La iniciativa forma parte del…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-Isidoro-Valenzuela-Mu%C3%B1oz.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-13T08:40:18.025Z",
+   "visto": "2026-12-13T08:40:18.025Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/13/pokemon-go-un-videojuego-que-conecta-generaciones-y-fortalece-la-vida-comunitaria-en-concepcion.html",
+   "titulo": "Pokémon Go: un videojuego que conecta generaciones y fortalece la vida comunitaria en Concepción",
+   "resumen": "Casi 5 mil personas de todas las edades integran la Comunidad de Pokémon Go en Concepción, quienes se reúnen regularmente en el año.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-ciencia-pokemon-foto-isidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-13T08:40:18.025Z",
+   "visto": "2026-12-13T08:40:18.025Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/ministerio-de-transportes-llega-a-isla-santa-maria-para-abordar-necesidades-de-conectividad.html",
+   "titulo": "Ministerio de Transportes llega a Isla Santa María para abordar necesidades de conectividad",
+   "resumen": "La autoridad regional buscó conocer la realidad y requerimientos de habitantes del territorio insular perteneciente a la comuna de Coronel.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/breve.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-13T08:40:18.025Z",
+   "visto": "2026-12-13T08:40:18.025Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/udec-certificacion-langostinos-control-captura-biobio.html",
+   "titulo": "Estudio sugiere nuevas reglas de captura para la sustentabilidad del langostino en Biobío y Chile",
+   "resumen": "Un proyecto encabezado por el académico de la UdeC e investigador del COPAS Coastal Luis Cubillos busca elevar el estándar de certificación internacional de esta pesquería mediante algoritmos más transparentes y precautorios ante la variabilidad climática.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/P%C3%81GINA-11-1.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-13T08:40:18.025Z",
+   "visto": "2026-12-13T08:40:18.025Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/sello-pro-integridad-15-empresas-se-unen-para-fortalecer-la-integridad-en-el-sector-electrico.html",
+   "titulo": "Sello Pro-Integridad: 15 empresas se unen para fortalecer la integridad en el sector eléctrico",
+   "resumen": "La iniciativa es impulsada por Fundación Generación Empresarial y Chile Transparente, con colaboración del Coordinador Eléctrico Nacional.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-foto-principal-torre-alta-tension-foto-cc.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-13T08:40:18.025Z",
+   "visto": "2026-12-13T08:40:18.025Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/13/escolares-como-astronomos-astronomia-udec-dio-clases-en-el-liceo-enrique-molina-garmendia.html",
+   "titulo": "Escolares como astrónomos: Astronomía UdeC dio clases en el Liceo Enrique Molina Garmendia",
+   "resumen": "Se realizaron cuatro sesiones para estudiantes, a cargo de distintos integrantes del Departamento.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/BREVE.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-13T08:40:18.025Z",
+   "visto": "2026-12-13T08:40:18.025Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/12/detienen-a-carabinero-acusado-de-extraer-dinero-de-cajeros-con-tarjetas-de-detenidos-en-concepcion.shtml",
    "titulo": "Detienen a carabinero acusado de extraer dinero de cajeros con tarjetas de detenidos en Concepción",
@@ -308,80 +406,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/12/reconstruccion-lirquen-vipla-rios-chile-ministro-rolando.html",
-   "titulo": "Reconstrucción en Lirquén: ministro Rolando ratifica plazos para Vipla y Ríos de Chile",
-   "resumen": "En su primera visita al Biobío, el secretario de Estado confirmó que las demoliciones en Vipla y la primera piedra en Ríos de Chile comenzarán el 18 y el 28 de diciembre respectivamente. Para este último, sigue pendiente el decreto de expropiación.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ministro-de-vivienda-gullermo-rolando.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/slep-andalien-costa-supresion-horas-docentes-2027.html",
-   "titulo": "Profesores alertan de supresión de más de 3 mil horas docentes en el SLEP Andalién Costa",
-   "resumen": "El gremio entregó un oficio a la Seremi de Educación para manifestar su preocupación por los ajustes anunciados para 2027. Desde la dirección del SLEP afirmaron que el 15 de diciembre darán a conocer el contenido del Plan Anual Local.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-profesores-del-bio-bio-cecilia-bastias.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/12/mujeres-empleo-biobio-cuidados.html",
-   "titulo": "Maternidad y cuidados: las barreras que complican el empleo femenino en Biobío",
-   "resumen": "Desempleo femenino regional alcanza 10,6% y la informalidad sigue presionando al mercado laboral.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-retail-foto-isidoro.JPG.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/dia-aeronautica-nacional-dagoberto-godoy-biobio.html",
    "titulo": "Día de la Aeronáutica Nacional: el legado del vuelo de Dagoberto Godoy y la historia aérea en el Biobío",
    "resumen": "Cada 12 de diciembre se recuerda la hazaña del teniente Dagoberto Godoy, quien en 1918 cruzó por primera vez la cordillera en avión.",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/dia-aeronautica-nacional-dagoberto-godoy-biobio.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/12/estudiantes-artes-visuales-udec-presentan-afectos-corpografias-san-pedro-de-la-paz.html",
-   "titulo": "Estudiantes de Artes Visuales UdeC presentan “Afectos – Corpografías” en San Pedro de la Paz",
-   "resumen": "A través de la gráfica, escultura e instalación, las propuestas exploran el cuerpo, la memoria y los vínculos humanos en una exposición que integra el ciclo “FICCIONES”. Muestra que se da en el marco de una alianza entre la casa de estudios superiores y la…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Corporaci%C3%B3n-Cultural-de-San-Pedro-de-la-Paz.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/12/15-empresas-sello-pro-integridad.html",
-   "titulo": "15 empresas del sector eléctrico se unen al Sello Pro-Integridad para enfrentar desafíos de la industria",
-   "resumen": "El Sello Pro-Integridad, impulsado por Fundación Generación Empresarial y Chile Transparente, también conformó su Consejo Consultivo, con representantes de organismos públicos, gremios, academia y expertos, que contribuirán a definir criterios de evaluación…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/fortalecer-la-integridad-en-el-sector-electrico.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-12T08:40:20.128Z",
@@ -406,10 +434,80 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/slep-andalien-costa-supresion-horas-docentes-2027.html",
+   "titulo": "Profesores alertan de supresión de más de 3 mil horas docentes en el SLEP Andalién Costa",
+   "resumen": "El gremio entregó un oficio a la Seremi de Educación para manifestar su preocupación por los ajustes anunciados para 2027. Desde la dirección del SLEP afirmaron que el 15 de diciembre darán a conocer el contenido del Plan Anual Local.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-profesores-del-bio-bio-cecilia-bastias.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/12/reconstruccion-lirquen-vipla-rios-chile-ministro-rolando.html",
+   "titulo": "Reconstrucción en Lirquén: ministro Rolando ratifica plazos para Vipla y Ríos de Chile",
+   "resumen": "En su primera visita al Biobío, el secretario de Estado confirmó que las demoliciones en Vipla y la primera piedra en Ríos de Chile comenzarán el 18 y el 28 de diciembre respectivamente. Para este último, sigue pendiente el decreto de expropiación.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ministro-de-vivienda-gullermo-rolando.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/12/mujeres-empleo-biobio-cuidados.html",
+   "titulo": "Maternidad y cuidados: las barreras que complican el empleo femenino en Biobío",
+   "resumen": "Desempleo femenino regional alcanza 10,6% y la informalidad sigue presionando al mercado laboral.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-retail-foto-isidoro.JPG.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/12/15-empresas-sello-pro-integridad.html",
+   "titulo": "15 empresas del sector eléctrico se unen al Sello Pro-Integridad para enfrentar desafíos de la industria",
+   "resumen": "El Sello Pro-Integridad, impulsado por Fundación Generación Empresarial y Chile Transparente, también conformó su Consejo Consultivo, con representantes de organismos públicos, gremios, academia y expertos, que contribuirán a definir criterios de evaluación…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/fortalecer-la-integridad-en-el-sector-electrico.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/12/el-nido-cerrara-primera-gira-por-chile-con-concierto-hoy-templo-crapula.html",
    "titulo": "El Nido cerrará su primera gira por Chile con concierto hoy en Templo Crápula",
    "resumen": "",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-El-Nido.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/12/estudiantes-artes-visuales-udec-presentan-afectos-corpografias-san-pedro-de-la-paz.html",
+   "titulo": "Estudiantes de Artes Visuales UdeC presentan “Afectos – Corpografías” en San Pedro de la Paz",
+   "resumen": "A través de la gráfica, escultura e instalación, las propuestas exploran el cuerpo, la memoria y los vínculos humanos en una exposición que integra el ciclo “FICCIONES”. Muestra que se da en el marco de una alianza entre la casa de estudios superiores y la…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Corporaci%C3%B3n-Cultural-de-San-Pedro-de-la-Paz.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-12T08:40:20.128Z",
@@ -1384,20 +1482,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/11/indap-udec-alianza-agricultura-familiar-biobio.html",
-   "titulo": "INDAP y Universidad de Concepción sellan alianza para impulsar la Agricultura Familiar Campesina en el Biobío",
-   "resumen": "Ambas instituciones conformarán contrapartes técnicas y definirán un plan de trabajo en un plazo de 30 días, con foco en investigación aplicada, agregación de valor y comercialización para más de 17.300 productores locales.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-economia-agricultura-foto-cc.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-11T08:40:21.633Z",
-   "visto": "2026-12-11T08:40:21.633Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/11/huachipato-minerales-criticos-eeuu.html",
    "titulo": "Biobío exportará conocimiento industrial de Huachipato para la producción de minerales críticos en EE.UU",
    "resumen": "Académicos y autoridades apuntan a las capacidades industriales que conserva el Biobío.",
@@ -1480,20 +1564,6 @@
    "cats": [
     "tecnologia",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/fuegos-artificiales-campana-coaniquem.html",
-   "titulo": "Fuegos artificiales: prevención y rehabilitación para que el festejo no apague un futuro",
-   "resumen": "A más de 25 años de la Ley 19.680 y con más de tres décadas de campaña preventiva, COANIQUEM advierte que los fuegos artificiales provocan quemaduras de alta complejidad y secuelas que exigen años de tratamiento junto a la familia.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-foto-secundaria-coaniquen-foto-claudio-gonzalez.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-11T08:40:21.633Z",
-   "visto": "2026-12-11T08:40:21.633Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -2355,20 +2425,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/09/puente-ferroviario-expresidente-sebastian-pinera.html",
-   "titulo": "Puente Ferroviario: propuesta para nombrarlo en honor a Sebastián Piñera suma respaldo político",
-   "resumen": "El gobernador Sergio Giacaman retomó las gestiones para homenajear al fallecido expresidente. La propuesta suma apoyos, aunque también plantean abrir la decisión a la ciudadanía.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/puente-ferroviario.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T08:40:21.153Z",
-   "visto": "2026-12-09T08:40:21.153Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/09/vozinha-y-mono-sanchez-dejaron-a-araya-sin-trofeo-en-la-gala-crack.html",
    "titulo": "Vozinha y “Mono” Sánchez dejaron a Araya sin trofeo en la Gala Crack",
    "resumen": "",
@@ -2379,6 +2435,20 @@
    "visto": "2026-12-09T08:40:21.153Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/09/puente-ferroviario-expresidente-sebastian-pinera.html",
+   "titulo": "Puente Ferroviario: propuesta para nombrarlo en honor a Sebastián Piñera suma respaldo político",
+   "resumen": "El gobernador Sergio Giacaman retomó las gestiones para homenajear al fallecido expresidente. La propuesta suma apoyos, aunque también plantean abrir la decisión a la ciudadanía.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/puente-ferroviario.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-09T08:40:21.153Z",
+   "visto": "2026-12-09T08:40:21.153Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
@@ -2525,76 +2595,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/08/proyectos-vivienda-penco-talcahuano.html",
-   "titulo": "Tras salida de Poduje, confirman continuidad de proyectos de reconstrucción en Penco y Talcahuano",
-   "resumen": "Municipios y Serviu confirmaron que las iniciativas comprometidas mantienen sus plazos.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-demolicion-mirador-del-pacifico-en-talcahuano-foto-isidoro.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-08T08:40:23.729Z",
-   "visto": "2026-12-08T08:40:23.729Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/08/castro-quiere-a-un-tiburon-ramos-que-ya-maneja-otras-ofertas.html",
-   "titulo": "Castro quiere a un “Tiburón” Ramos que ya maneja otras ofertas",
-   "resumen": "Técnico minero analizó la campaña 2026, sus posibilidades de continuar en Lota Schwager y también estos cuatro años donde ha visto al club crecer desde la Tercera B hasta su regreso a Segunda Profesional.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-17-Renato-Ramos-DT-Lota-Schwager-foto-facebook-deportes-lota-schwager.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-08T08:40:23.729Z",
-   "visto": "2026-12-08T08:40:23.729Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/08/los-numeros-de-un-leon-y-un-acero-fuera-de-copas.html",
-   "titulo": "Los números de un León y un acero fuera de copas",
-   "resumen": "D. Concepción tuvo 4 técnicos, a Larrivey como goleador y terminó a 3 puntos de torneos internacionales, mientras que Huachipato fue un equipo de rachas, que cerró con una unidad menos que los lilas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-foto-principal-deportes-concepcion-vs-colo-colo-foto-isidoro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-08T08:40:23.729Z",
-   "visto": "2026-12-08T08:40:23.729Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/08/la-ciudad-se-parte-en-dos-cerrara-ano-funcion-sala-principal-teatro-biobio.html",
-   "titulo": "“La ciudad se parte en dos” cerrará el año con función en la sala principal de Teatro Biobío",
-   "resumen": "El proceso formativo, que víncula música y artes escénicas de la Compañía Escuela BAJ Biobío, realizará esta última presentación con entrada liberada. Dirigida por Electra Hernández, su guión se basa en las experiencias de vida de quienes configuran el elenco…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-BAJ-Biob%C3%ADo.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-08T08:40:23.729Z",
-   "visto": "2026-12-08T08:40:23.729Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/08/tendedero-de-arte-inauguro-muestra-anual-de-sus-estudiantes-compuesta-por-120-obras.html",
-   "titulo": "Tendedero de Arte inauguró muestra anual de sus estudiantes compuesta por 120 obras",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Tendedero-de-Arte.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-08T08:40:23.729Z",
-   "visto": "2026-12-08T08:40:23.729Z",
-   "cats": [
-    "cultura"
    ],
    "local": true
   }
