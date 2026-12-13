@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T13:10:21.741Z",
+ "generado": "2026-12-13T13:50:20.663Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
-    "leidas": 63,
+    "enlaces": 149,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/13/joven-medica-penquista-katia-schulten-muere-durante-sus-vacaciones-en-brasil",
+   "titulo": "Médica penquista Katia Schulten fallece mientras disfrutaba de sus vacaciones en Brasil",
+   "resumen": "La región del Bío Bío está de duelo por la muerte de Katia Schulten, médica de 29 años que trabajaba en un cesfam de Lota. La joven profesional falleció en Brasil durante las últimas horas. El Colegio Médico confirmó su fallecimiento. “Su partida enluta a la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/medica-muere-brasil.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-13T13:50:20.663Z",
+   "visto": "2026-12-13T13:50:20.663Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/13/joven-medica-penquista-katia-schulten-muere-durante-sus-vacaciones-en-brasil.shtml",
    "titulo": "Joven médica penquista Katia Schulten muere durante sus vacaciones en Brasil",
@@ -1450,20 +1464,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/11/puente-juan-pablo-ii-obras-avanzan-13-y-siguen-sin-permitir-el-paso-de-camiones-de-carga",
-   "titulo": "Puente Juan Pablo II: obras avanzan 13% y siguen sin permitir el paso de camiones de carga",
-   "resumen": "El Ministerio de Obras Públicas (MOP) invertirá más de 9 mil millones de pesos en obras de conservación del puente Juan Pablo II, con el objetivo de extender la vida útil de la estructura por otros 10 años. Los trabajos comenzaron en junio de este año y…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-11-a-las-6.30.21%E2%80%AFa.-m.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-11T09:40:21.230Z",
-   "visto": "2026-12-11T09:40:21.230Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
