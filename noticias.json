@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T15:30:24.987Z",
+ "generado": "2026-12-13T15:40:20.798Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 147,
-    "leidas": 60,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,35 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/13/vecinos-de-isla-santa-maria-piden-al-seremi-de-transportes-mejor-antena-y-un-barco-mas-rapido",
+   "titulo": "Vecinos de Isla Santa María piden al seremi de Transportes mejor antena y un barco más rápido",
+   "resumen": "Residentes y dirigentes de Puerto Norte y Puerto Sur, en Isla Santa María, se reunieron con el seremi de Transportes y Telecomunicaciones del Bío Bío, Henry Campos, para plantearle las demandas de conectividad y comunicaciones que arrastra el territorio. La…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2020/02/Isla-Santa-Maria-jose-leniz-850x400.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-13T15:40:20.798Z",
+   "visto": "2026-12-13T15:40:20.798Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/13/crimen-en-chivilingo-la-pdi-indaga-un-robo-con-arma-de-fuego-previo-al-asesinato-de-joven",
+   "titulo": "Crimen en Chivilingo: la PDI indaga un robo con arma de fuego previo al asesinato de joven",
+   "resumen": "Siguen sin aparecer detenidos por el crimen de un joven de 18 años, baleado en el sector de Chivilingo, en Lota. El ataque ocurrió a comienzos de la semana pasada y, seis días después, la causa permanece abierta. Según antecedentes que maneja Bío Bío, una de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/cae-adolescente-de-17-anos-por-homicidio-frustrado-de-su-hijo_-ninera-del-bebe-ya-habia-sido-detenid.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-13T15:40:20.798Z",
+   "visto": "2026-12-13T15:40:20.798Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/13/excarabinero-arresto-domiciliario-robo-tarjetas-detenidos-concepcion.html",
    "titulo": "Detienen e imputan a carabinero que habría robado tarjetas en comisaría de Concepción",
@@ -1434,34 +1463,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/11/mop-publica-licitaciones-para-ampliar-la-ruta-150-y-autopista-concepcion-talcahuano",
-   "titulo": "MOP publica licitaciones para ampliar la Ruta 150 y Autopista Concepción-Talcahuano",
-   "resumen": "Los llamados de la Dirección de Vialidad del Ministerio de Obras Públicas buscan actualizar y desarrollar los diseños para intervenir la Ruta 150 y el tramo 2 de la Autopista Concepción-Talcahuano. Este viernes 11 de diciembre se concretó la publicación en el…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ruta-150.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-11T12:00:30.005Z",
-   "visto": "2026-12-11T12:00:30.005Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/11/dos-incendios-en-lota-uno-corresponde-al-inmueble-del-imputado-por-homicidio-de-joven-de-22-anos",
-   "titulo": "Dos incendios simultáneos en Lota: uno corresponde al inmueble del imputado por homicidio de joven de 22 años",
-   "resumen": "Los siniestros ocurrieron cerca de las 01:30 horas de esta madrugada en los sectores Bannen y Cantera. Durante las emergencias se reportaron disparos en las inmediaciones, mientras Bomberos y Carabineros indagan el origen del fuego. Dos incendios de carácter…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-11-at-08.33.36-e1796989087479.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-11T11:50:19.215Z",
-   "visto": "2026-12-11T11:50:19.215Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
