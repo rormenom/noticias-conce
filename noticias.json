@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T14:40:19.332Z",
+ "generado": "2026-12-13T15:00:27.414Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 0,
+    "enlaces": 55,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
+    "enlaces": 148,
     "leidas": 62,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/13/cierre-preventivo-playas-biobio-fragata-portuguesa.html",
+   "titulo": "De Dichato a Lebu: revisa las playas del Biobío cerradas por fragata portuguesa",
+   "resumen": "La Autoridad Sanitaria decretó el cierre preventivo de playas en cinco comunas del Biobío por fragata portuguesa. Conoce los sectores afectados y recomendaciones.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/physalia-physalia-e1797173865646.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-13T15:00:27.414Z",
+   "visto": "2026-12-13T15:00:27.414Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/13/saborear-la-cultura-de-las-vides-la-apuesta-de-los-vinedos-por-el-enoturismo-ante-la-crisis-del-vino",
    "titulo": "Viñedos apuestan por el enoturismo para acercar su cultura y afrontar la crisis del vino",
@@ -490,20 +504,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/dia-aeronautica-nacional-dagoberto-godoy-biobio.html",
-   "titulo": "Día de la Aeronáutica Nacional: el legado del vuelo de Dagoberto Godoy y la historia aérea en el Biobío",
-   "resumen": "Cada 12 de diciembre se recuerda la hazaña del teniente Dagoberto Godoy, quien en 1918 cruzó por primera vez la cordillera en avión.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/dia-aeronautica-nacional-dagoberto-godoy-biobio.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/12/homenaje-a-paradeportistas-del-biobio-que-destacaron-en-juegos-de-la-araucania.html",
    "titulo": "Homenaje a paradeportistas del Biobío que destacaron en Juegos de la Araucanía",
    "resumen": "",
@@ -522,6 +522,20 @@
    "titulo": "Profesores alertan de supresión de más de 3 mil horas docentes en el SLEP Andalién Costa",
    "resumen": "El gremio entregó un oficio a la Seremi de Educación para manifestar su preocupación por los ajustes anunciados para 2027. Desde la dirección del SLEP afirmaron que el 15 de diciembre darán a conocer el contenido del Plan Anual Local.",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-profesores-del-bio-bio-cecilia-bastias.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/dia-aeronautica-nacional-dagoberto-godoy-biobio.html",
+   "titulo": "Día de la Aeronáutica Nacional: el legado del vuelo de Dagoberto Godoy y la historia aérea en el Biobío",
+   "resumen": "Cada 12 de diciembre se recuerda la hazaña del teniente Dagoberto Godoy, quien en 1918 cruzó por primera vez la cordillera en avión.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/dia-aeronautica-nacional-dagoberto-godoy-biobio.png",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-12T08:40:20.128Z",
@@ -1449,20 +1463,6 @@
    "visto": "2026-12-11T10:40:21.035Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/11/armada-advierte-por-marejadas-en-nueve-regiones-revisa-las-zonas-afectadas-este-fin-de-semana",
-   "titulo": "Armada alerta por marejadas en nueve regiones durante este fin de semana: conoce las zonas afectadas",
-   "resumen": "La Armada de Chile anunció un aviso de marejadas para el litoral de las regiones de Atacama, Coquimbo, Valparaíso, O’Higgins, Maule, Ñuble, Bío Bío, La Araucanía y Los Ríos, desde Chañaral hasta Faro Corona, así como para el Archipiélago Juan Fernández. La…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bbcl-63.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-11T10:30:27.205Z",
-   "visto": "2026-12-11T10:30:27.205Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
