@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T02:30:24.401Z",
+ "generado": "2026-12-13T04:10:23.077Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -59,8 +59,8 @@
    "url": "https://www.biobiochile.cl/",
    "ok": true,
    "diag": {
-    "paginas": 4,
-    "enlaces": 152,
+    "paginas": 3,
+    "enlaces": 139,
     "leidas": 64,
     "errores": 0,
     "robots": 0
@@ -195,20 +195,6 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/12/corte-de-transito-en-concepcion-este-domingo-por-la-gran-cicletada-navidena.html",
-   "titulo": "Corte de tránsito en Concepción este domingo por la Gran Cicletada Navideña",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/JAime-Rendon.png",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-12T15:00:00.000Z",
-   "visto": "2026-12-13T00:20:22.770Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.tvu.cl/prensa/2026/12/12/pago-electronico-en-gran-concepcion-entre-la-satisfaccion-las-fallas-en-las-maquinas-los-rechazos-y-la-siguiente-encuesta.html",
    "titulo": "Pago electrónico en Gran Concepción: entre la satisfacción, las fallas en las máquinas, los rechazos y la siguiente encuesta",
    "resumen": "",
@@ -217,6 +203,20 @@
    "fuenteId": "tvu",
    "fecha": "2026-12-12T15:00:00.000Z",
    "visto": "2026-12-13T00:10:18.380Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/12/corte-de-transito-en-concepcion-este-domingo-por-la-gran-cicletada-navidena.html",
+   "titulo": "Corte de tránsito en Concepción este domingo por la Gran Cicletada Navideña",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/JAime-Rendon.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-12T15:00:00.000Z",
+   "visto": "2026-12-13T00:20:22.770Z",
    "cats": [
     "regional"
    ],
