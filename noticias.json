@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T02:20:21.179Z",
+ "generado": "2026-12-13T02:30:24.401Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
+    "enlaces": 152,
     "leidas": 64,
     "errores": 0,
     "robots": 0
@@ -223,6 +223,20 @@
    "local": true
   },
   {
+   "url": "https://www.tvu.cl/prensa/2026/12/12/estudiantes-de-artes-visuales-udec-presentan-afectos-corpografias-en-san-pedro-de-la-paz.html",
+   "titulo": "Estudiantes de Artes Visuales UdeC presentan “Afectos – Corpografías” en San Pedro de la Paz",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/Foto-principal-cedida-Corporaci%C3%B3n-Cultural-de-San-Pedro-de-la-Paz-850x500.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-12T15:00:00.000Z",
+   "visto": "2026-12-13T00:20:22.770Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.tvu.cl/prensa/2026/12/12/reconstruccion-en-lirquen-ministro-rolando-ratifica-plazos-para-vipla-y-rios-de-chile.html",
    "titulo": "Reconstrucción en Lirquén: ministro Rolando ratifica plazos para Vipla y Ríos de Chile",
    "resumen": "",
@@ -234,20 +248,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/12/estudiantes-de-artes-visuales-udec-presentan-afectos-corpografias-en-san-pedro-de-la-paz.html",
-   "titulo": "Estudiantes de Artes Visuales UdeC presentan “Afectos – Corpografías” en San Pedro de la Paz",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/Foto-principal-cedida-Corporaci%C3%B3n-Cultural-de-San-Pedro-de-la-Paz-850x500.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-12T15:00:00.000Z",
-   "visto": "2026-12-13T00:20:22.770Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
