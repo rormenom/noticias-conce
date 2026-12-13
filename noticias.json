@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T08:50:24.186Z",
+ "generado": "2026-12-13T10:50:23.943Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 63,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 6,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/13/detienen-a-carabinero-acusado-de-extraer-dinero-de-cajeros-con-tarjetas-de-detenidos-en-concepcion",
+   "titulo": "Arrestan a carabinero sospechoso de retirar dinero de cajeros con tarjetas de detenidos en Concepción",
+   "resumen": "Un funcionario de Carabineros fue formalizado luego de ser acusado de retirar dinero de cuentas bancarias pertenecientes a personas detenidas en Concepción, región del Bío Bío. La investigación de la Fiscalía sostiene que el imputado habría sacado dinero de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/detienen-a-carabinero-acusado-de-extraer-dinero-de-cajeros-con-tarjetas-de-detenidos-en-concepcion.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-13T10:50:23.943Z",
+   "visto": "2026-12-13T10:50:23.943Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/13/40-horas-aplazamiento-propuesta-jornada-laboral.html",
    "titulo": "¿Se aplazarán las 40 horas? Propuesta genera división ante el complejo escenario laboral",
@@ -1183,10 +1197,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/11/san-pedro-de-la-paz-dos-estudiantes-resultaron-atropelladas-por-bus-de-locomocion-colectiva",
-   "titulo": "San Pedro de la Paz: dos estudiantes resultaron atropelladas por bus de locomoción colectiva",
-   "resumen": "El accidente ocurrió en la intersección de calles Los Peumos con Los Mañíos. Ambas adolescentes, de 14 y 15 años, fueron asistidas en el lugar por personal del SAMU tras ser impactadas cuando la máquina realizaba un viraje. Dos estudiantes secundarias…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-11-at-08.44.36-2-e1796994886595.jpeg",
+   "url": "https://www.canal9.cl/episodios/2026/12/11/bio-bio-advierte-rafagas-de-hasta-80-km-h-y-posible-desarrollo-de-tornados-ante-sistema-frontal",
+   "titulo": "Bío Bío: Advierte ráfagas de hasta 80 km/h y posible desarrollo de tornados ante sistema frontal",
+   "resumen": "La actualización de la Dirección Meteorológica de Chile proyecta precipitaciones de hasta 40 milímetros para mañana sábado, además de caída de granizos en los valles interiores de la región. La Delegación Presidencial Regional del Biobío entregó un balance…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/rm-queda-en-alerta-preventiva-tras-fuertes-lluvias_-comunas-precordilleranas-siguen-_amarillas_.webp",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-11T13:20:22.097Z",
@@ -1197,10 +1211,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/11/bio-bio-advierte-rafagas-de-hasta-80-km-h-y-posible-desarrollo-de-tornados-ante-sistema-frontal",
-   "titulo": "Bío Bío: Advierte ráfagas de hasta 80 km/h y posible desarrollo de tornados ante sistema frontal",
-   "resumen": "La actualización de la Dirección Meteorológica de Chile proyecta precipitaciones de hasta 40 milímetros para mañana sábado, además de caída de granizos en los valles interiores de la región. La Delegación Presidencial Regional del Biobío entregó un balance…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/rm-queda-en-alerta-preventiva-tras-fuertes-lluvias_-comunas-precordilleranas-siguen-_amarillas_.webp",
+   "url": "https://www.canal9.cl/episodios/2026/12/11/san-pedro-de-la-paz-dos-estudiantes-resultaron-atropelladas-por-bus-de-locomocion-colectiva",
+   "titulo": "San Pedro de la Paz: dos estudiantes resultaron atropelladas por bus de locomoción colectiva",
+   "resumen": "El accidente ocurrió en la intersección de calles Los Peumos con Los Mañíos. Ambas adolescentes, de 14 y 15 años, fueron asistidas en el lugar por personal del SAMU tras ser impactadas cuando la máquina realizaba un viraje. Dos estudiantes secundarias…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-11-at-08.44.36-2-e1796994886595.jpeg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-11T13:20:22.097Z",
@@ -1448,20 +1462,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-11T09:30:24.764Z",
    "visto": "2026-12-11T09:30:24.764Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/11/diputado-briones-pdg-insta-a-prohibir-casas-de-apuestas-online-regularlas-da-mala-senal-politica",
-   "titulo": "Briones pide prohibir las casas de apuestas online y advierte sobre el impacto de regularlas",
-   "resumen": "El diputado del Partido de la Gente (PDG), Patricio Briones, considera que se debería impedir el acceso a las casas de apuestas online. A su juicio, regular una actividad que la justicia ya declaró ilegal envía un mensaje negativo a la ciudadanía. La…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/a-1-archiv-por-diputado-briones-pdg-insta-a-prohibir-casas-de-apuestas-online-regularlas-da-mala-senal-politica.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-11T09:00:33.561Z",
-   "visto": "2026-12-11T09:00:33.561Z",
    "cats": [
     "regional"
    ],
