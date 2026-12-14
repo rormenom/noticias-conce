@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T00:10:21.381Z",
+ "generado": "2026-12-14T00:20:22.159Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -616,34 +616,6 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/12/corte-de-transito-en-concepcion-este-domingo-por-la-gran-cicletada-navidena.html",
-   "titulo": "Corte de tránsito en Concepción este domingo por la Gran Cicletada Navideña",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/JAime-Rendon.png",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-12T15:00:00.000Z",
-   "visto": "2026-12-13T00:20:22.770Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/12/estudiantes-de-artes-visuales-udec-presentan-afectos-corpografias-en-san-pedro-de-la-paz.html",
-   "titulo": "Estudiantes de Artes Visuales UdeC presentan “Afectos – Corpografías” en San Pedro de la Paz",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/Foto-principal-cedida-Corporaci%C3%B3n-Cultural-de-San-Pedro-de-la-Paz-850x500.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-12T15:00:00.000Z",
-   "visto": "2026-12-13T00:20:22.770Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.tvu.cl/prensa/2026/12/12/maternidad-y-cuidados-las-barreras-que-complican-el-empleo-femenino-en-la-region.html",
    "titulo": "Maternidad y cuidados: las barreras que complican el empleo femenino en la Región",
    "resumen": "",
@@ -683,6 +655,34 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/12/estudiantes-de-artes-visuales-udec-presentan-afectos-corpografias-en-san-pedro-de-la-paz.html",
+   "titulo": "Estudiantes de Artes Visuales UdeC presentan “Afectos – Corpografías” en San Pedro de la Paz",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/Foto-principal-cedida-Corporaci%C3%B3n-Cultural-de-San-Pedro-de-la-Paz-850x500.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-12T15:00:00.000Z",
+   "visto": "2026-12-13T00:20:22.770Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/12/corte-de-transito-en-concepcion-este-domingo-por-la-gran-cicletada-navidena.html",
+   "titulo": "Corte de tránsito en Concepción este domingo por la Gran Cicletada Navideña",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/JAime-Rendon.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-12T15:00:00.000Z",
+   "visto": "2026-12-13T00:20:22.770Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
