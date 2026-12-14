@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T12:30:26.835Z",
+ "generado": "2026-12-14T12:40:26.965Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 55,
-    "leidas": 3,
+    "enlaces": 56,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 150,
-    "leidas": 58,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -82,10 +82,10 @@
  ],
  "items": [
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/sag-biobio-ingreso-productos-riesgo-agricola.html",
-   "titulo": "SAG Biobío llama a turistas a no ingresar productos de origen animal y vegetal de riesgo para el sector silvoagropecuario",
-   "resumen": "En la página web del SAG, www.sag.cl se encuentra publicado el listado de productos de origen animal y vegetal que pueden ingresar a Chile.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/foto-7.jpeg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/corma-incendios-forestales-propuestas-prevencion.html",
+   "titulo": "Uno de cada cuatro incendios de la temporada 2025-2026 fue intencional",
+   "resumen": "Según cifras de CONAF, este tipo de los siniestros representaron el 25% de las emergencias registradas con 1.223 casos. Frente a este escenario, Corma ha propuesto cinco acuerdos prioritarios para fortalecer la prevención y coordinación para este período.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Incendios.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-14T12:30:26.835Z",
@@ -96,10 +96,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/corma-incendios-forestales-propuestas-prevencion.html",
-   "titulo": "Uno de cada cuatro incendios de la temporada 2025-2026 fue intencional",
-   "resumen": "Según cifras de CONAF, este tipo de los siniestros representaron el 25% de las emergencias registradas con 1.223 casos. Frente a este escenario, Corma ha propuesto cinco acuerdos prioritarios para fortalecer la prevención y coordinación para este período.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Incendios.jpg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/sag-biobio-ingreso-productos-riesgo-agricola.html",
+   "titulo": "SAG Biobío llama a turistas a no ingresar productos de origen animal y vegetal de riesgo para el sector silvoagropecuario",
+   "resumen": "En la página web del SAG, www.sag.cl se encuentra publicado el listado de productos de origen animal y vegetal que pueden ingresar a Chile.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/foto-7.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-14T12:30:26.835Z",
@@ -293,20 +293,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/14/pedaleo-por-el-casco-historico-cientos-de-penquistas-se-sumaron-a-la-cicletada-navidena-2026.html",
-   "titulo": "Pedaleo por el casco histórico: cientos de penquistas se sumaron a la Cicletada Navideña 2026",
-   "resumen": "El evento fue organizado por la Oficina Ciudadana de la Bicicleta de la Municipalidad de Concepción, y también congregó una feria de emprendedores y presentaciones artísticas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/cicletada.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T08:40:21.909Z",
-   "visto": "2026-12-14T08:40:21.909Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/14/jorge-gonzalez-evans-y-radio-la-discusion-la-complicidad-sonora-entre-el-arquitecto-de-los-angeles-negros-y-la-cuna-radial-de-nuble.html",
    "titulo": "Jorge González Evans y Radio La Discusión: la complicidad sonora entre el arquitecto de Los Ángeles Negros y la cuna radial de Ñuble",
    "resumen": "La partida del histórico tecladista a los 83 años reaviva el recuerdo de la estrecha alianza.",
@@ -317,6 +303,20 @@
    "visto": "2026-12-14T08:40:21.909Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/14/pedaleo-por-el-casco-historico-cientos-de-penquistas-se-sumaron-a-la-cicletada-navidena-2026.html",
+   "titulo": "Pedaleo por el casco histórico: cientos de penquistas se sumaron a la Cicletada Navideña 2026",
+   "resumen": "El evento fue organizado por la Oficina Ciudadana de la Bicicleta de la Municipalidad de Concepción, y también congregó una feria de emprendedores y presentaciones artísticas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/cicletada.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T08:40:21.909Z",
+   "visto": "2026-12-14T08:40:21.909Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -1207,6 +1207,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/slep-andalien-costa-supresion-horas-docentes-2027.html",
+   "titulo": "Profesores alertan de supresión de más de 3 mil horas docentes en el SLEP Andalién Costa",
+   "resumen": "El gremio entregó un oficio a la Seremi de Educación para manifestar su preocupación por los ajustes anunciados para 2027. Desde la dirección del SLEP afirmaron que el 15 de diciembre darán a conocer el contenido del Plan Anual Local.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-profesores-del-bio-bio-cecilia-bastias.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/12/mujeres-empleo-biobio-cuidados.html",
    "titulo": "Maternidad y cuidados: las barreras que complican el empleo femenino en Biobío",
    "resumen": "Desempleo femenino regional alcanza 10,6% y la informalidad sigue presionando al mercado laboral.",
@@ -1287,20 +1301,6 @@
    "visto": "2026-12-12T08:40:20.128Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/slep-andalien-costa-supresion-horas-docentes-2027.html",
-   "titulo": "Profesores alertan de supresión de más de 3 mil horas docentes en el SLEP Andalién Costa",
-   "resumen": "El gremio entregó un oficio a la Seremi de Educación para manifestar su preocupación por los ajustes anunciados para 2027. Desde la dirección del SLEP afirmaron que el 15 de diciembre darán a conocer el contenido del Plan Anual Local.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-profesores-del-bio-bio-cecilia-bastias.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -2544,20 +2544,6 @@
    "cats": [
     "regional",
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/09/reconstruccion-penco-lirquen-compromisos-vivienda.html",
-   "titulo": "Alcalde de Penco Lirquén confirma visita del nuevo ministro de Vivienda a la comuna y asegura continuidad de la reconstrucción",
-   "resumen": "Guillermo Rolando visitará Penco y Lirquén en los próximos días. El alcalde Rodrigo Vera señaló que, tras conversar con el ministro del Interior, Claudio Alvarado, recibió garantías de que se respetarán los compromisos y plazos acordados para las familias…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-demolicion-mirador-del-pacifico-en-talcahuano-foto-isidoro.jpg-850x500-1.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T12:40:21.820Z",
-   "visto": "2026-12-09T12:40:21.820Z",
-   "cats": [
-    "politica"
    ],
    "local": true
   }
