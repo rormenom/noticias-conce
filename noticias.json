@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T12:40:26.965Z",
+ "generado": "2026-12-14T12:50:22.011Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
+    "enlaces": 149,
     "leidas": 61,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/14/operativo-contra-sindicato-minero-deja-al-menos-20-detenidos-e-incautacion-de-armas-y-vehiculos.shtml",
+   "titulo": "Operativo contra sindicato minero deja al menos 20 detenidos e incautación de armas y vehículos",
+   "resumen": "Esta mañana de lunes, la Fiscalía Supraterritorial —en conjunto con la Policía de Investigaciones (PDI)— se encuentra realizando una serie...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7052597-ahora-288.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-14T12:48:29.000Z",
+   "visto": "2026-12-14T12:50:22.011Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/corma-incendios-forestales-propuestas-prevencion.html",
    "titulo": "Uno de cada cuatro incendios de la temporada 2025-2026 fue intencional",
