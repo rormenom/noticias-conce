@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T20:40:22.166Z",
+ "generado": "2026-12-14T20:50:20.376Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
-    "leidas": 1,
+    "enlaces": 57,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 60,
+    "enlaces": 150,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/14/fatal-atropello-de-adulta-mayor-en-talcahuano-mujer-fue-a-comprar-pan-y-la-impacto-un-furgon-escolar.shtml",
+   "titulo": "Fatal atropello de adulta mayor en Talcahuano: mujer fue a comprar pan y la impactó un furgón escolar",
+   "resumen": "Una adulta mayor murió la tarde de este lunes tras ser impactada por un furgón escolar, con niños en su...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7053399-mortal-atropello-adulta-mayor-talcahuano.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-14T20:46:43.000Z",
+   "visto": "2026-12-14T20:50:20.376Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/feria-navidena-50-emprendedores-plaza-tribunales-concepcion.html",
    "titulo": "Feria Navideña 2026 en Concepción: horarios y ubicación",
@@ -162,6 +176,20 @@
    "visto": "2026-12-14T19:00:29.235Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/14/megaoperativo-en-el-biobio-23-detenidos-deja-investigacion-contra-sindicato-de-trabajadores-mineros/",
+   "titulo": "Megaoperativo en el Biobío: 23 detenidos deja investigación contra sindicato de trabajadores mineros",
+   "resumen": "Los procedimientos encabezados por la Fiscalía Supraterritorial y la PDI se desarrollaron en Concepción, Coronel, Lota, Arauco y San Pedro de la Paz. La investigación apunta a presuntos delitos de asociación criminal, lavado de activos y otras infracciones.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/detenidos-fedachi-pdi-2026-768x432.jpeg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-14T18:56:40.000Z",
+   "visto": "2026-12-14T20:50:20.376Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -392,20 +420,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/no-mas-fuegos-artificiales-lanzan-campana-en-concepcion-para-prevenir-quemaduras-en-celebraciones-de-fin-de-ano.html",
-   "titulo": "“No más fuegos artificiales”: lanzan campaña en Concepción para prevenir quemaduras en celebraciones de fin de año",
-   "resumen": "Destacan que la Región del Biobío no registra niños lesionados en los últimos años.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/No-m%C3%A1s-fuegos-artificiales-lanzan-campa%C3%B1a-en-Concepci%C3%B3n-para-prevenir-quemaduras-en-celebraciones-de-fin-de-a%C3%B1o.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T16:10:21.158Z",
-   "visto": "2026-12-14T16:10:21.158Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/14/fragata-portuguesa-obliga-a-prohibir-el-bano-en-mas-de-10-playas-del-bio-bio-penco-y-tome-entre-ellas",
    "titulo": "Fragata portuguesa lleva a cerrar más de 10 playas del Bío Bío, incluidas las de Penco y Tomé",
    "resumen": "La detección de fragata portuguesa en más de diez balnearios del Biobío llevó a la Seremi de Salud a prohibir el baño para proteger a quienes visitan las playas. La disposición incluye sectores de Tomé, Penco, Hualpén, Arauco y Lebu. La seremi de Salud,…",
@@ -426,6 +440,20 @@
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bbcl-2-8.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
+   "fecha": "2026-12-14T16:10:21.158Z",
+   "visto": "2026-12-14T16:10:21.158Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/no-mas-fuegos-artificiales-lanzan-campana-en-concepcion-para-prevenir-quemaduras-en-celebraciones-de-fin-de-ano.html",
+   "titulo": "“No más fuegos artificiales”: lanzan campaña en Concepción para prevenir quemaduras en celebraciones de fin de año",
+   "resumen": "Destacan que la Región del Biobío no registra niños lesionados en los últimos años.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/No-m%C3%A1s-fuegos-artificiales-lanzan-campa%C3%B1a-en-Concepci%C3%B3n-para-prevenir-quemaduras-en-celebraciones-de-fin-de-a%C3%B1o.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-14T16:10:21.158Z",
    "visto": "2026-12-14T16:10:21.158Z",
    "cats": [
@@ -1397,34 +1425,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-13T15:14:49.000Z",
    "visto": "2026-12-13T15:20:21.422Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/13/cierre-preventivo-playas-biobio-fragata-portuguesa.html",
-   "titulo": "De Dichato a Lebu: revisa las playas del Biobío cerradas por fragata portuguesa",
-   "resumen": "La Autoridad Sanitaria decretó el cierre preventivo de playas en cinco comunas del Biobío por fragata portuguesa. Conoce los sectores afectados y recomendaciones.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/physalia-physalia-e1797173865646.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-13T15:00:27.414Z",
-   "visto": "2026-12-13T15:00:27.414Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/ministerio-de-transportes-llega-a-isla-santa-maria-para-abordar-necesidades-de-conectividad.html",
-   "titulo": "Ministerio de Transportes llega a Isla Santa María para abordar necesidades de conectividad",
-   "resumen": "La autoridad regional buscó conocer la realidad y requerimientos de habitantes del territorio insular perteneciente a la comuna de Coronel.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/breve.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-13T15:00:00.000Z",
-   "visto": "2026-12-14T18:00:30.170Z",
    "cats": [
     "regional"
    ],
