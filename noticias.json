@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T13:00:35.002Z",
+ "generado": "2026-12-14T13:10:22.745Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 148,
+    "enlaces": 149,
     "leidas": 60,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 10,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/enap-inversion-social-hualpen-2026.html",
+   "titulo": "Enap ejecutó $366 millones en proyectos de inversión social en Hualpén durante 2026",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-14-at-9.18.09-AM.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T13:10:22.745Z",
+   "visto": "2026-12-14T13:10:22.745Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/14/operativo-contra-sindicato-minero-deja-al-menos-20-detenidos-e-incautacion-de-armas-y-vehiculos",
    "titulo": "Operativo contra sindicato minero termina con 20 detenidos y decomiso de armas y vehículos",
@@ -1263,20 +1277,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/12/15-empresas-sello-pro-integridad.html",
-   "titulo": "15 empresas del sector eléctrico se unen al Sello Pro-Integridad para enfrentar desafíos de la industria",
-   "resumen": "El Sello Pro-Integridad, impulsado por Fundación Generación Empresarial y Chile Transparente, también conformó su Consejo Consultivo, con representantes de organismos públicos, gremios, academia y expertos, que contribuirán a definir criterios de evaluación…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/fortalecer-la-integridad-en-el-sector-electrico.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/12/el-nido-cerrara-primera-gira-por-chile-con-concierto-hoy-templo-crapula.html",
    "titulo": "El Nido cerrará su primera gira por Chile con concierto hoy en Templo Crápula",
    "resumen": "",
@@ -1329,6 +1329,20 @@
    "visto": "2026-12-12T08:40:20.128Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/12/15-empresas-sello-pro-integridad.html",
+   "titulo": "15 empresas del sector eléctrico se unen al Sello Pro-Integridad para enfrentar desafíos de la industria",
+   "resumen": "El Sello Pro-Integridad, impulsado por Fundación Generación Empresarial y Chile Transparente, también conformó su Consejo Consultivo, con representantes de organismos públicos, gremios, academia y expertos, que contribuirán a definir criterios de evaluación…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/fortalecer-la-integridad-en-el-sector-electrico.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1485,20 +1499,6 @@
    "visto": "2026-12-11T20:30:25.177Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/talcahuano-clausuran-casino-clandestino.html",
-   "titulo": "Talcahuano: clausuran casino clandestino con casi 50 máquinas tragamonedas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/HZNFF8TWMAABvxo.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-11T20:00:39.265Z",
-   "visto": "2026-12-11T20:00:39.265Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -2529,35 +2529,6 @@
    "cats": [
     "tecnologia",
     "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/09/biobio-se-prepara-para-vivir-la-primera-noche-de-todas-las-artes/",
-   "titulo": "Biobío se prepara para vivir la primera Noche de Todas las Artes",
-   "resumen": "Con actividades gratuitas",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/cedida-Actos-Sinestésicos-850x500-1-768x452.jpg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-09T13:09:03.000Z",
-   "visto": "2026-12-09T23:30:24.423Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/estudiantes-del-biobio-representaran-a-chile-en-cumbre-internacional-de-innovacion-escolar-en-vietnam/",
-   "titulo": "Estudiantes del Biobío representarán a Chile en cumbre internacional de innovación escolar en Vietnam",
-   "resumen": "Estudiantes de Cabrero, Concepción, Hualpén, Laja y Los Ángeles se […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/LUCES-Fundacioin-Transelec-768x512.jpg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-09T13:02:45.000Z",
-   "visto": "2026-12-09T13:10:22.503Z",
-   "cats": [
-    "regional",
-    "tecnologia"
    ],
    "local": true
   }
