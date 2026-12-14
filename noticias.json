@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T20:10:20.860Z",
+ "generado": "2026-12-14T20:20:22.164Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 62,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/micro-las-bahias-dulces-boletos-navidad.html",
+   "titulo": "Un viaje navideño: conductor de microbus Las Bahías entrega dulces y boletos personalizados por fiestas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-48.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T20:20:22.164Z",
+   "visto": "2026-12-14T20:20:22.164Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/14/campanil-challenge-robotica-concepcion.html",
    "titulo": "Campanil Challenge reunió a 55 equipos en competencias de robótica en Concepción",
@@ -1375,10 +1389,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/ministerio-de-transportes-llega-a-isla-santa-maria-para-abordar-necesidades-de-conectividad.html",
-   "titulo": "Ministerio de Transportes llega a Isla Santa María para abordar necesidades de conectividad",
-   "resumen": "La autoridad regional buscó conocer la realidad y requerimientos de habitantes del territorio insular perteneciente a la comuna de Coronel.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/breve.jpeg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/sello-pro-integridad-15-empresas-se-unen-para-fortalecer-la-integridad-en-el-sector-electrico.html",
+   "titulo": "Sello Pro-Integridad: 15 empresas se unen para fortalecer la integridad en el sector eléctrico",
+   "resumen": "La iniciativa es impulsada por Fundación Generación Empresarial y Chile Transparente, con colaboración del Coordinador Eléctrico Nacional.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-foto-principal-torre-alta-tension-foto-cc.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-13T15:00:00.000Z",
@@ -1389,10 +1403,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/sello-pro-integridad-15-empresas-se-unen-para-fortalecer-la-integridad-en-el-sector-electrico.html",
-   "titulo": "Sello Pro-Integridad: 15 empresas se unen para fortalecer la integridad en el sector eléctrico",
-   "resumen": "La iniciativa es impulsada por Fundación Generación Empresarial y Chile Transparente, con colaboración del Coordinador Eléctrico Nacional.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-foto-principal-torre-alta-tension-foto-cc.jpg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/ministerio-de-transportes-llega-a-isla-santa-maria-para-abordar-necesidades-de-conectividad.html",
+   "titulo": "Ministerio de Transportes llega a Isla Santa María para abordar necesidades de conectividad",
+   "resumen": "La autoridad regional buscó conocer la realidad y requerimientos de habitantes del territorio insular perteneciente a la comuna de Coronel.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/breve.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-13T15:00:00.000Z",
@@ -1411,20 +1425,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-13T15:00:00.000Z",
    "visto": "2026-12-14T18:00:30.170Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/13/detienen-e-imputan-a-carabinero-que-habria-robado-tarjetas-en-comisaria-de-concepcion.html",
-   "titulo": "Detienen e imputan a carabinero que habría robado tarjetas en comisaría de Concepción",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/carabinero-detenido-creaci%C3%B3n-propia.png",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-13T15:00:00.000Z",
-   "visto": "2026-12-14T01:20:20.443Z",
    "cats": [
     "regional"
    ],
