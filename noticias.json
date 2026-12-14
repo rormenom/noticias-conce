@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T20:50:20.376Z",
+ "generado": "2026-12-14T21:00:30.764Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 2,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
-    "leidas": 59,
+    "enlaces": 148,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -1037,20 +1037,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/14/pedaleo-por-el-casco-historico-cientos-de-penquistas-se-sumaron-a-la-cicletada-navidena-2026.html",
-   "titulo": "Pedaleo por el casco histórico: cientos de penquistas se sumaron a la Cicletada Navideña 2026",
-   "resumen": "El evento fue organizado por la Oficina Ciudadana de la Bicicleta de la Municipalidad de Concepción, y también congregó una feria de emprendedores y presentaciones artísticas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/cicletada.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T08:40:21.909Z",
-   "visto": "2026-12-14T08:40:21.909Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/14/ministerio-mujer-judith-marin-balance-gestion-2026.html",
    "titulo": "Ministerio de la Mujer: nueve meses de pragmatismo e identidad aún en construcción",
    "resumen": "Las tensiones presupuestarias y las controversias internas han puesto a prueba la conducción y el sello de la institución, en medio de presiones oficialistas por una reestructuración mayor del gabinete.",
@@ -1061,6 +1047,20 @@
    "visto": "2026-12-14T08:40:21.909Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/14/pedaleo-por-el-casco-historico-cientos-de-penquistas-se-sumaron-a-la-cicletada-navidena-2026.html",
+   "titulo": "Pedaleo por el casco histórico: cientos de penquistas se sumaron a la Cicletada Navideña 2026",
+   "resumen": "El evento fue organizado por la Oficina Ciudadana de la Bicicleta de la Municipalidad de Concepción, y también congregó una feria de emprendedores y presentaciones artísticas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/cicletada.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T08:40:21.909Z",
+   "visto": "2026-12-14T08:40:21.909Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
