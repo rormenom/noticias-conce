@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T22:30:31.110Z",
+ "generado": "2026-12-14T23:10:24.019Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
-    "leidas": 56,
+    "enlaces": 151,
+    "leidas": 55,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/14/gabinete-regional-canete-prioridades-provincia-arauco.html",
+   "titulo": "Gabinete Regional en Cañete aborda prioridades de Arauco",
+   "resumen": "Autoridades regionales y representantes de las siete comunas de la Provincia de Arauco se reunieron en Cañete para revisar inversión, empleo y conectividad.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/gabinete-regional-canete-prioridades-provincia-arauco-e1797289328583.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T23:10:24.019Z",
+   "visto": "2026-12-14T23:10:24.019Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/estudiantes-del-biobio-celebraron-campana-impulso-lector-en-el-parque-ecuador-de-concepcion.html",
    "titulo": "Estudiantes del Biobío celebraron campaña “Impulso Lector” en el Parque Ecuador de Concepción",
@@ -2414,20 +2428,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/10/anef-dudas-indicador-genero-ejecutivo.html",
-   "titulo": "ANEF acusa escaso diálogo del Ejecutivo ante dudas por continuidad del indicador de género",
-   "resumen": "La eventual revisión de los PMG para 2027 puso en discusión el alcance de los compromisos de género en el Estado. Recientes declaraciones de la ministra Judith Marín contrastaron con lo informado por DIPRES la semana pasada.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/mujer-funconario.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T08:40:20.164Z",
-   "visto": "2026-12-10T08:40:20.164Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/comala-nuevo-sencillo-banda-penquista-sotavento.html",
    "titulo": "“Comala” se inscribe como el nuevo sencillo de la banda penquista Sotavento",
    "resumen": "",
@@ -2438,6 +2438,20 @@
    "visto": "2026-12-10T08:40:20.164Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/10/anef-dudas-indicador-genero-ejecutivo.html",
+   "titulo": "ANEF acusa escaso diálogo del Ejecutivo ante dudas por continuidad del indicador de género",
+   "resumen": "La eventual revisión de los PMG para 2027 puso en discusión el alcance de los compromisos de género en el Estado. Recientes declaraciones de la ministra Judith Marín contrastaron con lo informado por DIPRES la semana pasada.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/mujer-funconario.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T08:40:20.164Z",
+   "visto": "2026-12-10T08:40:20.164Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
