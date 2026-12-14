@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T11:40:25.225Z",
+ "generado": "2026-12-14T11:50:20.970Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
+    "enlaces": 150,
     "leidas": 61,
     "errores": 0,
     "robots": 0
@@ -343,6 +343,20 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-14T08:30:27.642Z",
    "visto": "2026-12-14T08:30:27.642Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/14/detienen-a-sujeto-que-intento-prender-fuego-a-su-pareja-en-cabrero/",
+   "titulo": "Detienen a sujeto que intentó prender fuego a su pareja en Cabrero",
+   "resumen": "Carabineros lo detuvo en el sector de Charrúa Sur y se investiga como femicidio frustrado.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/01/detencion-culpable-incendio-coronel--768x432.png",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-14T07:04:46.000Z",
+   "visto": "2026-12-14T11:50:20.970Z",
    "cats": [
     "regional"
    ],
@@ -659,10 +673,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/13/pokemon-go-un-videojuego-que-conecta-generaciones-y-fortalece-la-vida-comunitaria-en-concepcion.html",
-   "titulo": "Pokémon Go: un videojuego que conecta generaciones y fortalece la vida comunitaria en Concepción",
+   "url": "https://www.tvu.cl/prensa/2026/12/13/biobio-busca-avanzar-hacia-una-red-de-carga-de-vehiculos-electricos-cada-100-kilometros.html",
+   "titulo": "Biobío busca avanzar hacia una red de carga de vehículos eléctricos cada 100 kilómetros",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-10-ciencia-pokemon-foto-isidoro-850x500.jpg",
+   "imagen": "https://assets.tvu.cl/2026/12/auto-electrico-850x500.jpeg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-13T15:00:00.000Z",
@@ -673,10 +687,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/13/biobio-busca-avanzar-hacia-una-red-de-carga-de-vehiculos-electricos-cada-100-kilometros.html",
-   "titulo": "Biobío busca avanzar hacia una red de carga de vehículos eléctricos cada 100 kilómetros",
+   "url": "https://www.tvu.cl/prensa/2026/12/13/pokemon-go-un-videojuego-que-conecta-generaciones-y-fortalece-la-vida-comunitaria-en-concepcion.html",
+   "titulo": "Pokémon Go: un videojuego que conecta generaciones y fortalece la vida comunitaria en Concepción",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/auto-electrico-850x500.jpeg",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-10-ciencia-pokemon-foto-isidoro-850x500.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-13T15:00:00.000Z",
@@ -799,6 +813,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/13/40-horas-aplazamiento-propuesta-jornada-laboral.html",
+   "titulo": "¿Se aplazarán las 40 horas? Propuesta genera división ante el complejo escenario laboral",
+   "resumen": "Desde el mundo académico y legislativo del Biobío analizan los efectos de postergar la aplicación de la normativa para la reducción de la jornada de trabajo.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/reloj-control-de-asistencia-y-40-horas-laborales.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-13T08:40:18.025Z",
+   "visto": "2026-12-13T08:40:18.025Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/ministerio-de-transportes-llega-a-isla-santa-maria-para-abordar-necesidades-de-conectividad.html",
    "titulo": "Ministerio de Transportes llega a Isla Santa María para abordar necesidades de conectividad",
    "resumen": "La autoridad regional buscó conocer la realidad y requerimientos de habitantes del territorio insular perteneciente a la comuna de Coronel.",
@@ -823,20 +851,6 @@
    "visto": "2026-12-13T08:40:18.025Z",
    "cats": [
     "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/13/40-horas-aplazamiento-propuesta-jornada-laboral.html",
-   "titulo": "¿Se aplazarán las 40 horas? Propuesta genera división ante el complejo escenario laboral",
-   "resumen": "Desde el mundo académico y legislativo del Biobío analizan los efectos de postergar la aplicación de la normativa para la reducción de la jornada de trabajo.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/reloj-control-de-asistencia-y-40-horas-laborales.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-13T08:40:18.025Z",
-   "visto": "2026-12-13T08:40:18.025Z",
-   "cats": [
-    "politica"
    ],
    "local": true
   },
@@ -1109,20 +1123,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/12/reconstruccion-lirquen-vipla-rios-chile-ministro-rolando.html",
-   "titulo": "Reconstrucción en Lirquén: ministro Rolando ratifica plazos para Vipla y Ríos de Chile",
-   "resumen": "En su primera visita al Biobío, el secretario de Estado confirmó que las demoliciones en Vipla y la primera piedra en Ríos de Chile comenzarán el 18 y el 28 de diciembre respectivamente. Para este último, sigue pendiente el decreto de expropiación.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ministro-de-vivienda-gullermo-rolando.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/slep-andalien-costa-supresion-horas-docentes-2027.html",
    "titulo": "Profesores alertan de supresión de más de 3 mil horas docentes en el SLEP Andalién Costa",
    "resumen": "El gremio entregó un oficio a la Seremi de Educación para manifestar su preocupación por los ajustes anunciados para 2027. Desde la dirección del SLEP afirmaron que el 15 de diciembre darán a conocer el contenido del Plan Anual Local.",
@@ -1133,6 +1133,20 @@
    "visto": "2026-12-12T08:40:20.128Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/12/reconstruccion-lirquen-vipla-rios-chile-ministro-rolando.html",
+   "titulo": "Reconstrucción en Lirquén: ministro Rolando ratifica plazos para Vipla y Ríos de Chile",
+   "resumen": "En su primera visita al Biobío, el secretario de Estado confirmó que las demoliciones en Vipla y la primera piedra en Ríos de Chile comenzarán el 18 y el 28 de diciembre respectivamente. Para este último, sigue pendiente el decreto de expropiación.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ministro-de-vivienda-gullermo-rolando.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
@@ -1471,20 +1485,6 @@
    "fuenteId": "tvu",
    "fecha": "2026-12-11T18:50:22.394Z",
    "visto": "2026-12-11T18:50:22.394Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/11/detienen-a-hombre-de-39-anos-por-balacera-que-dejo-a-joven-herido-en-chiguayante.shtml",
-   "titulo": "Detienen a hombre de 39 años por balacera que dejó a joven herido en Chiguayante",
-   "resumen": "Una riña terminó a disparos en la comuna de Chiguayante, región del Bío Bío donde un joven chileno de 21...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7050756-detenido-en-mulchen-1200x633-1.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-11T18:38:25.000Z",
-   "visto": "2026-12-11T18:40:21.369Z",
    "cats": [
     "regional"
    ],
@@ -2556,21 +2556,6 @@
    "fuenteId": "tvu",
    "fecha": "2026-12-09T12:10:21.008Z",
    "visto": "2026-12-09T12:10:21.008Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/09/alcalde-de-coronel-enfrentara-su-tercera-formalizacion-en-marzo-ahora-por-presunto-contrato-simulado",
-   "titulo": "Alcalde de Coronel enfrentará su tercera formalización en marzo: ahora por presunto contrato simulado",
-   "resumen": "El alcalde de Coronel, Boris Chamorro, será formalizado por tercera vez en marzo del próximo año, en el marco de una investigación por el delito de contrato simulado. De acuerdo con los antecedentes judiciales, en enero de 2025 el jefe comunal vendió un…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/agenciauno-15.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-09T11:50:22.467Z",
-   "visto": "2026-12-09T11:50:22.467Z",
    "cats": [
     "regional",
     "politica"
