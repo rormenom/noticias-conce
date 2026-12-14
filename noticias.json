@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T15:50:26.520Z",
+ "generado": "2026-12-14T16:00:32.988Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 148,
-    "leidas": 61,
+    "enlaces": 147,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/seguridad-vial-martin-por-la-vida-asociacion-nacional.html",
+   "titulo": "Con representación del Biobío: crean primera asociación nacional para promover la seguridad vial",
+   "resumen": "La vicepresidencia de la asociación quedó a cargo de Natalia Stuardo, de la Corporación Martín por la Vida.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/19800101000114.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T16:00:32.988Z",
+   "visto": "2026-12-14T16:00:32.988Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/14/votos-falsos-y-millonarios-traspasos-las-pistas-tras-presunta-red-criminal-en-sindicato-minero.shtml",
    "titulo": "Votos falsos y millonarios traspasos: las pistas tras presunta red criminal en sindicato minero",
@@ -418,10 +432,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/juegos-de-agua-parque-humedal-los-batros.html",
-   "titulo": "Anuncian apertura de los Juegos de Agua del Parque Humedal Los Batros",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2025-12-15-at-14.03.51-1024x768.jpg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/sag-biobio-ingreso-productos-riesgo-agricola.html",
+   "titulo": "SAG Biobío llama a turistas a no ingresar productos de origen animal y vegetal de riesgo para el sector silvoagropecuario",
+   "resumen": "En la página web del SAG, www.sag.cl se encuentra publicado el listado de productos de origen animal y vegetal que pueden ingresar a Chile.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/foto-7.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-14T12:30:26.835Z",
@@ -432,10 +446,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/sag-biobio-ingreso-productos-riesgo-agricola.html",
-   "titulo": "SAG Biobío llama a turistas a no ingresar productos de origen animal y vegetal de riesgo para el sector silvoagropecuario",
-   "resumen": "En la página web del SAG, www.sag.cl se encuentra publicado el listado de productos de origen animal y vegetal que pueden ingresar a Chile.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/foto-7.jpeg",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/juegos-de-agua-parque-humedal-los-batros.html",
+   "titulo": "Anuncian apertura de los Juegos de Agua del Parque Humedal Los Batros",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2025-12-15-at-14.03.51-1024x768.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-14T12:30:26.835Z",
@@ -1396,20 +1410,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-12T15:00:30.494Z",
    "visto": "2026-12-12T15:00:30.494Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/12/mujeres-empleo-biobio-cuidados.html",
-   "titulo": "Maternidad y cuidados: las barreras que complican el empleo femenino en Biobío",
-   "resumen": "Desempleo femenino regional alcanza 10,6% y la informalidad sigue presionando al mercado laboral.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-retail-foto-isidoro.JPG.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T15:00:00.000Z",
-   "visto": "2026-12-14T15:20:24.156Z",
    "cats": [
     "regional"
    ],
