@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T16:20:21.438Z",
+ "generado": "2026-12-14T16:40:22.082Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
-    "leidas": 58,
+    "enlaces": 151,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 9,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/14/funcionario-municipal-de-concepcion-es-formalizado-por-abuso-sexual-contra-mujer-que-tramitaba-su-licencia-de-conducir",
+   "titulo": "Funcionario municipal de Concepción es formalizado por abuso sexual contra mujer que tramitaba su licencia de conducir",
+   "resumen": "El imputado quedó con arraigo nacional y prohibición de acercarse a la víctima. Desde el municipio anunciaron el inicio de un sumario administrativo y su separación de las labores de atención de público. Un funcionario de la Dirección de Tránsito de la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/AHORA-CANAL-9-1.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-14T16:40:22.082Z",
+   "visto": "2026-12-14T16:40:22.082Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/no-mas-fuegos-artificiales-lanzan-campana-en-concepcion-para-prevenir-quemaduras-en-celebraciones-de-fin-de-ano.html",
    "titulo": "“No más fuegos artificiales”: lanzan campaña en Concepción para prevenir quemaduras en celebraciones de fin de año",
@@ -1395,20 +1409,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-12T21:30:23.752Z",
    "visto": "2026-12-12T21:30:23.752Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/12/dos-accidentes-de-transito-dejan-cuatro-heridos-en-la-ruta-5-sur-en-los-angeles.shtml",
-   "titulo": "Dos accidentes de tránsito dejan cuatro heridos en la Ruta 5 Sur en Los Ángeles",
-   "resumen": "Dos accidentes de tránsito dejaron cuatro heridos durante la mañana de este sábado en la Ruta 5 Sur en la...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7051588-dos-accidentes-de-transito-dejan-cuatro-heridos-en-la-ruta-5-sur-en-los-angeles-1.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-12T18:35:15.000Z",
-   "visto": "2026-12-12T18:40:19.583Z",
    "cats": [
     "regional"
    ],
