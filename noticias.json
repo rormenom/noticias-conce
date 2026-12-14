@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T16:40:22.082Z",
+ "generado": "2026-12-14T16:50:22.771Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
+    "enlaces": 152,
     "leidas": 57,
     "errores": 0,
     "robots": 0
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 31,
+    "enlaces": 30,
     "leidas": 10,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/14/instalan-38-camaras-de-seguridad-en-24-galerias-comerciales-del-centro-de-concepcion",
+   "titulo": "Instalan 38 cámaras de seguridad en 24 galerías comerciales del centro de Concepción",
+   "resumen": "La iniciativa busca reforzar la vigilancia en los accesos a las galerías comerciales y recuperar la afluencia de público al centro penquista, en medio de la preocupación de los locatarios por la inseguridad y la disminución de las ventas. Tras años de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-14-at-1.04.50-PM-scaled-e1797266492941.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-14T16:50:22.771Z",
+   "visto": "2026-12-14T16:50:22.771Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/14/funcionario-municipal-de-concepcion-es-formalizado-por-abuso-sexual-contra-mujer-que-tramitaba-su-licencia-de-conducir",
    "titulo": "Funcionario municipal de Concepción es formalizado por abuso sexual contra mujer que tramitaba su licencia de conducir",
@@ -1395,20 +1409,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-12T23:40:24.624Z",
    "visto": "2026-12-12T23:40:24.624Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/teleferico-del-cerro-caracol-da-un-nuevo-paso-tras-obtener-recomendacion-satisfactoria.html",
-   "titulo": "Teleférico del Cerro Caracol da un nuevo paso tras obtener Recomendación Satisfactoria",
-   "resumen": "La iniciativa contempla una inversión superior a los $17 mil millones y busca potenciar el turismo, facilitar el acceso al Parque Metropolitano Cerro Caracol y contribuir al desarrollo urbano de Concepción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/teleferico-2.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T21:30:23.752Z",
-   "visto": "2026-12-12T21:30:23.752Z",
    "cats": [
     "regional"
    ],
