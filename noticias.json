@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T01:20:20.443Z",
+ "generado": "2026-12-14T01:30:24.631Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 5,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 56,
+    "enlaces": 152,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 9,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
@@ -364,6 +364,20 @@
    "local": true
   },
   {
+   "url": "https://www.tvu.cl/prensa/2026/12/13/un-cardumen-de-colores-una-escultura-de-31-anos-que-dio-origen-a-cinco-exposiciones-y-un-proyecto-colectivo.html",
+   "titulo": "“Un Cardumen de Colores”: Una escultura de 31 años que dio origen a cinco exposiciones y un proyecto colectivo",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/Foto-principal-Isidoro-Valenzuela-Mu%C3%B1oz-850x500.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-13T15:00:00.000Z",
+   "visto": "2026-12-14T01:20:20.443Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.tvu.cl/prensa/2026/12/13/detienen-e-imputan-a-carabinero-que-habria-robado-tarjetas-en-comisaria-de-concepcion.html",
    "titulo": "Detienen e imputan a carabinero que habría robado tarjetas en comisaría de Concepción",
    "resumen": "",
@@ -382,20 +396,6 @@
    "titulo": "Biobío busca avanzar hacia una red de carga de vehículos eléctricos cada 100 kilómetros",
    "resumen": "",
    "imagen": "https://assets.tvu.cl/2026/12/auto-electrico-850x500.jpeg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-13T15:00:00.000Z",
-   "visto": "2026-12-14T01:20:20.443Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/13/un-cardumen-de-colores-una-escultura-de-31-anos-que-dio-origen-a-cinco-exposiciones-y-un-proyecto-colectivo.html",
-   "titulo": "“Un Cardumen de Colores”: Una escultura de 31 años que dio origen a cinco exposiciones y un proyecto colectivo",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/Foto-principal-Isidoro-Valenzuela-Mu%C3%B1oz-850x500.jpeg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-13T15:00:00.000Z",
@@ -828,6 +828,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/12/reconstruccion-lirquen-vipla-rios-chile-ministro-rolando.html",
+   "titulo": "Reconstrucción en Lirquén: ministro Rolando ratifica plazos para Vipla y Ríos de Chile",
+   "resumen": "En su primera visita al Biobío, el secretario de Estado confirmó que las demoliciones en Vipla y la primera piedra en Ríos de Chile comenzarán el 18 y el 28 de diciembre respectivamente. Para este último, sigue pendiente el decreto de expropiación.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ministro-de-vivienda-gullermo-rolando.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/12/homenaje-a-paradeportistas-del-biobio-que-destacaron-en-juegos-de-la-araucania.html",
    "titulo": "Homenaje a paradeportistas del Biobío que destacaron en Juegos de la Araucanía",
    "resumen": "",
@@ -880,20 +894,6 @@
    "visto": "2026-12-12T08:40:20.128Z",
    "cats": [
     "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/12/reconstruccion-lirquen-vipla-rios-chile-ministro-rolando.html",
-   "titulo": "Reconstrucción en Lirquén: ministro Rolando ratifica plazos para Vipla y Ríos de Chile",
-   "resumen": "En su primera visita al Biobío, el secretario de Estado confirmó que las demoliciones en Vipla y la primera piedra en Ríos de Chile comenzarán el 18 y el 28 de diciembre respectivamente. Para este último, sigue pendiente el decreto de expropiación.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ministro-de-vivienda-gullermo-rolando.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "politica"
    ],
    "local": true
   },
