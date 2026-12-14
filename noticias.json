@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T09:20:20.064Z",
+ "generado": "2026-12-14T09:30:28.997Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
-    "leidas": 61,
+    "enlaces": 153,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 9,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/14/de-uniformado-a-imputado-asi-operaba-excarabinero-acusado-de-robar-dinero-de-detenidos-en-concepcion.shtml",
+   "titulo": "De uniformado a imputado: así operaba excarabinero acusado de robar dinero de detenidos en Concepción",
+   "resumen": "Dado de baja y con arresto domiciliario quedó un exfuncionario de Carabineros, formalizado por uso fraudulento de tarjetas bancarias y...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7052329-bbcl-69.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-14T09:25:50.000Z",
+   "visto": "2026-12-14T09:30:28.997Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/14/prision-preventiva-para-hombre-acusado-de-matar-a-una-joven-de-un-disparo-en-lota",
    "titulo": "Prisión preventiva para hombre acusado de matar a una joven de un disparo en Lota",
@@ -1469,20 +1483,6 @@
    "titulo": "Tras 25 años, Navidad con Amor suspende por primera vez su reparto de comida a personas vulnerables",
    "resumen": "Después de 25 años seguidos compartiendo compañía y comida con personas vulnerables durante Nochebuena, el equipo de Navidad con Amor informó que este año suspenderá su tradicional encuentro en Concepción. Los organizadores dieron a conocer la decisión en sus…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-91.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-11T16:30:33.842Z",
-   "visto": "2026-12-11T16:30:33.842Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/11/abogado-de-4-alumnos-de-colegio-aleman-descarta-actos-de-connotacion-sexual-contra-estudiante-agredido",
-   "titulo": "Abogado de cuatro alumnos del Colegio Alemán niega connotación sexual en agresión a estudiante",
-   "resumen": "En una entrevista exclusiva con Bío Bío, Gonzalo Contreras, abogado de cuatro estudiantes del Colegio Alemán de San Pedro de la Paz, quienes están vinculados al hecho que ha impactado a la comunidad y a la opinión pública, entregó su versión de lo sucedido.…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/colegio-aleman.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-11T16:30:33.842Z",
