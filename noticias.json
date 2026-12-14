@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T09:00:31.594Z",
+ "generado": "2026-12-14T09:10:20.391Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 60,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,28 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 35,
-    "leidas": 10,
+    "enlaces": 36,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/14/detienen-a-cuatro-sujetos-por-robar-cobre-de-un-transformador-en-recinto-de-antenas-en-talcahuano",
+   "titulo": "Detienen a cuatro sujetos por robar cobre de un transformador en recinto de antenas en Talcahuano",
+   "resumen": "Cuatro personas fueron detenidas en Talcahuano después de desmantelar un transformador eléctrico y llevarse cobre y otros metales de unas instalaciones de la empresa de telefonía TIGO Chile, donde funcionan sus antenas. Quienes dieron la alerta fueron…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-14-a-las-6.06.26%E2%80%AFa.-m.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-14T09:10:20.391Z",
+   "visto": "2026-12-14T09:10:20.391Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/14/boutique-cecilia-sanz-de-concepcion-sufre-millonario-robo-delincuentes-escaparon-en-vehiculo",
    "titulo": "Delincuentes roban millonaria suma en boutique Cecilia Sanz de Concepción y huyen en un vehículo",
@@ -1479,20 +1493,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/mtt-desincronizacion-semaforo-plaza-peru.html",
-   "titulo": "Semáforo frente a Plaza Perú no está sincronizado: MTT evaluará ajustes según flujo real",
-   "resumen": "El cruce opera con parámetros iniciales gestionados excepcionalmente por el municipio y aún no está enlazado con los semáforos de Ongolmo ni Janequeo.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/mtt-desincronizacion-semaforo-plaza-peru-manuel-mena-e1797004665152.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-11T16:10:20.651Z",
-   "visto": "2026-12-11T16:10:20.651Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/11/la-udec-valora-tu-merito-academico-y-artistico-conoce-las-vias-de-ingreso-especial-y-becas-que-reconocen-tu-talento.html",
    "titulo": "La UdeC valora tu mérito académico y artístico: conoce las vías de ingreso especial y becas que reconocen tu talento",
    "resumen": "",
@@ -2573,21 +2573,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-09T09:32:56.000Z",
    "visto": "2026-12-09T09:40:23.191Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/09/diputado-rivas-ps-afirma-que-no-apoyara-una-posible-regulacion-de-las-apuestas-ilegales",
-   "titulo": "Diputado Rivas descarta respaldar una eventual regulación de las apuestas ilegales",
-   "resumen": "La discusión sobre las casas de apuestas online ilegales sigue generando tensión. Varios parlamentarios han comenzado a expresar sus posiciones sobre si corresponde legislar en esta materia, que despierta controversia entre la ciudadanía y mantiene al…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/diputado-rivas-ps-afirma-que-no-apoyara-una-posible-regularizacion-de-las-apuestas-ilegales-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-09T09:10:21.353Z",
-   "visto": "2026-12-09T09:10:21.353Z",
    "cats": [
     "regional",
     "politica"
