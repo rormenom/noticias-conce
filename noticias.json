@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T14:00:30.705Z",
+ "generado": "2026-12-14T14:10:24.789Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 150,
-    "leidas": 61,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 9,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/14/basquet-udec-se-fue-2-3-y-a-los-golpes-desde-quilpue.html",
+   "titulo": "Básquet UdeC se fue 2-3 y a los golpes desde Quilpué",
+   "resumen": "Polémico quinto partido tuvo de todo y finalmente fue Leones el que clasificó a la final del Clausura. Una llave que confirmó la explosión de Saravia y Pereira y lo difícil que sería reemplazar a Maxwell.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/08/udec-leones-1-e1786634925261.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T14:10:24.789Z",
+   "visto": "2026-12-14T14:10:24.789Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/14/gremios-de-educacion-inicial-convocan-a-marcha-en-concepcion-por-recorte-de-vacaciones-de-verano",
+   "titulo": "Concepción: gremios de educación inicial convocan a marcha por recorte de vacaciones de verano",
+   "resumen": "Representantes de los gremios de la educación inicial llegaron hasta la Delegación Presidencial Regional del Biobío para solicitar autorización con el fin de realizar una marcha este martes, en el marco de un paro y movilización nacional del sector. La…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-14-at-11.07.42-e1797257394240.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-14T14:10:24.789Z",
+   "visto": "2026-12-14T14:10:24.789Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/14/triple-colision-y-volcamiento-en-ruta-5-sur-deja-una-persona-grave-y-genera-congestion-al-norte-de-los-angeles",
    "titulo": "Triple colisión y volcamiento en Ruta 5 Sur deja una persona grave y genera congestión al norte de Los Ángeles",
@@ -1263,20 +1291,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/12/homenaje-a-paradeportistas-del-biobio-que-destacaron-en-juegos-de-la-araucania.html",
-   "titulo": "Homenaje a paradeportistas del Biobío que destacaron en Juegos de la Araucanía",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Desayuno-deportistas-Para-Araucan%C3%ADa.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/slep-andalien-costa-supresion-horas-docentes-2027.html",
    "titulo": "Profesores alertan de supresión de más de 3 mil horas docentes en el SLEP Andalién Costa",
    "resumen": "El gremio entregó un oficio a la Seremi de Educación para manifestar su preocupación por los ajustes anunciados para 2027. Desde la dirección del SLEP afirmaron que el 15 de diciembre darán a conocer el contenido del Plan Anual Local.",
@@ -1301,6 +1315,20 @@
    "visto": "2026-12-12T08:40:20.128Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/12/homenaje-a-paradeportistas-del-biobio-que-destacaron-en-juegos-de-la-araucania.html",
+   "titulo": "Homenaje a paradeportistas del Biobío que destacaron en Juegos de la Araucanía",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Desayuno-deportistas-Para-Araucan%C3%ADa.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -2244,20 +2272,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/10/once-ideal-con-los-mejores-de-la-region-esta-temporada.html",
-   "titulo": "Once Ideal con los mejores de la región esta temporada",
-   "resumen": "Deportes Concepción es el que más aporta a este equipo ficticio con dibujo de 4-3-3 y tres goleadores fuertes arriba. También elegimos al Mejor Jugador Joven y Técnico del Año en un 2026 de dispares resultados.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-Christian-Bravo-arquero-Huachipato-foto-cedida-Huachipato.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T08:40:20.164Z",
-   "visto": "2026-12-10T08:40:20.164Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/comala-nuevo-sencillo-banda-penquista-sotavento.html",
    "titulo": "“Comala” se inscribe como el nuevo sencillo de la banda penquista Sotavento",
    "resumen": "",
@@ -2268,6 +2282,20 @@
    "visto": "2026-12-10T08:40:20.164Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/10/once-ideal-con-los-mejores-de-la-region-esta-temporada.html",
+   "titulo": "Once Ideal con los mejores de la región esta temporada",
+   "resumen": "Deportes Concepción es el que más aporta a este equipo ficticio con dibujo de 4-3-3 y tres goleadores fuertes arriba. También elegimos al Mejor Jugador Joven y Técnico del Año en un 2026 de dispares resultados.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-Christian-Bravo-arquero-Huachipato-foto-cedida-Huachipato.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-10T08:40:20.164Z",
+   "visto": "2026-12-10T08:40:20.164Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -2498,21 +2526,6 @@
    "visto": "2026-12-09T22:50:30.910Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/feria-del-libro-de-la-escuela-de-verano-udec-reunira-a-mas-de-50-editoriales-y-actividades-gratuitas-en-enero/",
-   "titulo": "Feria del Libro de la Escuela de Verano UdeC reunirá a más de 50 editoriales y actividades gratuitas en enero",
-   "resumen": "La Universidad de Concepción prepara la Feria del Libro que […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/Modelo-Referencial-Feria-768x458.png",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-09T14:03:52.000Z",
-   "visto": "2026-12-09T14:10:23.695Z",
-   "cats": [
-    "cultura",
-    "regional"
    ],
    "local": true
   }
