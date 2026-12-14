@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T14:40:23.374Z",
+ "generado": "2026-12-14T15:00:31.625Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 147,
-    "leidas": 60,
+    "enlaces": 149,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,42 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 33,
-    "leidas": 10,
+    "enlaces": 32,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.radioudec.cl/gran-concepcion-supera-las-167-mil-validaciones-electronicas-y-registra-mas-de-56-mil-tarjetas-de-transporte-en-circulacion/",
+   "titulo": "Gran Concepción supera las 167 mil validaciones electrónicas y registra más de 56 mil tarjetas de transporte en circulación",
+   "resumen": "Un total acumulado de 167.501 validaciones electrónicas y 56.007 tarjetas […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/DSC_2286-1-768x512.jpg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-14T14:54:47.000Z",
+   "visto": "2026-12-14T15:00:31.625Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/14/prision-preventiva-para-hombre-acusado-de-matar-a-su-amiga-con-disparo-en-el-cuello-en-lota.shtml",
+   "titulo": "Prisión preventiva para hombre acusado de matar a su amiga con disparo en el cuello en Lota",
+   "resumen": "La Fiscalía reveló que el crimen ocurrió en un inmueble, facilitado por un tercero, destinado al consumo de drogas.",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7052729-carcel-1.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-14T14:51:30.000Z",
+   "visto": "2026-12-14T15:00:31.625Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/14/profesor-de-matematicas-de-mulchen-es-elegido-entre-los-50-mejores-docentes-del-mundo",
    "titulo": "Profesor de matemáticas de Mulchén es elegido entre los 50 mejores docentes del mundo",
@@ -1441,34 +1469,6 @@
    "visto": "2026-12-12T08:40:20.128Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/12/15-empresas-sello-pro-integridad.html",
-   "titulo": "15 empresas del sector eléctrico se unen al Sello Pro-Integridad para enfrentar desafíos de la industria",
-   "resumen": "El Sello Pro-Integridad, impulsado por Fundación Generación Empresarial y Chile Transparente, también conformó su Consejo Consultivo, con representantes de organismos públicos, gremios, academia y expertos, que contribuirán a definir criterios de evaluación…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/fortalecer-la-integridad-en-el-sector-electrico.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/dia-aeronautica-nacional-dagoberto-godoy-biobio.html",
-   "titulo": "Día de la Aeronáutica Nacional: el legado del vuelo de Dagoberto Godoy y la historia aérea en el Biobío",
-   "resumen": "Cada 12 de diciembre se recuerda la hazaña del teniente Dagoberto Godoy, quien en 1918 cruzó por primera vez la cordillera en avión.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/dia-aeronautica-nacional-dagoberto-godoy-biobio.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
