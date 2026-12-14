@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T17:10:21.073Z",
+ "generado": "2026-12-14T17:20:22.191Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 151,
-    "leidas": 58,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/14/udec-via-ingreso-especial-traslado.html",
+   "titulo": "Continúa tu carrera en la UdeC y descubre la vía de ingreso especial “Traslado desde Universidades Chilenas”",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/campus-udec-aerea.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-14T17:20:22.191Z",
+   "visto": "2026-12-14T17:20:22.191Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/14/udec-traslado-desde-universidades-chilenas.html",
+   "titulo": "Continúa tu carrera en la UdeC y descubre la vía de ingreso especial “Traslado desde Universidades Chilenas”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/campanilB-e1711564064918.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T17:20:22.191Z",
+   "visto": "2026-12-14T17:20:22.191Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/14/concepcion-funcionario-municipal-es-formalizado-por-abuso-a-mujer-que-tramitaba-licencia-de-conducir.shtml",
    "titulo": "Concepción: Funcionario municipal es formalizado por abuso a mujer que tramitaba licencia de conducir",
@@ -1397,20 +1425,6 @@
    "visto": "2026-12-13T08:40:18.025Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/12/detienen-a-carabinero-acusado-de-extraer-dinero-de-cajeros-con-tarjetas-de-detenidos-en-concepcion.shtml",
-   "titulo": "Detienen a carabinero acusado de extraer dinero de cajeros con tarjetas de detenidos en Concepción",
-   "resumen": "Un carabinero fue formalizado tras ser acusado de sustraer dinero de cuentas bancarias de personas detenidas en Concepción, región del...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7051796-detienen-a-carabinero-acusado-de-extraer-dinero-de-cajeros-con-tarjetas-de-detenidos-en-concepcion.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-13T02:15:54.000Z",
-   "visto": "2026-12-13T02:20:21.179Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
