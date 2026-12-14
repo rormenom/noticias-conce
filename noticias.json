@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T13:20:21.757Z",
+ "generado": "2026-12-14T13:30:29.118Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 149,
-    "leidas": 61,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/14/jeshu-sofi-y-cata-el-futuro-del-basquet-udec-en-sus-manos.html",
+   "titulo": "Jeshu, Sofi y Cata: el futuro del Básquet UdeC en sus manos",
+   "resumen": "María Jesús Maraboli, Sofía Contreras y Catalina Contreras son pilares de la imponente U11 auricielo. El 2027 entrarán a la categoría competitiva y sueñan cuando grandes seguir jugando juntas en la Casa del Deporte.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-46.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T13:30:29.118Z",
+   "visto": "2026-12-14T13:30:29.118Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/enap-inversion-social-hualpen-2026.html",
    "titulo": "Enap ejecutó $366 millones en proyectos de inversión social en Hualpén durante 2026",
@@ -138,10 +152,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/sag-biobio-ingreso-productos-riesgo-agricola.html",
-   "titulo": "SAG Biobío llama a turistas a no ingresar productos de origen animal y vegetal de riesgo para el sector silvoagropecuario",
-   "resumen": "En la página web del SAG, www.sag.cl se encuentra publicado el listado de productos de origen animal y vegetal que pueden ingresar a Chile.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/foto-7.jpeg",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/juegos-de-agua-parque-humedal-los-batros.html",
+   "titulo": "Anuncian apertura de los Juegos de Agua del Parque Humedal Los Batros",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2025-12-15-at-14.03.51-1024x768.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-14T12:30:26.835Z",
@@ -152,10 +166,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/juegos-de-agua-parque-humedal-los-batros.html",
-   "titulo": "Anuncian apertura de los Juegos de Agua del Parque Humedal Los Batros",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2025-12-15-at-14.03.51-1024x768.jpg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/sag-biobio-ingreso-productos-riesgo-agricola.html",
+   "titulo": "SAG Biobío llama a turistas a no ingresar productos de origen animal y vegetal de riesgo para el sector silvoagropecuario",
+   "resumen": "En la página web del SAG, www.sag.cl se encuentra publicado el listado de productos de origen animal y vegetal que pueden ingresar a Chile.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/foto-7.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-14T12:30:26.835Z",
