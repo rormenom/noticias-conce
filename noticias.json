@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T15:00:31.625Z",
+ "generado": "2026-12-14T15:10:24.687Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 149,
-    "leidas": 61,
+    "enlaces": 150,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,97 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 9,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/14/planes-de-emergencia-municipios-olas-de-calor.html",
+   "titulo": "Olas de calor e incendios forestales: advierten que municipios y delegaciones deben publicar sus planes de emergencia",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/08/pag-12-bosque-quemado-de-Penco-lirquen-foto-carolina.jpg-e1786155384148.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T15:10:24.687Z",
+   "visto": "2026-12-14T15:10:24.687Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/14/pablito-y-los-guardianes-de-nonguen-un-cuento-nacido-del-amor-de-abuela-que-hoy-inspira-a-ninos-de-chile-y-el-mundo",
+   "titulo": "Pablito y los guardianes de Nonguén: Un cuento nacido del amor de abuela que hoy inspira a niños de Chile y el mundo",
+   "resumen": "La profesora y autora Cecilia Castillo presentó El susurro del bosque, Pablito y los guardianes de Nonguén, segunda entrega de la saga inspirada en su nieto de cuatro años. La escritora, de la comuna de Hualqui, habló del alcance que ha tenido su primer…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/NUEVA-4.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-14T15:10:24.687Z",
+   "visto": "2026-12-14T15:10:24.687Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/14/prision-preventiva-para-hombre-acusado-de-matar-a-su-amiga-con-disparo-en-el-cuello-en-lota",
+   "titulo": "Dictan prisión preventiva a hombre acusado de matar de un disparo en el cuello a una amiga en Lota",
+   "resumen": "Un hombre de 43 años quedó en prisión preventiva tras ser formalizado por el homicidio simple de una mujer en Lota, región del Bío Bío. La víctima, identificada como Leonor Moncada Pereira, de 22 años, fue alcanzada en el cuello por un disparo efectuado con…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/carcel-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-14T15:10:24.687Z",
+   "visto": "2026-12-14T15:10:24.687Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/14/gobernacion-del-biobio-firma-convenio-de-seguridad-por-mas-de-3-800-millones-para-fortalecer-a-instituciones-y-comunas",
+   "titulo": "Gobernación del Biobío firma convenio de seguridad por más de $3.800 millones para fortalecer a instituciones y comunas",
+   "resumen": "Durante esta jornada se concretó la firma de un convenio de colaboración y transferencia de recursos en materia de seguridad, impulsado por el Gobierno Regional del Biobío. La iniciativa busca fortalecer distintas líneas de acción preventiva y operativa…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-14-at-10.28.41-e1797260080697.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-14T15:10:24.687Z",
+   "visto": "2026-12-14T15:10:24.687Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/14/fragata-portuguesa-obliga-a-prohibir-el-bano-en-mas-de-10-playas-del-bio-bio-penco-y-tome-entre-ellas.shtml",
+   "titulo": "Fragata portuguesa obliga a prohibir el baño en más de 10 playas del Bío Bío: Penco y Tomé entre ellas",
+   "resumen": "La presencia de fragata portuguesa en más de 10 balnearios de la región del Biobío obligó a la Seremi de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7052833-gobierno-decreta-prohibicion-de-ingreso-a-13-playas-del-pais-por-presencia-de-fragata-portuguesa-1200x633-1.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-14T15:07:09.000Z",
+   "visto": "2026-12-14T15:10:24.687Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.radioudec.cl/cchc-concepcion-articula-trabajo-publico-privado-para-abordar-futuro-de-nueva-industria-minera/",
+   "titulo": "CChC Concepción articula trabajo público-privado para abordar futuro de nueva industria minera",
+   "resumen": "Dos de las empresas más importantes en el rubro de […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/Foto-1-768x432.jpeg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-14T15:01:29.000Z",
+   "visto": "2026-12-14T15:10:24.687Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/gran-concepcion-supera-las-167-mil-validaciones-electronicas-y-registra-mas-de-56-mil-tarjetas-de-transporte-en-circulacion/",
    "titulo": "Gran Concepción supera las 167 mil validaciones electrónicas y registra más de 56 mil tarjetas de transporte en circulación",
@@ -489,20 +573,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/14/jorge-gonzalez-evans-y-radio-la-discusion-la-complicidad-sonora-entre-el-arquitecto-de-los-angeles-negros-y-la-cuna-radial-de-nuble.html",
-   "titulo": "Jorge González Evans y Radio La Discusión: la complicidad sonora entre el arquitecto de Los Ángeles Negros y la cuna radial de Ñuble",
-   "resumen": "La partida del histórico tecladista a los 83 años reaviva el recuerdo de la estrecha alianza.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/PRIMERA-P%C3%81GINA-DIEGO-CHACANA.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T08:40:21.909Z",
-   "visto": "2026-12-14T08:40:21.909Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/proyecto-penquista-recibio-galardon-en-la-vii-bienal-latinoamericana-de-arquitectura-de-paisaje.html",
    "titulo": "Proyecto penquista recibió galardón en la VII Bienal Latinoamericana de Arquitectura de Paisaje",
    "resumen": "Una propuesta arquitectónica para crear un parque en el humedal urbano Vasco da Gama-Chimalfe como solución a su deterioro y pérdida funcional ganó en el importante evento.",
@@ -513,6 +583,20 @@
    "visto": "2026-12-14T08:40:21.909Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/14/jorge-gonzalez-evans-y-radio-la-discusion-la-complicidad-sonora-entre-el-arquitecto-de-los-angeles-negros-y-la-cuna-radial-de-nuble.html",
+   "titulo": "Jorge González Evans y Radio La Discusión: la complicidad sonora entre el arquitecto de Los Ángeles Negros y la cuna radial de Ñuble",
+   "resumen": "La partida del histórico tecladista a los 83 años reaviva el recuerdo de la estrecha alianza.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/PRIMERA-P%C3%81GINA-DIEGO-CHACANA.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T08:40:21.909Z",
+   "visto": "2026-12-14T08:40:21.909Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
@@ -1319,48 +1403,6 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/12/estudiantes-de-artes-visuales-udec-presentan-afectos-corpografias-en-san-pedro-de-la-paz.html",
-   "titulo": "Estudiantes de Artes Visuales UdeC presentan “Afectos – Corpografías” en San Pedro de la Paz",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/Foto-principal-cedida-Corporaci%C3%B3n-Cultural-de-San-Pedro-de-la-Paz-850x500.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-12T15:00:00.000Z",
-   "visto": "2026-12-13T00:20:22.770Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/12/piden-extender-investigacion-por-caso-cristobal-miranda-joven-que-murio-tras-golpiza-en-ano-nuevo.shtml",
-   "titulo": "Piden extender investigación por Caso Cristóbal Miranda, joven que murió tras golpiza en año nuevo",
-   "resumen": "A poco de cumplir un año la indagatoria por la muerte de Cristóbal Miranda, tras una golpiza recibida la madrugada...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7051393-agenciauno-29.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-12T12:10:57.000Z",
-   "visto": "2026-12-12T12:20:20.829Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/12/detienen-a-venezolano-acusado-de-incendiar-una-casa-y-efectuar-disparos-por-una-deuda-en-los-angeles",
-   "titulo": "Arrestan a venezolano acusado de incendiar una vivienda y disparar",
-   "resumen": "Un venezolano de 44 años fue arrestado luego de ser señalado como responsable de disparar e incendiar una casa en una zona rural del norte de Los Ángeles, en la región del Bío Bío. El hecho habría sido motivado por una supuesta deuda de dinero. El incidente…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/venezolano.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-12T10:10:20.347Z",
-   "visto": "2026-12-12T10:10:20.347Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/12/reconstruccion-lirquen-vipla-rios-chile-ministro-rolando.html",
    "titulo": "Reconstrucción en Lirquén: ministro Rolando ratifica plazos para Vipla y Ríos de Chile",
    "resumen": "En su primera visita al Biobío, el secretario de Estado confirmó que las demoliciones en Vipla y la primera piedra en Ríos de Chile comenzarán el 18 y el 28 de diciembre respectivamente. Para este último, sigue pendiente el decreto de expropiación.",
@@ -1371,34 +1413,6 @@
    "visto": "2026-12-12T08:40:20.128Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/slep-andalien-costa-supresion-horas-docentes-2027.html",
-   "titulo": "Profesores alertan de supresión de más de 3 mil horas docentes en el SLEP Andalién Costa",
-   "resumen": "El gremio entregó un oficio a la Seremi de Educación para manifestar su preocupación por los ajustes anunciados para 2027. Desde la dirección del SLEP afirmaron que el 15 de diciembre darán a conocer el contenido del Plan Anual Local.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-profesores-del-bio-bio-cecilia-bastias.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/12/mujeres-empleo-biobio-cuidados.html",
-   "titulo": "Maternidad y cuidados: las barreras que complican el empleo femenino en Biobío",
-   "resumen": "Desempleo femenino regional alcanza 10,6% y la informalidad sigue presionando al mercado laboral.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-retail-foto-isidoro.JPG.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
