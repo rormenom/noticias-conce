@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T21:20:20.586Z",
+ "generado": "2026-12-14T21:30:24.378Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 3,
+    "enlaces": 58,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 148,
-    "leidas": 55,
+    "enlaces": 149,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,28 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 30,
-    "leidas": 7,
+    "enlaces": 29,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/reserva-tu-entrada-aqui-abriran-renovado-balneario-laguna-chica-de-cara-a-la-temporada-estival.html",
+   "titulo": "¡Reserva tu entrada aquí!: abrirán renovado Balneario Laguna Chica de cara a la temporada estival",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/San-Pedro-de-la-Paz-e1797283391681.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T21:30:24.378Z",
+   "visto": "2026-12-14T21:30:24.378Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/14/fatal-atropello-de-adulta-mayor-en-talcahuano-mujer-fue-a-comprar-pan-y-la-impacto-un-furgon-escolar",
    "titulo": "Adulta mayor muere atropellada por un furgón escolar cuando iba a comprar pan en Talcahuano",
@@ -1409,20 +1423,6 @@
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/JAime-Rendon-1.png",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-13T15:30:24.987Z",
-   "visto": "2026-12-13T15:30:24.987Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/13/dan-de-baja-a-carabinero-acusado-de-sacar-dinero-de-cajeros-con-tarjetas-de-detenidos",
-   "titulo": "Carabinero es dado de baja tras ser acusado de retirar dinero con tarjetas de detenidos",
-   "resumen": "El carabinero acusado de retirar dinero de cajeros automáticos usando tarjetas de personas detenidas en Concepción, región del Bío Bío, quedó bajo arresto domiciliario y fue desvinculado de la institución. De acuerdo con lo comunicado por el Ministerio…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/carabinero.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
    "fecha": "2026-12-13T15:30:24.987Z",
    "visto": "2026-12-13T15:30:24.987Z",
    "cats": [
