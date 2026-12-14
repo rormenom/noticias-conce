@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T15:20:24.156Z",
+ "generado": "2026-12-14T15:30:34.422Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 149,
-    "leidas": 59,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -1360,20 +1360,6 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/12/corte-de-transito-en-concepcion-este-domingo-por-la-gran-cicletada-navidena.html",
-   "titulo": "Corte de tránsito en Concepción este domingo por la Gran Cicletada Navideña",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/JAime-Rendon.png",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-12T15:00:00.000Z",
-   "visto": "2026-12-13T00:20:22.770Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/12/mujeres-empleo-biobio-cuidados.html",
    "titulo": "Maternidad y cuidados: las barreras que complican el empleo femenino en Biobío",
    "resumen": "Desempleo femenino regional alcanza 10,6% y la informalidad sigue presionando al mercado laboral.",
@@ -1382,6 +1368,20 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-12T15:00:00.000Z",
    "visto": "2026-12-14T15:20:24.156Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/12/corte-de-transito-en-concepcion-este-domingo-por-la-gran-cicletada-navidena.html",
+   "titulo": "Corte de tránsito en Concepción este domingo por la Gran Cicletada Navideña",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/JAime-Rendon.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-12T15:00:00.000Z",
+   "visto": "2026-12-13T00:20:22.770Z",
    "cats": [
     "regional"
    ],
