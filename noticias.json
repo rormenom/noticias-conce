@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T20:20:22.164Z",
+ "generado": "2026-12-14T20:30:27.134Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 23,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
@@ -1389,10 +1389,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/sello-pro-integridad-15-empresas-se-unen-para-fortalecer-la-integridad-en-el-sector-electrico.html",
-   "titulo": "Sello Pro-Integridad: 15 empresas se unen para fortalecer la integridad en el sector eléctrico",
-   "resumen": "La iniciativa es impulsada por Fundación Generación Empresarial y Chile Transparente, con colaboración del Coordinador Eléctrico Nacional.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-foto-principal-torre-alta-tension-foto-cc.jpg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/ministerio-de-transportes-llega-a-isla-santa-maria-para-abordar-necesidades-de-conectividad.html",
+   "titulo": "Ministerio de Transportes llega a Isla Santa María para abordar necesidades de conectividad",
+   "resumen": "La autoridad regional buscó conocer la realidad y requerimientos de habitantes del territorio insular perteneciente a la comuna de Coronel.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/breve.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-13T15:00:00.000Z",
@@ -1403,10 +1403,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/ministerio-de-transportes-llega-a-isla-santa-maria-para-abordar-necesidades-de-conectividad.html",
-   "titulo": "Ministerio de Transportes llega a Isla Santa María para abordar necesidades de conectividad",
-   "resumen": "La autoridad regional buscó conocer la realidad y requerimientos de habitantes del territorio insular perteneciente a la comuna de Coronel.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/breve.jpeg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/sello-pro-integridad-15-empresas-se-unen-para-fortalecer-la-integridad-en-el-sector-electrico.html",
+   "titulo": "Sello Pro-Integridad: 15 empresas se unen para fortalecer la integridad en el sector eléctrico",
+   "resumen": "La iniciativa es impulsada por Fundación Generación Empresarial y Chile Transparente, con colaboración del Coordinador Eléctrico Nacional.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-foto-principal-torre-alta-tension-foto-cc.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-13T15:00:00.000Z",
@@ -2552,35 +2552,6 @@
    "visto": "2026-12-09T21:50:25.747Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/09/ingreso-especial-deportistas-udec-admision-2027.html",
-   "titulo": "Un reconocimiento a su talento y esfuerzo deportivo: los accesos especiales y apoyos que ofrece la UdeC",
-   "resumen": "De cara al proceso de Admisión 2027, la Universidad de Concepción dispone de cupos para deportistas de alto rendimiento y destacadas/os, ofreciendo además reducción de carga académica y facilidades evaluativas para compatibilizar los estudios con la…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/beca-deportiva-e1796847502812.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T20:30:25.812Z",
-   "visto": "2026-12-09T20:30:25.812Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/09/estudiantes-cabrero-innovacion-escolar-vietnam.html",
-   "titulo": "Estudiantes de Cabrero representarán a Chile en cumbre de innovación escolar en Vietnam",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/PROYECTO-GANADOR-Escuela-G1119-de-Colicheu-Cabrero-scaled.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-09T20:30:25.812Z",
-   "visto": "2026-12-09T20:30:25.812Z",
-   "cats": [
-    "regional",
-    "tecnologia"
    ],
    "local": true
   }
