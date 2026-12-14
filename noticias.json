@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T14:10:24.789Z",
+ "generado": "2026-12-14T14:20:23.003Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 150,
-    "leidas": 59,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 34,
+    "enlaces": 33,
     "leidas": 10,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/14/desarrollan-operativo-de-desalojo-por-ocupacion-ilegal-en-predio-forestal-de-curanilahue",
+   "titulo": "Desarrollan operativo de desalojo por ocupación ilegal en predio forestal de Curanilahue",
+   "resumen": "Un operativo policial de desalojo se desarrolla en la comuna de Curanilahue, en la provincia de Arauco, tras la ocupación ilegal de un terreno privado. El procedimiento se lleva a cabo específicamente en el sector El Edén, al interior del predio denominado La…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-14-at-11.01.54-e1797257795321.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-14T14:20:23.003Z",
+   "visto": "2026-12-14T14:20:23.003Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/14/basquet-udec-se-fue-2-3-y-a-los-golpes-desde-quilpue.html",
    "titulo": "Básquet UdeC se fue 2-3 y a los golpes desde Quilpué",
@@ -1502,20 +1516,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/crustasur-equipo-primera-respuesta.html",
-   "titulo": "Ante temporada de incendios forestales: Crustasur conforma Equipo de Primera Respuesta",
-   "resumen": "La iniciativa reúne a 20 trabajadores de distintas áreas de la compañía, quienes fueron capacitados para actuar de manera segura y coordinada ante eventuales emergencias.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/IMG_7234.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-11T21:20:22.306Z",
-   "visto": "2026-12-11T21:20:22.306Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/11/arrau-descarta-que-gobierno-tenga-planes-para-eliminar-estado-de-excepcion-en-macrozona-sur.shtml",
    "titulo": "Arrau descarta que Gobierno tenga planes para eliminar Estado de Excepción en Macrozona Sur",
    "resumen": "El ministro de Seguridad Pública, Martín Arrau, descartó este viernes que el Ejecutivo contemple un plan para desescalar o poner...",
@@ -2512,20 +2512,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/09/55789/",
-   "titulo": "Fernández Vial y ANFA: hinchas convocan a marcha tras polémica sanción",
-   "resumen": "La controversia entre la Asociación Nacional de Fútbol Amateur y Fernández Vial continúa generando repercusiones. Para este viernes 11 de diciembre, hinchas del cuadro ferroviario convocaron a una marcha en defensa de la institución, cuyo futuro deportivo…",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/fernandez.vial-hinchada-castigo-768x459.png",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-09T14:13:39.000Z",
-   "visto": "2026-12-09T22:50:30.910Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
