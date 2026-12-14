@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T18:50:24.617Z",
+ "generado": "2026-12-14T19:00:29.235Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
+    "enlaces": 150,
     "leidas": 59,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 29,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/14/universidad-de-concepcion-ranking-infraestructura-educativa.html",
+   "titulo": "Universidad de Concepción es la cuarta con mayor volumen de bibliotecas, laboratorios y computadores a nivel nacional",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/UdeC-embanderada-14-992x661.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T19:00:29.235Z",
+   "visto": "2026-12-14T19:00:29.235Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/deportes/basquetbol/2026/12/14/silva-estalla-contra-udec-tras-eliminarla-con-los-leones-no-tenian-ni-una-lnb-antes-que-yo-llegara.shtml",
+   "titulo": "Silva estalla contra UdeC tras eliminarla con Los Leones: \"No tenían ni una LNB antes que yo llegara\"",
+   "resumen": "El basquetbolista y seleccionado nacional, Diego Silva, se desahogó tras ser parte de la clasificación de Los Leones de Quilpué...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7053197-diego-silva-estalla-contra-udec.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-14T18:50:20.000Z",
+   "visto": "2026-12-14T19:00:29.235Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/obras-inconclusas-biobio-eje-esmeralda-colon-tapusa.html",
    "titulo": "Puente Esmeralda y Eje Colón: Minvu espera visación de Contraloría esta semana para reactivar obras",
@@ -150,6 +178,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/14/nuble-supera-el-50-de-postulaciones-a-la-exencion-de-contribuciones-para-adultos-mayores-plazo-vence-el-31-de-diciembre/",
+   "titulo": "Ñuble supera el 50% de postulaciones a la exención de contribuciones para adultos mayores",
+   "resumen": "El plazo vence el 31 de diciembre: En la región, 1.172 personas ya realizaron el trámite, equivalente al 51,6% de los potenciales beneficiarios. La medida permite eliminar el pago de contribuciones de la vivienda principal para personas de 65 años o más que…",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/ñuble-exencion-contirbuciones-adultos-mayores--768x576.jpg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-14T18:07:20.000Z",
+   "visto": "2026-12-14T19:00:29.235Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -883,20 +925,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/14/pedaleo-por-el-casco-historico-cientos-de-penquistas-se-sumaron-a-la-cicletada-navidena-2026.html",
-   "titulo": "Pedaleo por el casco histórico: cientos de penquistas se sumaron a la Cicletada Navideña 2026",
-   "resumen": "El evento fue organizado por la Oficina Ciudadana de la Bicicleta de la Municipalidad de Concepción, y también congregó una feria de emprendedores y presentaciones artísticas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/cicletada.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T08:40:21.909Z",
-   "visto": "2026-12-14T08:40:21.909Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/proyecto-penquista-recibio-galardon-en-la-vii-bienal-latinoamericana-de-arquitectura-de-paisaje.html",
    "titulo": "Proyecto penquista recibió galardón en la VII Bienal Latinoamericana de Arquitectura de Paisaje",
    "resumen": "Una propuesta arquitectónica para crear un parque en el humedal urbano Vasco da Gama-Chimalfe como solución a su deterioro y pérdida funcional ganó en el importante evento.",
@@ -907,6 +935,20 @@
    "visto": "2026-12-14T08:40:21.909Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/14/pedaleo-por-el-casco-historico-cientos-de-penquistas-se-sumaron-a-la-cicletada-navidena-2026.html",
+   "titulo": "Pedaleo por el casco histórico: cientos de penquistas se sumaron a la Cicletada Navideña 2026",
+   "resumen": "El evento fue organizado por la Oficina Ciudadana de la Bicicleta de la Municipalidad de Concepción, y también congregó una feria de emprendedores y presentaciones artísticas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/cicletada.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T08:40:21.909Z",
+   "visto": "2026-12-14T08:40:21.909Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -1351,20 +1393,6 @@
    "titulo": "Detienen e imputan a carabinero que habría robado tarjetas en comisaría de Concepción",
    "resumen": "",
    "imagen": "https://assets.tvu.cl/2026/12/carabinero-detenido-creaci%C3%B3n-propia.png",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-13T15:00:00.000Z",
-   "visto": "2026-12-14T01:20:20.443Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/13/estudio-sugiere-nuevas-reglas-de-captura-para-la-sustentabilidad-del-langostino-en-la-region-y-chile.html",
-   "titulo": "Estudio sugiere nuevas reglas de captura para la sustentabilidad del langostino en la Región y Chile",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/P%C3%81GINA-11-1-850x500.jpeg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-13T15:00:00.000Z",
