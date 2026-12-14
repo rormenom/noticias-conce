@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T12:50:22.011Z",
+ "generado": "2026-12-14T13:00:35.002Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 149,
-    "leidas": 61,
+    "enlaces": 148,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 9,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/14/operativo-contra-sindicato-minero-deja-al-menos-20-detenidos-e-incautacion-de-armas-y-vehiculos",
+   "titulo": "Operativo contra sindicato minero termina con 20 detenidos y decomiso de armas y vehículos",
+   "resumen": "Durante la mañana de este lunes, la Fiscalía Supraterritorial, junto con la Policía de Investigaciones (PDI), lleva adelante diversos operativos en comunas del país como parte de una indagatoria contra un sindicato minero de la región del Bío Bío. Según…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/ahora-c9.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-14T13:00:35.002Z",
+   "visto": "2026-12-14T13:00:35.002Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/14/operativo-contra-sindicato-minero-deja-al-menos-20-detenidos-e-incautacion-de-armas-y-vehiculos.shtml",
    "titulo": "Operativo contra sindicato minero deja al menos 20 detenidos e incautación de armas y vehículos",
@@ -1481,20 +1495,6 @@
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/HZNFF8TWMAABvxo.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-11T20:00:39.265Z",
-   "visto": "2026-12-11T20:00:39.265Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/11/senapred-biobio-advierte-que-este-verano-sera-uno-de-los-mas-calurosos-en-la-historia-del-pais",
-   "titulo": "Senapred Biobío advierte que este verano será uno de los más calurosos en la historia del país",
-   "resumen": "En un nuevo capítulo de Frente Regional, conversamos con Alejandro Sandoval, director regional de Senapred en el Biobío, con quien abordamos las emergencias registradas durante el invierno, asociadas al fenómeno de El Niño, y los desafíos de la temporada…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/fr.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
    "fecha": "2026-12-11T20:00:39.265Z",
    "visto": "2026-12-11T20:00:39.265Z",
    "cats": [
