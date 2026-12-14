@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T18:20:29.384Z",
+ "generado": "2026-12-14T18:30:26.821Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,10 +34,11 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 2,
-    "errores": 0,
-    "robots": 0
+    "enlaces": 57,
+    "leidas": 1,
+    "errores": 1,
+    "robots": 0,
+    "ultimoError": "HTTP 404 (https://www.diarioconcepcion.cl/ciudad/2026/12/14/obras-inconclusas-biobio-eje-esmeralda-colon-tapusa.html)"
    }
   },
   {
@@ -47,8 +48,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 22,
-    "leidas": 0,
+    "enlaces": 23,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +75,56 @@
    "diag": {
     "paginas": 3,
     "enlaces": 29,
-    "leidas": 11,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/obras-inconclusas-biobio-eje-esmeralda-colon-tapusa.html",
+   "titulo": "Puente Esmeralda y Eje Colón: Minvu espera visación de Contraloría esta semana para reactivar obras",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/obras-inconclusas-biobio-eje-esmeralda-colon-tapusa-420x290.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T18:30:26.821Z",
+   "visto": "2026-12-14T18:30:26.821Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/educacion-inicial-convoca-a-paro-y-movilizacion-nacional-para-este-martes.html",
+   "titulo": "Educación inicial convoca a paro y movilización nacional para este martes",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ni%C3%B1os-parvulo.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T18:30:26.821Z",
+   "visto": "2026-12-14T18:30:26.821Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/14/teleferico-concepcion-cerro-caracol-obtiene-rs-plazos.html",
+   "titulo": "Con cuatro cápsulas y vista al Biobío: así será el teleférico que llegará al Mirador Alemán en Concepción",
+   "resumen": "El seremi de Vivienda y Urbanismo del Biobío, Luis Villagra, confirmó en TVU Noticias que el proyecto del Parque Metropolitano Cerro Caracol ya cuenta con la Recomendación Satisfactoria (RS) del Ministerio de Desarrollo Social e informe ambiental favorable…",
+   "imagen": "https://assets.tvu.cl/2026/12/teleferico-concepcion-cerro-caracol-obtiene-rs-plazos.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-14T18:30:26.821Z",
+   "visto": "2026-12-14T18:30:26.821Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/14/comercio-regional-sigue-bajo-presion-solo-crecio-valparaiso",
    "titulo": "El comercio regional permanece presionado y Valparaíso fue la única zona que registró crecimiento",
@@ -99,7 +143,7 @@
    "url": "https://www.radioudec.cl/gore-biobio-financiara-iniciativas-de-seguridad-por-cerca-de-3-900-millones/",
    "titulo": "GORE Biobío financiará iniciativas de seguridad por cerca de $3.900 millones",
    "resumen": "Convenios de proyectos vinculados a seguridad por cerca de $3.900 […]",
-   "imagen": "",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-11.04.17-768x512.jpeg",
    "fuente": "Radio UdeC",
    "fuenteId": "radioudec",
    "fecha": "2026-12-14T18:16:31.000Z",
@@ -854,20 +898,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/proyecto-penquista-recibio-galardon-en-la-vii-bienal-latinoamericana-de-arquitectura-de-paisaje.html",
-   "titulo": "Proyecto penquista recibió galardón en la VII Bienal Latinoamericana de Arquitectura de Paisaje",
-   "resumen": "Una propuesta arquitectónica para crear un parque en el humedal urbano Vasco da Gama-Chimalfe como solución a su deterioro y pérdida funcional ganó en el importante evento.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/HUMEDAL-VASCO-DA-GAMA-MMA.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T08:40:21.909Z",
-   "visto": "2026-12-14T08:40:21.909Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/14/ministerio-mujer-judith-marin-balance-gestion-2026.html",
    "titulo": "Ministerio de la Mujer: nueve meses de pragmatismo e identidad aún en construcción",
    "resumen": "Las tensiones presupuestarias y las controversias internas han puesto a prueba la conducción y el sello de la institución, en medio de presiones oficialistas por una reestructuración mayor del gabinete.",
@@ -878,6 +908,20 @@
    "visto": "2026-12-14T08:40:21.909Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/proyecto-penquista-recibio-galardon-en-la-vii-bienal-latinoamericana-de-arquitectura-de-paisaje.html",
+   "titulo": "Proyecto penquista recibió galardón en la VII Bienal Latinoamericana de Arquitectura de Paisaje",
+   "resumen": "Una propuesta arquitectónica para crear un parque en el humedal urbano Vasco da Gama-Chimalfe como solución a su deterioro y pérdida funcional ganó en el importante evento.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/HUMEDAL-VASCO-DA-GAMA-MMA.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T08:40:21.909Z",
+   "visto": "2026-12-14T08:40:21.909Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1322,48 +1366,6 @@
    "titulo": "Estudio sugiere nuevas reglas de captura para la sustentabilidad del langostino en la Región y Chile",
    "resumen": "",
    "imagen": "https://assets.tvu.cl/2026/12/P%C3%81GINA-11-1-850x500.jpeg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-13T15:00:00.000Z",
-   "visto": "2026-12-14T01:20:20.443Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/13/biobio-busca-avanzar-hacia-una-red-de-carga-de-vehiculos-electricos-cada-100-kilometros.html",
-   "titulo": "Biobío busca avanzar hacia una red de carga de vehículos eléctricos cada 100 kilómetros",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/auto-electrico-850x500.jpeg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-13T15:00:00.000Z",
-   "visto": "2026-12-14T01:20:20.443Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/13/pokemon-go-un-videojuego-que-conecta-generaciones-y-fortalece-la-vida-comunitaria-en-concepcion.html",
-   "titulo": "Pokémon Go: un videojuego que conecta generaciones y fortalece la vida comunitaria en Concepción",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-10-ciencia-pokemon-foto-isidoro-850x500.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-13T15:00:00.000Z",
-   "visto": "2026-12-14T01:20:20.443Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/13/un-cardumen-de-colores-una-escultura-de-31-anos-que-dio-origen-a-cinco-exposiciones-y-un-proyecto-colectivo.html",
-   "titulo": "“Un Cardumen de Colores”: Una escultura de 31 años que dio origen a cinco exposiciones y un proyecto colectivo",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/Foto-principal-Isidoro-Valenzuela-Mu%C3%B1oz-850x500.jpeg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-13T15:00:00.000Z",
