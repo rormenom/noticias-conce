@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T11:00:32.993Z",
+ "generado": "2026-12-14T11:04:24.320Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
+    "enlaces": 152,
     "leidas": 61,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/14/concurso-bio-bio-en-100-palabras-bate-su-record-en-15-anos-con-19-147-cuentos-recibidos",
+   "titulo": "Concurso Bío Bío en 100 Palabras bate su récord en 15 años con 19.147 cuentos recibidos",
+   "resumen": "El concurso literario Bío Bío en 100 Palabras cerró su decimoquinta edición con un récord: 19.147 cuentos recibidos. La cifra supera los 17.078 relatos de la versión anterior y es la más alta desde que el certamen partió, en 2012. La competencia, presentada…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2025/10/Captura-de-pantalla-2025-10-24-a-las-12.50.30%E2%80%AFp.-m.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-14T11:04:24.320Z",
+   "visto": "2026-12-14T11:04:24.320Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/14/reparar-el-colector-padre-mayoral-danado-por-un-socavon-en-concepcion-costara-mas-de-1-000-millones",
    "titulo": "Reparar el colector Padre Mayoral, dañado por un socavón en Concepción, costará más de $1.000 millones",
@@ -1477,20 +1491,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/vacuna-contra-sarampion-biobio.html",
-   "titulo": "Vacuna contra el sarampión: segunda dosis alcanza 68% de cobertura en Biobío",
-   "resumen": "La inmunización correspondiente a los 36 meses registra un 68% de avance, mientras que la primera dosis, administrada a los 12 meses, alcanza un 81,1%.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/02/jcr_content-e1770381578355.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-11T18:00:29.821Z",
-   "visto": "2026-12-11T18:00:29.821Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/11/corte-penquista-rebaja-cautelar-a-core-imputado-por-violacion-quedo-con-arresto-domiciliario-total.shtml",
    "titulo": "Corte penquista rebaja cautelar a core imputado por violación: quedó con arresto domiciliario total",
    "resumen": "Tras cinco meses en prisión preventiva, el consejero regional Alan Bastías abandonó la cárcel para continuar en arresto domiciliario total...",
@@ -2574,21 +2574,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/teatro-biobio-gana-el-premio-aporte-urbano-2026-como-mejor-proyecto-de-infraestructura-urbana-del-pais/",
-   "titulo": "Teatro Biobío gana el Premio Aporte Urbano 2026 como mejor proyecto de infraestructura urbana del país",
-   "resumen": "Teatro Biobío, emplazado en la costanera de Concepción, obtuvo el […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/Foto-2-768x614.jpg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-09T11:02:29.000Z",
-   "visto": "2026-12-09T11:10:19.817Z",
-   "cats": [
-    "cultura",
-    "regional"
    ],
    "local": true
   }
