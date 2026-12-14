@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T18:00:30.170Z",
+ "generado": "2026-12-14T18:10:22.136Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 5,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
-    "leidas": 56,
+    "enlaces": 151,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/14/instalan-38-camaras-de-vigilancia-para-reforzar-seguridad-en-24-galerias-del-centro-de-concepcion.shtml",
+   "titulo": "Instalan 38 cámaras de vigilancia para reforzar seguridad en 24 galerías del centro de Concepción",
+   "resumen": "38 cámaras de vigilancia fueron instaladas en 24 galerías del centro de Concepción, en la región del Bío Bío,...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7053007-instalan-38-camaras-de-vigilancia-para-reforzar-seguridad-en-24-galerias-del-centro-de-concepcion.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-14T18:06:12.000Z",
+   "visto": "2026-12-14T18:10:22.136Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/fadechi-detenidos-delitos-biobio.html",
    "titulo": "Usaban recursos de cuotas sindicales: detienen a más de 20 miembros de FADECHI por múltiples delitos en Biobío",
@@ -1219,6 +1233,48 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/ministerio-de-transportes-llega-a-isla-santa-maria-para-abordar-necesidades-de-conectividad.html",
+   "titulo": "Ministerio de Transportes llega a Isla Santa María para abordar necesidades de conectividad",
+   "resumen": "La autoridad regional buscó conocer la realidad y requerimientos de habitantes del territorio insular perteneciente a la comuna de Coronel.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/breve.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-13T15:00:00.000Z",
+   "visto": "2026-12-14T18:00:30.170Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/sello-pro-integridad-15-empresas-se-unen-para-fortalecer-la-integridad-en-el-sector-electrico.html",
+   "titulo": "Sello Pro-Integridad: 15 empresas se unen para fortalecer la integridad en el sector eléctrico",
+   "resumen": "La iniciativa es impulsada por Fundación Generación Empresarial y Chile Transparente, con colaboración del Coordinador Eléctrico Nacional.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-foto-principal-torre-alta-tension-foto-cc.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-13T15:00:00.000Z",
+   "visto": "2026-12-14T18:00:30.170Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/udec-certificacion-langostinos-control-captura-biobio.html",
+   "titulo": "Estudio sugiere nuevas reglas de captura para la sustentabilidad del langostino en Biobío y Chile",
+   "resumen": "Un proyecto encabezado por el académico de la UdeC e investigador del COPAS Coastal Luis Cubillos busca elevar el estándar de certificación internacional de esta pesquería mediante algoritmos más transparentes y precautorios ante la variabilidad climática.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/P%C3%81GINA-11-1.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-13T15:00:00.000Z",
+   "visto": "2026-12-14T18:00:30.170Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.tvu.cl/prensa/2026/12/13/detienen-e-imputan-a-carabinero-que-habria-robado-tarjetas-en-comisaria-de-concepcion.html",
    "titulo": "Detienen e imputan a carabinero que habría robado tarjetas en comisaría de Concepción",
    "resumen": "",
@@ -1289,48 +1345,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/ministerio-de-transportes-llega-a-isla-santa-maria-para-abordar-necesidades-de-conectividad.html",
-   "titulo": "Ministerio de Transportes llega a Isla Santa María para abordar necesidades de conectividad",
-   "resumen": "La autoridad regional buscó conocer la realidad y requerimientos de habitantes del territorio insular perteneciente a la comuna de Coronel.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/breve.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-13T15:00:00.000Z",
-   "visto": "2026-12-14T18:00:30.170Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/udec-certificacion-langostinos-control-captura-biobio.html",
-   "titulo": "Estudio sugiere nuevas reglas de captura para la sustentabilidad del langostino en Biobío y Chile",
-   "resumen": "Un proyecto encabezado por el académico de la UdeC e investigador del COPAS Coastal Luis Cubillos busca elevar el estándar de certificación internacional de esta pesquería mediante algoritmos más transparentes y precautorios ante la variabilidad climática.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/P%C3%81GINA-11-1.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-13T15:00:00.000Z",
-   "visto": "2026-12-14T18:00:30.170Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/sello-pro-integridad-15-empresas-se-unen-para-fortalecer-la-integridad-en-el-sector-electrico.html",
-   "titulo": "Sello Pro-Integridad: 15 empresas se unen para fortalecer la integridad en el sector eléctrico",
-   "resumen": "La iniciativa es impulsada por Fundación Generación Empresarial y Chile Transparente, con colaboración del Coordinador Eléctrico Nacional.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-foto-principal-torre-alta-tension-foto-cc.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-13T15:00:00.000Z",
-   "visto": "2026-12-14T18:00:30.170Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/13/saborear-la-cultura-de-las-vides-la-apuesta-de-los-vinedos-por-el-enoturismo-ante-la-crisis-del-vino",
    "titulo": "Viñedos apuestan por el enoturismo para acercar su cultura y afrontar la crisis del vino",
    "resumen": "En una mano sostiene una copa de vino y en la otra, una botella. A su alrededor se extienden las parras, mientras que al fondo se ven nubes sobre la cordillera de Los Andes. Con esa imagen comenzó la serie de fotografías que publicó Kim Tae-hyung, conocido…",
@@ -1353,20 +1367,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-13T14:00:31.867Z",
    "visto": "2026-12-13T14:00:31.867Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/13/joven-medica-penquista-katia-schulten-muere-durante-sus-vacaciones-en-brasil",
-   "titulo": "Médica penquista Katia Schulten fallece mientras disfrutaba de sus vacaciones en Brasil",
-   "resumen": "La región del Bío Bío está de duelo por la muerte de Katia Schulten, médica de 29 años que trabajaba en un cesfam de Lota. La joven profesional falleció en Brasil durante las últimas horas. El Colegio Médico confirmó su fallecimiento. “Su partida enluta a la…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/medica-muere-brasil.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-13T13:50:20.663Z",
-   "visto": "2026-12-13T13:50:20.663Z",
    "cats": [
     "regional"
    ],
@@ -2551,21 +2551,6 @@
    "visto": "2026-12-09T19:20:28.259Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/senador-saavedra-ps-rechaza-regular-casas-de-apuestas-ilegales-y-aseguro-que-buscan-suprimirlas.shtml",
-   "titulo": "Senador Saavedra (PS) apoya prohibir casas de apuestas ilegales y aseguró que buscan suprimirlas",
-   "resumen": "Las casas de apuestas ilegales mantienen abierta la discusión en el Congreso respecto de si deben ser reguladas o no....",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7047450-agenciauno-20.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-09T18:03:33.000Z",
-   "visto": "2026-12-09T18:10:22.433Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
