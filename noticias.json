@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T16:50:22.771Z",
+ "generado": "2026-12-14T17:10:21.073Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
-    "leidas": 57,
+    "enlaces": 151,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 10,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/14/concepcion-funcionario-municipal-es-formalizado-por-abuso-a-mujer-que-tramitaba-licencia-de-conducir.shtml",
+   "titulo": "Concepción: Funcionario municipal es formalizado por abuso a mujer que tramitaba licencia de conducir",
+   "resumen": "Un funcionario de la Municipalidad de Concepción fue separado de la atención de público tras ser detenido y formalizado por...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7053041-agenciauno-35.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-14T17:05:11.000Z",
+   "visto": "2026-12-14T17:10:21.073Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/14/instalan-38-camaras-de-seguridad-en-24-galerias-comerciales-del-centro-de-concepcion",
    "titulo": "Instalan 38 cámaras de seguridad en 24 galerías comerciales del centro de Concepción",
@@ -1395,20 +1409,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-13T02:15:54.000Z",
    "visto": "2026-12-13T02:20:21.179Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/12/dos-accidentes-de-transito-dejan-cuatro-heridos-en-la-ruta-5-sur-en-los-angeles",
-   "titulo": "Choques en la Ruta 5 Sur, cerca de Los Ángeles, dejan cuatro personas heridas",
-   "resumen": "Cuatro personas sufrieron lesiones en dos accidentes de tránsito registrados la mañana de este sábado en la Ruta 5 Sur, en la comuna de Los Ángeles, región del Bío Bío. El primero se produjo a la altura de Laguna Verde, donde un automóvil volcó a un costado…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/dos-accidentes-de-transito-dejan-cuatro-heridos-en-la-ruta-5-sur-en-los-angeles-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-12T23:40:24.624Z",
-   "visto": "2026-12-12T23:40:24.624Z",
    "cats": [
     "regional"
    ],
