@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T10:40:21.716Z",
+ "generado": "2026-12-14T10:50:28.831Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 60,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 10,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/14/senador-saavedra-liga-la-salida-de-poduje-de-vivienda-a-una-meta-de-400-mil-casas-que-no-se-cumplio",
+   "titulo": "Senador Saavedra liga la salida de Poduje de Vivienda a una meta de 400 mil casas que no se cumplió",
+   "resumen": "Siguen las reacciones políticas por la salida de Iván Poduje del Ministerio de Vivienda y Urbanismo. El senador por el Bío Bío Gastón Saavedra afirmó que el exministro deja el cargo porque los compromisos asumidos con las familias quedaron sin cumplirse.…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/GASTON-SAAVEDRA.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-14T10:50:28.831Z",
+   "visto": "2026-12-14T10:50:28.831Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/14/entregan-antenas-starlink-y-generadores-a-32-municipios-del-bio-bio-para-enfrentar-apagones",
    "titulo": "Entregan antenas Starlink y generadores a 32 municipios del Bío Bío para enfrentar apagones",
@@ -2560,21 +2575,6 @@
    "cats": [
     "cultura",
     "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/09/municipio-de-hualpen-pedira-orden-de-demolicion-de-stands-construidos-irregularmente-en-ramuntcho.shtml",
-   "titulo": "Municipio de Hualpén pedirá orden de demolición de stands construidos irregularmente en Ramuntcho",
-   "resumen": "Tras no cumplir con el plazo estipulado para el retiro de estructuras construidas de manera irregular en la playa de...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7046676-municipio-solicitara-orden-demolicion-stands-playa-ramuntcho.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-09T10:45:38.000Z",
-   "visto": "2026-12-09T10:50:21.209Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
