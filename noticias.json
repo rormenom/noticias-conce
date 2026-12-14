@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T18:30:26.821Z",
+ "generado": "2026-12-14T18:50:24.617Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,10 +35,9 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
-    "errores": 1,
-    "robots": 0,
-    "ultimoError": "HTTP 404 (https://www.diarioconcepcion.cl/ciudad/2026/12/14/obras-inconclusas-biobio-eje-esmeralda-colon-tapusa.html)"
+    "leidas": 0,
+    "errores": 0,
+    "robots": 0
    }
   },
   {
@@ -49,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 23,
-    "leidas": 1,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 57,
+    "enlaces": 153,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -75,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 29,
-    "leidas": 10,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
@@ -898,20 +897,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/14/ministerio-mujer-judith-marin-balance-gestion-2026.html",
-   "titulo": "Ministerio de la Mujer: nueve meses de pragmatismo e identidad aún en construcción",
-   "resumen": "Las tensiones presupuestarias y las controversias internas han puesto a prueba la conducción y el sello de la institución, en medio de presiones oficialistas por una reestructuración mayor del gabinete.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-mujeres-foto-carolina.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T08:40:21.909Z",
-   "visto": "2026-12-14T08:40:21.909Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/proyecto-penquista-recibio-galardon-en-la-vii-bienal-latinoamericana-de-arquitectura-de-paisaje.html",
    "titulo": "Proyecto penquista recibió galardón en la VII Bienal Latinoamericana de Arquitectura de Paisaje",
    "resumen": "Una propuesta arquitectónica para crear un parque en el humedal urbano Vasco da Gama-Chimalfe como solución a su deterioro y pérdida funcional ganó en el importante evento.",
@@ -922,6 +907,20 @@
    "visto": "2026-12-14T08:40:21.909Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/14/ministerio-mujer-judith-marin-balance-gestion-2026.html",
+   "titulo": "Ministerio de la Mujer: nueve meses de pragmatismo e identidad aún en construcción",
+   "resumen": "Las tensiones presupuestarias y las controversias internas han puesto a prueba la conducción y el sello de la institución, en medio de presiones oficialistas por una reestructuración mayor del gabinete.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-mujeres-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T08:40:21.909Z",
+   "visto": "2026-12-14T08:40:21.909Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
