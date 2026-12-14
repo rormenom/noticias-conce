@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T20:30:27.134Z",
+ "generado": "2026-12-14T20:40:22.166Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 0,
+    "enlaces": 58,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
-    "leidas": 61,
+    "enlaces": 151,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/feria-navidena-50-emprendedores-plaza-tribunales-concepcion.html",
+   "titulo": "Feria Navideña 2026 en Concepción: horarios y ubicación",
+   "resumen": "Visita la Feria Navideña 2026 en Plaza de Tribunales de Concepción: 50 emprendedores ofrecen regalos locales de 10:00 a 20:30 horas hasta el sábado 19.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/feria-navidena-50-emprendedores-plaza-tribunales-concepcion-1-e1797280060744.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T20:40:22.166Z",
+   "visto": "2026-12-14T20:40:22.166Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/14/un-cohete-vehiculos-y-millones-incautados-las-claves-de-como-operaba-la-red-que-uso-sindicato-minero.shtml",
+   "titulo": "Un cohete, vehículos y millones incautados: las claves de cómo operaba la red que usó sindicato minero",
+   "resumen": "La incautación de armas de fuego, cargadores y material de alto poder de fuego, además de 10 vehículos y...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7053370-un-cohete-vehiculos-y-millones-incautados_-las-claves-de-como-operaba-la-red-que-uso-sindicato-minero.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-14T20:38:58.000Z",
+   "visto": "2026-12-14T20:40:22.166Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/micro-las-bahias-dulces-boletos-navidad.html",
    "titulo": "Un viaje navideño: conductor de microbus Las Bahías entrega dulces y boletos personalizados por fiestas",
@@ -1393,34 +1421,6 @@
    "titulo": "Ministerio de Transportes llega a Isla Santa María para abordar necesidades de conectividad",
    "resumen": "La autoridad regional buscó conocer la realidad y requerimientos de habitantes del territorio insular perteneciente a la comuna de Coronel.",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/breve.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-13T15:00:00.000Z",
-   "visto": "2026-12-14T18:00:30.170Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/sello-pro-integridad-15-empresas-se-unen-para-fortalecer-la-integridad-en-el-sector-electrico.html",
-   "titulo": "Sello Pro-Integridad: 15 empresas se unen para fortalecer la integridad en el sector eléctrico",
-   "resumen": "La iniciativa es impulsada por Fundación Generación Empresarial y Chile Transparente, con colaboración del Coordinador Eléctrico Nacional.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-foto-principal-torre-alta-tension-foto-cc.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-13T15:00:00.000Z",
-   "visto": "2026-12-14T18:00:30.170Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/udec-certificacion-langostinos-control-captura-biobio.html",
-   "titulo": "Estudio sugiere nuevas reglas de captura para la sustentabilidad del langostino en Biobío y Chile",
-   "resumen": "Un proyecto encabezado por el académico de la UdeC e investigador del COPAS Coastal Luis Cubillos busca elevar el estándar de certificación internacional de esta pesquería mediante algoritmos más transparentes y precautorios ante la variabilidad climática.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/P%C3%81GINA-11-1.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-13T15:00:00.000Z",
