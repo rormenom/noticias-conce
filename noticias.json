@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T11:04:24.320Z",
+ "generado": "2026-12-14T11:40:25.225Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 35,
+    "enlaces": 34,
     "leidas": 9,
     "errores": 0,
     "robots": 0
@@ -343,6 +343,20 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-14T08:30:27.642Z",
    "visto": "2026-12-14T08:30:27.642Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/14/fiscalia-de-nuble-investiga-accidente-que-deja-a-una-persona-fallecida-camino-a-pinto/",
+   "titulo": "Fiscalía de Ñuble investiga accidente que deja a una persona fallecida camino a Pinto",
+   "resumen": "El vehículo causante del hecho se dio a la fuga.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/mujer-fallecida-camino-a-pinto-768x432.jpeg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-14T07:00:53.000Z",
+   "visto": "2026-12-14T11:40:25.225Z",
    "cats": [
     "regional"
    ],
@@ -1471,20 +1485,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-11T18:38:25.000Z",
    "visto": "2026-12-11T18:40:21.369Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/11/fiscalizan-guirnaldas-comercio-concepcion.html",
-   "titulo": "A pocos días de Navidad: fiscalizan certificación de guirnaldas en comercio de Concepción",
-   "resumen": "Las autoridades regionales inspeccionaron establecimientos comerciales, donde se retiraron de la venta guirnaldas y productos navideños sin certificación",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/21.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-11T18:20:31.625Z",
-   "visto": "2026-12-11T18:20:31.625Z",
    "cats": [
     "regional"
    ],
