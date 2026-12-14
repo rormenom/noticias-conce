@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T12:20:21.775Z",
+ "generado": "2026-12-14T12:30:26.835Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 55,
-    "leidas": 0,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 150,
-    "leidas": 61,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,48 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/sag-biobio-ingreso-productos-riesgo-agricola.html",
+   "titulo": "SAG Biobío llama a turistas a no ingresar productos de origen animal y vegetal de riesgo para el sector silvoagropecuario",
+   "resumen": "En la página web del SAG, www.sag.cl se encuentra publicado el listado de productos de origen animal y vegetal que pueden ingresar a Chile.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/foto-7.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T12:30:26.835Z",
+   "visto": "2026-12-14T12:30:26.835Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/corma-incendios-forestales-propuestas-prevencion.html",
+   "titulo": "Uno de cada cuatro incendios de la temporada 2025-2026 fue intencional",
+   "resumen": "Según cifras de CONAF, este tipo de los siniestros representaron el 25% de las emergencias registradas con 1.223 casos. Frente a este escenario, Corma ha propuesto cinco acuerdos prioritarios para fortalecer la prevención y coordinación para este período.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Incendios.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T12:30:26.835Z",
+   "visto": "2026-12-14T12:30:26.835Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/juegos-de-agua-parque-humedal-los-batros.html",
+   "titulo": "Anuncian apertura de los Juegos de Agua del Parque Humedal Los Batros",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2025-12-15-at-14.03.51-1024x768.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T12:30:26.835Z",
+   "visto": "2026-12-14T12:30:26.835Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/deportes/basquetbol/2026/12/14/los-leones-vencieron-a-udec-en-quinto-partido-y-avanzaron-a-final-de-lnb-para-citarse-con-valdivia.shtml",
    "titulo": "Los Leones vencieron a UdeC en quinto partido y avanzaron a final de LNB para citarse con Valdivia",
@@ -279,20 +321,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/14/beneficios-de-los-banos-de-bosque-todavia-falta-investigar-y-precisar-sus-efectos-terapeuticos.html",
-   "titulo": "Beneficios de los baños de bosque: todavía falta investigar y precisar sus efectos terapéuticos",
-   "resumen": "Alex Gesse, director ejecutivo de Forest Therapy Hub, abordó los límites de la evidencia y la formación de quienes dirigen estas experiencias.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/primera-p%C3%A1gina.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T08:40:21.909Z",
-   "visto": "2026-12-14T08:40:21.909Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/14/ministerio-mujer-judith-marin-balance-gestion-2026.html",
    "titulo": "Ministerio de la Mujer: nueve meses de pragmatismo e identidad aún en construcción",
    "resumen": "Las tensiones presupuestarias y las controversias internas han puesto a prueba la conducción y el sello de la institución, en medio de presiones oficialistas por una reestructuración mayor del gabinete.",
@@ -317,6 +345,20 @@
    "visto": "2026-12-14T08:40:21.909Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/14/beneficios-de-los-banos-de-bosque-todavia-falta-investigar-y-precisar-sus-efectos-terapeuticos.html",
+   "titulo": "Beneficios de los baños de bosque: todavía falta investigar y precisar sus efectos terapéuticos",
+   "resumen": "Alex Gesse, director ejecutivo de Forest Therapy Hub, abordó los límites de la evidencia y la formación de quienes dirigen estas experiencias.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/primera-p%C3%A1gina.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T08:40:21.909Z",
+   "visto": "2026-12-14T08:40:21.909Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
@@ -687,6 +729,20 @@
    "local": true
   },
   {
+   "url": "https://www.tvu.cl/prensa/2026/12/13/estudio-sugiere-nuevas-reglas-de-captura-para-la-sustentabilidad-del-langostino-en-la-region-y-chile.html",
+   "titulo": "Estudio sugiere nuevas reglas de captura para la sustentabilidad del langostino en la Región y Chile",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/P%C3%81GINA-11-1-850x500.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-13T15:00:00.000Z",
+   "visto": "2026-12-14T01:20:20.443Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.tvu.cl/prensa/2026/12/13/biobio-busca-avanzar-hacia-una-red-de-carga-de-vehiculos-electricos-cada-100-kilometros.html",
    "titulo": "Biobío busca avanzar hacia una red de carga de vehículos eléctricos cada 100 kilómetros",
    "resumen": "",
@@ -705,20 +761,6 @@
    "titulo": "Pokémon Go: un videojuego que conecta generaciones y fortalece la vida comunitaria en Concepción",
    "resumen": "",
    "imagen": "https://assets.tvu.cl/2026/12/pag-10-ciencia-pokemon-foto-isidoro-850x500.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-13T15:00:00.000Z",
-   "visto": "2026-12-14T01:20:20.443Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/13/estudio-sugiere-nuevas-reglas-de-captura-para-la-sustentabilidad-del-langostino-en-la-region-y-chile.html",
-   "titulo": "Estudio sugiere nuevas reglas de captura para la sustentabilidad del langostino en la Región y Chile",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/P%C3%81GINA-11-1-850x500.jpeg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-13T15:00:00.000Z",
@@ -1165,20 +1207,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/slep-andalien-costa-supresion-horas-docentes-2027.html",
-   "titulo": "Profesores alertan de supresión de más de 3 mil horas docentes en el SLEP Andalién Costa",
-   "resumen": "El gremio entregó un oficio a la Seremi de Educación para manifestar su preocupación por los ajustes anunciados para 2027. Desde la dirección del SLEP afirmaron que el 15 de diciembre darán a conocer el contenido del Plan Anual Local.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-profesores-del-bio-bio-cecilia-bastias.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/12/mujeres-empleo-biobio-cuidados.html",
    "titulo": "Maternidad y cuidados: las barreras que complican el empleo femenino en Biobío",
    "resumen": "Desempleo femenino regional alcanza 10,6% y la informalidad sigue presionando al mercado laboral.",
@@ -1259,6 +1287,20 @@
    "visto": "2026-12-12T08:40:20.128Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/slep-andalien-costa-supresion-horas-docentes-2027.html",
+   "titulo": "Profesores alertan de supresión de más de 3 mil horas docentes en el SLEP Andalién Costa",
+   "resumen": "El gremio entregó un oficio a la Seremi de Educación para manifestar su preocupación por los ajustes anunciados para 2027. Desde la dirección del SLEP afirmaron que el 15 de diciembre darán a conocer el contenido del Plan Anual Local.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-profesores-del-bio-bio-cecilia-bastias.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1477,34 +1519,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/11/detienen-a-hombre-de-39-anos-por-balacera-que-dejo-a-joven-herido-en-chiguayante",
-   "titulo": "Arrestan a un hombre de 39 años por disparar y herir a un joven en Chiguayante",
-   "resumen": "Un altercado acabó en un tiroteo en Chiguayante. Un chileno de 21 años recibió al menos dos impactos de bala y, debido a la gravedad de sus lesiones, fue llevado al Hospital Regional de Concepción. Luego de varias diligencias, funcionarios del OS-9 de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/detenido-en-mulchen-1200x633-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-11T18:50:22.394Z",
-   "visto": "2026-12-11T18:50:22.394Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/11/penquistas-evaluan-pago-electronico-marcha-blanca.html",
-   "titulo": "Pago electrónico en el Gran Concepción: penquistas valoran rapidez pero advierten filas y fallas en recarga",
-   "resumen": "Usuarios consultados en terreno destacan la comodidad de no portar efectivo, pero advierten aglomeraciones para obtener la tarjeta y desconocimiento sobre dónde recargarla.",
-   "imagen": "https://assets.tvu.cl/2026/12/penquistas-evaluan-pago-electronico-marcha-blanca.png",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-11T18:50:22.394Z",
-   "visto": "2026-12-11T18:50:22.394Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/11/corte-penquista-rebaja-cautelar-a-core-imputado-por-violacion-quedo-con-arresto-domiciliario-total.shtml",
    "titulo": "Corte penquista rebaja cautelar a core imputado por violación: quedó con arresto domiciliario total",
    "resumen": "Tras cinco meses en prisión preventiva, el consejero regional Alan Bastías abandonó la cárcel para continuar en arresto domiciliario total...",
@@ -1709,21 +1723,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/11/huachipato-minerales-criticos-eeuu.html",
-   "titulo": "Biobío exportará conocimiento industrial de Huachipato para la producción de minerales críticos en EE.UU",
-   "resumen": "Académicos y autoridades apuntan a las capacidades industriales que conserva el Biobío.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-alto-horno-planta-huachipato-foto-siderurgica-huachipato.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-11T08:40:21.633Z",
-   "visto": "2026-12-11T08:40:21.633Z",
-   "cats": [
-    "regional",
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/11/carlos-caszely-alta-medica-crisis-futbol.html",
    "titulo": "Carlos Caszely recibe el alta médica, retoma su agenda y reflexiona sobre la crisis del fútbol chileno",
    "resumen": "Luego de sufrir una descompensación durante la presentación de su biografía en el Teatro Municipal de la capital de Ñuble, el histórico goleador de 76 años fue evaluado en la Clínica Los Andes. Los exámenes descartaron un cuadro de gravedad y el ídolo regresó…",
@@ -1776,6 +1775,21 @@
    "visto": "2026-12-11T08:40:21.633Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/11/huachipato-minerales-criticos-eeuu.html",
+   "titulo": "Biobío exportará conocimiento industrial de Huachipato para la producción de minerales críticos en EE.UU",
+   "resumen": "Académicos y autoridades apuntan a las capacidades industriales que conserva el Biobío.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-alto-horno-planta-huachipato-foto-siderurgica-huachipato.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-11T08:40:21.633Z",
+   "visto": "2026-12-11T08:40:21.633Z",
+   "cats": [
+    "regional",
+    "deportes"
    ],
    "local": true
   },
