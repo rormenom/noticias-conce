@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T15:30:34.422Z",
+ "generado": "2026-12-14T15:40:21.117Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 149,
+    "enlaces": 148,
     "leidas": 61,
     "errores": 0,
     "robots": 0
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 32,
+    "enlaces": 31,
     "leidas": 9,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/14/bio-bio-en-100-palabras-bate-record-de-participacion-con-19-147-cuentos-en-sus-15-anos-de-historia.shtml",
+   "titulo": "Bío Bío en 100 Palabras bate récord de participación con 19.147 cuentos en sus 15 años de historia",
+   "resumen": "Con un récord de 19.147 cuentos recibidos, el concurso Bío Bío en 100 Palabras cerró su decimoquinta edición, convirtiéndose en...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7052903-foto-contexto-nota-bbcl-1.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-14T15:38:36.000Z",
+   "visto": "2026-12-14T15:40:21.117Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/biobio-interpretes-lengua-senas-inclusion.html",
    "titulo": "Biobío concentra el 7% de intérpretes de lengua de señas y advierten brechas de inclusión",
@@ -1163,10 +1177,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/ministerio-de-transportes-llega-a-isla-santa-maria-para-abordar-necesidades-de-conectividad.html",
-   "titulo": "Ministerio de Transportes llega a Isla Santa María para abordar necesidades de conectividad",
-   "resumen": "La autoridad regional buscó conocer la realidad y requerimientos de habitantes del territorio insular perteneciente a la comuna de Coronel.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/breve.jpeg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/sello-pro-integridad-15-empresas-se-unen-para-fortalecer-la-integridad-en-el-sector-electrico.html",
+   "titulo": "Sello Pro-Integridad: 15 empresas se unen para fortalecer la integridad en el sector eléctrico",
+   "resumen": "La iniciativa es impulsada por Fundación Generación Empresarial y Chile Transparente, con colaboración del Coordinador Eléctrico Nacional.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-foto-principal-torre-alta-tension-foto-cc.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-13T08:40:18.025Z",
@@ -1177,10 +1191,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/sello-pro-integridad-15-empresas-se-unen-para-fortalecer-la-integridad-en-el-sector-electrico.html",
-   "titulo": "Sello Pro-Integridad: 15 empresas se unen para fortalecer la integridad en el sector eléctrico",
-   "resumen": "La iniciativa es impulsada por Fundación Generación Empresarial y Chile Transparente, con colaboración del Coordinador Eléctrico Nacional.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-foto-principal-torre-alta-tension-foto-cc.jpg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/13/ministerio-de-transportes-llega-a-isla-santa-maria-para-abordar-necesidades-de-conectividad.html",
+   "titulo": "Ministerio de Transportes llega a Isla Santa María para abordar necesidades de conectividad",
+   "resumen": "La autoridad regional buscó conocer la realidad y requerimientos de habitantes del territorio insular perteneciente a la comuna de Coronel.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/breve.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-13T08:40:18.025Z",
@@ -1382,20 +1396,6 @@
    "fuenteId": "tvu",
    "fecha": "2026-12-12T15:00:00.000Z",
    "visto": "2026-12-13T00:20:22.770Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/12/maternidad-y-cuidados-las-barreras-que-complican-el-empleo-femenino-en-la-region.html",
-   "titulo": "Maternidad y cuidados: las barreras que complican el empleo femenino en la Región",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-14-retail-foto-isidoro.JPG-850x500.jpeg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-12T15:00:00.000Z",
-   "visto": "2026-12-13T00:10:18.380Z",
    "cats": [
     "regional"
    ],
