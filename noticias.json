@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T13:10:22.745Z",
+ "generado": "2026-12-14T13:20:21.757Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 149,
-    "leidas": 60,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -335,20 +335,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/14/jorge-gonzalez-evans-y-radio-la-discusion-la-complicidad-sonora-entre-el-arquitecto-de-los-angeles-negros-y-la-cuna-radial-de-nuble.html",
-   "titulo": "Jorge González Evans y Radio La Discusión: la complicidad sonora entre el arquitecto de Los Ángeles Negros y la cuna radial de Ñuble",
-   "resumen": "La partida del histórico tecladista a los 83 años reaviva el recuerdo de la estrecha alianza.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/PRIMERA-P%C3%81GINA-DIEGO-CHACANA.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T08:40:21.909Z",
-   "visto": "2026-12-14T08:40:21.909Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/14/pedaleo-por-el-casco-historico-cientos-de-penquistas-se-sumaron-a-la-cicletada-navidena-2026.html",
    "titulo": "Pedaleo por el casco histórico: cientos de penquistas se sumaron a la Cicletada Navideña 2026",
    "resumen": "El evento fue organizado por la Oficina Ciudadana de la Bicicleta de la Municipalidad de Concepción, y también congregó una feria de emprendedores y presentaciones artísticas.",
@@ -359,6 +345,20 @@
    "visto": "2026-12-14T08:40:21.909Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/14/jorge-gonzalez-evans-y-radio-la-discusion-la-complicidad-sonora-entre-el-arquitecto-de-los-angeles-negros-y-la-cuna-radial-de-nuble.html",
+   "titulo": "Jorge González Evans y Radio La Discusión: la complicidad sonora entre el arquitecto de Los Ángeles Negros y la cuna radial de Ñuble",
+   "resumen": "La partida del histórico tecladista a los 83 años reaviva el recuerdo de la estrecha alianza.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/PRIMERA-P%C3%81GINA-DIEGO-CHACANA.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T08:40:21.909Z",
+   "visto": "2026-12-14T08:40:21.909Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
