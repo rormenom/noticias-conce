@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T11:50:28.755Z",
+ "generado": "2026-12-15T12:00:34.698Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 59,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
+    "enlaces": 152,
     "leidas": 57,
     "errores": 0,
     "robots": 0
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 9,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
@@ -1011,6 +1011,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/indap-biobio-alianza-udec-drones-descentralizacion-2030.html",
+   "titulo": "Alianza con la UdeC, drones en Arauco y descentralización: Indap proyecta sus ejes rumbo al 2030",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/primera-p%C3%A1gina-Indap-Biob%C3%ADo.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T15:00:00.000Z",
+   "visto": "2026-12-15T12:00:34.698Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.radioudec.cl/gran-concepcion-supera-las-167-mil-validaciones-electronicas-y-registra-mas-de-56-mil-tarjetas-de-transporte-en-circulacion/",
    "titulo": "Gran Concepción supera las 167 mil validaciones electrónicas y registra más de 56 mil tarjetas de transporte en circulación",
    "resumen": "Un total acumulado de 167.501 validaciones electrónicas y 56.007 tarjetas […]",
@@ -1470,20 +1484,6 @@
    "visto": "2026-12-14T08:40:21.909Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/proyecto-penquista-recibio-galardon-en-la-vii-bienal-latinoamericana-de-arquitectura-de-paisaje.html",
-   "titulo": "Proyecto penquista recibió galardón en la VII Bienal Latinoamericana de Arquitectura de Paisaje",
-   "resumen": "Una propuesta arquitectónica para crear un parque en el humedal urbano Vasco da Gama-Chimalfe como solución a su deterioro y pérdida funcional ganó en el importante evento.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/HUMEDAL-VASCO-DA-GAMA-MMA.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T08:40:21.909Z",
-   "visto": "2026-12-14T08:40:21.909Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
