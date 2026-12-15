@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T16:20:28.913Z",
+ "generado": "2026-12-15T16:30:31.588Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 63,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 6,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
@@ -1277,6 +1277,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/enap-inversion-social-hualpen-2026.html",
+   "titulo": "Enap ejecutó $366 millones en proyectos de inversión social en Hualpén durante 2026",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-14-at-9.18.09-AM.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T15:00:00.000Z",
+   "visto": "2026-12-15T16:20:28.913Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/sag-biobio-ingreso-productos-riesgo-agricola.html",
    "titulo": "SAG Biobío llama a turistas a no ingresar productos de origen animal y vegetal de riesgo para el sector silvoagropecuario",
    "resumen": "",
@@ -1327,20 +1341,6 @@
    "fuenteId": "tvu",
    "fecha": "2026-12-14T15:00:00.000Z",
    "visto": "2026-12-15T01:00:29.541Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/enap-inversion-social-hualpen-2026.html",
-   "titulo": "Enap ejecutó $366 millones en proyectos de inversión social en Hualpén durante 2026",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-14-at-9.18.09-AM.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T15:00:00.000Z",
-   "visto": "2026-12-15T16:20:28.913Z",
    "cats": [
     "regional"
    ],
