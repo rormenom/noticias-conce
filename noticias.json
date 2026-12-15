@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T15:50:20.413Z",
+ "generado": "2026-12-15T16:00:34.459Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 63,
+    "enlaces": 157,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 6,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
@@ -1235,6 +1235,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/corma-incendios-forestales-propuestas-prevencion.html",
+   "titulo": "Uno de cada cuatro incendios de la temporada 2025-2026 fue intencional",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Incendios.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T15:00:00.000Z",
+   "visto": "2026-12-15T15:50:20.413Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/indap-biobio-alianza-udec-drones-descentralizacion-2030.html",
    "titulo": "Alianza con la UdeC, drones en Arauco y descentralización: Indap proyecta sus ejes rumbo al 2030",
    "resumen": "",
@@ -1263,14 +1277,14 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/corma-incendios-forestales-propuestas-prevencion.html",
-   "titulo": "Uno de cada cuatro incendios de la temporada 2025-2026 fue intencional",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/sag-biobio-ingreso-productos-riesgo-agricola.html",
+   "titulo": "SAG Biobío llama a turistas a no ingresar productos de origen animal y vegetal de riesgo para el sector silvoagropecuario",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Incendios.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/foto-7.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-14T15:00:00.000Z",
-   "visto": "2026-12-15T15:50:20.413Z",
+   "visto": "2026-12-15T16:00:34.459Z",
    "cats": [
     "regional"
    ],
@@ -1425,20 +1439,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-14T13:10:22.745Z",
    "visto": "2026-12-14T13:10:22.745Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/14/operativo-contra-sindicato-minero-deja-al-menos-20-detenidos-e-incautacion-de-armas-y-vehiculos",
-   "titulo": "Operativo contra sindicato minero termina con 20 detenidos y decomiso de armas y vehículos",
-   "resumen": "Durante la mañana de este lunes, la Fiscalía Supraterritorial, junto con la Policía de Investigaciones (PDI), lleva adelante diversos operativos en comunas del país como parte de una indagatoria contra un sindicato minero de la región del Bío Bío. Según…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/ahora-c9.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-14T13:00:35.002Z",
-   "visto": "2026-12-14T13:00:35.002Z",
    "cats": [
     "regional"
    ],
@@ -2346,21 +2346,6 @@
    "visto": "2026-12-10T16:20:27.001Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/10/pago-electronico-seremi-de-transportes-analiza-extender-marcha-blanca-en-buses-por-fallas-tecnicas",
-   "titulo": "Pago electrónico: seremi de transportes analiza extender marcha blanca en buses por fallas técnicas",
-   "resumen": "La Secretaría Regional Ministerial (Seremi) de Transportes evalúa extender el periodo de marcha blanca del sistema de recaudo electrónico en el transporte público del Gran Concepción, cobertura que incluye a las comunas de Tomé y Santa Juana. Si bien las…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-32.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-10T16:00:33.131Z",
-   "visto": "2026-12-10T16:00:33.131Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
