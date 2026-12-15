@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T09:10:25.945Z",
+ "generado": "2026-12-15T09:30:27.113Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
-    "leidas": 58,
+    "enlaces": 152,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,42 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 30,
-    "leidas": 8,
+    "enlaces": 31,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/15/teleferico-de-concepcion-costaria-mas-de-17-mil-millones-y-el-minvu-busca-construirlo-en-tres-anos",
+   "titulo": "Teleférico de Concepción costaría más de $17 mil millones y el Minvu busca construirlo en tres años",
+   "resumen": "El teleférico del cerro Caracol de Concepción podría estar funcionando en 2030, siempre que los recursos estén disponibles en 2027. Así lo planteó el seremi de Vivienda del Bío Bío, Anselmo Villagra. Villagra aseguró que, con el financiamiento asegurado el…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-15-a-las-6.19.39%E2%80%AFa.-m.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-15T09:30:27.113Z",
+   "visto": "2026-12-15T09:30:27.113Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/15/caso-del-carabinero-que-vaciaba-tarjetas-de-detenidos-no-se-descartan-mas-victimas-en-concepcion",
+   "titulo": "Caso del carabinero que vaciaba tarjetas de detenidos: no se descartan más víctimas en Concepción",
+   "resumen": "Un sargento segundo de Carabineros fue desvinculado de la institución y formalizado por usar de forma fraudulenta tarjetas bancarias de personas detenidas en la primera comisaría de Concepción. Quedó con arresto domiciliario mientras avanza la causa. El ahora…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/carabinero-resulto-con-fractura-grave-tras-ser-atropellado-en-osorno-conductor-dio-positivo-en-drogas.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-15T09:30:27.113Z",
+   "visto": "2026-12-15T09:30:27.113Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/15/estoy-en-contra-diputada-weisse-udi-por-proyecto-del-gobierno-para-legalizar-casas-de-apuestas",
    "titulo": "Diputada Weisse rechaza la iniciativa del Gobierno para legalizar las casas de apuestas",
@@ -1455,34 +1483,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-14T00:29:47.000Z",
    "visto": "2026-12-14T00:30:29.796Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/13/sismo-de-mediana-magnitud-se-registra-en-las-regiones-del-bio-bio-y-nuble",
-   "titulo": "Sismo de intensidad moderada afecta a las regiones del Biobío y Ñuble",
-   "resumen": "Un sismo de intensidad moderada se produjo la tarde de este domingo en las regiones de Bío Bío y Ñuble. Según informó el Centro Sismológico Nacional de la Universidad de Chile, el temblor se localizó 47 kilómetros al suroeste de Cobquecura, en la región de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/sismo-6-4.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-13T21:00:28.649Z",
-   "visto": "2026-12-13T21:00:28.649Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/13/sismo-de-mediana-magnitud-se-registra-en-las-regiones-del-bio-bio-y-nuble.shtml",
-   "titulo": "Sismo de mediana magnitud se registra en las regiones del Bío Bío y Ñuble",
-   "resumen": "Durante la tarde de este domingo, se registró un sismo de mediana magnitud en las regiones de Bío Bío y...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7052125-sismo-6.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-13T20:44:10.000Z",
-   "visto": "2026-12-13T20:50:20.834Z",
    "cats": [
     "regional"
    ],
