@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T13:10:21.899Z",
+ "generado": "2026-12-15T13:20:22.837Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 9,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
@@ -232,6 +232,20 @@
    "visto": "2026-12-15T09:30:27.113Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/15/biobio-vive-la-navidad-al-ritmo-de-conciertos-coros-y-espectaculos-gratuitos/",
+   "titulo": "Biobío vive la Navidad al ritmo de conciertos, coros y espectáculos gratuitos",
+   "resumen": "La música será una de las grandes protagonistas de las celebraciones navideñas en la Región del Biobío. Durante los próximos días, distintas comunas de la zona ofrecerán conciertos, presentaciones corales y espectáculos familiares, con alternativas que…",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/navidad-CCP-768x427.webp",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-15T09:16:30.000Z",
+   "visto": "2026-12-15T13:20:22.837Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
