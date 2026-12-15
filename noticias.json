@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T16:30:31.588Z",
+ "generado": "2026-12-15T16:40:29.497Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 65,
+    "enlaces": 157,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/compras-navidad-concepcion-inflacion-desempleo-biobio.html",
+   "titulo": "Compras navideñas en Concepción: cautela y pago al contado",
+   "resumen": "En Concepción, las compras de Navidad 2026 están marcadas por el pago al contado y el rechazo al crédito ante el alza del IPC y el desempleo en el Biobío.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/navidad-y-gastos.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T16:40:29.497Z",
+   "visto": "2026-12-15T16:40:29.497Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/15/armas-escuchas-y-una-emboscada-a-tiros-asi-cayo-cupula-de-sindicato-vinculado-al-crimen-organizado",
    "titulo": "Armas, escuchas y una emboscada a tiros: así cayó cúpula de sindicato vinculado al crimen organizado",
@@ -1397,20 +1411,6 @@
    "fuenteId": "radioudec",
    "fecha": "2026-12-14T14:36:19.000Z",
    "visto": "2026-12-14T14:40:23.374Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/14/essbio-inaugura-innovador-sistema-de-encapsulamiento-para-reducir-olores-en-planta-de-hualpen",
-   "titulo": "Essbio inaugura innovador sistema de encapsulamiento para reducir olores en planta de Hualpén",
-   "resumen": "La empresa sanitaria Essbio inauguró un moderno sistema de encapsulamiento y tratamiento de olores en la Planta de Tratamiento de Aguas Servidas Biobío, ubicada en la comuna de Hualpén, en la región del Biobío.",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ESSBIO.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-14T14:30:27.951Z",
-   "visto": "2026-12-14T14:30:27.951Z",
    "cats": [
     "regional"
    ],
