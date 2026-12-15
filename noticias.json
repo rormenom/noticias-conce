@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T20:10:20.299Z",
+ "generado": "2026-12-15T20:20:26.006Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
+    "enlaces": 153,
     "leidas": 55,
     "errores": 0,
     "robots": 0
@@ -82,6 +82,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/alerta-sanitaria-en-el-litoral-del-biobio-amplian-a-20-las-playas-cerradas-por-presencia-de-fragata-portuguesa.html",
+   "titulo": "Alerta sanitaria en el litoral del Biobío: amplían a 20 las playas cerradas por presencia de fragata portuguesa",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/10/prohiben-bano-playa-maule-coronel-fragata-portuguesa-e1793103902653.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T20:20:26.006Z",
+   "visto": "2026-12-15T20:20:26.006Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/plaza-peru-reabre-concepcion-obras-mitigacion.html",
+   "titulo": "Plaza Perú reabre en Concepción tras obras de mitigación",
+   "resumen": "Tras el abandono de la contratista, el municipio ejecutó obras de mitigación y reabrió Plaza Perú en Concepción, quedando pendiente un 5% del plan original.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/plaza-peru-reabre-concepcion-obras-mitigacion.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T20:20:26.006Z",
+   "visto": "2026-12-15T20:20:26.006Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/nuevo-recorrido-de-las-galaxias-conectara-valle-la-piedra-con-san-guillermo-a-partir-de-este-miercoles/",
    "titulo": "Nuevo recorrido de “Las Galaxias” conectará Valle La Piedra con San Guillermo a partir de este miércoles",
@@ -1423,34 +1451,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/seguridad-vial-martin-por-la-vida-asociacion-nacional.html",
-   "titulo": "Con representación del Biobío: crean primera asociación nacional para promover la seguridad vial",
-   "resumen": "La vicepresidencia de la asociación quedó a cargo de Natalia Stuardo, de la Corporación Martín por la Vida.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/19800101000114.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T16:00:32.988Z",
-   "visto": "2026-12-14T16:00:32.988Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/14/votos-falsos-y-millonarios-traspasos-las-pistas-tras-presunta-red-criminal-en-sindicato-minero.shtml",
-   "titulo": "Votos falsos y millonarios traspasos: las pistas tras presunta red criminal en sindicato minero",
-   "resumen": "Una presunta organización criminal que habría utilizado la estructura de un sindicato minero para controlar sus recursos y financiar diversas...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7052941-bbcl-2-8.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-14T15:48:14.000Z",
-   "visto": "2026-12-14T15:50:26.520Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/artes-y-cultura/musica/2026/12/14/la-oreja-de-van-gogh-suma-nuevos-conciertos-en-concepcion-vina-del-mar-y-santiago-fechas-y-precios.shtml",
    "titulo": "La Oreja de Van Gogh suma nuevos conciertos en Concepción, Viña del Mar y Santiago: fechas y precios",
    "resumen": "La banda española La Oreja de Van Gogh confirmó tres nuevos conciertos en Chile para noviembre de 2027. Las presentaciones...",
@@ -2336,21 +2336,6 @@
    "visto": "2026-12-10T20:40:21.249Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/10/sector-forestal-biobio-reactivacion-plantaciones.html",
-   "titulo": "Parlamentarios y sector productivo regional buscan recuperar la actividad forestal, fortalecer las pymes y generar empleo",
-   "resumen": "Intervención considera una inversión superior a los $9.579 millones y permitirá mejorar las condiciones de seguridad y servicio de una de las principales conexiones viales del Gran Concepción, mientras se avanza en los estudios para la construcción de un…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-10-at-16.28.59-1.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T20:20:21.543Z",
-   "visto": "2026-12-10T20:20:21.543Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
