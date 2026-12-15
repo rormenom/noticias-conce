@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-15T20:20:26.006Z",
+ "generado": "2026-12-15T20:30:27.334Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "HTTP 507",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 6,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
-    "leidas": 55,
+    "enlaces": 155,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -83,10 +82,10 @@
  ],
  "items": [
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/alerta-sanitaria-en-el-litoral-del-biobio-amplian-a-20-las-playas-cerradas-por-presencia-de-fragata-portuguesa.html",
-   "titulo": "Alerta sanitaria en el litoral del Biobío: amplían a 20 las playas cerradas por presencia de fragata portuguesa",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/10/prohiben-bano-playa-maule-coronel-fragata-portuguesa-e1793103902653.jpg",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/plaza-peru-reabre-concepcion-obras-mitigacion.html",
+   "titulo": "Plaza Perú reabre en Concepción tras obras de mitigación",
+   "resumen": "Tras el abandono de la contratista, el municipio ejecutó obras de mitigación y reabrió Plaza Perú en Concepción, quedando pendiente un 5% del plan original.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/plaza-peru-reabre-concepcion-obras-mitigacion.png",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-15T20:20:26.006Z",
@@ -97,10 +96,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/plaza-peru-reabre-concepcion-obras-mitigacion.html",
-   "titulo": "Plaza Perú reabre en Concepción tras obras de mitigación",
-   "resumen": "Tras el abandono de la contratista, el municipio ejecutó obras de mitigación y reabrió Plaza Perú en Concepción, quedando pendiente un 5% del plan original.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/plaza-peru-reabre-concepcion-obras-mitigacion.png",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/alerta-sanitaria-en-el-litoral-del-biobio-amplian-a-20-las-playas-cerradas-por-presencia-de-fragata-portuguesa.html",
+   "titulo": "Alerta sanitaria en el litoral del Biobío: amplían a 20 las playas cerradas por presencia de fragata portuguesa",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/10/prohiben-bano-playa-maule-coronel-fragata-portuguesa-e1793103902653.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-15T20:20:26.006Z",
