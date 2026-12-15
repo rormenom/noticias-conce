@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T16:00:34.459Z",
+ "generado": "2026-12-15T16:10:23.106Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 64,
+    "enlaces": 159,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,42 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 33,
-    "leidas": 5,
+    "enlaces": 35,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/15/trabajadores-de-la-junji-marchan-por-el-centro-de-concepcion-y-generan-desvios-parciales-en-calle-ohiggins",
+   "titulo": "Trabajadores de la Junji marchan por el centro de Concepción y generan desvíos parciales en calle O’Higgins",
+   "resumen": "Una manifestación protagonizada por funcionarios y trabajadores de la Junta Nacional de Jardines Infantiles (Junji) se desarrolla durante la jornada de este martes en pleno centro de Concepción, específicamente a lo largo de avenida Libertador Bernardo…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-15-at-12.58.11-1.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-15T16:10:23.106Z",
+   "visto": "2026-12-15T16:10:23.106Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/15/130-jugadores-y-los-turnos-mineros-la-trastienda-del-club-ligado-a-dirigente-de-sindicato-allanado",
+   "titulo": "130 jugadores y los turnos mineros: la trastienda del club ligado a dirigente de sindicato allanado",
+   "resumen": "Con siete categorías, alrededor de 130 futbolistas y una numerosa participación de trabajadores mineros, Real José María F.C comenzaba a abrirse paso en el fútbol amateur del Bío Bío. Según su fundador, era el club más nuevo de la ANFA regional y tenía un…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bbcl-1-24.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-15T16:10:23.106Z",
+   "visto": "2026-12-15T16:10:23.106Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/15/linea-las-galaxias-suma-nuevo-recorrido-con-buses-electricos-entre-chiguayante-y-concepcion",
    "titulo": "Línea Las Galaxias suma nuevo recorrido con buses eléctricos entre Chiguayante y Concepción",
@@ -1235,6 +1263,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/sag-biobio-ingreso-productos-riesgo-agricola.html",
+   "titulo": "SAG Biobío llama a turistas a no ingresar productos de origen animal y vegetal de riesgo para el sector silvoagropecuario",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/foto-7.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T15:00:00.000Z",
+   "visto": "2026-12-15T16:00:34.459Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/corma-incendios-forestales-propuestas-prevencion.html",
    "titulo": "Uno de cada cuatro incendios de la temporada 2025-2026 fue intencional",
    "resumen": "",
@@ -1271,20 +1313,6 @@
    "fuenteId": "tvu",
    "fecha": "2026-12-14T15:00:00.000Z",
    "visto": "2026-12-15T01:00:29.541Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/sag-biobio-ingreso-productos-riesgo-agricola.html",
-   "titulo": "SAG Biobío llama a turistas a no ingresar productos de origen animal y vegetal de riesgo para el sector silvoagropecuario",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/foto-7.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T15:00:00.000Z",
-   "visto": "2026-12-15T16:00:34.459Z",
    "cats": [
     "regional"
    ],
@@ -1403,20 +1431,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/14/triple-colision-y-volcamiento-en-ruta-5-sur-deja-una-persona-grave-y-genera-congestion-al-norte-de-los-angeles",
-   "titulo": "Triple colisión y volcamiento en Ruta 5 Sur deja una persona grave y genera congestión al norte de Los Ángeles",
-   "resumen": "Una persona resultó gravemente herida tras una triple colisión con posterior volcamiento registrada durante la mañana de este lunes en el kilómetro 486 de la Ruta 5 Sur, a la altura del sector El Rosal, en las cercanías de los Saltos del Laja, al norte de Los…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/accidente.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-14T13:50:28.003Z",
-   "visto": "2026-12-14T13:50:28.003Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/14/jeshu-sofi-y-cata-el-futuro-del-basquet-udec-en-sus-manos.html",
    "titulo": "Jeshu, Sofi y Cata: el futuro del Básquet UdeC en sus manos",
    "resumen": "María Jesús Maraboli, Sofía Contreras y Catalina Contreras son pilares de la imponente U11 auricielo. El 2027 entrarán a la categoría competitiva y sueñan cuando grandes seguir jugando juntas en la Casa del Deporte.",
@@ -1427,20 +1441,6 @@
    "visto": "2026-12-14T13:30:29.118Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/enap-inversion-social-hualpen-2026.html",
-   "titulo": "Enap ejecutó $366 millones en proyectos de inversión social en Hualpén durante 2026",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-14-at-9.18.09-AM.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T13:10:22.745Z",
-   "visto": "2026-12-14T13:10:22.745Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
