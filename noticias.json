@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T12:30:31.824Z",
+ "generado": "2026-12-15T13:00:32.689Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 3,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 20,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
-    "leidas": 57,
+    "enlaces": 153,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 9,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/15/enap-paralizacion-feses-incumplimiento-acuerdos.html",
+   "titulo": "Trabajadores contratistas de ENAP inician paralización acusando incumplimiento de acuerdos tras negociación marco",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-15-at-08.58.02.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T13:00:32.689Z",
+   "visto": "2026-12-15T13:00:32.689Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/15/homicidio-frustrado-origino-indagacion-que-hizo-caer-a-red-criminal-que-utilizaba-sindicato-minero",
    "titulo": "Un intento de homicidio dio inicio a la investigación que desarticuló una red criminal ligada a un sindicato minero",
@@ -266,20 +280,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/15/recortes-apr-biobio-2027.html",
-   "titulo": "Alerta en APR del Biobío por recorte a estudios en 2027",
-   "resumen": "El Presupuesto 2027 reduce en 61,8% los fondos para estudios de Servicios Sanitarios Rurales, generando alerta entre los 196 sistemas APR del Biobío.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-zona-rural-agua-potable-foto-isidoro.JPG-e1797298052810.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T08:36:00.533Z",
-   "visto": "2026-12-15T08:36:00.533Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/15/biobio-proyecto-salida-voluntaria-migrantes-irregulares.html",
    "titulo": "Salida voluntaria de migrantes: alcances y cifras del Biobío",
    "resumen": "Conoce cómo funciona el proyecto de salida voluntaria para migrantes irregulares, las cifras de población extranjera en el Biobío y las reacciones políticas.",
@@ -333,6 +333,20 @@
    "cats": [
     "regional",
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/15/recortes-apr-biobio-2027.html",
+   "titulo": "Alerta en APR del Biobío por recorte a estudios en 2027",
+   "resumen": "El Presupuesto 2027 reduce en 61,8% los fondos para estudios de Servicios Sanitarios Rurales, generando alerta entre los 196 sistemas APR del Biobío.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-zona-rural-agua-potable-foto-isidoro.JPG-e1797298052810.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T08:36:00.533Z",
+   "visto": "2026-12-15T08:36:00.533Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1412,20 +1426,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-14T09:25:50.000Z",
    "visto": "2026-12-14T09:30:28.997Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/14/prision-preventiva-para-hombre-acusado-de-matar-a-una-joven-de-un-disparo-en-lota",
-   "titulo": "Prisión preventiva para hombre acusado de matar a una joven de un disparo en Lota",
-   "resumen": "La justicia dejó en prisión preventiva a un hombre de 43 años, acusado de homicidio simple por la muerte de Leonor Moncada Pereira, de 22 años. La joven murió por un tiro en el cuello, disparado con un arma hechiza, es decir, fabricada de manera casera. El…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/prision-preventiva-para-sujeto-que-habria-intentado-asesinar-a-otro-con-llave-de-cruz-en-punta-arenas-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-14T09:20:20.064Z",
-   "visto": "2026-12-14T09:20:20.064Z",
    "cats": [
     "regional"
    ],
