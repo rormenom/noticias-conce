@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T08:40:20.305Z",
+ "generado": "2026-12-15T09:00:31.624Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 60,
+    "enlaces": 150,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 29,
-    "leidas": 6,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/15/estoy-en-contra-diputada-weisse-udi-por-proyecto-del-gobierno-para-legalizar-casas-de-apuestas.shtml",
+   "titulo": "\"Estoy en contra\": Diputada Weisse (UDI) por proyecto del Gobierno para legalizar casas de apuestas",
+   "resumen": "La diputada de la UDI, Flor Weisse, aseguró estar en contra de legalizar las casas de apuestas en línea....",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7053778-a-1-archiv-por-diputada-weisse-udi-por-proyecto-del-gobierno-para-legalizar-casas-de-apuestas.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-15T08:51:53.000Z",
+   "visto": "2026-12-15T09:00:31.624Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/15/udec-cuarto-lugar-nacional-infraestructura-sies-2026.html",
    "titulo": "UdeC lidera infraestructura universitaria fuera de Santiago",
@@ -1473,20 +1488,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/13/macabro-hallazgo-trabajador-encuentra-osamentas-humanas-y-prendas-de-vestir-en-predio-de-los-angeles.shtml",
-   "titulo": "Macabro hallazgo: trabajador encuentra osamentas humanas y prendas de vestir en predio de Los Ángeles",
-   "resumen": "La Policía de Investigaciones (PDI) de Los Ángeles, región del Bío Bío, confirmó el hallazgo de osamentas humanas en un...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7052072-macabro-hallazgo-trabajador-encuentra-osamentas-humanas-y-prendas-de-vestir-en-predio-de-los-angeles.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-13T19:05:04.000Z",
-   "visto": "2026-12-13T19:10:19.475Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/13/jorge-gonzalez-evans-el-musico-que-ayudo-a-construir-el-sonido-de-los-angeles-negros-y-cuya-historia-se-cruza-con-radio-la-discusion.html",
    "titulo": "Jorge González Evans: el músico que ayudó a construir el sonido de Los Ángeles Negros y cuya historia se cruza con Radio La Discusión",
    "resumen": "El histórico tecladista fue parte fundamental de una de las agrupaciones más reconocidas de la música popular chilena. Su trayectoria también está ligada a los primeros pasos del conjunto sancarlino, que encontró en Radio La Discusión una plataforma para…",
@@ -2465,21 +2466,6 @@
    "cats": [
     "regional",
     "cultura",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/10/fiscalia-por-alcalde-de-coronel-y-contrato-simulado-con-su-padre-su-fin-era-perjudicar-al-estado",
-   "titulo": "Fiscalía acusa al alcalde de Coronel de simular un contrato con su padre para perjudicar al Estado",
-   "resumen": "El Ministerio Público explicó los motivos de la formalización que deberá enfrentar el alcalde de Coronel, Boris Chamorro, por el presunto delito de contrato simulado. La investigación apunta a que transfirió su vehículo a su padre, pese a que un tribunal…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/archiv-a-1-por-fiscalia-por-alcalde-de-coronel-y-contrato-simulado-con-su-padre-su-fin-era-perjudicar-al-estado.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-10T09:00:28.654Z",
-   "visto": "2026-12-10T09:00:28.654Z",
-   "cats": [
-    "regional",
     "politica"
    ],
    "local": true
