@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T15:10:22.529Z",
+ "generado": "2026-12-15T15:20:24.196Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
+    "enlaces": 57,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
+    "enlaces": 157,
     "leidas": 64,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/15/uss-presenta-informe-sobre-crimen-organizado-en-gran-concepcion",
+   "titulo": "USS presenta informe sobre crimen organizado en Gran Concepción",
+   "resumen": "En los próximos minutos se dará inicio al lanzamiento oficial del nuevo informe elaborado por el Centro de Estudios en Seguridad y Crimen Organizado (CESCRO) de la Universidad San Sebastián (USS). La actividad académica y de análisis público se desarrollará…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-15-at-12.13.39-e1797347727222.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-15T15:20:24.196Z",
+   "visto": "2026-12-15T15:20:24.196Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/15/hospital-tardo-7-dias-en-drenar-absceso-y-hombre-murio-de-shock-septico-familia-recibira-80-millones",
    "titulo": "La demora de una semana en drenar un absceso precedió la muerte de un hombre; su familia recibirá $80 millones",
