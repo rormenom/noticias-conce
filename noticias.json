@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T17:50:25.279Z",
+ "generado": "2026-12-15T18:00:32.400Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 58,
     "leidas": 1,
     "errores": 0,
     "robots": 0
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
+    "enlaces": 156,
     "leidas": 64,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/prevencion-incendios-complejo-penitenciario-biobio-el-manzano.html",
+   "titulo": "Previenen incendios en cárcel El Manzano con cortafuegos",
+   "resumen": "CONAF, Gendarmería, Senapred y el proyecto Buena Cabra intervienen 1.5 hectáreas en el Complejo Penitenciario Biobío mediante cortafuegos y pastoreo.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Previenen-incendios-en-c%C3%A1rcel-El-Manzano-con-cortafuegos-2-e1797357066752.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T18:00:32.400Z",
+   "visto": "2026-12-15T18:00:32.400Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/megaproyecto-habitacional-nahuen-antu-los-angeles.html",
    "titulo": "Megaproyecto habitacional Nahuen Antú avanza en Los Ángeles",
@@ -1432,20 +1446,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/14/prision-preventiva-para-hombre-acusado-de-matar-a-su-amiga-con-disparo-en-el-cuello-en-lota.shtml",
-   "titulo": "Prisión preventiva para hombre acusado de matar a su amiga con disparo en el cuello en Lota",
-   "resumen": "La Fiscalía reveló que el crimen ocurrió en un inmueble, facilitado por un tercero, destinado al consumo de drogas.",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7052729-carcel-1.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-14T14:51:30.000Z",
-   "visto": "2026-12-14T15:00:31.625Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/14/basquet-udec-se-fue-2-3-y-a-los-golpes-desde-quilpue.html",
    "titulo": "Básquet UdeC se fue 2-3 y a los golpes desde Quilpué",
    "resumen": "Polémico quinto partido tuvo de todo y finalmente fue Leones el que clasificó a la final del Clausura. Una llave que confirmó la explosión de Saravia y Pereira y lo difícil que sería reemplazar a Maxwell.",
@@ -2333,20 +2333,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/10/nicolas-araya-deportes-concepcion-renovacion.html",
-   "titulo": "Nicolás Araya renueva en un “Conce” que asegura su arco",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/08/Nicol%C3%A1s-Araya.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T18:00:31.152Z",
-   "visto": "2026-12-10T18:00:31.152Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
