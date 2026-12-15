@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T11:20:25.299Z",
+ "generado": "2026-12-15T11:30:30.135Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 149,
+    "enlaces": 150,
     "leidas": 59,
     "errores": 0,
     "robots": 0
@@ -289,6 +289,20 @@
    "fuenteId": "conquistador",
    "fecha": "2026-12-15T07:13:33.000Z",
    "visto": "2026-12-15T11:20:25.299Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/15/embalse-zapallar-inicia-construccion-de-su-muro-de-99-metros-en-nuble/",
+   "titulo": "Embalse Zapallar inicia construcción de su muro de 99 metros en Ñuble",
+   "resumen": "Un nuevo hito en la construcción del Embalse Zapallar, una de las obras de infraestructura hídrica más importantes de la Región de Ñuble, marcó el Ministerio de Obras Públicas (MOP), a través de su Dirección de Obras Hidráulicas (DOH), con la puesta en marcha…",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/vertido-hormigon-embalse-zapallar-768x431.png",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-15T07:00:50.000Z",
+   "visto": "2026-12-15T11:30:30.135Z",
    "cats": [
     "regional"
    ],
@@ -1464,20 +1478,6 @@
    "titulo": "Alianza con la UdeC, drones en Arauco y descentralización: Indap proyecta sus ejes rumbo al 2030",
    "resumen": "La titular del servicio, Antonella Pecchenino, visitó Concepción, contexto en el que abordó el impulso a la asociatividad en Biobío durante s la transferencia tecnológica junto a la casa de estudios y el nuevo enfoque territorial de la estrategia para los…",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/primera-p%C3%A1gina-Indap-Biob%C3%ADo.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T08:30:27.642Z",
-   "visto": "2026-12-14T08:30:27.642Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/biobio-proyeccion-reduccion-establecimientos-escolares-2035.html",
-   "titulo": "Biobío necesitaría casi un 26% menos de establecimientos escolares en nueve años",
-   "resumen": "Estudio del CIAE de la Universidad de Chile proyecta una fuerte caída en la necesidad de infraestructura escolar para 2035, que se profundizaría hasta alcanzar casi la mitad para 2050.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-13-at-17.23.13.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-14T08:30:27.642Z",
