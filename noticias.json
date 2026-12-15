@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T18:00:32.400Z",
+ "generado": "2026-12-15T18:10:25.777Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 64,
+    "enlaces": 154,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/15/rozaba-su-cuerpo-con-el-mio-surge-nuevo-caso-por-acoso-contra-funcionario-municipal-de-concepcion.shtml",
+   "titulo": "\"Rozaba su cuerpo con el mío\": surge nuevo caso por acoso contra funcionario municipal de Concepción",
+   "resumen": "Un día después de conocerse la detención y formulación de cargos por abuso sexual contra Solercio Cortés...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7054658-agenciauno-2.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-15T18:06:40.000Z",
+   "visto": "2026-12-15T18:10:25.777Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/prevencion-incendios-complejo-penitenciario-biobio-el-manzano.html",
    "titulo": "Previenen incendios en cárcel El Manzano con cortafuegos",
@@ -1426,20 +1440,6 @@
    "fuenteId": "tvu",
    "fecha": "2026-12-14T15:00:00.000Z",
    "visto": "2026-12-15T01:00:29.541Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/gran-concepcion-supera-las-167-mil-validaciones-electronicas-y-registra-mas-de-56-mil-tarjetas-de-transporte-en-circulacion/",
-   "titulo": "Gran Concepción supera las 167 mil validaciones electrónicas y registra más de 56 mil tarjetas de transporte en circulación",
-   "resumen": "Un total acumulado de 167.501 validaciones electrónicas y 56.007 tarjetas […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/DSC_2286-1-768x512.jpg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-14T14:54:47.000Z",
-   "visto": "2026-12-14T15:00:31.625Z",
    "cats": [
     "regional"
    ],
