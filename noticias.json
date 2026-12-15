@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T13:00:32.689Z",
+ "generado": "2026-12-15T13:10:21.899Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
-    "leidas": 58,
+    "enlaces": 154,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 10,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/15/microcine-molina-cartelera-navidena.html",
+   "titulo": "Microcine Molina trae funciones especiales por Navidad: conoce la cartelera",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-49.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T13:10:21.899Z",
+   "visto": "2026-12-15T13:10:21.899Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/15/enap-paralizacion-feses-incumplimiento-acuerdos.html",
    "titulo": "Trabajadores contratistas de ENAP inician paralización acusando incumplimiento de acuerdos tras negociación marco",
@@ -308,20 +322,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/megaoperativo-en-seis-comunas-desarticula-banda-criminal-infiltrada-en-un-sindicato-hay-23-detenidos.html",
-   "titulo": "Desarticulan red criminal en sindicato FADECHI en el Biobío",
-   "resumen": "Operativo de Fiscalía del Biobío y PDI dejó 23 detenidos en seis comunas por una red criminal en el sindicato FADECHI que desviaba fondos y portaba armas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-pdi-sindicato-los-mimeros-foto-isidoro.JPG-e1797297977341.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T08:36:00.533Z",
-   "visto": "2026-12-15T08:36:00.533Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/15/enap-dragado-san-vicente-impacto-pesca-artesanal.html",
    "titulo": "Dragado de Enap en San Vicente: reparos de ciencia y pesca",
    "resumen": "Científicos de la UdeC y pescadores artesanales advierten riesgos ambientales por el proyecto de dragado de Enap en San Vicente, en evaluación en el SEA.",
@@ -341,6 +341,20 @@
    "titulo": "Alerta en APR del Biobío por recorte a estudios en 2027",
    "resumen": "El Presupuesto 2027 reduce en 61,8% los fondos para estudios de Servicios Sanitarios Rurales, generando alerta entre los 196 sistemas APR del Biobío.",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-zona-rural-agua-potable-foto-isidoro.JPG-e1797298052810.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T08:36:00.533Z",
+   "visto": "2026-12-15T08:36:00.533Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/megaoperativo-en-seis-comunas-desarticula-banda-criminal-infiltrada-en-un-sindicato-hay-23-detenidos.html",
+   "titulo": "Desarticulan red criminal en sindicato FADECHI en el Biobío",
+   "resumen": "Operativo de Fiscalía del Biobío y PDI dejó 23 detenidos en seis comunas por una red criminal en el sindicato FADECHI que desviaba fondos y portaba armas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-pdi-sindicato-los-mimeros-foto-isidoro.JPG-e1797297977341.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-15T08:36:00.533Z",
