@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T15:40:27.257Z",
+ "generado": "2026-12-15T15:50:20.413Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 20,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 62,
+    "enlaces": 158,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -73,8 +73,8 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 32,
-    "leidas": 5,
+    "enlaces": 33,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
@@ -82,14 +82,14 @@
  ],
  "items": [
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/15/inscribete-invitan-a-conocer-patrimonio-udec-con-recorridos-a-pie-y-en-carro-electronico-este-sabado.html",
-   "titulo": "¡Inscríbete!: invitan a conocer patrimonio UdeC con recorridos a pie y en carro electrónico este sábado",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/01/pag-8-campus-UdeC-carolina-e1767388429687.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-15T15:40:27.257Z",
-   "visto": "2026-12-15T15:40:27.257Z",
+   "url": "https://www.canal9.cl/episodios/2026/12/15/linea-las-galaxias-suma-nuevo-recorrido-con-buses-electricos-entre-chiguayante-y-concepcion",
+   "titulo": "Línea Las Galaxias suma nuevo recorrido con buses eléctricos entre Chiguayante y Concepción",
+   "resumen": "A partir de este miércoles comenzará a operar un nuevo servicio de transporte público de la línea Las Galaxias, el cual conectará el sector de Valle La Piedra, en la comuna de Chiguayante, con el sector de San Guillermo, en Concepción. La iniciativa busca…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/MONOS-GALAXIAS-2-e1797348928173.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-15T15:50:20.413Z",
+   "visto": "2026-12-15T15:50:20.413Z",
    "cats": [
     "regional"
    ],
@@ -116,6 +116,20 @@
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/campanilB-e1711564064918.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T15:40:27.257Z",
+   "visto": "2026-12-15T15:40:27.257Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/15/inscribete-invitan-a-conocer-patrimonio-udec-con-recorridos-a-pie-y-en-carro-electronico-este-sabado.html",
+   "titulo": "¡Inscríbete!: invitan a conocer patrimonio UdeC con recorridos a pie y en carro electrónico este sábado",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/01/pag-8-campus-UdeC-carolina-e1767388429687.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
    "fecha": "2026-12-15T15:40:27.257Z",
    "visto": "2026-12-15T15:40:27.257Z",
    "cats": [
@@ -1249,6 +1263,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/corma-incendios-forestales-propuestas-prevencion.html",
+   "titulo": "Uno de cada cuatro incendios de la temporada 2025-2026 fue intencional",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Incendios.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T15:00:00.000Z",
+   "visto": "2026-12-15T15:50:20.413Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.radioudec.cl/gran-concepcion-supera-las-167-mil-validaciones-electronicas-y-registra-mas-de-56-mil-tarjetas-de-transporte-en-circulacion/",
    "titulo": "Gran Concepción supera las 167 mil validaciones electrónicas y registra más de 56 mil tarjetas de transporte en circulación",
    "resumen": "Un total acumulado de 167.501 validaciones electrónicas y 56.007 tarjetas […]",
@@ -1411,34 +1439,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-14T13:00:35.002Z",
    "visto": "2026-12-14T13:00:35.002Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/14/operativo-contra-sindicato-minero-deja-al-menos-20-detenidos-e-incautacion-de-armas-y-vehiculos.shtml",
-   "titulo": "Operativo contra sindicato minero deja al menos 20 detenidos e incautación de armas y vehículos",
-   "resumen": "Esta mañana de lunes, la Fiscalía Supraterritorial —en conjunto con la Policía de Investigaciones (PDI)— se encuentra realizando una serie...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7052597-ahora-288.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-14T12:48:29.000Z",
-   "visto": "2026-12-14T12:50:22.011Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/sag-biobio-ingreso-productos-riesgo-agricola.html",
-   "titulo": "SAG Biobío llama a turistas a no ingresar productos de origen animal y vegetal de riesgo para el sector silvoagropecuario",
-   "resumen": "En la página web del SAG, www.sag.cl se encuentra publicado el listado de productos de origen animal y vegetal que pueden ingresar a Chile.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/foto-7.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T12:30:26.835Z",
-   "visto": "2026-12-14T12:30:26.835Z",
    "cats": [
     "regional"
    ],
@@ -2361,20 +2361,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/conoce-los-principales-panoramas-culturales-para-los-proximos-dias-en-el-gran-concepcion.html",
-   "titulo": "Conoce los principales panoramas culturales para los próximos días en el Gran Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Ciclo-de-cine-alem%C3%A1n-en-TBB-exhibir%C3%A1-%E2%80%9CCleo%E2%80%9D.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T15:50:29.482Z",
-   "visto": "2026-12-10T15:50:29.482Z",
-   "cats": [
-    "cultura"
    ],
    "local": true
   }
