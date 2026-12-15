@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T22:40:24.625Z",
+ "generado": "2026-12-15T22:50:23.607Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 6,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 52,
+    "enlaces": 156,
+    "leidas": 53,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/15/caso-embotelladora-llacolen-fiscalia-apelara-para-que-alcalde-de-coronel-quede-en-prision-preventiva",
+   "titulo": "Fiscalía recurrirá para que alcalde de Coronel quede en prisión preventiva por Caso Llacolén",
+   "resumen": "La Fiscalía anunció que recurrirá la resolución dictada este martes por el Juzgado de Garantía de Coronel, que impuso arresto domiciliario total al alcalde Boris Chamorro y al exasesor jurídico municipal, Cristian Pino, ambos formalizados por fraude al fisco…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/alcalde-boric-chamorro-embotelladora-llacolen.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-15T22:50:23.607Z",
+   "visto": "2026-12-15T22:50:23.607Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/15/ife-para-cesantes-requisitos-reacciones-parlamentarios-biobio.html",
    "titulo": "IFE para cesantes: requisitos y reacciones en el Biobío",
@@ -195,10 +210,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/plaza-peru-reabre-concepcion-obras-mitigacion.html",
-   "titulo": "Plaza Perú reabre en Concepción tras obras de mitigación",
-   "resumen": "Tras el abandono de la contratista, el municipio ejecutó obras de mitigación y reabrió Plaza Perú en Concepción, quedando pendiente un 5% del plan original.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/plaza-peru-reabre-concepcion-obras-mitigacion.png",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/alerta-sanitaria-en-el-litoral-del-biobio-amplian-a-20-las-playas-cerradas-por-presencia-de-fragata-portuguesa.html",
+   "titulo": "Alerta sanitaria en el litoral del Biobío: amplían a 20 las playas cerradas por presencia de fragata portuguesa",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/10/prohiben-bano-playa-maule-coronel-fragata-portuguesa-e1793103902653.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-15T20:20:26.006Z",
@@ -209,10 +224,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/alerta-sanitaria-en-el-litoral-del-biobio-amplian-a-20-las-playas-cerradas-por-presencia-de-fragata-portuguesa.html",
-   "titulo": "Alerta sanitaria en el litoral del Biobío: amplían a 20 las playas cerradas por presencia de fragata portuguesa",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/10/prohiben-bano-playa-maule-coronel-fragata-portuguesa-e1793103902653.jpg",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/plaza-peru-reabre-concepcion-obras-mitigacion.html",
+   "titulo": "Plaza Perú reabre en Concepción tras obras de mitigación",
+   "resumen": "Tras el abandono de la contratista, el municipio ejecutó obras de mitigación y reabrió Plaza Perú en Concepción, quedando pendiente un 5% del plan original.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/plaza-peru-reabre-concepcion-obras-mitigacion.png",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-15T20:20:26.006Z",
@@ -1473,20 +1488,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-14T17:05:11.000Z",
    "visto": "2026-12-14T17:10:21.073Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/14/instalan-38-camaras-de-seguridad-en-24-galerias-comerciales-del-centro-de-concepcion",
-   "titulo": "Instalan 38 cámaras de seguridad en 24 galerías comerciales del centro de Concepción",
-   "resumen": "La iniciativa busca reforzar la vigilancia en los accesos a las galerías comerciales y recuperar la afluencia de público al centro penquista, en medio de la preocupación de los locatarios por la inseguridad y la disminución de las ventas. Tras años de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-14-at-1.04.50-PM-scaled-e1797266492941.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-14T16:50:22.771Z",
-   "visto": "2026-12-14T16:50:22.771Z",
    "cats": [
     "regional"
    ],
