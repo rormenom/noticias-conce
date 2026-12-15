@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T18:10:25.777Z",
+ "generado": "2026-12-15T18:20:25.205Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 20,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
-    "leidas": 65,
+    "enlaces": 153,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 5,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/15/encuesta-percepcion-pago-electronico-transporte-gran-concepcion.html",
+   "titulo": "Abren encuesta ciudadana para evaluar el pago electrónico en el Gran Concepción: participa aquí",
+   "resumen": "CEDEUS y la UdeC lanzaron una encuesta en transportepublico.cl para conocer la experiencia y dificultades de los usuarios con el pago electrónico en micros.",
+   "imagen": "https://assets.tvu.cl/2026/12/busappconce-cronograma-pago-electronico-gran-concepcion-e1797358389186.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-15T18:20:25.205Z",
+   "visto": "2026-12-15T18:20:25.205Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/15/pinilla-dc-rechaza-regular-las-casas-de-apuestas-online-ilegales-y-alerta-sobre-su-poder-economico.shtml",
+   "titulo": "Pinilla (DC) rechaza regular las casas de apuestas online ilegales y alerta sobre su poder económico",
+   "resumen": "El diputado de la Democracia Cristiana (DC) por el distrito 21, Patricio Pinilla, aseguró que no está a favor...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7054673-pinilla-dc-rechaza-regular-las-casas-de-apuestas-online-ilegales-y-alerta-sobre-su-poder-economico.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-15T18:12:55.000Z",
+   "visto": "2026-12-15T18:20:25.205Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/15/rozaba-su-cuerpo-con-el-mio-surge-nuevo-caso-por-acoso-contra-funcionario-municipal-de-concepcion.shtml",
    "titulo": "\"Rozaba su cuerpo con el mío\": surge nuevo caso por acoso contra funcionario municipal de Concepción",
@@ -1412,34 +1440,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-14T15:00:00.000Z",
    "visto": "2026-12-15T15:50:20.413Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/indap-biobio-alianza-udec-drones-descentralizacion-2030.html",
-   "titulo": "Alianza con la UdeC, drones en Arauco y descentralización: Indap proyecta sus ejes rumbo al 2030",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/primera-p%C3%A1gina-Indap-Biob%C3%ADo.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T15:00:00.000Z",
-   "visto": "2026-12-15T12:00:34.698Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/14/san-pedro-suspende-encendido-arbol-navideno.html",
-   "titulo": "Árbol inconcluso y aviso tardío generan críticas tras suspensión de evento navideño en San Pedro de la Paz",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/san-pedro-suspende-encendido-arbol-navideno.png",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-14T15:00:00.000Z",
-   "visto": "2026-12-15T01:00:29.541Z",
    "cats": [
     "regional"
    ],
