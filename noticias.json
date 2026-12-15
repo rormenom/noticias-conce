@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-15T00:10:20.874Z",
+ "generado": "2026-12-15T00:20:23.311Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -35,10 +34,11 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
-    "leidas": 4,
-    "errores": 0,
-    "robots": 0
+    "enlaces": 59,
+    "leidas": 3,
+    "errores": 1,
+    "robots": 0,
+    "ultimoError": "HTTP 404 (https://www.diarioconcepcion.cl/ciudad/2026/12/14/pronostico-tiempo-concepcion-calor-chubascos-dmc.html)"
    }
   },
   {
@@ -61,7 +61,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
+    "enlaces": 153,
     "leidas": 55,
     "errores": 0,
     "robots": 0
@@ -737,6 +737,20 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-14T15:00:00.000Z",
    "visto": "2026-12-15T00:10:20.874Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/pronostico-tiempo-concepcion-calor-chubascos-dmc.html",
+   "titulo": "Semana variable en Concepción: tras máxima de 23 °C volverán los chubascos débiles esta semana",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/CIUDAD-CONCEPCI%C3%93N-ALTURA-560x330.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T15:00:00.000Z",
+   "visto": "2026-12-15T00:20:23.311Z",
    "cats": [
     "regional"
    ],
@@ -1439,20 +1453,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-13T16:00:28.929Z",
    "visto": "2026-12-13T16:00:28.929Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/13/quinto-robo-en-cuatro-meses-a-un-local-de-concepcion-deja-perdidas-por-mas-de-4-millones",
-   "titulo": "Quinto robo en cuatro meses a un local de Concepción deja pérdidas por más de $4 millones",
-   "resumen": "El local comercial Snack Service, en Concepción, sufrió su quinto robo en los últimos cuatro meses. El hecho ocurrió durante la noche del viernes 12 de diciembre, en la sucursal de calle Colo Colo con pasaje Radium. Un delincuente entró al local y se llevó…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-13-a-las-12.42.28%E2%80%AFp.-m.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-13T15:50:20.753Z",
-   "visto": "2026-12-13T15:50:20.753Z",
    "cats": [
     "regional"
    ],
