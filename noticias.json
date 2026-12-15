@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T21:20:20.842Z",
+ "generado": "2026-12-15T21:30:32.145Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 4,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 55,
+    "leidas": 53,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/15/fiscalia-prision-preventiva-boris-chamorro-corte-apelaciones.html",
+   "titulo": "Fiscalía insiste en prisión preventiva para Boris Chamorro y evalúa recurrir a la Corte de Apelaciones",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Placa-institucional-Fiscal%C3%ADa-del-Biob%C3%ADo.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T21:30:32.145Z",
+   "visto": "2026-12-15T21:30:32.145Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/15/caso-colegio-aleman-padres-de-victima-confirman-agresion-de-indole-sexual-en-presentacion-de-recurso.shtml",
    "titulo": "Caso Colegio Alemán: Padres de víctima confirman agresión de índole sexual en presentación de recurso",
