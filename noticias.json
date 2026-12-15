@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T21:10:20.487Z",
+ "generado": "2026-12-15T21:20:20.842Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 54,
+    "enlaces": 155,
+    "leidas": 55,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/15/caso-colegio-aleman-padres-de-victima-confirman-agresion-de-indole-sexual-en-presentacion-de-recurso.shtml",
+   "titulo": "Caso Colegio Alemán: Padres de víctima confirman agresión de índole sexual en presentación de recurso",
+   "resumen": "Los padres del menor agredido en el Colegio Alemán de San Pedro de la Paz denunciaron ante la Corte de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7055012-colegio-aleman-padres-victima-agresion-indole-sexual-recurso-proteccion.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-15T21:11:29.000Z",
+   "visto": "2026-12-15T21:20:20.842Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/reabren-juegos-de-agua-parque-ecuador-concepcion-horarios.html",
    "titulo": "Reabren juegos de agua gratuitos en el Parque Ecuador",
@@ -1450,20 +1464,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/no-mas-fuegos-artificiales-lanzan-campana-en-concepcion-para-prevenir-quemaduras-en-celebraciones-de-fin-de-ano.html",
-   "titulo": "“No más fuegos artificiales”: lanzan campaña en Concepción para prevenir quemaduras en celebraciones de fin de año",
-   "resumen": "Destacan que la Región del Biobío no registra niños lesionados en los últimos años.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/No-m%C3%A1s-fuegos-artificiales-lanzan-campa%C3%B1a-en-Concepci%C3%B3n-para-prevenir-quemaduras-en-celebraciones-de-fin-de-a%C3%B1o.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T16:10:21.158Z",
-   "visto": "2026-12-14T16:10:21.158Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/artes-y-cultura/musica/2026/12/14/la-oreja-de-van-gogh-suma-nuevos-conciertos-en-concepcion-vina-del-mar-y-santiago-fechas-y-precios.shtml",
    "titulo": "La Oreja de Van Gogh suma nuevos conciertos en Concepción, Viña del Mar y Santiago: fechas y precios",
    "resumen": "La banda española La Oreja de Van Gogh confirmó tres nuevos conciertos en Chile para noviembre de 2027. Las presentaciones...",
@@ -2292,21 +2292,6 @@
    "visto": "2026-12-10T21:40:20.920Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/10/municipio-proyecto-juegos-inclusivos-parque-ecuador.html",
-   "titulo": "Tras reclamo por retiro de columpios inclusivos: municipio penquista explica deterioro y anuncia proyecto para 2027",
-   "resumen": "El municipio penquista ya trabaja en un proyecto de reposición que buscarán postular con financiamiento externo durante 2027.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/municipio-proyecto-juegos-inclusivos-parque-ecuador-matias-del-rio-e1796937120191.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T21:20:21.070Z",
-   "visto": "2026-12-10T21:20:21.070Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
