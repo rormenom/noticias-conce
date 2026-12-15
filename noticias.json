@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T12:00:34.698Z",
+ "generado": "2026-12-15T12:10:25.598Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 59,
-    "leidas": 4,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 57,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -191,6 +191,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/15/basquetbol-udec-se-despide-de-la-final-tras-caer-ante-los-leones/",
+   "titulo": "Básquetbol UdeC se despide de la final tras caer ante Los Leones",
+   "resumen": "En el quinto partido.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/pereira-mvp-vs-leones-2026.JPG-1536x1024-1-768x512.webp",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-15T09:08:19.000Z",
+   "visto": "2026-12-15T12:10:25.598Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -997,20 +1011,6 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/14/san-pedro-suspende-encendido-arbol-navideno.html",
-   "titulo": "Árbol inconcluso y aviso tardío generan críticas tras suspensión de evento navideño en San Pedro de la Paz",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/san-pedro-suspende-encendido-arbol-navideno.png",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-14T15:00:00.000Z",
-   "visto": "2026-12-15T01:00:29.541Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/indap-biobio-alianza-udec-drones-descentralizacion-2030.html",
    "titulo": "Alianza con la UdeC, drones en Arauco y descentralización: Indap proyecta sus ejes rumbo al 2030",
    "resumen": "",
@@ -1019,6 +1019,20 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-14T15:00:00.000Z",
    "visto": "2026-12-15T12:00:34.698Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/14/san-pedro-suspende-encendido-arbol-navideno.html",
+   "titulo": "Árbol inconcluso y aviso tardío generan críticas tras suspensión de evento navideño en San Pedro de la Paz",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/san-pedro-suspende-encendido-arbol-navideno.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-14T15:00:00.000Z",
+   "visto": "2026-12-15T01:00:29.541Z",
    "cats": [
     "regional"
    ],
@@ -2406,21 +2420,6 @@
    "visto": "2026-12-10T12:20:22.982Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/10/carlos-caszely-se-descompenso-y-fue-internado-en-chillan.shtml",
-   "titulo": "Carlos Caszely se descompensó en presentación de libro y fue internado en Chillán: \"Fue un susto\"",
-   "resumen": "El exjugador Carlos Caszely, leyenda del fútbol nacional, debió ser trasladado de urgencia a una clínica de Chillán tras sufrir...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7048435-carlos-caszely-se-descompenso-y-fue-internado-en-chillan.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-10T12:10:20.000Z",
-   "visto": "2026-12-10T12:20:22.982Z",
-   "cats": [
-    "deportes",
-    "cultura"
    ],
    "local": true
   }
