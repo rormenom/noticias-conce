@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T18:20:25.205Z",
+ "generado": "2026-12-15T18:30:28.618Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
-    "leidas": 62,
+    "enlaces": 152,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/15/teleferico-turistico-del-cerro-caracol-de-concepcion-podria-estar-funcionando-en-2030.shtml",
+   "titulo": "Teleférico turístico del Cerro Caracol de Concepción podría estar funcionando en 2030",
+   "resumen": "En 2030 podría estar funcionando el teleférico turístico del Cerro Caracol de Concepción, en la región del Bío Bío. \nLos...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7054692-teleferico-cerro-caracol.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-15T18:28:55.000Z",
+   "visto": "2026-12-15T18:30:28.618Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/15/encuesta-percepcion-pago-electronico-transporte-gran-concepcion.html",
    "titulo": "Abren encuesta ciudadana para evaluar el pago electrónico en el Gran Concepción: participa aquí",
@@ -1426,20 +1440,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-14T15:00:00.000Z",
    "visto": "2026-12-15T16:00:34.459Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/14/corma-incendios-forestales-propuestas-prevencion.html",
-   "titulo": "Uno de cada cuatro incendios de la temporada 2025-2026 fue intencional",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Incendios.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T15:00:00.000Z",
-   "visto": "2026-12-15T15:50:20.413Z",
    "cats": [
     "regional"
    ],
