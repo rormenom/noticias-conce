@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T21:40:21.858Z",
+ "generado": "2026-12-15T21:50:21.763Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
+    "enlaces": 57,
     "leidas": 5,
     "errores": 0,
     "robots": 0
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
+    "enlaces": 156,
     "leidas": 54,
     "errores": 0,
     "robots": 0
@@ -930,6 +930,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/15/udec-cuarto-lugar-nacional-infraestructura-sies-2026.html",
+   "titulo": "UdeC lidera infraestructura universitaria fuera de Santiago",
+   "resumen": "La Universidad de Concepción ocupó el cuarto lugar nacional y el primero en regiones en el informe de Infraestructura y Recursos Educacionales 2026 del SIES.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-FOTO-PORTADA-PRINCIPAL-bibliotecas-udec-foto-isidoro-e1797297267817.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T08:36:00.533Z",
+   "visto": "2026-12-15T08:36:00.533Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/15/biobio-proyecto-salida-voluntaria-migrantes-irregulares.html",
    "titulo": "Salida voluntaria de migrantes: alcances y cifras del Biobío",
    "resumen": "Conoce cómo funciona el proyecto de salida voluntaria para migrantes irregulares, las cifras de población extranjera en el Biobío y las reacciones políticas.",
@@ -968,20 +982,6 @@
    "visto": "2026-12-15T08:36:00.533Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/15/udec-cuarto-lugar-nacional-infraestructura-sies-2026.html",
-   "titulo": "UdeC lidera infraestructura universitaria fuera de Santiago",
-   "resumen": "La Universidad de Concepción ocupó el cuarto lugar nacional y el primero en regiones en el informe de Infraestructura y Recursos Educacionales 2026 del SIES.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-FOTO-PORTADA-PRINCIPAL-bibliotecas-udec-foto-isidoro-e1797297267817.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T08:36:00.533Z",
-   "visto": "2026-12-15T08:36:00.533Z",
-   "cats": [
-    "tecnologia"
    ],
    "local": true
   },
@@ -2276,20 +2276,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-10T22:00:29.522Z",
    "visto": "2026-12-10T22:00:29.522Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/10/plaza-peru-liquidacion-enero-licitacion-municipio.html",
-   "titulo": "El 17 de enero vence plazo de liquidación en Plaza Perú: proyectan ajustes al proyecto original y uso de boleta de garantía",
-   "resumen": "Mientras Subdere confirma falta de plazos para 2027, el municipio cerrará la liquidación el 17 de enero y evaluará ajustar el diseño.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/plaza-peru-liquidacion-enero-licitacion-municipio-e1796938898701.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T21:50:20.335Z",
-   "visto": "2026-12-10T21:50:20.335Z",
    "cats": [
     "politica"
    ],
