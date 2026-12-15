@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T22:50:23.607Z",
+ "generado": "2026-12-15T23:30:28.709Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 5,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
+    "enlaces": 155,
     "leidas": 53,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 11,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/15/alcalde-hector-munoz-disculpas-exencargada-oficina-mujer.html",
+   "titulo": "Concepción: condenan a municipio por discriminación política",
+   "resumen": "Justicia condenó a la Municipalidad de Concepción por discriminación política, ordenando pagar más de $24 millones y disculpas públicas de Héctor Muñoz.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/hector-munoz-municipio-concepcion-e1797376799726.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T23:30:28.709Z",
+   "visto": "2026-12-15T23:30:28.709Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/15/caso-embotelladora-llacolen-fiscalia-apelara-para-que-alcalde-de-coronel-quede-en-prision-preventiva",
    "titulo": "Fiscalía recurrirá para que alcalde de Coronel quede en prisión preventiva por Caso Llacolén",
@@ -1779,20 +1793,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/12/reconstruccion-lirquen-vipla-rios-chile-ministro-rolando.html",
-   "titulo": "Reconstrucción en Lirquén: ministro Rolando ratifica plazos para Vipla y Ríos de Chile",
-   "resumen": "En su primera visita al Biobío, el secretario de Estado confirmó que las demoliciones en Vipla y la primera piedra en Ríos de Chile comenzarán el 18 y el 28 de diciembre respectivamente. Para este último, sigue pendiente el decreto de expropiación.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ministro-de-vivienda-gullermo-rolando.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/12/homenaje-a-paradeportistas-del-biobio-que-destacaron-en-juegos-de-la-araucania.html",
    "titulo": "Homenaje a paradeportistas del Biobío que destacaron en Juegos de la Araucanía",
    "resumen": "",
@@ -1831,6 +1831,20 @@
    "visto": "2026-12-12T08:40:20.128Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/12/reconstruccion-lirquen-vipla-rios-chile-ministro-rolando.html",
+   "titulo": "Reconstrucción en Lirquén: ministro Rolando ratifica plazos para Vipla y Ríos de Chile",
+   "resumen": "En su primera visita al Biobío, el secretario de Estado confirmó que las demoliciones en Vipla y la primera piedra en Ríos de Chile comenzarán el 18 y el 28 de diciembre respectivamente. Para este último, sigue pendiente el decreto de expropiación.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ministro-de-vivienda-gullermo-rolando.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
