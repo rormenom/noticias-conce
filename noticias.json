@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T20:30:27.334Z",
+ "generado": "2026-12-15T20:40:23.122Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 57,
+    "enlaces": 156,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/15/caso-llacolen-boris-chamorro-arresto-domiciliario.html",
+   "titulo": "Alcalde Boris Chamorro queda bajo arresto domiciliario total por caso Embotelladora Llacolén",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/boris-chamorro-arresto-domiciliario.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T20:40:23.122Z",
+   "visto": "2026-12-15T20:40:23.122Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/plaza-peru-reabre-concepcion-obras-mitigacion.html",
    "titulo": "Plaza Perú reabre en Concepción tras obras de mitigación",
@@ -2321,20 +2335,6 @@
    "visto": "2026-12-10T21:10:22.472Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/10/cerebro-conducta-udec-dano-cerebral.html",
-   "titulo": "Proyecto Cerebro y Conducta UdeC convoca a participar en investigación sobre salud y daño cerebral",
-   "resumen": "La iniciativa científica, inédita en la región y de largo plazo, ya ha evaluado a más de 150 personas y busca sumar nuevos participantes que hayan sufrido un accidente cerebrovascular o vivan con enfermedades neurodegenerativas, como el Alzheimer o el…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Proyecto-Cerebro-y-Conducta.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T20:40:21.249Z",
-   "visto": "2026-12-10T20:40:21.249Z",
-   "cats": [
-    "tecnologia"
    ],
    "local": true
   }
