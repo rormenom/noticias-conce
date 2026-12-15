@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T18:30:28.618Z",
+ "generado": "2026-12-15T18:40:20.524Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 1,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
-    "leidas": 61,
+    "enlaces": 151,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/15/aplicacion-penquista-diabetes-tipo-1.html",
+   "titulo": "Creación penquista: aplicación ayuda a personas con diabetes tipo 1",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/SmartGluco-1024x576.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T18:40:20.524Z",
+   "visto": "2026-12-15T18:40:20.524Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/15/teleferico-turistico-del-cerro-caracol-de-concepcion-podria-estar-funcionando-en-2030.shtml",
    "titulo": "Teleférico turístico del Cerro Caracol de Concepción podría estar funcionando en 2030",
