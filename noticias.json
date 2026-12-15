@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T08:36:00.533Z",
+ "generado": "2026-12-15T08:40:20.305Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 59,
-    "leidas": 9,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 151,
-    "leidas": 54,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +82,20 @@
  ],
  "items": [
   {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/15/udec-cuarto-lugar-nacional-infraestructura-sies-2026.html",
+   "titulo": "UdeC lidera infraestructura universitaria fuera de Santiago",
+   "resumen": "La Universidad de Concepción ocupó el cuarto lugar nacional y el primero en regiones en el informe de Infraestructura y Recursos Educacionales 2026 del SIES.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-FOTO-PORTADA-PRINCIPAL-bibliotecas-udec-foto-isidoro-e1797297267817.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T08:36:00.533Z",
+   "visto": "2026-12-15T08:36:00.533Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/15/recortes-apr-biobio-2027.html",
    "titulo": "Alerta en APR del Biobío por recorte a estudios en 2027",
    "resumen": "El Presupuesto 2027 reduce en 61,8% los fondos para estudios de Servicios Sanitarios Rurales, generando alerta entre los 196 sistemas APR del Biobío.",
@@ -96,16 +110,16 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/15/udec-cuarto-lugar-nacional-infraestructura-sies-2026.html",
-   "titulo": "UdeC lidera infraestructura universitaria fuera de Santiago",
-   "resumen": "La Universidad de Concepción ocupó el cuarto lugar nacional y el primero en regiones en el informe de Infraestructura y Recursos Educacionales 2026 del SIES.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-FOTO-PORTADA-PRINCIPAL-bibliotecas-udec-foto-isidoro-e1797297267817.jpg",
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/15/biobio-proyecto-salida-voluntaria-migrantes-irregulares.html",
+   "titulo": "Salida voluntaria de migrantes: alcances y cifras del Biobío",
+   "resumen": "Conoce cómo funciona el proyecto de salida voluntaria para migrantes irregulares, las cifras de población extranjera en el Biobío y las reacciones políticas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/migraciones-e1797298196698.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-15T08:36:00.533Z",
    "visto": "2026-12-15T08:36:00.533Z",
    "cats": [
-    "tecnologia"
+    "politica"
    ],
    "local": true
   },
@@ -135,20 +149,6 @@
    "cats": [
     "regional",
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/15/biobio-proyecto-salida-voluntaria-migrantes-irregulares.html",
-   "titulo": "Salida voluntaria de migrantes: alcances y cifras del Biobío",
-   "resumen": "Conoce cómo funciona el proyecto de salida voluntaria para migrantes irregulares, las cifras de población extranjera en el Biobío y las reacciones políticas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/migraciones-e1797298196698.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T08:36:00.533Z",
-   "visto": "2026-12-15T08:36:00.533Z",
-   "cats": [
-    "politica"
    ],
    "local": true
   },
@@ -2481,90 +2481,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/comala-nuevo-sencillo-banda-penquista-sotavento.html",
-   "titulo": "“Comala” se inscribe como el nuevo sencillo de la banda penquista Sotavento",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Torrencial-Distro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T08:40:20.164Z",
-   "visto": "2026-12-10T08:40:20.164Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/10/anef-dudas-indicador-genero-ejecutivo.html",
-   "titulo": "ANEF acusa escaso diálogo del Ejecutivo ante dudas por continuidad del indicador de género",
-   "resumen": "La eventual revisión de los PMG para 2027 puso en discusión el alcance de los compromisos de género en el Estado. Recientes declaraciones de la ministra Judith Marín contrastaron con lo informado por DIPRES la semana pasada.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/mujer-funconario.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T08:40:20.164Z",
-   "visto": "2026-12-10T08:40:20.164Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/10/once-ideal-con-los-mejores-de-la-region-esta-temporada.html",
-   "titulo": "Once Ideal con los mejores de la región esta temporada",
-   "resumen": "Deportes Concepción es el que más aporta a este equipo ficticio con dibujo de 4-3-3 y tres goleadores fuertes arriba. También elegimos al Mejor Jugador Joven y Técnico del Año en un 2026 de dispares resultados.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-Christian-Bravo-arquero-Huachipato-foto-cedida-Huachipato.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T08:40:20.164Z",
-   "visto": "2026-12-10T08:40:20.164Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/10/ecos-del-sur-mario-wellmann-convierte-recuerdos-centro-sur-chileno-viaje-musical.html",
-   "titulo": "“Ecos del Sur”: Mario Wellmann convierte los recuerdos del centro-sur chileno en un viaje musical",
-   "resumen": "El guitarrista penquista, radicado en Nueva York, acaba de publicar su primer álbum solista, un trabajo de cinco composiciones y cinco interludios que recorre paisajes y memorias personales a través del jazz contemporáneo. Entre el 16 y 17 de diciembre…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-Guillermo-Garc%C3%ADa.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T08:40:20.164Z",
-   "visto": "2026-12-10T08:40:20.164Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/10/cuando-el-embarazo-no-llega-ciencia-local-busca-revelar-claves-biologicas-de-la-fertilidad.html",
-   "titulo": "Cuando el embarazo no llega: ciencia local busca revelar claves biológicas de la fertilidad",
-   "resumen": "Investigadores de Melisa Institute crearon plataforma para estudiar procesos a nivel molecular en el ciclo menstrual y responder interrogantes sobre la fecundidad.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-embarazo-foto-freepik.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T08:40:20.164Z",
-   "visto": "2026-12-10T08:40:20.164Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/10/chile-aprende-ia-plan-gratuito-busca-ensenar-a-200-mil-personas-a-usar-la-inteligencia-artificial.html",
-   "titulo": "Chile aprende IA: plan gratuito busca enseñar a 200 mil personas  a usar la inteligencia artificial",
-   "resumen": "Iniciativa es impartida en una alianza entre el Ministerio de CTCI y la academia.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/breve.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-10T08:40:20.164Z",
-   "visto": "2026-12-10T08:40:20.164Z",
-   "cats": [
-    "tecnologia"
    ],
    "local": true
   }
