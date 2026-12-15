@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T19:20:21.133Z",
+ "generado": "2026-12-15T19:30:25.980Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 4,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 57,
+    "enlaces": 154,
+    "leidas": 53,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,44 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 35,
-    "leidas": 8,
+    "enlaces": 36,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/tortuga-laud-rescatada-llico-arauco.html",
+   "titulo": "Tortuga laúd fue rescatada por pescador artesanal en Caleta Llico de Arauco",
+   "resumen": "Rescatan a tortuga laúd en la Caleta Llico de Arauco, tras ser encontrada por un pescador artesanal de la zona.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/banner-rescatetortugalaud-caletallico.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T19:30:25.980Z",
+   "visto": "2026-12-15T19:30:25.980Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/15/pinilla-dc-rechaza-regular-las-casas-de-apuestas-online-ilegales-y-alerta-sobre-su-poder-economico",
+   "titulo": "Diputado Pinilla (DC) cuestiona regular las apuestas online ilegales y advierte sobre su influencia económica",
+   "resumen": "El diputado de la Democracia Cristiana (DC) por el distrito 21, Patricio Pinilla, afirmó que se opone a regular los casinos online ilegales. Explicó que se ignora el origen de los recursos que manejan y que estas plataformas han evidenciado una considerable…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/pinilla-dc-rechaza-regular-las-casas-de-apuestas-online-ilegales-y-alerta-sobre-su-poder-economico.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-15T19:30:25.980Z",
+   "visto": "2026-12-15T19:30:25.980Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/15/accidente-en-puente-llacolen-cortan-transito-hacia-concepcion-tras-choque-de-micro-con-camion-grua",
    "titulo": "Accidente en Puente Llacolén: cortan tránsito hacia Concepción tras choque de micro con camión grúa",
@@ -1440,34 +1470,6 @@
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-14T15:10:24.687Z",
-   "visto": "2026-12-14T15:10:24.687Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/14/prision-preventiva-para-hombre-acusado-de-matar-a-su-amiga-con-disparo-en-el-cuello-en-lota",
-   "titulo": "Dictan prisión preventiva a hombre acusado de matar de un disparo en el cuello a una amiga en Lota",
-   "resumen": "Un hombre de 43 años quedó en prisión preventiva tras ser formalizado por el homicidio simple de una mujer en Lota, región del Bío Bío. La víctima, identificada como Leonor Moncada Pereira, de 22 años, fue alcanzada en el cuello por un disparo efectuado con…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/carcel-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-14T15:10:24.687Z",
-   "visto": "2026-12-14T15:10:24.687Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/14/fragata-portuguesa-obliga-a-prohibir-el-bano-en-mas-de-10-playas-del-bio-bio-penco-y-tome-entre-ellas.shtml",
-   "titulo": "Fragata portuguesa obliga a prohibir el baño en más de 10 playas del Bío Bío: Penco y Tomé entre ellas",
-   "resumen": "La presencia de fragata portuguesa en más de 10 balnearios de la región del Biobío obligó a la Seremi de...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7052833-gobierno-decreta-prohibicion-de-ingreso-a-13-playas-del-pais-por-presencia-de-fragata-portuguesa-1200x633-1.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-14T15:07:09.000Z",
    "visto": "2026-12-14T15:10:24.687Z",
    "cats": [
     "regional"
