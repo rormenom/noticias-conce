@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T00:20:23.311Z",
+ "generado": "2026-12-15T01:00:29.541Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -36,9 +36,8 @@
     "paginas": 7,
     "enlaces": 59,
     "leidas": 3,
-    "errores": 1,
-    "robots": 0,
-    "ultimoError": "HTTP 404 (https://www.diarioconcepcion.cl/ciudad/2026/12/14/pronostico-tiempo-concepcion-calor-chubascos-dmc.html)"
+    "errores": 0,
+    "robots": 0
    }
   },
   {
@@ -62,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 55,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -757,6 +756,20 @@
    "local": true
   },
   {
+   "url": "https://www.tvu.cl/prensa/2026/12/14/san-pedro-suspende-encendido-arbol-navideno.html",
+   "titulo": "Árbol inconcluso y aviso tardío generan críticas tras suspensión de evento navideño en San Pedro de la Paz",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/san-pedro-suspende-encendido-arbol-navideno.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-14T15:00:00.000Z",
+   "visto": "2026-12-15T01:00:29.541Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.radioudec.cl/gran-concepcion-supera-las-167-mil-validaciones-electronicas-y-registra-mas-de-56-mil-tarjetas-de-transporte-en-circulacion/",
    "titulo": "Gran Concepción supera las 167 mil validaciones electrónicas y registra más de 56 mil tarjetas de transporte en circulación",
    "resumen": "Un total acumulado de 167.501 validaciones electrónicas y 56.007 tarjetas […]",
@@ -1439,20 +1452,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-13T16:10:19.343Z",
    "visto": "2026-12-13T16:10:19.343Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/13/siembras-retrasadas-y-reservas-canceladas-el-costo-de-el-nino-en-la-provincia-de-bio-bio",
-   "titulo": "Siembras retrasadas y reservas canceladas: el costo de El Niño en la provincia de Bío Bío",
-   "resumen": "El fenómeno de El Niño, que según los pronósticos se extendería hasta abril de 2027, está golpeando a la agricultura y al turismo de la provincia de Bío Bío. Así lo indican mediciones y catastros de las autoridades del sector. Un pre-catastro, es decir, un…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2025/03/AGRICULTURA.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-13T16:00:28.929Z",
-   "visto": "2026-12-13T16:00:28.929Z",
    "cats": [
     "regional"
    ],
