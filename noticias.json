@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-16T12:00:33.756Z",
+ "generado": "2026-12-16T12:10:22.520Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 61,
+    "enlaces": 157,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -75,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 9,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
@@ -2234,21 +2233,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-11T12:40:25.846Z",
    "visto": "2026-12-11T12:40:25.846Z",
-   "cats": [
-    "regional",
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/11/festival-rec-solo-una-empresa-presento-propuesta-para-adjudicarse-proximas-tres-ediciones-del-evento.shtml",
-   "titulo": "Festival REC: Sólo una empresa presentó propuesta para adjudicarse próximas tres ediciones del evento",
-   "resumen": "Consejeros regionales dijeron que hay que revisar la oferta o eventualmente dar más plazo para presentar propuestas.",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7049867-festival-rec.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-11T12:03:43.000Z",
-   "visto": "2026-12-11T12:10:21.404Z",
    "cats": [
     "regional",
     "cultura"
