@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T04:20:25.029Z",
+ "generado": "2026-12-16T04:50:21.111Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 2,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 56,
+    "leidas": 55,
     "errores": 0,
     "robots": 0
    }
@@ -1016,6 +1016,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/megaoperativo-en-seis-comunas-desarticula-banda-criminal-infiltrada-en-un-sindicato-hay-23-detenidos.html",
+   "titulo": "Desarticulan red criminal en sindicato FADECHI en el Biobío",
+   "resumen": "Operativo de Fiscalía del Biobío y PDI dejó 23 detenidos en seis comunas por una red criminal en el sindicato FADECHI que desviaba fondos y portaba armas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-pdi-sindicato-los-mimeros-foto-isidoro.JPG-e1797297977341.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T08:36:00.533Z",
+   "visto": "2026-12-15T08:36:00.533Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/15/enap-dragado-san-vicente-impacto-pesca-artesanal.html",
    "titulo": "Dragado de Enap en San Vicente: reparos de ciencia y pesca",
    "resumen": "Científicos de la UdeC y pescadores artesanales advierten riesgos ambientales por el proyecto de dragado de Enap en San Vicente, en evaluación en el SEA.",
@@ -1027,20 +1041,6 @@
    "cats": [
     "regional",
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/megaoperativo-en-seis-comunas-desarticula-banda-criminal-infiltrada-en-un-sindicato-hay-23-detenidos.html",
-   "titulo": "Desarticulan red criminal en sindicato FADECHI en el Biobío",
-   "resumen": "Operativo de Fiscalía del Biobío y PDI dejó 23 detenidos en seis comunas por una red criminal en el sindicato FADECHI que desviaba fondos y portaba armas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-pdi-sindicato-los-mimeros-foto-isidoro.JPG-e1797297977341.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T08:36:00.533Z",
-   "visto": "2026-12-15T08:36:00.533Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
