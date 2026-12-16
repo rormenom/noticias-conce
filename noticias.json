@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T10:40:22.753Z",
+ "generado": "2026-12-16T10:50:22.117Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
-    "leidas": 60,
+    "enlaces": 159,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 10,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/16/quilaco-cumple-266-anos-con-la-vivienda-y-los-servicios-basicos-como-desafios-pendientes",
+   "titulo": "Quilaco cumple 266 años con la vivienda y los servicios básicos como desafíos pendientes",
+   "resumen": "La comuna precordillerana de Quilaco, en la provincia de Bío Bío, cumplió 266 años de su creación con una serie de actividades sociales y con una agenda clara. Sus autoridades, encabezadas por el alcalde Pablo Urrutia, apuntaron a cubrir el déficit…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/PLAZA-QUILACO.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-16T10:50:22.117Z",
+   "visto": "2026-12-16T10:50:22.117Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/16/ampliacion-de-la-costanera-a-chiguayante-no-abriria-este-ano-pese-a-superar-el-80-de-avance",
    "titulo": "Ampliación de la Costanera a Chiguayante no abriría este año pese a superar el 80% de avance",
@@ -1534,20 +1548,6 @@
    "visto": "2026-12-14T19:00:29.235Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/14/megaoperativo-en-el-biobio-23-detenidos-deja-investigacion-contra-sindicato-de-trabajadores-mineros/",
-   "titulo": "Megaoperativo en el Biobío: 23 detenidos deja investigación contra sindicato de trabajadores mineros",
-   "resumen": "Los procedimientos encabezados por la Fiscalía Supraterritorial y la PDI se desarrollaron en Concepción, Coronel, Lota, Arauco y San Pedro de la Paz. La investigación apunta a presuntos delitos de asociación criminal, lavado de activos y otras infracciones.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/detenidos-fedachi-pdi-2026-768x432.jpeg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-14T18:56:40.000Z",
-   "visto": "2026-12-14T20:50:20.376Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
