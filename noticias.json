@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T08:40:29.069Z",
+ "generado": "2026-12-16T08:50:23.461Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 4,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 11,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/16/cronica-boris-chamorro-arresto-domiciliario-fiscalia-apelacion.html",
+   "titulo": "Arresto domiciliario para Chamorro y un nuevo frente judicial: Fiscalía insistirá en prisión preventiva",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Boris-Chamorro-alcalde-de-Coronel-e1797384389553.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T08:40:29.069Z",
+   "visto": "2026-12-16T08:40:29.069Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/estadio-de-gaete-deterioro-e-inseguridad-marcan-el-presente-de-recinto-deportivo-ubicado-en-talcahuano.html",
    "titulo": "Estadio de Gaete: deterioro e inseguridad marcan el presente de recinto deportivo ubicado en Talcahuano",
@@ -93,20 +107,6 @@
    "cats": [
     "regional",
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/16/cronica-boris-chamorro-arresto-domiciliario-fiscalia-apelacion.html",
-   "titulo": "Arresto domiciliario para Chamorro y un nuevo frente judicial: Fiscalía insistirá en prisión preventiva",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Boris-Chamorro-alcalde-de-Coronel-e1797384389553.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T08:40:29.069Z",
-   "visto": "2026-12-16T08:40:29.069Z",
-   "cats": [
-    "politica"
    ],
    "local": true
   },
