@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T09:30:27.351Z",
+ "generado": "2026-12-16T09:40:25.995Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,55 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 13,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/16/martina-siebert-cierra-el-ano-con-doble-festejo-en-torneo-de-dallas.html",
+   "titulo": "Martina Siebert cierra el año con doble festejo en torneo de Dallas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/martina-siebert.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T09:40:25.995Z",
+   "visto": "2026-12-16T09:40:25.995Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/16/liga-desarrollo-definira-campeon-en-la-casa-del-deporte-con-basquet-udec-como-favorito.html",
+   "titulo": "Liga Desarrollo definirá campeón en la Casa del Deporte con Básquet UdeC como favorito",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/sebastian-pereira.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T09:40:25.995Z",
+   "visto": "2026-12-16T09:40:25.995Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/16/zaracho-entre-la-tormenta-guarani-y-la-ilusion-de-ascender-con-sus-leonas.html",
+   "titulo": "Zaracho: entre la tormenta guaraní y la ilusión de ascender con sus leonas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2023/05/pag-23-Antonio-Zaracho-foto-carolina.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T09:40:25.995Z",
+   "visto": "2026-12-16T09:40:25.995Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/16/delegacion-de-la-provincia-de-bio-bio-sigue-sin-titular-cargo-podria-quedar-en-manos-de-un-seremi",
    "titulo": "Delegación de la Provincia de Bío Bío sigue sin titular: cargo podría quedar en manos de un seremi",
@@ -2210,21 +2252,6 @@
    "visto": "2026-12-11T10:40:21.035Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/11/solo-una-empresa-postulo-para-producir-el-festival-rec-en-concepcion-entre-2027-y-2029",
-   "titulo": "Sólo una empresa postuló para producir el Festival Rec en Concepción entre 2027 y 2029",
-   "resumen": "Sólo una empresa presentó una propuesta para adjudicarse las ediciones 2027, 2028 y 2029 del Festival Rec, que se realiza en Concepción. Se trata de POW Marketing, cuya oferta supera los 3.300 millones de pesos. El plazo para que las productoras de eventos…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/08/festival-rec-concepcion.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-11T09:40:21.230Z",
-   "visto": "2026-12-11T09:40:21.230Z",
-   "cats": [
-    "regional",
-    "cultura"
    ],
    "local": true
   }
