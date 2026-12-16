@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-16T22:40:25.706Z",
+ "generado": "2026-12-16T23:00:28.160Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -35,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 56,
+    "leidas": 54,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +75,55 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 11,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/segunda-division-motorizada-cuartel-general-concepcion.html",
+   "titulo": "II División Motorizada instala cuartel general en Concepción",
+   "resumen": "Bajo el mando del general Cristián Cerda, la II División Motorizada del Ejército estableció su cuartel general en Concepción en exdependencias del COT.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Con-jurisdicci%C3%B3n-entre-Coquimbo-y-Biob%C3%ADo-II-Divisi%C3%B3n-Motorizada-inicia-operaciones-desde-Concepci%C3%B3n-e1797461897523.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T23:00:28.160Z",
+   "visto": "2026-12-16T23:00:28.160Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/16/familia-de-cristobal-miranda-anuncia-demanda-civil-contra-imputados-encubridores-y-padres-por-crimen",
+   "titulo": "Familia de Cristóbal Miranda demandará a imputados, presuntos encubridores y padres por el crimen",
+   "resumen": "La familia de Cristóbal Miranda, quien falleció después de recibir una brutal golpiza durante una fiesta de Año Nuevo en Talcahuano, en la región del Bío Bío, anunció que emprenderá una nueva acción judicial, ahora por la vía civil, para reclamar…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/crimen-cristobal-miranda-familia-demanda-civil-indemnizacion.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-16T23:00:28.160Z",
+   "visto": "2026-12-16T23:00:28.160Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/16/sifup-denuncia-graves-incumplimientos-universidad-de-concepcion-con-su-plantel",
+   "titulo": "El Sifup denuncia graves incumplimientos de Universidad de Concepción con sus jugadores",
+   "resumen": "Universidad de Concepción, que finalizó en el último lugar de la Liga de Primera 2026 y perdió la categoría, deberá jugar en “Primera B”. Ahora, el club enfrenta problemas fuera del campo. El Sindicato de Futbolistas Profesionales (Sifup) acusó al equipo…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/sifup-denuncia-graves-incumplimientos-universidad-de-concepcion-con-su-plantel.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-16T23:00:28.160Z",
+   "visto": "2026-12-16T23:00:28.160Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/16/sifup-denuncia-graves-incumplimientos-universidad-de-concepcion-con-su-plantel.shtml",
    "titulo": "’Campanil’ bajo la lupa: Sifup acusa graves incumplimientos de Universidad de Concepción con plantel",
@@ -1546,34 +1589,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-15T16:10:23.106Z",
    "visto": "2026-12-15T16:10:23.106Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/15/linea-las-galaxias-suma-nuevo-recorrido-con-buses-electricos-entre-chiguayante-y-concepcion",
-   "titulo": "Línea Las Galaxias suma nuevo recorrido con buses eléctricos entre Chiguayante y Concepción",
-   "resumen": "A partir de este miércoles comenzará a operar un nuevo servicio de transporte público de la línea Las Galaxias, el cual conectará el sector de Valle La Piedra, en la comuna de Chiguayante, con el sector de San Guillermo, en Concepción. La iniciativa busca…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/MONOS-GALAXIAS-2-e1797348928173.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-15T15:50:20.413Z",
-   "visto": "2026-12-15T15:50:20.413Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/15/inscribete-invitan-a-conocer-patrimonio-udec-con-recorridos-a-pie-y-en-carro-electronico-este-sabado.html",
-   "titulo": "¡Inscríbete!: invitan a conocer patrimonio UdeC con recorridos a pie y en carro electrónico este sábado",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/01/pag-8-campus-UdeC-carolina-e1767388429687.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-15T15:40:27.257Z",
-   "visto": "2026-12-15T15:40:27.257Z",
    "cats": [
     "regional"
    ],
