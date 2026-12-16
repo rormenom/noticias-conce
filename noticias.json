@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T15:20:29.510Z",
+ "generado": "2026-12-16T15:30:29.178Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
+    "enlaces": 57,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 161,
+    "enlaces": 159,
     "leidas": 62,
     "errores": 0,
     "robots": 0
@@ -1199,12 +1199,12 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/nuevos-recorridos-las-galaxias-concepcion-chiguayante.html",
-   "titulo": "Conectando Chiguayante y Concepción: ponen en marcha nuevos recorridos de micros Las Galaxias",
+   "url": "https://www.tvu.cl/prensa/2026/12/15/inscribete-invitan-a-conocer-patrimonio-udec-con-recorridos-a-pie-y-en-carro-electronico-este-sabado.html",
+   "titulo": "¡Inscríbete!: invitan a conocer patrimonio UdeC con recorridos a pie y en carro electrónico este sábado",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-15-at-12.18.10-PM.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
+   "imagen": "https://assets.tvu.cl/2026/01/pag-8-campus-UdeC-carolina-e1767388429687.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
    "fecha": "2026-12-15T15:40:27.257Z",
    "visto": "2026-12-15T15:40:27.257Z",
    "cats": [
@@ -1213,12 +1213,12 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/15/inscribete-invitan-a-conocer-patrimonio-udec-con-recorridos-a-pie-y-en-carro-electronico-este-sabado.html",
-   "titulo": "¡Inscríbete!: invitan a conocer patrimonio UdeC con recorridos a pie y en carro electrónico este sábado",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/nuevos-recorridos-las-galaxias-concepcion-chiguayante.html",
+   "titulo": "Conectando Chiguayante y Concepción: ponen en marcha nuevos recorridos de micros Las Galaxias",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/01/pag-8-campus-UdeC-carolina-e1767388429687.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-15-at-12.18.10-PM.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-15T15:40:27.257Z",
    "visto": "2026-12-15T15:40:27.257Z",
    "cats": [
