@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T11:00:35.628Z",
+ "generado": "2026-12-16T11:10:21.660Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 59,
+    "enlaces": 159,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 11,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/16/investigacion-abre-discusion-sobre-sanciones-en-el-futbol-amateur.html",
+   "titulo": "Investigación abre discusión sobre sanciones en el fútbol amateur",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-17-dobo-pdi-foto-isdoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T11:10:21.660Z",
+   "visto": "2026-12-16T11:10:21.660Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/16/dragon-rojo-operativo-en-cinco-regiones-deja-17-detenidos-por-red-que-exportaba-cobre-robado-a-china",
+   "titulo": "Operación Dragón Rojo: 17 detenidos en cinco regiones por exportar cobre robado a China",
+   "resumen": "La denominada operación Dragón Rojo registra hasta el momento 17 personas detenidas y cerca de 200 toneladas de cobre incautadas. El procedimiento, liderado por la Fiscalía Regional del Bío Bío y la Policía de Investigaciones (PDI), permitió desarticular una…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/ahora-c9.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-16T11:10:21.660Z",
+   "visto": "2026-12-16T11:10:21.660Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/16/quilaco-cumple-266-anos-con-la-vivienda-y-los-servicios-basicos-como-desafios-pendientes",
    "titulo": "Quilaco cumple 266 años con la vivienda y los servicios básicos como desafíos pendientes",
@@ -1243,20 +1271,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/15/federacion-de-canotaje-queremos-volver-a-san-pedro-con-otro-nacional.html",
-   "titulo": "Nacional de Canotaje brilló en Laguna Chica de San Pedro",
-   "resumen": "Con nueve clubes de todo Chile, el Nacional de Canotaje de Velocidad cerró el año en la Laguna Chica de San Pedro de la Paz con positivo balance.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-foto-secundaria-canotaje-canotaje-en-Laja-foto-municipalidad-de-Laja-e1797298121101.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T08:36:00.533Z",
-   "visto": "2026-12-15T08:36:00.533Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/15/biobio-proyecto-salida-voluntaria-migrantes-irregulares.html",
    "titulo": "Salida voluntaria de migrantes: alcances y cifras del Biobío",
    "resumen": "Conoce cómo funciona el proyecto de salida voluntaria para migrantes irregulares, las cifras de población extranjera en el Biobío y las reacciones políticas.",
@@ -1296,6 +1310,20 @@
    "cats": [
     "regional",
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/15/federacion-de-canotaje-queremos-volver-a-san-pedro-con-otro-nacional.html",
+   "titulo": "Nacional de Canotaje brilló en Laguna Chica de San Pedro",
+   "resumen": "Con nueve clubes de todo Chile, el Nacional de Canotaje de Velocidad cerró el año en la Laguna Chica de San Pedro de la Paz con positivo balance.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-foto-secundaria-canotaje-canotaje-en-Laja-foto-municipalidad-de-Laja-e1797298121101.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T08:36:00.533Z",
+   "visto": "2026-12-15T08:36:00.533Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -1490,20 +1518,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-14T20:38:58.000Z",
    "visto": "2026-12-14T20:40:22.166Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/micro-las-bahias-dulces-boletos-navidad.html",
-   "titulo": "Un viaje navideño: conductor de microbus Las Bahías entrega dulces y boletos personalizados por fiestas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-48.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T20:20:22.164Z",
-   "visto": "2026-12-14T20:20:22.164Z",
    "cats": [
     "regional"
    ],
@@ -1895,20 +1909,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/12/homenaje-a-paradeportistas-del-biobio-que-destacaron-en-juegos-de-la-araucania.html",
-   "titulo": "Homenaje a paradeportistas del Biobío que destacaron en Juegos de la Araucanía",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Desayuno-deportistas-Para-Araucan%C3%ADa.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/12/estudiantes-artes-visuales-udec-presentan-afectos-corpografias-san-pedro-de-la-paz.html",
    "titulo": "Estudiantes de Artes Visuales UdeC presentan “Afectos – Corpografías” en San Pedro de la Paz",
    "resumen": "A través de la gráfica, escultura e instalación, las propuestas exploran el cuerpo, la memoria y los vínculos humanos en una exposición que integra el ciclo “FICCIONES”. Muestra que se da en el marco de una alianza entre la casa de estudios superiores y la…",
@@ -1933,6 +1933,20 @@
    "visto": "2026-12-12T08:40:20.128Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/12/homenaje-a-paradeportistas-del-biobio-que-destacaron-en-juegos-de-la-araucania.html",
+   "titulo": "Homenaje a paradeportistas del Biobío que destacaron en Juegos de la Araucanía",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Desayuno-deportistas-Para-Araucan%C3%ADa.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-12T08:40:20.128Z",
+   "visto": "2026-12-12T08:40:20.128Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
