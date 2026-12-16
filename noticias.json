@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T16:20:23.220Z",
+ "generado": "2026-12-16T16:30:32.076Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 8,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/16/gamuza-el-duo-del-neobolero-que-llega-a-concepcion-dentro-de-su-gira-nacional",
+   "titulo": "Gamuza, el dúo del neobolero que llega a Concepción dentro de su gira nacional",
+   "resumen": "El sábado 19 de diciembre, a las 19:30, el dúo chileno Gamuza subirá al escenario de Casa de Salud, en Brasil 574, Concepción. La cita es parte de su gira nacional 2026/2027. Los músicos Gonzalo Anais y Joaquín Mayer llegan a la ciudad con su cuarta gira…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/hooo.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-16T16:30:32.076Z",
+   "visto": "2026-12-16T16:30:32.076Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/16/leb-u-embarcaciones-sistemas-ais.html",
    "titulo": "42 embarcaciones pesqueras de Lebu incorporan tecnología para evitar colisiones en el mar",
@@ -1470,20 +1484,6 @@
    "titulo": "Un intento de homicidio dio inicio a la investigación que desarticuló una red criminal ligada a un sindicato minero",
    "resumen": "Un intento de homicidio registrado a principios de 2025 en Playa Blanca, dio inicio a la investigación que desarticuló una red criminal que operaba usando el Sindicato Nacional Interempresa de Faeneros de Chile (Fadechi). La víctima es un delincuente conocido…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/municiones.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-15T12:20:31.198Z",
-   "visto": "2026-12-15T12:20:31.198Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/15/revelan-problema-que-salud-que-sufrio-katia-schulten-la-doctora-que-murio-de-vacaciones-en-brasil",
-   "titulo": "Revelan el problema de salud que padecía Katia Schulten, la doctora fallecida durante sus vacaciones en Brasil",
-   "resumen": "En las últimas horas surgieron nuevos detalles sobre el fallecimiento de Katia Schulten, médica penquista que murió mientras disfrutaba de vacaciones en Brasil. De acuerdo con T13, la doctora, de 29 años, se encontraba en Río de Janeiro cuando ella y dos…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/katia-schulten-brasil-1.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-15T12:20:31.198Z",
