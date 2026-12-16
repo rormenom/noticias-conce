@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T15:10:26.687Z",
+ "generado": "2026-12-16T15:20:29.510Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
-    "leidas": 61,
+    "enlaces": 161,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.radioudec.cl/cambiando-pagina-joven-impulsa-una-biblioteca-circulante-en-el-hospital-regional-de-concepcion/",
+   "titulo": "“Cambiando página”: Joven impulsa una biblioteca “circulante” en el Hospital Regional de Concepción",
+   "resumen": "Lorenzo Botero, estudiante de 17 años del colegio Wessex School, […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-11.05.47-AM-768x512.jpeg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-16T15:17:54.000Z",
+   "visto": "2026-12-16T15:20:29.510Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/16/presidente-de-vial-estamos-golpeados-pero-esperanzados.html",
    "titulo": "Presidente de Vial: “Estamos golpeados, pero esperanzados”",
@@ -1445,20 +1459,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-15T10:35:54.000Z",
    "visto": "2026-12-15T10:40:21.771Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/15/revelan-problema-que-salud-que-sufrio-katia-schulten-la-doctora-que-murio-de-vacaciones-en-brasil.shtml",
-   "titulo": "Revelan problema que salud que sufrió Katia Schulten, la doctora que murió de vacaciones en Brasil",
-   "resumen": "Nuevos antecedentes se conocieron durante las últimas horas sobre la muerte de Katia Schulten, médica penquista que perdió la vida...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7053813-katia-schulten-brasil-1.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-15T10:07:04.000Z",
-   "visto": "2026-12-15T10:10:23.362Z",
    "cats": [
     "regional"
    ],
