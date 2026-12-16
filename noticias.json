@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T20:20:21.144Z",
+ "generado": "2026-12-16T20:30:27.871Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 157,
-    "leidas": 57,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 11,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/16/fragata-portuguesa-en-el-biobio-prohiben-el-bano-en-22-sectores-del-borde-costero-de-la-region",
+   "titulo": "Fragata portuguesa en el Biobío: prohíben el baño en 22 sectores del borde costero de la región",
+   "resumen": "La autoridad sanitaria actualizó el listado de playas afectadas por la presencia de la especie, reiterando el llamado a evitar el ingreso al mar. La medida no implica la suspensión de las actividades comerciales ni turísticas. La Seremi de Salud del Biobío…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-16-at-4.12.33-PM-e1797452897485.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-16T20:30:27.871Z",
+   "visto": "2026-12-16T20:30:27.871Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/16/gobierno-destaca-el-potencial-minero-de-proyectos-de-tierras-raras-en-la-region-del-bio-bio.shtml",
    "titulo": "Gobierno destaca el potencial minero de proyectos de tierras raras en la región del Bío Bío",
@@ -1551,20 +1565,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/15/enap-paralizacion-feses-incumplimiento-acuerdos.html",
-   "titulo": "Trabajadores contratistas llegan a un acuerdo con ENAP y finalizan paralización",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-15-at-08.58.02.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T15:00:00.000Z",
-   "visto": "2026-12-16T18:40:25.402Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/15/microcine-molina-cartelera-navidena.html",
    "titulo": "Microcine Molina trae funciones especiales por Navidad: conoce la cartelera",
    "resumen": "",
@@ -2259,20 +2259,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/11/basket-udec-empata-serie-leones-quinto-partido.html",
-   "titulo": "El “Animal” Pereira, serie 2-2 y una salida sin dar la mano al rival",
-   "resumen": "Básquetbol de la UdeC se irá a un quinto partido contra Leones, tras dos días en la Casa del Deporte que dejaron muchísimo. La llave se definirá este domingo en Quilpué, con muchas cuentas que ajustar.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/el-animal-pereira-serie-2-2-y-una-salida-sin-dar-la-mano-al-rival.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-11T20:30:25.177Z",
-   "visto": "2026-12-11T20:30:25.177Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
