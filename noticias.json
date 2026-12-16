@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T04:50:21.111Z",
+ "generado": "2026-12-16T06:50:23.521Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -72,8 +72,8 @@
    "url": "https://www.canal9.cl/",
    "ok": true,
    "diag": {
-    "paginas": 3,
-    "enlaces": 36,
+    "paginas": 2,
+    "enlaces": 24,
     "leidas": 12,
     "errores": 0,
     "robots": 0
@@ -622,10 +622,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/15/trabajadores-de-la-junji-marchan-por-el-centro-de-concepcion-y-generan-desvios-parciales-en-calle-ohiggins",
-   "titulo": "Trabajadores de la Junji marchan por el centro de Concepción y generan desvíos parciales en calle O’Higgins",
-   "resumen": "Una manifestación protagonizada por funcionarios y trabajadores de la Junta Nacional de Jardines Infantiles (Junji) se desarrolla durante la jornada de este martes en pleno centro de Concepción, específicamente a lo largo de avenida Libertador Bernardo…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-15-at-12.58.11-1.jpeg",
+   "url": "https://www.canal9.cl/episodios/2026/12/15/130-jugadores-y-los-turnos-mineros-la-trastienda-del-club-ligado-a-dirigente-de-sindicato-allanado",
+   "titulo": "130 jugadores y los turnos mineros: la trastienda del club ligado a dirigente de sindicato allanado",
+   "resumen": "Con siete categorías, alrededor de 130 futbolistas y una numerosa participación de trabajadores mineros, Real José María F.C comenzaba a abrirse paso en el fútbol amateur del Bío Bío. Según su fundador, era el club más nuevo de la ANFA regional y tenía un…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bbcl-1-24.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-15T16:10:23.106Z",
@@ -636,10 +636,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/15/130-jugadores-y-los-turnos-mineros-la-trastienda-del-club-ligado-a-dirigente-de-sindicato-allanado",
-   "titulo": "130 jugadores y los turnos mineros: la trastienda del club ligado a dirigente de sindicato allanado",
-   "resumen": "Con siete categorías, alrededor de 130 futbolistas y una numerosa participación de trabajadores mineros, Real José María F.C comenzaba a abrirse paso en el fútbol amateur del Bío Bío. Según su fundador, era el club más nuevo de la ANFA regional y tenía un…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bbcl-1-24.jpg",
+   "url": "https://www.canal9.cl/episodios/2026/12/15/trabajadores-de-la-junji-marchan-por-el-centro-de-concepcion-y-generan-desvios-parciales-en-calle-ohiggins",
+   "titulo": "Trabajadores de la Junji marchan por el centro de Concepción y generan desvíos parciales en calle O’Higgins",
+   "resumen": "Una manifestación protagonizada por funcionarios y trabajadores de la Junta Nacional de Jardines Infantiles (Junji) se desarrolla durante la jornada de este martes en pleno centro de Concepción, específicamente a lo largo de avenida Libertador Bernardo…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-15-at-12.58.11-1.jpeg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-15T16:10:23.106Z",
@@ -1016,20 +1016,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/megaoperativo-en-seis-comunas-desarticula-banda-criminal-infiltrada-en-un-sindicato-hay-23-detenidos.html",
-   "titulo": "Desarticulan red criminal en sindicato FADECHI en el Biobío",
-   "resumen": "Operativo de Fiscalía del Biobío y PDI dejó 23 detenidos en seis comunas por una red criminal en el sindicato FADECHI que desviaba fondos y portaba armas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-pdi-sindicato-los-mimeros-foto-isidoro.JPG-e1797297977341.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T08:36:00.533Z",
-   "visto": "2026-12-15T08:36:00.533Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/15/enap-dragado-san-vicente-impacto-pesca-artesanal.html",
    "titulo": "Dragado de Enap en San Vicente: reparos de ciencia y pesca",
    "resumen": "Científicos de la UdeC y pescadores artesanales advierten riesgos ambientales por el proyecto de dragado de Enap en San Vicente, en evaluación en el SEA.",
@@ -1041,6 +1027,20 @@
    "cats": [
     "regional",
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/megaoperativo-en-seis-comunas-desarticula-banda-criminal-infiltrada-en-un-sindicato-hay-23-detenidos.html",
+   "titulo": "Desarticulan red criminal en sindicato FADECHI en el Biobío",
+   "resumen": "Operativo de Fiscalía del Biobío y PDI dejó 23 detenidos en seis comunas por una red criminal en el sindicato FADECHI que desviaba fondos y portaba armas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-pdi-sindicato-los-mimeros-foto-isidoro.JPG-e1797297977341.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T08:36:00.533Z",
+   "visto": "2026-12-15T08:36:00.533Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
