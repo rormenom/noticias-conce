@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T18:00:40.105Z",
+ "generado": "2026-12-16T18:30:32.811Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 62,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 8,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/16/regreso-a-hogwarts-san-pedro-de-la-paz.html",
+   "titulo": "San Pedro de la Paz vivirá Feria “Regreso a Hogwarts” este fin de semana",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-52.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T18:30:32.811Z",
+   "visto": "2026-12-16T18:30:32.811Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/16/mineria-destaca-potencial-biobio-tierras-raras.html",
+   "titulo": "Minería destaca potencial del Biobío para tierras raras",
+   "resumen": "En Expo Biobío 2026, autoridades destacaron las condiciones del Biobío y la zona centro-sur para desarrollar la cadena de valor de tierras raras.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-arcillas-tierras-raras-proyecto-tierras-raras-en-Penco-Fotos-cedidas-por-Aclara_-e1797445246638.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T18:30:32.811Z",
+   "visto": "2026-12-16T18:30:32.811Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/16/charlas-virtuales-udec-becas-carreras-admision-2027.html",
    "titulo": "Charlas virtuales UdeC: becas, carreras y Admisión 2027",
@@ -1505,20 +1533,6 @@
    "visto": "2026-12-15T13:10:21.899Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/15/enap-paralizacion-feses-incumplimiento-acuerdos.html",
-   "titulo": "Trabajadores contratistas de ENAP inician paralización acusando incumplimiento de acuerdos tras negociación marco",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-15-at-08.58.02.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T13:00:32.689Z",
-   "visto": "2026-12-15T13:00:32.689Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
