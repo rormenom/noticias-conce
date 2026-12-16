@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T17:40:22.153Z",
+ "generado": "2026-12-16T17:50:25.506Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 20,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 62,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,35 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/16/charlas-virtuales-udec-becas-carreras-admision-2027.html",
+   "titulo": "¿Dudas sobre la UdeC? Resuelve tus consultas y explora nuestras carreras con nuestras charlas virtuales",
+   "resumen": "Revisa las charlas virtuales de la UdeC para la Admisión 2027 sobre las 13 becas internas, 28 vías de ingreso especial, carreras y fechas de postulación.",
+   "imagen": "https://assets.tvu.cl/2026/12/UdeC-Archivo-e1797443080614.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-16T17:50:25.506Z",
+   "visto": "2026-12-16T17:50:25.506Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/16/charlas-virtuales-udec-becas-carreras-admision-2027.html",
+   "titulo": "Charlas virtuales UdeC: becas, carreras y Admisión 2027",
+   "resumen": "Revisa las charlas virtuales de la UdeC para la Admisión 2027 sobre las 13 becas internas, 28 vías de ingreso especial, carreras y fechas de postulación.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Vida-diaria-en-la-UdeC-2025-9-e1797443072937.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T17:50:25.506Z",
+   "visto": "2026-12-16T17:50:25.506Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/16/festival-mujeres-musicas-conectara-escenas-independientes-chile-uruguay.html",
    "titulo": "Festival de Mujeres Músicas conectará las escenas independientes de Chile y Uruguay en Concepción",
@@ -1494,20 +1523,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/15/homicidio-frustrado-origino-indagacion-que-hizo-caer-a-red-criminal-que-utilizaba-sindicato-minero",
-   "titulo": "Un intento de homicidio dio inicio a la investigación que desarticuló una red criminal ligada a un sindicato minero",
-   "resumen": "Un intento de homicidio registrado a principios de 2025 en Playa Blanca, dio inicio a la investigación que desarticuló una red criminal que operaba usando el Sindicato Nacional Interempresa de Faeneros de Chile (Fadechi). La víctima es un delincuente conocido…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/municiones.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-15T12:20:31.198Z",
-   "visto": "2026-12-15T12:20:31.198Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.elconquistadorconcepcion.cl/2026/12/15/biobio-vive-la-navidad-al-ritmo-de-conciertos-coros-y-espectaculos-gratuitos/",
    "titulo": "Biobío vive la Navidad al ritmo de conciertos, coros y espectáculos gratuitos",
    "resumen": "La música será una de las grandes protagonistas de las celebraciones navideñas en la Región del Biobío. Durante los próximos días, distintas comunas de la zona ofrecerán conciertos, presentaciones corales y espectáculos familiares, con alternativas que…",
@@ -2229,21 +2244,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-11T18:50:22.394Z",
    "visto": "2026-12-11T18:50:22.394Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/11/corte-penquista-rebaja-cautelar-a-core-imputado-por-violacion-quedo-con-arresto-domiciliario-total.shtml",
-   "titulo": "Corte penquista rebaja cautelar a core imputado por violación: quedó con arresto domiciliario total",
-   "resumen": "Tras cinco meses en prisión preventiva, el consejero regional Alan Bastías abandonó la cárcel para continuar en arresto domiciliario total...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7050702-core-acusado-violacion.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-11T17:48:00.000Z",
-   "visto": "2026-12-11T17:50:21.283Z",
    "cats": [
     "regional",
     "politica"
