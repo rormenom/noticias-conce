@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T20:50:19.128Z",
+ "generado": "2026-12-16T21:00:38.235Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 4,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
+    "enlaces": 157,
     "leidas": 55,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 11,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/16/gobierno-destaca-el-potencial-minero-de-proyectos-de-tierras-raras-en-la-region-del-bio-bio",
+   "titulo": "Gobierno resalta las oportunidades mineras de los proyectos de tierras raras en el Bío Bío",
+   "resumen": "El subsecretario de Minería, Álvaro González, resaltó el potencial del Bío Bío en el sector de las tierras raras. En la jornada inaugural de ExpoBiobío 2026, habló sobre las oportunidades que se abren para la minería regional y las perspectivas de esta…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/gobierno-destaca-el-potencial-minero-de-proyectos-de-tierras-raras-en-la-region-del-bio-bio-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-16T21:00:38.235Z",
+   "visto": "2026-12-16T21:00:38.235Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/quinto-reporte-regional-humedales-biobio-2027.html",
    "titulo": "Convocan a aportar datos para Reporte de Humedales Biobío",
@@ -1551,20 +1566,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/15/hospital-tardo-7-dias-en-drenar-absceso-y-hombre-murio-de-shock-septico-familia-recibira-80-millones",
-   "titulo": "La demora de una semana en drenar un absceso precedió la muerte de un hombre; su familia recibirá $80 millones",
-   "resumen": "El Servicio de Salud Talcahuano tendrá que indemnizar con un total de $80 millones a la hija y la nieta de un hombre que murió en marzo de 2020. El fallecimiento ocurrió después de que el Hospital Las Higueras tardara varios días en practicarle el drenaje…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-10-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-15T15:10:22.529Z",
-   "visto": "2026-12-15T15:10:22.529Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/15/microcine-molina-cartelera-navidena.html",
    "titulo": "Microcine Molina trae funciones especiales por Navidad: conoce la cartelera",
    "resumen": "",
@@ -2244,21 +2245,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/11/arrau-descarta-que-gobierno-tenga-planes-para-eliminar-estado-de-excepcion-en-macrozona-sur.shtml",
-   "titulo": "Arrau descarta que Gobierno tenga planes para eliminar Estado de Excepción en Macrozona Sur",
-   "resumen": "El ministro de Seguridad Pública, Martín Arrau, descartó este viernes que el Ejecutivo contemple un plan para desescalar o poner...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7051016-arrau-descarta-que-gobierno-tenga-planes-para-eliminar-estado-de-excepcion-en-macrozona-sur.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-11T20:52:06.000Z",
-   "visto": "2026-12-11T21:00:29.583Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
