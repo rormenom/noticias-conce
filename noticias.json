@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T17:00:50.892Z",
+ "generado": "2026-12-16T17:10:22.246Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 62,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/16/festival-mujeres-musicas-conectara-escenas-independientes-chile-uruguay.html",
+   "titulo": "Festival de Mujeres Músicas conectará las escenas independientes de Chile y Uruguay en Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/FIMM-2026-foto-Flor-Castelar.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T17:10:22.246Z",
+   "visto": "2026-12-16T17:10:22.246Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/16/gamuza-el-duo-del-neobolero-que-llega-a-concepcion-dentro-de-su-gira-nacional",
    "titulo": "Gamuza, el dúo del neobolero que llega a Concepción dentro de su gira nacional",
