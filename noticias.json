@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T18:50:20.904Z",
+ "generado": "2026-12-16T19:30:40.134Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -47,7 +47,7 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 20,
+    "enlaces": 19,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 157,
-    "leidas": 60,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 9,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/16/corte-de-agua-en-chiguayante-conoce-los-sectores-afectados-y-horarios-de-reposicion-del-servicio",
+   "titulo": "Corte de agua en Chiguayante: conoce los sectores afectados y horarios de reposición del servicio",
+   "resumen": "Essbio informó que durante la noche de este miércoles 16 de diciembre realizará un corte extraordinario del suministro de agua potable en seis sectores de Chiguayante, debido a trabajos asociados a un socavamiento registrado en el sector Lonco. La…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/comunas-corte-agua.jpg__1440x2000_q70_subsampling-2.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-16T19:30:40.134Z",
+   "visto": "2026-12-16T19:30:40.134Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/16/rau-falta-recursos-posible-salida-gobierno.html",
    "titulo": "“Criticar es gratis y gobernar es costoso”: Rau por falta de recursos frente a su posible salida del Gobierno",
@@ -1517,20 +1531,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-15T15:00:00.000Z",
    "visto": "2026-12-16T18:40:25.402Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/15/recortes-apr-biobio-2027.html",
-   "titulo": "Alerta en APR del Biobío por recorte a estudios en 2027",
-   "resumen": "El Presupuesto 2027 reduce en 61,8% los fondos para estudios de Servicios Sanitarios Rurales, generando alerta entre los 196 sistemas APR del Biobío.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-zona-rural-agua-potable-foto-isidoro.JPG-e1797298052810.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T15:00:00.000Z",
-   "visto": "2026-12-16T14:50:27.953Z",
    "cats": [
     "regional"
    ],
