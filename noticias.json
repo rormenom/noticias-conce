@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T01:50:21.702Z",
+ "generado": "2026-12-16T04:20:25.029Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 4,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 54,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/16/alcalde-de-coronel-tilda-de-injustas-acusaciones-por-embotelladora-llacolen-alude-a-leonidas-romero.shtml",
+   "titulo": "Alcalde de Coronel tilda de \"injustas\" acusaciones por Embotelladora Llacolén: alude a Leonidas Romero",
+   "resumen": "El alcalde de Coronel, Boris Chamorro, reaccionó al arresto domiciliario total decretado por la justicia en el llamado Caso Embotelladora...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7055308-a-1-archiv-por-alcalde-de-coronel-tilda-de-_injustas_-acusaciones-por-embotelladora-llacolen_-alude-a-leonidas-romero.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-16T04:11:50.000Z",
+   "visto": "2026-12-16T04:20:25.029Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/15/atropello-de-nino-obliga-a-suspender-caravana-navidena-de-este-martes-en-san-pedro-de-la-paz.shtml",
    "titulo": "Atropello de niño obliga a suspender caravana navideña de este martes en San Pedro de la Paz",
@@ -1490,20 +1505,6 @@
    "visto": "2026-12-14T17:20:22.191Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/14/udec-via-ingreso-especial-traslado.html",
-   "titulo": "Continúa tu carrera en la UdeC y descubre la vía de ingreso especial “Traslado desde Universidades Chilenas”",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/campus-udec-aerea.jpeg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-14T17:20:22.191Z",
-   "visto": "2026-12-14T17:20:22.191Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
