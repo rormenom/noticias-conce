@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T15:30:29.178Z",
+ "generado": "2026-12-16T15:40:21.380Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 33,
+    "enlaces": 32,
     "leidas": 8,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.radioudec.cl/restriccion-de-acceso-a-playas-desde-dichato-a-lebu-que-es-la-fragata-portuguesa/",
+   "titulo": "Restricción de acceso a playas desde Dichato a Lebu: ¿Qué es la “fragata portuguesa”?",
+   "resumen": "La detección de nuevos ejemplares de fragata portuguesa (Physalia physalis) […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/physalia-physalia-768x452.jpg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-16T15:35:00.000Z",
+   "visto": "2026-12-16T15:40:21.380Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/cambiando-pagina-joven-impulsa-una-biblioteca-circulante-en-el-hospital-regional-de-concepcion/",
    "titulo": "“Cambiando página”: Joven impulsa una biblioteca “circulante” en el Hospital Regional de Concepción",
@@ -1445,20 +1459,6 @@
    "fuenteId": "radioudec",
    "fecha": "2026-12-15T11:00:24.000Z",
    "visto": "2026-12-15T11:00:33.978Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/15/caso-embotelladora-llacolen-cde-pide-prision-preventiva-para-boris-chamorro-y-defensas-se-oponen.shtml",
-   "titulo": "Caso Embotelladora Llacolén: CDE pide prisión preventiva para Boris Chamorro y defensas se oponen",
-   "resumen": "Con la entrega de los argumentos de las defensas concluyó la segunda jornada en la audiencia por las cautelares contra...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7053862-boris-chamorro.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-15T10:35:54.000Z",
-   "visto": "2026-12-15T10:40:21.771Z",
    "cats": [
     "regional"
    ],
