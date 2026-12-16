@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T13:40:27.478Z",
+ "generado": "2026-12-16T13:50:24.078Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 7,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/16/detienen-a-tres-sujetos-tras-intentar-robar-camion-repartidor-en-concepcion-huyeron-por-techos-en-cerro-chepe",
+   "titulo": "Detienen a tres sujetos tras intentar robar camión repartidor en Concepción: huyeron por techos en Cerro Chepe",
+   "resumen": "Tres hombres fueron detenidos por personal de Carabineros luego de intimidar al conductor y al acompañante de un camión repartidor de la empresa Blue Express con el objetivo de sustraer la carga, hecho ocurrido durante la jornada de este martes en la comuna…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/blue-express-furgo-720x375-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-16T13:50:24.078Z",
+   "visto": "2026-12-16T13:50:24.078Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/senado-aprueba-reforma-al-sistema-de-admision-escolar-y-respalda-merito-academico.html",
    "titulo": "Senado aprueba reforma al Sistema de Admisión Escolar y respalda mérito académico",
@@ -989,10 +1003,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/15/trabajadores-de-la-junji-marchan-por-el-centro-de-concepcion-y-generan-desvios-parciales-en-calle-ohiggins",
-   "titulo": "Trabajadores de la Junji marchan por el centro de Concepción y generan desvíos parciales en calle O’Higgins",
-   "resumen": "Una manifestación protagonizada por funcionarios y trabajadores de la Junta Nacional de Jardines Infantiles (Junji) se desarrolla durante la jornada de este martes en pleno centro de Concepción, específicamente a lo largo de avenida Libertador Bernardo…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-15-at-12.58.11-1.jpeg",
+   "url": "https://www.canal9.cl/episodios/2026/12/15/130-jugadores-y-los-turnos-mineros-la-trastienda-del-club-ligado-a-dirigente-de-sindicato-allanado",
+   "titulo": "130 jugadores y los turnos mineros: la trastienda del club ligado a dirigente de sindicato allanado",
+   "resumen": "Con siete categorías, alrededor de 130 futbolistas y una numerosa participación de trabajadores mineros, Real José María F.C comenzaba a abrirse paso en el fútbol amateur del Bío Bío. Según su fundador, era el club más nuevo de la ANFA regional y tenía un…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bbcl-1-24.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-15T16:10:23.106Z",
@@ -1003,10 +1017,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/15/130-jugadores-y-los-turnos-mineros-la-trastienda-del-club-ligado-a-dirigente-de-sindicato-allanado",
-   "titulo": "130 jugadores y los turnos mineros: la trastienda del club ligado a dirigente de sindicato allanado",
-   "resumen": "Con siete categorías, alrededor de 130 futbolistas y una numerosa participación de trabajadores mineros, Real José María F.C comenzaba a abrirse paso en el fútbol amateur del Bío Bío. Según su fundador, era el club más nuevo de la ANFA regional y tenía un…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bbcl-1-24.jpg",
+   "url": "https://www.canal9.cl/episodios/2026/12/15/trabajadores-de-la-junji-marchan-por-el-centro-de-concepcion-y-generan-desvios-parciales-en-calle-ohiggins",
+   "titulo": "Trabajadores de la Junji marchan por el centro de Concepción y generan desvíos parciales en calle O’Higgins",
+   "resumen": "Una manifestación protagonizada por funcionarios y trabajadores de la Junta Nacional de Jardines Infantiles (Junji) se desarrolla durante la jornada de este martes en pleno centro de Concepción, específicamente a lo largo de avenida Libertador Bernardo…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-15-at-12.58.11-1.jpeg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-15T16:10:23.106Z",
@@ -1510,20 +1524,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/estudiantes-del-biobio-celebraron-campana-impulso-lector-en-el-parque-ecuador-de-concepcion.html",
-   "titulo": "Estudiantes del Biobío celebraron campaña “Impulso Lector” en el Parque Ecuador de Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Estudiantes-del-Biob%C3%ADo-celebraron-el-Impulso-Lector-con-lecturas-en-el-Parque-Ecuador-de-Concepci%C3%B3n.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T22:00:28.966Z",
-   "visto": "2026-12-14T22:00:28.966Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.radioudec.cl/la-furia-del-libro-de-verano-presenta-mas-de-120-actividades-gratuitas-para-celebrar-el-tiempo-de-leer/",
    "titulo": "La Furia del Libro de Verano presenta más de 120 actividades gratuitas para celebrar “el tiempo de leer”",
    "resumen": "La Furia del Libro de Verano 2026 reunirá a más […]",
@@ -1923,10 +1923,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/12/estudiantes-artes-visuales-udec-presentan-afectos-corpografias-san-pedro-de-la-paz.html",
-   "titulo": "Estudiantes de Artes Visuales UdeC presentan “Afectos – Corpografías” en San Pedro de la Paz",
-   "resumen": "A través de la gráfica, escultura e instalación, las propuestas exploran el cuerpo, la memoria y los vínculos humanos en una exposición que integra el ciclo “FICCIONES”. Muestra que se da en el marco de una alianza entre la casa de estudios superiores y la…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Corporaci%C3%B3n-Cultural-de-San-Pedro-de-la-Paz.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/12/el-nido-cerrara-primera-gira-por-chile-con-concierto-hoy-templo-crapula.html",
+   "titulo": "El Nido cerrará su primera gira por Chile con concierto hoy en Templo Crápula",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-El-Nido.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-12T08:40:20.128Z",
@@ -1937,10 +1937,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/12/el-nido-cerrara-primera-gira-por-chile-con-concierto-hoy-templo-crapula.html",
-   "titulo": "El Nido cerrará su primera gira por Chile con concierto hoy en Templo Crápula",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-El-Nido.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/12/estudiantes-artes-visuales-udec-presentan-afectos-corpografias-san-pedro-de-la-paz.html",
+   "titulo": "Estudiantes de Artes Visuales UdeC presentan “Afectos – Corpografías” en San Pedro de la Paz",
+   "resumen": "A través de la gráfica, escultura e instalación, las propuestas exploran el cuerpo, la memoria y los vínculos humanos en una exposición que integra el ciclo “FICCIONES”. Muestra que se da en el marco de una alianza entre la casa de estudios superiores y la…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Corporaci%C3%B3n-Cultural-de-San-Pedro-de-la-Paz.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-12T08:40:20.128Z",
