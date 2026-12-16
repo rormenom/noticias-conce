@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T18:30:32.811Z",
+ "generado": "2026-12-16T18:40:25.402Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 2,
+    "enlaces": 58,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 59,
+    "enlaces": 158,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -82,16 +82,44 @@
  ],
  "items": [
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/16/regreso-a-hogwarts-san-pedro-de-la-paz.html",
-   "titulo": "San Pedro de la Paz vivirá Feria “Regreso a Hogwarts” este fin de semana",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/sernameg-prepara-querella-acoso-sexual-concepcion.html",
+   "titulo": "SernamEG prepara querella por acoso sexual contra funcionario municipal de Concepción",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-52.png",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/08/Municipalidad-de-Concepci%C3%B3n-e1787095360499.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T18:30:32.811Z",
-   "visto": "2026-12-16T18:30:32.811Z",
+   "fecha": "2026-12-16T18:40:25.402Z",
+   "visto": "2026-12-16T18:40:25.402Z",
    "cats": [
-    "cultura"
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/16/rau-falta-recursos-posible-salida-gobierno.html",
+   "titulo": "“Criticar es gratis y gobernar es costoso”: Rau por falta de recursos frente a su posible salida del Gobierno",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/tomas-rau.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T18:40:25.402Z",
+   "visto": "2026-12-16T18:40:25.402Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/16/tras-18-meses-cerrada-y-con-obras-pendientes-al-fin-se-abrio-la-plaza-peru-de-concepcion.shtml",
+   "titulo": "Tras 18 meses cerrada y con obras pendientes...al fin se abrió la Plaza Perú de Concepción",
+   "resumen": "Con un 95% de avance se abrió -por fin- la Plaza Perú de Concepción, región del Bío Bío, mientras que...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7056123-plaza-peru.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-16T18:33:40.000Z",
+   "visto": "2026-12-16T18:40:25.402Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -106,6 +134,20 @@
    "visto": "2026-12-16T18:30:32.811Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/16/regreso-a-hogwarts-san-pedro-de-la-paz.html",
+   "titulo": "San Pedro de la Paz vivirá Feria “Regreso a Hogwarts” este fin de semana",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-52.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T18:30:32.811Z",
+   "visto": "2026-12-16T18:30:32.811Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
@@ -1481,42 +1523,14 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/15/hospital-tardo-7-dias-en-drenar-absceso-y-hombre-murio-de-shock-septico-familia-recibira-80-millones.shtml",
-   "titulo": "Hospital tardó 7 días en drenar absceso y hombre murió de shock séptico: familia recibirá $80 millones",
-   "resumen": "El Servicio de Salud Talcahuano deberá pagar una indemnización total de $80 millones a la hija y nieta de un...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7054231-foto-contexto-nota-bbcl-10-1.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-15T14:41:33.000Z",
-   "visto": "2026-12-15T14:50:22.548Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/15/cursos-gratuitos-sence-biobio.html",
-   "titulo": "SENCE: conoce los cursos gratuitos disponibles para la región del Biobío",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/15/enap-paralizacion-feses-incumplimiento-acuerdos.html",
+   "titulo": "Trabajadores contratistas llegan a un acuerdo con ENAP y finalizan paralización",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/04/pag-12-trabajo-de-panderia-privados-de-libertad-carcel-el-manzano-foto-carolina-copia.jpg-e1776910707227.jpeg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-15-at-08.58.02.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T14:10:23.039Z",
-   "visto": "2026-12-15T14:10:23.039Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/15/funcionaria-municipal-de-concepcion-relata-acoso-mientras-yo-estaba-sentada-en-mi-puesto-de-trabajo-el-rozaba-su-cuerpo-con-el-mio",
-   "titulo": "Funcionaria municipal de Concepción relata acoso: \"Mientras yo estaba sentada en mi puesto de trabajo, él rozaba su cuerpo con el mío\"",
-   "resumen": "Diversas reacciones se han generado al interior de la Municipalidad de Concepción luego de que un trabajador de la Dirección de Tránsito, identificado como Solercio Cortés Segovia, fuera detenido el viernes en su lugar de trabajo y formalizado el sábado por…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/municipalidad-concepcion-paro.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-15T14:10:23.039Z",
-   "visto": "2026-12-15T14:10:23.039Z",
+   "fecha": "2026-12-15T15:00:00.000Z",
+   "visto": "2026-12-16T18:40:25.402Z",
    "cats": [
     "regional"
    ],
