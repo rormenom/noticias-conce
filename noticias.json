@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T10:00:34.088Z",
+ "generado": "2026-12-16T10:20:26.281Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
+    "enlaces": 158,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/16/penco-inicia-nueva-etapa-de-reconstruccion-esta-semana-comienzan-demoliciones-en-vipla-y-geochile",
+   "titulo": "Penco comienza esta semana la demolición de estructuras en Vipla y Geochile como parte de su reconstrucción",
+   "resumen": "Las autoridades confirmaron que entre jueves y viernes empezarán las demoliciones en los sectores Vipla y Geochile de Penco, en la región del Bío Bío. Ambos lugares quedaron casi completamente destruidos por los incendios forestales de enero. El comienzo de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bbcl-85.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-16T10:20:26.281Z",
+   "visto": "2026-12-16T10:20:26.281Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/16/penco-inicia-nueva-etapa-de-reconstruccion-esta-semana-comienzan-demoliciones-en-vipla-y-geochile.shtml",
    "titulo": "Penco inicia nueva etapa de reconstrucción: esta semana comienzan demoliciones en Vipla y Geochile",
@@ -1549,20 +1563,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/14/educacion-inicial-convoca-a-paro-y-movilizacion-nacional-para-este-martes.html",
-   "titulo": "Educación inicial convoca a paro y movilización nacional para este martes",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ni%C3%B1os-parvulo.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T18:30:26.821Z",
-   "visto": "2026-12-14T18:30:26.821Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
