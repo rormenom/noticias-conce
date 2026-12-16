@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T01:00:27.835Z",
+ "generado": "2026-12-16T01:50:21.702Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 2,
+    "enlaces": 57,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 56,
+    "enlaces": 156,
+    "leidas": 54,
     "errores": 0,
     "robots": 0
    }
@@ -663,12 +663,12 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/15/inscribete-invitan-a-conocer-patrimonio-udec-con-recorridos-a-pie-y-en-carro-electronico-este-sabado.html",
-   "titulo": "¡Inscríbete!: invitan a conocer patrimonio UdeC con recorridos a pie y en carro electrónico este sábado",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/inscribete-udec-invita-a-conocer-su-patrimonio-con-recorridos-a-pie-y-en-carro-electronico-este-sabado.html",
+   "titulo": "¡Inscríbete!: UdeC invita a conocer su patrimonio con recorridos a pie y en carro electrónico este sábado",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/01/pag-8-campus-UdeC-carolina-e1767388429687.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/campanilB-e1711564064918.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-15T15:40:27.257Z",
    "visto": "2026-12-15T15:40:27.257Z",
    "cats": [
@@ -677,12 +677,12 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/inscribete-udec-invita-a-conocer-su-patrimonio-con-recorridos-a-pie-y-en-carro-electronico-este-sabado.html",
-   "titulo": "¡Inscríbete!: UdeC invita a conocer su patrimonio con recorridos a pie y en carro electrónico este sábado",
+   "url": "https://www.tvu.cl/prensa/2026/12/15/inscribete-invitan-a-conocer-patrimonio-udec-con-recorridos-a-pie-y-en-carro-electronico-este-sabado.html",
+   "titulo": "¡Inscríbete!: invitan a conocer patrimonio UdeC con recorridos a pie y en carro electrónico este sábado",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/campanilB-e1711564064918.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
+   "imagen": "https://assets.tvu.cl/2026/01/pag-8-campus-UdeC-carolina-e1767388429687.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
    "fecha": "2026-12-15T15:40:27.257Z",
    "visto": "2026-12-15T15:40:27.257Z",
    "cats": [
@@ -1058,20 +1058,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/15/recortes-apr-biobio-2027.html",
-   "titulo": "Alerta en APR del Biobío por recorte a estudios en 2027",
-   "resumen": "El Presupuesto 2027 reduce en 61,8% los fondos para estudios de Servicios Sanitarios Rurales, generando alerta entre los 196 sistemas APR del Biobío.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-zona-rural-agua-potable-foto-isidoro.JPG-e1797298052810.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T08:36:00.533Z",
-   "visto": "2026-12-15T08:36:00.533Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/15/federacion-de-canotaje-queremos-volver-a-san-pedro-con-otro-nacional.html",
    "titulo": "Nacional de Canotaje brilló en Laguna Chica de San Pedro",
    "resumen": "Con nueve clubes de todo Chile, el Nacional de Canotaje de Velocidad cerró el año en la Laguna Chica de San Pedro de la Paz con positivo balance.",
@@ -1082,6 +1068,20 @@
    "visto": "2026-12-15T08:36:00.533Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/15/recortes-apr-biobio-2027.html",
+   "titulo": "Alerta en APR del Biobío por recorte a estudios en 2027",
+   "resumen": "El Presupuesto 2027 reduce en 61,8% los fondos para estudios de Servicios Sanitarios Rurales, generando alerta entre los 196 sistemas APR del Biobío.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-zona-rural-agua-potable-foto-isidoro.JPG-e1797298052810.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T08:36:00.533Z",
+   "visto": "2026-12-15T08:36:00.533Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1807,10 +1807,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/12/el-nido-cerrara-primera-gira-por-chile-con-concierto-hoy-templo-crapula.html",
-   "titulo": "El Nido cerrará su primera gira por Chile con concierto hoy en Templo Crápula",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-El-Nido.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/12/estudiantes-artes-visuales-udec-presentan-afectos-corpografias-san-pedro-de-la-paz.html",
+   "titulo": "Estudiantes de Artes Visuales UdeC presentan “Afectos – Corpografías” en San Pedro de la Paz",
+   "resumen": "A través de la gráfica, escultura e instalación, las propuestas exploran el cuerpo, la memoria y los vínculos humanos en una exposición que integra el ciclo “FICCIONES”. Muestra que se da en el marco de una alianza entre la casa de estudios superiores y la…",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Corporaci%C3%B3n-Cultural-de-San-Pedro-de-la-Paz.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-12T08:40:20.128Z",
@@ -1821,10 +1821,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/12/estudiantes-artes-visuales-udec-presentan-afectos-corpografias-san-pedro-de-la-paz.html",
-   "titulo": "Estudiantes de Artes Visuales UdeC presentan “Afectos – Corpografías” en San Pedro de la Paz",
-   "resumen": "A través de la gráfica, escultura e instalación, las propuestas exploran el cuerpo, la memoria y los vínculos humanos en una exposición que integra el ciclo “FICCIONES”. Muestra que se da en el marco de una alianza entre la casa de estudios superiores y la…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Corporaci%C3%B3n-Cultural-de-San-Pedro-de-la-Paz.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/12/el-nido-cerrara-primera-gira-por-chile-con-concierto-hoy-templo-crapula.html",
+   "titulo": "El Nido cerrará su primera gira por Chile con concierto hoy en Templo Crápula",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-El-Nido.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-12T08:40:20.128Z",
