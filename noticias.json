@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T22:10:20.601Z",
+ "generado": "2026-12-16T22:30:26.089Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 56,
+    "enlaces": 156,
+    "leidas": 55,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/16/crustasur-tome-avance-cuota-crustaceos-el-nino.html",
+   "titulo": "Pesquera de Tomé logra 84% de cuota pese a El Niño",
+   "resumen": "Pese a 68 días sin pesca por El Niño, Crustasur reportó 4.153 toneladas capturadas desde Tomé y proyecta completar su cuota de crustáceos el 23 de diciembre.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/crustasur-tome-avance-cuota-crustaceos-el-nino-1-e1797460115868.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T22:30:26.089Z",
+   "visto": "2026-12-16T22:30:26.089Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/16/familia-de-cristobal-miranda-anuncia-demanda-civil-contra-imputados-encubridores-y-padres-por-crimen.shtml",
+   "titulo": "Familia de Cristóbal Miranda anuncia demanda civil contra imputados, encubridores y padres por crimen",
+   "resumen": "La familia de Cristóbal Miranda, el joven que murió tras ser brutalmente golpeado en una fiesta de Año Nuevo en...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7056492-crimen-cristobal-miranda-familia-demanda-civil-indemnizacion.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-16T22:23:38.000Z",
+   "visto": "2026-12-16T22:30:26.089Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/reconstruccion-puente-piedra-lisa-curanilahue-nacimiento.html",
    "titulo": "Reconstruyen puente Piedra Lisa entre Curanilahue y Nacimiento",
@@ -1530,34 +1558,6 @@
    "imagen": "https://assets.tvu.cl/2026/01/pag-8-campus-UdeC-carolina-e1767388429687.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
-   "fecha": "2026-12-15T15:40:27.257Z",
-   "visto": "2026-12-15T15:40:27.257Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/nuevos-recorridos-las-galaxias-concepcion-chiguayante.html",
-   "titulo": "Conectando Chiguayante y Concepción: ponen en marcha nuevos recorridos de micros Las Galaxias",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-15-at-12.18.10-PM.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T15:40:27.257Z",
-   "visto": "2026-12-15T15:40:27.257Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/inscribete-udec-invita-a-conocer-su-patrimonio-con-recorridos-a-pie-y-en-carro-electronico-este-sabado.html",
-   "titulo": "¡Inscríbete!: UdeC invita a conocer su patrimonio con recorridos a pie y en carro electrónico este sábado",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/campanilB-e1711564064918.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-15T15:40:27.257Z",
    "visto": "2026-12-15T15:40:27.257Z",
    "cats": [
