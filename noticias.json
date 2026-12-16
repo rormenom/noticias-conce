@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T11:10:21.660Z",
+ "generado": "2026-12-16T11:40:21.231Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 60,
+    "enlaces": 157,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 9,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/dragon-rojo-17-detenidos-robo-cobre.html",
+   "titulo": "Incluye diligencias en Biobío: operación “Dragón Rojo” lleva 17 detenidos por robo de cobre y exportación a China",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/08/pag-8-pdi-foto-pdi-contexto.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T11:40:21.231Z",
+   "visto": "2026-12-16T11:40:21.231Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/16/investigacion-abre-discusion-sobre-sanciones-en-el-futbol-amateur.html",
    "titulo": "Investigación abre discusión sobre sanciones en el fútbol amateur",
@@ -294,21 +308,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/estadio-de-gaete-deterioro-e-inseguridad-marcan-el-presente-de-recinto-deportivo-ubicado-en-talcahuano.html",
-   "titulo": "Estadio de Gaete: deterioro e inseguridad marcan el presente de recinto deportivo ubicado en Talcahuano",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-foto-princiapal-estadio-gaete-foto-isidoro-e1797384498178.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T08:40:29.069Z",
-   "visto": "2026-12-16T08:40:29.069Z",
-   "cats": [
-    "regional",
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/16/con-canciones-de-ayer-y-hoy-inti-illimani-regresa-a-concepcion-clasicos-nuevo-disco-caminos.html",
    "titulo": "Con canciones de ayer y hoy: Inti-Illimani regresa a Concepción para presentar sus clásicos y el nuevo disco “Caminos”",
    "resumen": "",
@@ -333,6 +332,21 @@
    "visto": "2026-12-16T08:40:29.069Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/estadio-de-gaete-deterioro-e-inseguridad-marcan-el-presente-de-recinto-deportivo-ubicado-en-talcahuano.html",
+   "titulo": "Estadio de Gaete: deterioro e inseguridad marcan el presente de recinto deportivo ubicado en Talcahuano",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-foto-princiapal-estadio-gaete-foto-isidoro-e1797384498178.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T08:40:29.069Z",
+   "visto": "2026-12-16T08:40:29.069Z",
+   "cats": [
+    "regional",
+    "deportes"
    ],
    "local": true
   },
@@ -933,12 +947,12 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/inscribete-udec-invita-a-conocer-su-patrimonio-con-recorridos-a-pie-y-en-carro-electronico-este-sabado.html",
-   "titulo": "¡Inscríbete!: UdeC invita a conocer su patrimonio con recorridos a pie y en carro electrónico este sábado",
+   "url": "https://www.tvu.cl/prensa/2026/12/15/inscribete-invitan-a-conocer-patrimonio-udec-con-recorridos-a-pie-y-en-carro-electronico-este-sabado.html",
+   "titulo": "¡Inscríbete!: invitan a conocer patrimonio UdeC con recorridos a pie y en carro electrónico este sábado",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/campanilB-e1711564064918.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
+   "imagen": "https://assets.tvu.cl/2026/01/pag-8-campus-UdeC-carolina-e1767388429687.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
    "fecha": "2026-12-15T15:40:27.257Z",
    "visto": "2026-12-15T15:40:27.257Z",
    "cats": [
@@ -947,12 +961,12 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/15/inscribete-invitan-a-conocer-patrimonio-udec-con-recorridos-a-pie-y-en-carro-electronico-este-sabado.html",
-   "titulo": "¡Inscríbete!: invitan a conocer patrimonio UdeC con recorridos a pie y en carro electrónico este sábado",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/inscribete-udec-invita-a-conocer-su-patrimonio-con-recorridos-a-pie-y-en-carro-electronico-este-sabado.html",
+   "titulo": "¡Inscríbete!: UdeC invita a conocer su patrimonio con recorridos a pie y en carro electrónico este sábado",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/01/pag-8-campus-UdeC-carolina-e1767388429687.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/campanilB-e1711564064918.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-15T15:40:27.257Z",
    "visto": "2026-12-15T15:40:27.257Z",
    "cats": [
@@ -1503,20 +1517,6 @@
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-14T20:40:22.166Z",
-   "visto": "2026-12-14T20:40:22.166Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/14/un-cohete-vehiculos-y-millones-incautados-las-claves-de-como-operaba-la-red-que-uso-sindicato-minero.shtml",
-   "titulo": "Un cohete, vehículos y millones incautados: las claves de cómo operaba la red que usó sindicato minero",
-   "resumen": "La incautación de armas de fuego, cargadores y material de alto poder de fuego, además de 10 vehículos y...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7053370-un-cohete-vehiculos-y-millones-incautados_-las-claves-de-como-operaba-la-red-que-uso-sindicato-minero.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-14T20:38:58.000Z",
    "visto": "2026-12-14T20:40:22.166Z",
    "cats": [
     "regional"
