@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T09:50:26.482Z",
+ "generado": "2026-12-16T10:00:34.088Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 157,
-    "leidas": 57,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/16/penco-inicia-nueva-etapa-de-reconstruccion-esta-semana-comienzan-demoliciones-en-vipla-y-geochile.shtml",
+   "titulo": "Penco inicia nueva etapa de reconstrucción: esta semana comienzan demoliciones en Vipla y Geochile",
+   "resumen": "Entre jueves y viernes comenzarán las demoliciones de los sectores Vipla y Geochile en Penco, en la ...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7055346-bbcl-85.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-16T09:56:08.000Z",
+   "visto": "2026-12-16T10:00:34.088Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/16/liga-desarrollo-definira-campeon-en-la-casa-del-deporte-con-basquet-udec-como-favorito.html",
    "titulo": "Liga Desarrollo definirá campeón en la Casa del Deporte con Básquet UdeC como favorito",
@@ -1547,20 +1561,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-14T18:30:26.821Z",
    "visto": "2026-12-14T18:30:26.821Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/14/comercio-regional-sigue-bajo-presion-solo-crecio-valparaiso",
-   "titulo": "El comercio regional permanece presionado y Valparaíso fue la única zona que registró crecimiento",
-   "resumen": "Las ventas presenciales del comercio minorista regional siguen sin afianzar una recuperación en 2026 y registraron cifras negativas en octubre, de acuerdo con el índice mensual preparado por la Cámara Nacional de Comercio, Servicios y Turismo de Chile (CNC).…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/comercio-regional-sigue-bajo-y-presento-resultados-negativos_-caen-ventas-de-artefactos-electricos.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-14T18:20:29.384Z",
-   "visto": "2026-12-14T18:20:29.384Z",
    "cats": [
     "regional"
    ],
