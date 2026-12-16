@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T15:00:39.546Z",
+ "generado": "2026-12-16T15:10:26.687Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 60,
+    "enlaces": 160,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,28 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 34,
-    "leidas": 9,
+    "enlaces": 33,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/16/presidente-de-vial-estamos-golpeados-pero-esperanzados.html",
+   "titulo": "Presidente de Vial: “Estamos golpeados, pero esperanzados”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-51.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T15:10:26.687Z",
+   "visto": "2026-12-16T15:10:26.687Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/16/senador-saavedra-ife-cesantes-inconstitucional.html",
    "titulo": "Gastón Saavedra califica de inconstitucional el IFE para cesantes impulsado por el FA y el PC",
