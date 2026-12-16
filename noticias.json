@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T19:30:40.134Z",
+ "generado": "2026-12-16T20:00:29.119Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
-    "leidas": 1,
+    "enlaces": 57,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 57,
+    "enlaces": 156,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 12,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/16/partido-cristiano-error-diputadas-ife-cesantes.html",
+   "titulo": "Partido Cristiano admite error de Muñoz y Concha tras respaldar el IFE para cesantes",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/partido-cristiano-error-francesca-munoz-sara-concha-ife-cesantes-camara-diputados.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T20:00:29.119Z",
+   "visto": "2026-12-16T20:00:29.119Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/16/corte-de-agua-en-chiguayante-conoce-los-sectores-afectados-y-horarios-de-reposicion-del-servicio",
    "titulo": "Corte de agua en Chiguayante: conoce los sectores afectados y horarios de reposición del servicio",
@@ -378,12 +392,12 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/congreso-biobio-activo-convoco-a-actores-educativos-para-preparar-antesala-de-ley-de-los-60-minutos-de-actividad-fisica.html",
-   "titulo": "Congreso Biobío Activo convocó a actores educativos para preparar antesala de Ley de los 60 minutos de actividad física",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/IMG_6541.JPG-e1797431440117.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
+   "url": "https://www.canal9.cl/episodios/2026/12/16/coronel-confirman-cierre-temporal-de-playa-blanca-por-presencia-de-fragata-portuguesa",
+   "titulo": "Coronel: confirman cierre temporal de Playa Blanca por presencia de fragata portuguesa",
+   "resumen": "El cierre temporal de Playa Blanca, en la comuna de Coronel, fue confirmado tras detectarse la presencia de fragata portuguesa (Physalia physalis), hidrozoo marino nocivo para la salud humana. De acuerdo con los antecedentes recabados, la Seremi de Salud del…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/fragata-portuguesa.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
    "fecha": "2026-12-16T14:40:27.996Z",
    "visto": "2026-12-16T14:40:27.996Z",
    "cats": [
@@ -392,12 +406,12 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/16/coronel-confirman-cierre-temporal-de-playa-blanca-por-presencia-de-fragata-portuguesa",
-   "titulo": "Coronel: confirman cierre temporal de Playa Blanca por presencia de fragata portuguesa",
-   "resumen": "El cierre temporal de Playa Blanca, en la comuna de Coronel, fue confirmado tras detectarse la presencia de fragata portuguesa (Physalia physalis), hidrozoo marino nocivo para la salud humana. De acuerdo con los antecedentes recabados, la Seremi de Salud del…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/fragata-portuguesa.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/congreso-biobio-activo-convoco-a-actores-educativos-para-preparar-antesala-de-ley-de-los-60-minutos-de-actividad-fisica.html",
+   "titulo": "Congreso Biobío Activo convocó a actores educativos para preparar antesala de Ley de los 60 minutos de actividad física",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/IMG_6541.JPG-e1797431440117.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-16T14:40:27.996Z",
    "visto": "2026-12-16T14:40:27.996Z",
    "cats": [
@@ -2245,21 +2259,6 @@
    "visto": "2026-12-11T20:30:25.177Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/ministro-de-vivienda-en-biobio-compromisos-del-gobierno-se-mantienen-para-las-proximas-semanas/",
-   "titulo": "Ministro de Vivienda en Biobío: Compromisos del Gobierno se mantienen para “las próximas semanas”",
-   "resumen": "Este viernes, el recién asumido ministro de Vivienda y Urbanismo, […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/ministro-minvu-penco-768x512.jpeg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-11T19:56:29.000Z",
-   "visto": "2026-12-11T20:00:39.265Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
