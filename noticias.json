@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T13:00:38.304Z",
+ "generado": "2026-12-16T13:10:22.267Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/casino-clandestino-clausurado-en-talcahuano.html",
+   "titulo": "Talcahuano: intentaron reabrir casino clandestino solo un día después de su clausura",
+   "resumen": "En Talcahuano, detuvieron a dos personas por poner en funcionamiento un casino clausurado recientemente.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/HZnnC2BXYAAtALq.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T13:10:22.267Z",
+   "visto": "2026-12-16T13:10:22.267Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/16/duro-portazo-a-vial-anfa-le-nego-participacion-en-el-campeonato-2027.html",
    "titulo": "Duro portazo a Vial: Anfa le negó participación en el campeonato 2027",
@@ -1524,20 +1538,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/14/fatal-atropello-de-adulta-mayor-en-talcahuano-mujer-fue-a-comprar-pan-y-la-impacto-un-furgon-escolar",
-   "titulo": "Adulta mayor muere atropellada por un furgón escolar cuando iba a comprar pan en Talcahuano",
-   "resumen": "Una mujer adulta mayor falleció la tarde de este lunes luego de ser atropellada por un furgón escolar que transportaba niños, en la población Libertad de Talcahuano. El accidente fatal ocurrió en el pasaje Tenquehuen. Según antecedentes recopilados por Bío…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/mortal-atropello-adulta-mayor-talcahuano.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-14T21:20:20.586Z",
-   "visto": "2026-12-14T21:20:20.586Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/14/campanil-challenge-robotica-concepcion.html",
    "titulo": "Campanil Challenge reunió a 55 equipos en competencias de robótica en Concepción",
    "resumen": "",
@@ -2220,21 +2220,6 @@
    "visto": "2026-12-11T13:30:33.872Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/11/contulmo-ministro-arrau-encabeza-reunion-en-macrozona-sur-tras-visitar-a-familia-grollmus",
-   "titulo": "Contulmo: ministro Arrau encabeza reunión en Macrozona Sur tras visitar a familia Grollmus",
-   "resumen": "El secretario de Estado, Martín Arrau, sostuvo un encuentro temprano con Cristian Grollmus en el predio atacado en 2022, instancia donde la víctima valoró la baja en los atentados y pidió mantener el Estado de Excepción. El ministro de Seguridad Pública,…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/arrau-descarta-operaciones-militares-en-chile-por-escudo-de-las-americas-22se-respeta-la-soberania22.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-11T13:10:21.210Z",
-   "visto": "2026-12-11T13:10:21.210Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
