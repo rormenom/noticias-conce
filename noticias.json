@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T12:50:22.964Z",
+ "generado": "2026-12-16T13:00:38.304Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 63,
+    "enlaces": 155,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 6,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
@@ -336,20 +336,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/16/con-canciones-de-ayer-y-hoy-inti-illimani-regresa-a-concepcion-clasicos-nuevo-disco-caminos.html",
-   "titulo": "Con canciones de ayer y hoy: Inti-Illimani regresa a Concepción para presentar sus clásicos y el nuevo disco “Caminos”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Principal-cedida-e1797384638849.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T08:40:29.069Z",
-   "visto": "2026-12-16T08:40:29.069Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/16/cronica-boris-chamorro-arresto-domiciliario-fiscalia-apelacion.html",
    "titulo": "Arresto domiciliario para Chamorro y un nuevo frente judicial: Fiscalía insistirá en prisión preventiva",
    "resumen": "",
@@ -360,6 +346,20 @@
    "visto": "2026-12-16T08:40:29.069Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/16/con-canciones-de-ayer-y-hoy-inti-illimani-regresa-a-concepcion-clasicos-nuevo-disco-caminos.html",
+   "titulo": "Con canciones de ayer y hoy: Inti-Illimani regresa a Concepción para presentar sus clásicos y el nuevo disco “Caminos”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Principal-cedida-e1797384638849.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T08:40:29.069Z",
+   "visto": "2026-12-16T08:40:29.069Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
