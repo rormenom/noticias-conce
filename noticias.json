@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T20:10:21.436Z",
+ "generado": "2026-12-16T20:20:21.144Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 56,
     "leidas": 2,
     "errores": 0,
     "robots": 0
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
+    "enlaces": 157,
     "leidas": 57,
     "errores": 0,
     "robots": 0
@@ -828,20 +828,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/16/apr-biobio-obras-2027.html",
-   "titulo": "Agua potable rural: DOH explica baja de estudios y proyecta avanzar en obras",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-agua-potable-rural-foto-carolina.jpg-e1797384717930.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T08:40:29.069Z",
-   "visto": "2026-12-16T08:40:29.069Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/estadio-de-gaete-deterioro-e-inseguridad-marcan-el-presente-de-recinto-deportivo-ubicado-en-talcahuano.html",
    "titulo": "Estadio de Gaete: deterioro e inseguridad marcan el presente de recinto deportivo ubicado en Talcahuano",
    "resumen": "",
@@ -853,6 +839,20 @@
    "cats": [
     "regional",
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/16/apr-biobio-obras-2027.html",
+   "titulo": "Agua potable rural: DOH explica baja de estudios y proyecta avanzar en obras",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-agua-potable-rural-foto-carolina.jpg-e1797384717930.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T08:40:29.069Z",
+   "visto": "2026-12-16T08:40:29.069Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1042,10 +1042,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/plaza-peru-reabre-concepcion-obras-mitigacion.html",
-   "titulo": "Plaza Perú reabre en Concepción tras obras de mitigación",
-   "resumen": "Tras el abandono de la contratista, el municipio ejecutó obras de mitigación y reabrió Plaza Perú en Concepción, quedando pendiente un 5% del plan original.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/plaza-peru-reabre-concepcion-obras-mitigacion.png",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/alerta-sanitaria-en-el-litoral-del-biobio-amplian-a-20-las-playas-cerradas-por-presencia-de-fragata-portuguesa.html",
+   "titulo": "Alerta sanitaria en el litoral del Biobío: amplían a 20 las playas cerradas por presencia de fragata portuguesa",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/10/prohiben-bano-playa-maule-coronel-fragata-portuguesa-e1793103902653.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-15T20:20:26.006Z",
@@ -1056,10 +1056,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/alerta-sanitaria-en-el-litoral-del-biobio-amplian-a-20-las-playas-cerradas-por-presencia-de-fragata-portuguesa.html",
-   "titulo": "Alerta sanitaria en el litoral del Biobío: amplían a 20 las playas cerradas por presencia de fragata portuguesa",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/10/prohiben-bano-playa-maule-coronel-fragata-portuguesa-e1793103902653.jpg",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/plaza-peru-reabre-concepcion-obras-mitigacion.html",
+   "titulo": "Plaza Perú reabre en Concepción tras obras de mitigación",
+   "resumen": "Tras el abandono de la contratista, el municipio ejecutó obras de mitigación y reabrió Plaza Perú en Concepción, quedando pendiente un 5% del plan original.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/plaza-peru-reabre-concepcion-obras-mitigacion.png",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-15T20:20:26.006Z",
