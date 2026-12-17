@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T10:10:27.557Z",
+ "generado": "2026-12-17T10:20:21.692Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 57,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 10,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/17/concejo-de-coronel-se-entera-en-plena-sesion-del-arresto-domiciliario-de-su-alcalde",
+   "titulo": "Concejo de Coronel se entera en plena sesión del arresto domiciliario de su alcalde",
+   "resumen": "El alcalde de Coronel, Boris Chamorro, quedó con arresto domiciliario total, medida que también alcanza al ex asesor jurídico del municipio, Cristián Pinto. La resolución es del juez Daniel Ortiz y se enmarca en el llamado caso Embotelladora Llacolén. La…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/boris-chamorro.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-17T10:20:21.692Z",
+   "visto": "2026-12-17T10:20:21.692Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/operacion-dragon-rojo-incautan-mas-de-200-toneladas-de-cobre-robado/",
    "titulo": "Operación Dragón Rojo: incautan más de 200 toneladas de cobre robado",
@@ -1631,20 +1646,6 @@
    "visto": "2026-12-15T19:00:33.739Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/15/taxibus-choca-por-atran-a-camion-grua-en-puente-llacolen-y-provoca-gran-congestion-vehicular.shtml",
-   "titulo": "Taxibús choca por atrás a camión grúa en Puente Llacolén y provoca gran congestión vehicular",
-   "resumen": "Un taxibús chocó por atrás a un camión grúa en el Puente Llacolén, región del Bío Bío, provocando congestión...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7054748-ahora-288.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-15T18:57:02.000Z",
-   "visto": "2026-12-15T19:00:33.739Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
