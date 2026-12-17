@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T21:40:38.483Z",
+ "generado": "2026-12-17T21:50:21.385Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 157,
-    "leidas": 63,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 6,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/17/no-le-dieron-cigarros-los-golpeo-mato-a-adulto-mayor-y-huyo-al-mar-los-detalles-de-crimen-en-lebu",
+   "titulo": "Hombre golpeó y mató a un adulto mayor en Lebu tras negarle cigarrillos y escapó hacia el mar",
+   "resumen": "Después de conocerse el homicidio de un hombre de 71 años en Playa Larga, en Lebu, provincia de Arauco, surgieron nuevos detalles que indican que el ataque habría comenzado cuando la víctima y otra persona se rehusaron a darle cigarrillos a un sujeto que se…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/no-le-dieron-cigarros-los-golpeo-mato-a-adulto-mayor-y-huyo-al-mar_-los-detalles-de-crimen-en-lebu.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-17T21:50:21.385Z",
+   "visto": "2026-12-17T21:50:21.385Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/via-lactea-boletos-pokemon-gran-concepcion.html",
    "titulo": "Vía Láctea estrena boletos de Pokémon en el Gran Concepción",
@@ -1545,20 +1559,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-16T14:36:30.000Z",
    "visto": "2026-12-16T14:40:27.996Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/16/desarrollo-social-llama-a-actualizar-registro-social-de-hogares-ante-nuevos-beneficios/",
-   "titulo": "Desarrollo Social llama a actualizar Registro Social de Hogares ante nuevos beneficios",
-   "resumen": "Un dato desactualizado puede dejar fuera a una familia de un beneficio al que sí tiene derecho. Por eso, la Seremi de Desarrollo Social y Familia del Biobío hizo un llamado urgente a revisar y actualizar la información del hogar.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/mideso-registro-social-hogares-biobio--768x512.jpeg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-16T14:36:17.000Z",
-   "visto": "2026-12-16T23:50:20.187Z",
    "cats": [
     "regional"
    ],
