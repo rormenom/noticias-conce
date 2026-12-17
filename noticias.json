@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T20:50:21.751Z",
+ "generado": "2026-12-17T21:10:24.570Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 62,
+    "enlaces": 158,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 8,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
@@ -305,6 +305,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/17/expo-de-mar-a-cordillera-convertira-la-diagonal-de-concepcion-en-un-gran-escenario-cultural/",
+   "titulo": "Expo De Mar a Cordillera convertirá la Diagonal de Concepción en un gran escenario cultural",
+   "resumen": "Con la participación de 31 agrupaciones y 23 editoriales regionales y stand de cada una de las comunas de la región, la cuarta versión de esta iniciativa ofrecerá una jornada gratuita de música, teatro, danza, circo, artesanía y oficios creativos. La…",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/expo-de-mar-a-cordillera--768x512.jpeg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-17T16:35:33.000Z",
+   "visto": "2026-12-17T21:10:24.570Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
