@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T06:50:23.417Z",
+ "generado": "2026-12-17T08:40:20.851Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 3,
+    "enlaces": 57,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 19,
-    "leidas": 1,
+    "enlaces": 18,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 157,
-    "leidas": 56,
+    "leidas": 52,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,139 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 10,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/17/senado-nudos-reforma-admision-escolar-sae.html",
+   "titulo": "Senado aprueba en general reforma al SAE: votos del Biobío",
+   "resumen": "El Senado aprobó en general la reforma al Sistema de Admisión Escolar (SAE). En el Biobío, Keitel y Van Rysselberghe votaron a favor y Saavedra se abstuvo.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/sala-de-clases-e1797466018929.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T08:40:20.851Z",
+   "visto": "2026-12-17T08:40:20.851Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/17/tierras-raras-santa-juana-biobio.html",
+   "titulo": "Tierras raras en Santa Juana: solicitudes y potencial minero",
+   "resumen": "Santa Juana suma solicitudes de exploración de tierras raras en el Biobío. La Seremi de Minería precisa que aún son trámites y no proyectos aprobados.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-Santa-Juana-foto-Municipalidad-de-Santa-Juana.jpg-e1797465972633.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T08:40:20.851Z",
+   "visto": "2026-12-17T08:40:20.851Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/udec-seminario-reinsercion-social-personas-privadas-libertad.html",
+   "titulo": "Seminario en UdeC aborda reinserción social y seguridad",
+   "resumen": "Especialistas y la ONG Dignidad Entre Rejas analizaron en la UdeC los desafíos de la reinserción social en cárceles y su vínculo con la seguridad.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-reinsercion-social-en-lavanderia-foto-carolina-e1797450868911.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T08:40:20.851Z",
+   "visto": "2026-12-17T08:40:20.851Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/panoramas-culturales-concepcion-17-23-diciembre.html",
+   "titulo": "Panoramas culturales en Concepción del 17 al 23 de diciembre",
+   "resumen": "Revisa los panoramas culturales en el Gran Concepción del 17 al 23 de diciembre: jazz, música en vivo, teatro y el ballet La Cenicienta en Teatro Biobío.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/S%C3%81BADO-1.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T08:40:20.851Z",
+   "visto": "2026-12-17T08:40:20.851Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/fragata-portuguesa-biobio-lagos-rios-alternativas.html",
+   "titulo": "Cierre por fragata portuguesa: lagos y ríos en el Biobío",
+   "resumen": "Ante el cierre preventivo de playas en el Biobío por fragata portuguesa, Sernatur y especialistas recomiendan visitar lagos, ríos y lagunas de la región.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-saltos-del-laja-foto-isidoro.jpg-e1797466378897.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T08:40:20.851Z",
+   "visto": "2026-12-17T08:40:20.851Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/17/resolucion-144-sii-logistica-biobio.html",
+   "titulo": "Resolución 144 del SII: desafíos logísticos en el Biobío",
+   "resumen": "Exportadores, camioneros y firmas tecnológicas del Biobío analizan la Resolución 144 del SII, sus nuevos estándares de trazabilidad y sus riesgos operativos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-puerto-san-vicente-foto-cedida.jpg-e1797466689495.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T08:40:20.851Z",
+   "visto": "2026-12-17T08:40:20.851Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/17/francisco-saravia-udec-liga-desarrollo.html",
+   "titulo": "Francisco Saravia apunta a la Liga Desarrollo con la UdeC",
+   "resumen": "A sus 18 años, Francisco Saravia combinó la selección chilena, la PAES y el básquetbol UdeC. Ahora busca la Liga Desarrollo en Casa del Deporte.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-18-Francisco-Saravia-jugando-por-basket-UdeC-foto-isidoro-e1797470690245.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T08:40:20.851Z",
+   "visto": "2026-12-17T08:40:20.851Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/expo-de-mar-a-cordillera-concepcion.html",
+   "titulo": "Expo De Mar a Cordillera llega a Plaza Perú en Concepción",
+   "resumen": "Este 19 de diciembre la Expo De Mar a Cordillera reunirá a más de 300 expositores en Plaza Perú, Concepción. Actividad gratuita desde las 11:00 horas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Seremi-de-las-Culturas-Biob%C3%ADo-e1797466520133.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T08:40:20.851Z",
+   "visto": "2026-12-17T08:40:20.851Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/coro-juvenil-san-pedro-conciertos-navidenos.html",
+   "titulo": "Conciertos navideños del Coro Juvenil de San Pedro de la Paz",
+   "resumen": "El Coro Juvenil de la Corporación Cultural San Pedro de la Paz cerrará su primer año con tres conciertos navideños en la comuna, Cabrero y Concepción.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Corporaci%C3%B3n-Cultural-de-San-Pedro-e1797466603996.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T08:40:20.851Z",
+   "visto": "2026-12-17T08:40:20.851Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/16/con-arresto-domiciliario-nocturno-quedan-8-imputados-por-sindicato-minero-vinculado-a-red-criminal.shtml",
    "titulo": "Con arresto domiciliario nocturno quedan 8 imputados por sindicato minero vinculado a red criminal",
@@ -953,6 +1079,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/16/zaracho-entre-la-tormenta-guarani-y-la-ilusion-de-ascender-con-sus-leonas.html",
+   "titulo": "Zaracho: entre la tormenta guaraní y la ilusión de ascender con sus leonas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2023/05/pag-23-Antonio-Zaracho-foto-carolina.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T09:40:25.995Z",
+   "visto": "2026-12-16T09:40:25.995Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/16/liga-desarrollo-definira-campeon-en-la-casa-del-deporte-con-basquet-udec-como-favorito.html",
    "titulo": "Liga Desarrollo definirá campeón en la Casa del Deporte con Básquet UdeC como favorito",
    "resumen": "",
@@ -971,20 +1111,6 @@
    "titulo": "Martina Siebert cierra el año con doble festejo en torneo de Dallas",
    "resumen": "",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/martina-siebert.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T09:40:25.995Z",
-   "visto": "2026-12-16T09:40:25.995Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/16/zaracho-entre-la-tormenta-guarani-y-la-ilusion-de-ascender-con-sus-leonas.html",
-   "titulo": "Zaracho: entre la tormenta guaraní y la ilusión de ascender con sus leonas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2023/05/pag-23-Antonio-Zaracho-foto-carolina.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-16T09:40:25.995Z",
@@ -1067,21 +1193,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/estadio-de-gaete-deterioro-e-inseguridad-marcan-el-presente-de-recinto-deportivo-ubicado-en-talcahuano.html",
-   "titulo": "Estadio de Gaete: deterioro e inseguridad marcan el presente de recinto deportivo ubicado en Talcahuano",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-foto-princiapal-estadio-gaete-foto-isidoro-e1797384498178.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T08:40:29.069Z",
-   "visto": "2026-12-16T08:40:29.069Z",
-   "cats": [
-    "regional",
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/16/apr-biobio-obras-2027.html",
    "titulo": "Agua potable rural: DOH explica baja de estudios y proyecta avanzar en obras",
    "resumen": "",
@@ -1106,6 +1217,21 @@
    "visto": "2026-12-16T08:40:29.069Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/estadio-de-gaete-deterioro-e-inseguridad-marcan-el-presente-de-recinto-deportivo-ubicado-en-talcahuano.html",
+   "titulo": "Estadio de Gaete: deterioro e inseguridad marcan el presente de recinto deportivo ubicado en Talcahuano",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-foto-princiapal-estadio-gaete-foto-isidoro-e1797384498178.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T08:40:29.069Z",
+   "visto": "2026-12-16T08:40:29.069Z",
+   "cats": [
+    "regional",
+    "deportes"
    ],
    "local": true
   },
@@ -1523,48 +1649,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/15/rozaba-su-cuerpo-con-el-mio-surge-nuevo-caso-por-acoso-contra-funcionario-municipal-de-concepcion.shtml",
-   "titulo": "\"Rozaba su cuerpo con el mío\": surge nuevo caso por acoso contra funcionario municipal de Concepción",
-   "resumen": "Un día después de conocerse la detención y formulación de cargos por abuso sexual contra Solercio Cortés...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7054658-agenciauno-2.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-15T18:06:40.000Z",
-   "visto": "2026-12-15T18:10:25.777Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/prevencion-incendios-complejo-penitenciario-biobio-el-manzano.html",
-   "titulo": "Previenen incendios en cárcel El Manzano con cortafuegos",
-   "resumen": "CONAF, Gendarmería, Senapred y el proyecto Buena Cabra intervienen 1.5 hectáreas en el Complejo Penitenciario Biobío mediante cortafuegos y pastoreo.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Previenen-incendios-en-c%C3%A1rcel-El-Manzano-con-cortafuegos-2-e1797357066752.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T18:00:32.400Z",
-   "visto": "2026-12-15T18:00:32.400Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/megaproyecto-habitacional-nahuen-antu-los-angeles.html",
-   "titulo": "Megaproyecto habitacional Nahuen Antú avanza en Los Ángeles",
-   "resumen": "Con inversión superior a $42 mil millones y un 11% de avance, el Minvu construye el conjunto Nahuen Antú para 550 familias en Los Ángeles con viviendas inclusivas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/megaproyecto-habitacional-nahuen-antu-los-angeles-e1797355866317.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T17:50:25.279Z",
-   "visto": "2026-12-15T17:50:25.279Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/15/musico-penquista-baketha-reversionada-grandes-hits-bandas-artistas-nacionales-nuevo-album-tu-kumbiero-favorito.html",
    "titulo": "Músico penquista Baketha reversionada grandes hits de bandas y artistas nacionales en su nuevo álbum “Tu kumbiero favorito”",
    "resumen": "",
@@ -1589,20 +1673,6 @@
    "visto": "2026-12-15T17:30:31.172Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/compras-navidad-concepcion-inflacion-desempleo-biobio.html",
-   "titulo": "Compras navideñas en Concepción: cautela y pago al contado",
-   "resumen": "En Concepción, las compras de Navidad 2026 están marcadas por el pago al contado y el rechazo al crédito ante el alza del IPC y el desempleo en el Biobío.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/navidad-y-gastos.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T16:40:29.497Z",
-   "visto": "2026-12-15T16:40:29.497Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -1708,6 +1778,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/15/udec-cuarto-lugar-nacional-infraestructura-sies-2026.html",
+   "titulo": "UdeC lidera infraestructura universitaria fuera de Santiago",
+   "resumen": "La Universidad de Concepción ocupó el cuarto lugar nacional y el primero en regiones en el informe de Infraestructura y Recursos Educacionales 2026 del SIES.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-FOTO-PORTADA-PRINCIPAL-bibliotecas-udec-foto-isidoro-e1797297267817.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T08:36:00.533Z",
+   "visto": "2026-12-15T08:36:00.533Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/15/biobio-proyecto-salida-voluntaria-migrantes-irregulares.html",
    "titulo": "Salida voluntaria de migrantes: alcances y cifras del Biobío",
    "resumen": "Conoce cómo funciona el proyecto de salida voluntaria para migrantes irregulares, las cifras de población extranjera en el Biobío y las reacciones políticas.",
@@ -1732,20 +1816,6 @@
    "visto": "2026-12-15T08:36:00.533Z",
    "cats": [
     "regional",
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/15/udec-cuarto-lugar-nacional-infraestructura-sies-2026.html",
-   "titulo": "UdeC lidera infraestructura universitaria fuera de Santiago",
-   "resumen": "La Universidad de Concepción ocupó el cuarto lugar nacional y el primero en regiones en el informe de Infraestructura y Recursos Educacionales 2026 del SIES.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-FOTO-PORTADA-PRINCIPAL-bibliotecas-udec-foto-isidoro-e1797297267817.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T08:36:00.533Z",
-   "visto": "2026-12-15T08:36:00.533Z",
-   "cats": [
     "tecnologia"
    ],
    "local": true
@@ -2160,90 +2230,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/12/el-nido-cerrara-primera-gira-por-chile-con-concierto-hoy-templo-crapula.html",
-   "titulo": "El Nido cerrará su primera gira por Chile con concierto hoy en Templo Crápula",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-El-Nido.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/12/estudiantes-artes-visuales-udec-presentan-afectos-corpografias-san-pedro-de-la-paz.html",
-   "titulo": "Estudiantes de Artes Visuales UdeC presentan “Afectos – Corpografías” en San Pedro de la Paz",
-   "resumen": "A través de la gráfica, escultura e instalación, las propuestas exploran el cuerpo, la memoria y los vínculos humanos en una exposición que integra el ciclo “FICCIONES”. Muestra que se da en el marco de una alianza entre la casa de estudios superiores y la…",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Corporaci%C3%B3n-Cultural-de-San-Pedro-de-la-Paz.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/12/homenaje-a-paradeportistas-del-biobio-que-destacaron-en-juegos-de-la-araucania.html",
-   "titulo": "Homenaje a paradeportistas del Biobío que destacaron en Juegos de la Araucanía",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Desayuno-deportistas-Para-Araucan%C3%ADa.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/12/reconstruccion-lirquen-vipla-rios-chile-ministro-rolando.html",
-   "titulo": "Reconstrucción en Lirquén: ministro Rolando ratifica plazos para Vipla y Ríos de Chile",
-   "resumen": "En su primera visita al Biobío, el secretario de Estado confirmó que las demoliciones en Vipla y la primera piedra en Ríos de Chile comenzarán el 18 y el 28 de diciembre respectivamente. Para este último, sigue pendiente el decreto de expropiación.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ministro-de-vivienda-gullermo-rolando.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/12/salud-mental-en-alerta-aumenta-la-preocupacion-por-el-futuro-depresion-e-insomnio-en-el-sur.html",
-   "titulo": "Salud mental en alerta: aumenta la preocupación por el futuro, depresión e insomnio en el sur",
-   "resumen": "Recientemente se revelaron los resultados del Termómetro de Salud Mental. evidenciando gran deterioro el último año.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-foto-princiapl-salud-mental-foto-freepik.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/12/escolares-de-concepcion-y-udec-instalan-arbol-liquido-que-mejora-el-aire-en-entornos-urbanos.html",
-   "titulo": "Escolares de Concepción y UdeC instalan árbol líquido que mejora el aire en entornos urbanos",
-   "resumen": "Un fotorreactor basado en microoalgas es la solución tecnológica y ecoamigable desarrollada.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/11-foto-secundaria-%C3%ADrbol-l%C2%A1quido-equipo-foto-cedida.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-12T08:40:20.128Z",
-   "visto": "2026-12-12T08:40:20.128Z",
-   "cats": [
-    "tecnologia"
    ],
    "local": true
   }
