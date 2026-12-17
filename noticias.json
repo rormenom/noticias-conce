@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T17:10:24.855Z",
+ "generado": "2026-12-17T17:20:25.821Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 66,
+    "enlaces": 156,
+    "leidas": 68,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 4,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/17/universidad-del-desarrollo-en-concepcion-incorpora-odontologia-digital-con-impresion-3d-de-piezas-dentales",
+   "titulo": "Universidad del Desarrollo en Concepción incorpora odontología digital con impresión 3D de piezas dentales",
+   "resumen": "La carrera de Odontología de la Universidad del Desarrollo (UDD) en Concepción cuenta con tecnología de punta para la formación de los futuros profesiones del área, con la innovación de la odontología digital, la cual permite reducir considerablemente los…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/udd.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-17T17:20:25.821Z",
+   "visto": "2026-12-17T17:20:25.821Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/17/inacap-premio-al-mejor-pan-de-pascua-del-gran-concepcion",
    "titulo": "Inacap premió al mejor pan de pascua del Gran Concepción",
@@ -1546,20 +1560,6 @@
    "visto": "2026-12-16T11:10:21.660Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/16/dragon-rojo-operativo-en-cinco-regiones-deja-17-detenidos-por-red-que-exportaba-cobre-robado-a-china",
-   "titulo": "Operación Dragón Rojo: 17 detenidos en cinco regiones por exportar cobre robado a China",
-   "resumen": "La denominada operación Dragón Rojo registra hasta el momento 17 personas detenidas y cerca de 200 toneladas de cobre incautadas. El procedimiento, liderado por la Fiscalía Regional del Bío Bío y la Policía de Investigaciones (PDI), permitió desarticular una…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/ahora-c9.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-16T11:10:21.660Z",
-   "visto": "2026-12-16T11:10:21.660Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
