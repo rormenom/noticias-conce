@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T01:10:21.212Z",
+ "generado": "2026-12-17T01:30:23.176Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
+    "enlaces": 158,
     "leidas": 56,
     "errores": 0,
     "robots": 0
@@ -925,10 +925,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/16/martina-siebert-cierra-el-ano-con-doble-festejo-en-torneo-de-dallas.html",
-   "titulo": "Martina Siebert cierra el año con doble festejo en torneo de Dallas",
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/16/liga-desarrollo-definira-campeon-en-la-casa-del-deporte-con-basquet-udec-como-favorito.html",
+   "titulo": "Liga Desarrollo definirá campeón en la Casa del Deporte con Básquet UdeC como favorito",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/martina-siebert.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/sebastian-pereira.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-16T09:40:25.995Z",
@@ -939,10 +939,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/16/liga-desarrollo-definira-campeon-en-la-casa-del-deporte-con-basquet-udec-como-favorito.html",
-   "titulo": "Liga Desarrollo definirá campeón en la Casa del Deporte con Básquet UdeC como favorito",
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/16/martina-siebert-cierra-el-ano-con-doble-festejo-en-torneo-de-dallas.html",
+   "titulo": "Martina Siebert cierra el año con doble festejo en torneo de Dallas",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/sebastian-pereira.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/martina-siebert.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-16T09:40:25.995Z",
@@ -1680,6 +1680,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/15/federacion-de-canotaje-queremos-volver-a-san-pedro-con-otro-nacional.html",
+   "titulo": "Nacional de Canotaje brilló en Laguna Chica de San Pedro",
+   "resumen": "Con nueve clubes de todo Chile, el Nacional de Canotaje de Velocidad cerró el año en la Laguna Chica de San Pedro de la Paz con positivo balance.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-foto-secundaria-canotaje-canotaje-en-Laja-foto-municipalidad-de-Laja-e1797298121101.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T08:36:00.533Z",
+   "visto": "2026-12-15T08:36:00.533Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/15/biobio-proyecto-salida-voluntaria-migrantes-irregulares.html",
    "titulo": "Salida voluntaria de migrantes: alcances y cifras del Biobío",
    "resumen": "Conoce cómo funciona el proyecto de salida voluntaria para migrantes irregulares, las cifras de población extranjera en el Biobío y las reacciones políticas.",
@@ -1705,20 +1719,6 @@
    "cats": [
     "regional",
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/15/federacion-de-canotaje-queremos-volver-a-san-pedro-con-otro-nacional.html",
-   "titulo": "Nacional de Canotaje brilló en Laguna Chica de San Pedro",
-   "resumen": "Con nueve clubes de todo Chile, el Nacional de Canotaje de Velocidad cerró el año en la Laguna Chica de San Pedro de la Paz con positivo balance.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-foto-secundaria-canotaje-canotaje-en-Laja-foto-municipalidad-de-Laja-e1797298121101.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T08:36:00.533Z",
-   "visto": "2026-12-15T08:36:00.533Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   },
