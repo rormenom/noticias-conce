@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T12:40:21.630Z",
+ "generado": "2026-12-17T12:50:23.153Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 56,
+    "enlaces": 156,
+    "leidas": 55,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 10,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/17/doble-incidente-vial-en-el-centro-de-concepcion-genera-congestion-en-avenida-ohiggins",
+   "titulo": "Centro de Concepción: Doble incidente vial genera congestión en Avenida O'Higgins",
+   "resumen": "Una camioneta quedó detenida en la mitad de la calzada en plena Avenida Bernardo O’Higgins, en el centro de Concepción, luego de que presuntamente perdiera una de sus ruedas mientras circulaba por el sector. El incidente ocurrió en el tramo comprendido entre…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-17-at-09.42.09-e1797511404228.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-17T12:50:23.153Z",
+   "visto": "2026-12-17T12:50:23.153Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/17/aguas-servidas-complican-a-vecinos-de-talcamavida-en-hualqui-planta-de-tratamiento-opero-solo-6-meses.shtml",
    "titulo": "Aguas servidas complican a vecinos de Talcamávida en Hualqui: planta de tratamiento operó solo 6 meses",
@@ -214,7 +228,7 @@
   {
    "url": "https://www.radioudec.cl/operacion-dragon-rojo-incautan-mas-de-200-toneladas-de-cobre-robado/",
    "titulo": "Operación Dragón Rojo: incautan más de 200 toneladas de cobre robado",
-   "resumen": "En el Puerto de Lirquén, comuna de Penco, el Delegado […]",
+   "resumen": "En el Puerto de Lirquén, comuna de Penco, el delegado […]",
    "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/086bc586-7c1d-4a79-b4d9-9d5b881d1c96-768x579.jpeg",
    "fuente": "Radio UdeC",
    "fuenteId": "radioudec",
@@ -1632,20 +1646,6 @@
    "visto": "2026-12-15T20:40:23.122Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/alerta-sanitaria-en-el-litoral-del-biobio-amplian-a-20-las-playas-cerradas-por-presencia-de-fragata-portuguesa.html",
-   "titulo": "Alerta sanitaria en el litoral del Biobío: amplían a 20 las playas cerradas por presencia de fragata portuguesa",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/10/prohiben-bano-playa-maule-coronel-fragata-portuguesa-e1793103902653.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T20:20:26.006Z",
-   "visto": "2026-12-15T20:20:26.006Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
