@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T15:40:21.354Z",
+ "generado": "2026-12-17T15:50:26.742Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 63,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 7,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.radioudec.cl/vecinos-de-lirquen-aprueban-curso-de-senapred-en-prevencion-de-riesgos-y-emergencias/",
+   "titulo": "Vecinos de Lirquén aprueban curso de Senapred en prevención de riesgos y emergencias",
+   "resumen": "La identificación de riesgos, la elaboración de planes familiares para […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/FOTOS-Curso-CERT-QMB-Lord-Cochrane-6-768x576.jpg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-17T15:46:34.000Z",
+   "visto": "2026-12-17T15:50:26.742Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/17/red-de-colegios-por-la-calidad-alerta-por-crisis-de-natalidad-y-piden-mantener-recursos-en-educacion",
    "titulo": "Red de Colegios por la Calidad alerta por crisis de natalidad y piden mantener recursos en educación",
@@ -1573,20 +1587,6 @@
    "visto": "2026-12-16T08:40:29.069Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/16/apr-biobio-obras-2027.html",
-   "titulo": "Agua potable rural: DOH explica baja de estudios y proyecta avanzar en obras",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-agua-potable-rural-foto-carolina.jpg-e1797384717930.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T08:40:29.069Z",
-   "visto": "2026-12-16T08:40:29.069Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
