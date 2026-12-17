@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T23:20:25.619Z",
+ "generado": "2026-12-17T23:40:20.976Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 0,
+    "enlaces": 58,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 61,
+    "enlaces": 156,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/clima-concepcion-pronostico-dmc-chubascos-despejado.html",
+   "titulo": "Clima en Concepción: chubascos y pronóstico de la DMC",
+   "resumen": "La DMC pronostica chubascos aislados en Concepción hasta el viernes 18, seguidos de nubosidad parcial y cielos despejados rumbo al jueves 24.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-aerea-de-Concepci%C3%B3n-foto-diario-Concepci%C3%B3n-e1797550585336.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T23:40:20.976Z",
+   "visto": "2026-12-17T23:40:20.976Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/17/presidente-kast-designa-a-francisco-lagos-como-nuevo-delegado-presidencial-provincial-de-bio-bio",
    "titulo": "Kast nombra a Francisco Lagos como delegado presidencial provincial de Bío Bío",
@@ -919,10 +933,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/panoramas-culturales-concepcion-17-23-diciembre.html",
-   "titulo": "Panoramas culturales en Concepción del 17 al 23 de diciembre",
-   "resumen": "Revisa los panoramas culturales en el Gran Concepción del 17 al 23 de diciembre: jazz, música en vivo, teatro y el ballet La Cenicienta en Teatro Biobío.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/S%C3%81BADO-1.png",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/expo-de-mar-a-cordillera-concepcion.html",
+   "titulo": "Expo De Mar a Cordillera llega a Plaza Perú en Concepción",
+   "resumen": "Este 19 de diciembre la Expo De Mar a Cordillera reunirá a más de 300 expositores en Plaza Perú, Concepción. Actividad gratuita desde las 11:00 horas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Seremi-de-las-Culturas-Biob%C3%ADo-e1797466520133.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-17T08:40:20.851Z",
@@ -933,10 +947,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/expo-de-mar-a-cordillera-concepcion.html",
-   "titulo": "Expo De Mar a Cordillera llega a Plaza Perú en Concepción",
-   "resumen": "Este 19 de diciembre la Expo De Mar a Cordillera reunirá a más de 300 expositores en Plaza Perú, Concepción. Actividad gratuita desde las 11:00 horas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Seremi-de-las-Culturas-Biob%C3%ADo-e1797466520133.jpeg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/panoramas-culturales-concepcion-17-23-diciembre.html",
+   "titulo": "Panoramas culturales en Concepción del 17 al 23 de diciembre",
+   "resumen": "Revisa los panoramas culturales en el Gran Concepción del 17 al 23 de diciembre: jazz, música en vivo, teatro y el ballet La Cenicienta en Teatro Biobío.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/S%C3%81BADO-1.png",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-17T08:40:20.851Z",
@@ -1547,20 +1561,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-16T15:00:39.546Z",
    "visto": "2026-12-16T15:00:39.546Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/16/apr-biobio-obras-2027.html",
-   "titulo": "Agua potable rural: DOH explica baja de estudios y proyecta avanzar en obras",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-agua-potable-rural-foto-carolina.jpg-e1797384717930.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T15:00:00.000Z",
-   "visto": "2026-12-17T15:59:34.089Z",
    "cats": [
     "regional"
    ],
