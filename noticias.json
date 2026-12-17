@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T21:50:21.385Z",
+ "generado": "2026-12-17T22:20:25.837Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 0,
+    "enlaces": 57,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
+    "enlaces": 158,
     "leidas": 61,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 9,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/concepcion-lidera-proyectos-subdere-teleferico-caracol.html",
+   "titulo": "Concepción lidera proyectos Subdere y avanza en teleférico",
+   "resumen": "Subdere Biobío confirmó que Concepción es la comuna con más proyectos aprobados del país (17 por sobre $1.900 millones). Municipio pide diseño 2027 para teleférico.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Concepci%C3%B3n-e1797545706304.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T22:20:25.837Z",
+   "visto": "2026-12-17T22:20:25.837Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/17/no-le-dieron-cigarros-los-golpeo-mato-a-adulto-mayor-y-huyo-al-mar-los-detalles-de-crimen-en-lebu",
    "titulo": "Hombre golpeó y mató a un adulto mayor en Lebu tras negarle cigarrillos y escapó hacia el mar",
@@ -903,10 +917,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/expo-de-mar-a-cordillera-concepcion.html",
-   "titulo": "Expo De Mar a Cordillera llega a Plaza Perú en Concepción",
-   "resumen": "Este 19 de diciembre la Expo De Mar a Cordillera reunirá a más de 300 expositores en Plaza Perú, Concepción. Actividad gratuita desde las 11:00 horas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Seremi-de-las-Culturas-Biob%C3%ADo-e1797466520133.jpeg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/panoramas-culturales-concepcion-17-23-diciembre.html",
+   "titulo": "Panoramas culturales en Concepción del 17 al 23 de diciembre",
+   "resumen": "Revisa los panoramas culturales en el Gran Concepción del 17 al 23 de diciembre: jazz, música en vivo, teatro y el ballet La Cenicienta en Teatro Biobío.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/S%C3%81BADO-1.png",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-17T08:40:20.851Z",
@@ -917,10 +931,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/panoramas-culturales-concepcion-17-23-diciembre.html",
-   "titulo": "Panoramas culturales en Concepción del 17 al 23 de diciembre",
-   "resumen": "Revisa los panoramas culturales en el Gran Concepción del 17 al 23 de diciembre: jazz, música en vivo, teatro y el ballet La Cenicienta en Teatro Biobío.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/S%C3%81BADO-1.png",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/expo-de-mar-a-cordillera-concepcion.html",
+   "titulo": "Expo De Mar a Cordillera llega a Plaza Perú en Concepción",
+   "resumen": "Este 19 de diciembre la Expo De Mar a Cordillera reunirá a más de 300 expositores en Plaza Perú, Concepción. Actividad gratuita desde las 11:00 horas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Seremi-de-las-Culturas-Biob%C3%ADo-e1797466520133.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-17T08:40:20.851Z",
@@ -1544,20 +1558,6 @@
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-16T14:40:27.996Z",
-   "visto": "2026-12-16T14:40:27.996Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/16/cierran-playa-blanca-de-coronel-por-presencia-de-fragata-portuguesa.shtml",
-   "titulo": "Cierran Playa Blanca de Coronel por presencia de fragata portuguesa",
-   "resumen": "Playa Blanca, en la comuna de Coronel, fue cerrada temporalmente debido a la presencia de fragata portuguesa, una especie marina...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7055758-foto-contexto-nota-bbcl-20-1.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-16T14:36:30.000Z",
    "visto": "2026-12-16T14:40:27.996Z",
    "cats": [
     "regional"
