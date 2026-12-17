@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T16:40:27.805Z",
+ "generado": "2026-12-17T16:50:22.666Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 32,
+    "enlaces": 31,
     "leidas": 3,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/dias-de-esperanza-el-libro-que-rescata-la-infancia-de-los-70-y-80-con-perspectiva-familiar.html",
+   "titulo": "“Días de esperanza”, el libro que rescata la infancia de los 70 y 80 con perspectiva familiar",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/D%C3%ADas-de-esperanza-el-libro-que-rescata-la-infancia-de-los-70-y-80-con-perspectiva-familiar.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T16:50:22.666Z",
+   "visto": "2026-12-17T16:50:22.666Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/17/sociedad-nacional-agricultura-stegmeier-presidente.html",
    "titulo": "José Miguel Stegmeier asumió la presidencia de la SNA tras elección de Antonio Walker como presidente de la CPC",
@@ -607,20 +621,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/panoramas-culturales-concepcion-17-23-diciembre.html",
-   "titulo": "Panoramas culturales en Concepción del 17 al 23 de diciembre",
-   "resumen": "Revisa los panoramas culturales en el Gran Concepción del 17 al 23 de diciembre: jazz, música en vivo, teatro y el ballet La Cenicienta en Teatro Biobío.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/S%C3%81BADO-1.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-17T08:40:20.851Z",
-   "visto": "2026-12-17T08:40:20.851Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/17/resolucion-144-sii-logistica-biobio.html",
    "titulo": "Resolución 144 del SII: desafíos logísticos en el Biobío",
    "resumen": "Exportadores, camioneros y firmas tecnológicas del Biobío analizan la Resolución 144 del SII, sus nuevos estándares de trazabilidad y sus riesgos operativos.",
@@ -681,6 +681,20 @@
    "titulo": "Conciertos navideños del Coro Juvenil de San Pedro de la Paz",
    "resumen": "El Coro Juvenil de la Corporación Cultural San Pedro de la Paz cerrará su primer año con tres conciertos navideños en la comuna, Cabrero y Concepción.",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Corporaci%C3%B3n-Cultural-de-San-Pedro-e1797466603996.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T08:40:20.851Z",
+   "visto": "2026-12-17T08:40:20.851Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/panoramas-culturales-concepcion-17-23-diciembre.html",
+   "titulo": "Panoramas culturales en Concepción del 17 al 23 de diciembre",
+   "resumen": "Revisa los panoramas culturales en el Gran Concepción del 17 al 23 de diciembre: jazz, música en vivo, teatro y el ballet La Cenicienta en Teatro Biobío.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/S%C3%81BADO-1.png",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-17T08:40:20.851Z",
@@ -2252,20 +2266,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/14/jorge-gonzalez-evans-y-radio-la-discusion-la-complicidad-sonora-entre-el-arquitecto-de-los-angeles-negros-y-la-cuna-radial-de-nuble.html",
-   "titulo": "Jorge González Evans y Radio La Discusión: la complicidad sonora entre el arquitecto de Los Ángeles Negros y la cuna radial de Ñuble",
-   "resumen": "La partida del histórico tecladista a los 83 años reaviva el recuerdo de la estrecha alianza.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/PRIMERA-P%C3%81GINA-DIEGO-CHACANA.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T08:40:21.909Z",
-   "visto": "2026-12-14T08:40:21.909Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/14/beneficios-de-los-banos-de-bosque-todavia-falta-investigar-y-precisar-sus-efectos-terapeuticos.html",
    "titulo": "Beneficios de los baños de bosque: todavía falta investigar y precisar sus efectos terapéuticos",
    "resumen": "Alex Gesse, director ejecutivo de Forest Therapy Hub, abordó los límites de la evidencia y la formación de quienes dirigen estas experiencias.",
@@ -2276,6 +2276,20 @@
    "visto": "2026-12-14T08:40:21.909Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/14/jorge-gonzalez-evans-y-radio-la-discusion-la-complicidad-sonora-entre-el-arquitecto-de-los-angeles-negros-y-la-cuna-radial-de-nuble.html",
+   "titulo": "Jorge González Evans y Radio La Discusión: la complicidad sonora entre el arquitecto de Los Ángeles Negros y la cuna radial de Ñuble",
+   "resumen": "La partida del histórico tecladista a los 83 años reaviva el recuerdo de la estrecha alianza.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/PRIMERA-P%C3%81GINA-DIEGO-CHACANA.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-14T08:40:21.909Z",
+   "visto": "2026-12-14T08:40:21.909Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
