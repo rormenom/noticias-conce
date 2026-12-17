@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-17T18:40:22.668Z",
+ "generado": "2026-12-17T18:50:19.771Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "HTTP 507",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 67,
+    "enlaces": 158,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/reconstruccion-penco-lirquen-demolicion-vipla.html",
+   "titulo": "Reconstrucción en Penco: inicia demolición de Vipla",
+   "resumen": "Comenzó la demolición del sector Vipla en Penco y Lirquén, tras los incendios de enero de 2026, dando paso a la construcción de 86 nuevas viviendas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/FOTO_04-e1797532709210.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T18:50:19.771Z",
+   "visto": "2026-12-17T18:50:19.771Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/17/perez-democratas-rechaza-ife-universal-pero-dice-que-es-un-llamado-a-sentarse-a-buscar-solucion",
    "titulo": "Joanna Pérez rechaza el IFE Universal y llama a dialogar para encontrar una solución",
@@ -1531,20 +1544,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-16T13:30:26.881Z",
    "visto": "2026-12-16T13:30:26.881Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/casino-clandestino-clausurado-en-talcahuano.html",
-   "titulo": "Talcahuano: intentaron reabrir casino clandestino solo un día después de su clausura",
-   "resumen": "En Talcahuano, detuvieron a dos personas por poner en funcionamiento un casino clausurado recientemente.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/HZnnC2BXYAAtALq.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T13:10:22.267Z",
-   "visto": "2026-12-16T13:10:22.267Z",
    "cats": [
     "regional"
    ],
