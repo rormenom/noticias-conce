@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T21:10:24.570Z",
+ "generado": "2026-12-17T21:40:38.483Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 55,
-    "leidas": 0,
+    "enlaces": 56,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 64,
+    "enlaces": 157,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/via-lactea-boletos-pokemon-gran-concepcion.html",
+   "titulo": "Vía Láctea estrena boletos de Pokémon en el Gran Concepción",
+   "resumen": "Transportes Vía Láctea lanzó boletos inspirados en Pokémon en el Gran Concepción, antes de que el pago electrónico ponga fin al boleto físico en marzo de 2027.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/via-lactea-boletos-pokemon-gran-concepcion.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T21:40:38.483Z",
+   "visto": "2026-12-17T21:40:38.483Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/17/detienen-a-21-sujetos-por-robo-a-camiones-en-la-rm-indagan-presunto-vinculo-de-imputado-con-la-cam",
    "titulo": "Detienen a 21 personas por asaltos a camiones e investigan posible nexo con la CAM",
@@ -889,10 +903,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/coro-juvenil-san-pedro-conciertos-navidenos.html",
-   "titulo": "Conciertos navideños del Coro Juvenil de San Pedro de la Paz",
-   "resumen": "El Coro Juvenil de la Corporación Cultural San Pedro de la Paz cerrará su primer año con tres conciertos navideños en la comuna, Cabrero y Concepción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Corporaci%C3%B3n-Cultural-de-San-Pedro-e1797466603996.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/panoramas-culturales-concepcion-17-23-diciembre.html",
+   "titulo": "Panoramas culturales en Concepción del 17 al 23 de diciembre",
+   "resumen": "Revisa los panoramas culturales en el Gran Concepción del 17 al 23 de diciembre: jazz, música en vivo, teatro y el ballet La Cenicienta en Teatro Biobío.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/S%C3%81BADO-1.png",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-17T08:40:20.851Z",
@@ -903,10 +917,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/panoramas-culturales-concepcion-17-23-diciembre.html",
-   "titulo": "Panoramas culturales en Concepción del 17 al 23 de diciembre",
-   "resumen": "Revisa los panoramas culturales en el Gran Concepción del 17 al 23 de diciembre: jazz, música en vivo, teatro y el ballet La Cenicienta en Teatro Biobío.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/S%C3%81BADO-1.png",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/coro-juvenil-san-pedro-conciertos-navidenos.html",
+   "titulo": "Conciertos navideños del Coro Juvenil de San Pedro de la Paz",
+   "resumen": "El Coro Juvenil de la Corporación Cultural San Pedro de la Paz cerrará su primer año con tres conciertos navideños en la comuna, Cabrero y Concepción.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Corporaci%C3%B3n-Cultural-de-San-Pedro-e1797466603996.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-17T08:40:20.851Z",
@@ -1545,20 +1559,6 @@
    "fuenteId": "conquistador",
    "fecha": "2026-12-16T14:36:17.000Z",
    "visto": "2026-12-16T23:50:20.187Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/16/captan-en-video-robo-desde-un-vehiculo-en-strip-center-de-andalue-en-san-pedro-de-la-paz-2",
-   "titulo": "Video: captan robo desde un vehículo en strip center de Andalué en San Pedro de la Paz",
-   "resumen": "Un robo que afectó a clientes de un strip center en el sector de Andalué, en camino El Venado, comuna de San Pedro de la Paz, quedó registrado en videos grabados por testigos del lugar. De acuerdo con los antecedentes y las imágenes difundidas, al menos tres…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Sin-titulo-7.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-16T14:30:35.387Z",
-   "visto": "2026-12-16T14:30:35.387Z",
    "cats": [
     "regional"
    ],
