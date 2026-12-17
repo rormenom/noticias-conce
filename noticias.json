@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-17T12:30:24.420Z",
+ "generado": "2026-12-17T12:40:21.630Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -420,6 +419,20 @@
    "cats": [
     "regional",
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/17/mop-supera-pavimentacion-de-caminos-en-nuble-con-equipos-propios/",
+   "titulo": "MOP supera pavimentación de caminos en Ñuble con equipos propios",
+   "resumen": "16 kilómetros este año y ya proyecta otros 12 el primer semestre de 2027.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/asfaltado-caminos-nuble--768x576.jpg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-17T08:03:02.000Z",
+   "visto": "2026-12-17T12:40:21.630Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1627,20 +1640,6 @@
    "titulo": "Alerta sanitaria en el litoral del Biobío: amplían a 20 las playas cerradas por presencia de fragata portuguesa",
    "resumen": "",
    "imagen": "https://assets.diarioconcepcion.cl/2026/10/prohiben-bano-playa-maule-coronel-fragata-portuguesa-e1793103902653.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T20:20:26.006Z",
-   "visto": "2026-12-15T20:20:26.006Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/plaza-peru-reabre-concepcion-obras-mitigacion.html",
-   "titulo": "Plaza Perú reabre en Concepción tras obras de mitigación",
-   "resumen": "Tras el abandono de la contratista, el municipio ejecutó obras de mitigación y reabrió Plaza Perú en Concepción, quedando pendiente un 5% del plan original.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/plaza-peru-reabre-concepcion-obras-mitigacion.png",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-15T20:20:26.006Z",
