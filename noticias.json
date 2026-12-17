@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T11:00:29.507Z",
+ "generado": "2026-12-17T11:30:43.276Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 56,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 11,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/deportes/basquetbol/2026/12/17/nba-los-lakers-asaltan-minnesota-con-un-doncic-impresionante-de-31-puntos-en-el-primer-cuarto.shtml",
+   "titulo": "NBA: Los Lakers asaltan Minnesota con un Doncic impresionante de 31 puntos en el primer cuarto",
+   "resumen": "Los Angeles Lakers triunfaron este miércoles por 118-121 en la cancha de los Minnesota Timberwolves con 42 puntos de Luka...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7056851-nba-los-lakers-asaltan-minnesota-con-un-doncic-impresionante-de-31-puntos-en-el-.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-17T11:21:43.000Z",
+   "visto": "2026-12-17T11:30:43.276Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/17/los-angeles-sumara-134-camaras-de-televigilancia-y-llegara-a-334-en-toda-la-comuna",
    "titulo": "Los Ángeles sumará 134 cámaras de televigilancia y llegará a 334 en toda la comuna",
