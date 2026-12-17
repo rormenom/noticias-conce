@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T12:50:23.153Z",
+ "generado": "2026-12-17T13:10:20.865Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 11,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/playa-blanca-cierre-preventivo-fragata-portuguesa-biobio.html",
+   "titulo": "Playa Blanca se suma a playas cerradas en Biobío por fragata portuguesa",
+   "resumen": "La Seremi de Salud sumó a Playa Blanca al cierre preventivo en Biobío por fragata portuguesa. Revisa las 22 playas cerradas y qué pasa con el comercio.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/2560px-karabela-portugesa-zumaiako-itzurun-hondartzan-e1797512795109.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T13:10:20.865Z",
+   "visto": "2026-12-17T13:10:20.865Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/17/doble-incidente-vial-en-el-centro-de-concepcion-genera-congestion-en-avenida-ohiggins",
    "titulo": "Centro de Concepción: Doble incidente vial genera congestión en Avenida O'Higgins",
@@ -1616,20 +1630,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-15T21:11:29.000Z",
    "visto": "2026-12-15T21:20:20.842Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/15/reabren-juegos-de-agua-parque-ecuador-concepcion-horarios.html",
-   "titulo": "Reabren juegos de agua gratuitos en el Parque Ecuador",
-   "resumen": "Concepción inauguró la temporada estival de los juegos de agua gratuitos en el Parque Ecuador. Conoce los horarios, medidas de seguridad y cómo asistir.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-15-at-17.17.42-e1797368129503.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T21:10:20.487Z",
-   "visto": "2026-12-15T21:10:20.487Z",
    "cats": [
     "regional"
    ],
