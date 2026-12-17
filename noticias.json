@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T15:00:33.518Z",
+ "generado": "2026-12-17T15:20:23.161Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 61,
+    "enlaces": 156,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 9,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/17/penco-inician-demolicion-de-86-viviendas-en-sector-vipla-tras-incendios-forestales",
+   "titulo": "Penco: inician demolición de 86 viviendas en sector Vipla tras incendios forestales",
+   "resumen": "Este jueves se dio inicio a la demolición de bloques en el sector de Vipla, en la comuna de Penco, una de las zonas afectadas por los incendios forestales. Esta etapa contempla la demolición de 86 edificaciones y cuenta con una inversión superior a los 490…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-17-at-12.06.40-e1797520139139.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-17T15:20:23.161Z",
+   "visto": "2026-12-17T15:20:23.161Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/17/saludos-a-osvaldo-andrade-frase-del-lider-de-sindicato-vinculado-a-red-criminal-ahora-sin-abogado.shtml",
+   "titulo": "\"Saludos a Osvaldo Andrade\": frase del líder de sindicato vinculado a red criminal, ahora sin abogado",
+   "resumen": "En el marco de la segunda jornada de formalizaciones por el caso Fadechi, donde se investigan diversos delitos vinculados al...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7057145-audiencia-caso-fadechi.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-17T15:11:45.000Z",
+   "visto": "2026-12-17T15:20:23.161Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/17/homicidio-en-playa-de-lebu-detienen-a-sospechoso-de-30-anos-que-intento-huir-por-el-mar-tras-muerte-de-adulto-mayor",
    "titulo": "Homicidio en Playa de Lebu: detienen a sospechoso de 30 años que intentó huir por el mar tras muerte de adulto mayor",
@@ -1575,20 +1603,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/15/atropello-de-nino-obliga-a-suspender-caravana-navidena-de-este-martes-en-san-pedro-de-la-paz.shtml",
-   "titulo": "Atropello de niño obliga a suspender caravana navideña de este martes en San Pedro de la Paz",
-   "resumen": "Fue suspendida la caravana navideña que estaba prevista para este martes en San Pedro de La Paz -región del...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7055230-ahora-288.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-16T00:59:31.000Z",
-   "visto": "2026-12-16T01:00:27.835Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
