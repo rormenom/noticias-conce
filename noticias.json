@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-17T14:00:34.449Z",
+ "generado": "2026-12-17T14:10:23.164Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 58,
+    "enlaces": 158,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/17/en-plena-crisis-de-desempleo-gobierno-confirma-salida-de-tomas-rau-como-ministro-del-trabajo.html",
+   "titulo": "En plena crisis de desempleo: Gobierno confirma salida de Tomás Rau como ministro del Trabajo",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/tomas-rau.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T14:10:23.164Z",
+   "visto": "2026-12-17T14:10:23.164Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/playa-blanca-cierre-preventivo-fragata-portuguesa-biobio.html",
    "titulo": "Playa Blanca se suma a playas cerradas en Biobío por fragata portuguesa",
@@ -339,20 +352,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/17/senado-nudos-reforma-admision-escolar-sae.html",
-   "titulo": "Senado aprueba en general reforma al SAE: votos del Biobío",
-   "resumen": "El Senado aprobó en general la reforma al Sistema de Admisión Escolar (SAE). En el Biobío, Keitel y Van Rysselberghe votaron a favor y Saavedra se abstuvo.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/sala-de-clases-e1797466018929.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-17T08:40:20.851Z",
-   "visto": "2026-12-17T08:40:20.851Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/panoramas-culturales-concepcion-17-23-diciembre.html",
    "titulo": "Panoramas culturales en Concepción del 17 al 23 de diciembre",
    "resumen": "Revisa los panoramas culturales en el Gran Concepción del 17 al 23 de diciembre: jazz, música en vivo, teatro y el ballet La Cenicienta en Teatro Biobío.",
@@ -363,6 +362,20 @@
    "visto": "2026-12-17T08:40:20.851Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/17/senado-nudos-reforma-admision-escolar-sae.html",
+   "titulo": "Senado aprueba en general reforma al SAE: votos del Biobío",
+   "resumen": "El Senado aprobó en general la reforma al Sistema de Admisión Escolar (SAE). En el Biobío, Keitel y Van Rysselberghe votaron a favor y Saavedra se abstuvo.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/sala-de-clases-e1797466018929.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T08:40:20.851Z",
+   "visto": "2026-12-17T08:40:20.851Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
