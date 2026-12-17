@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-17T17:00:31.455Z",
+ "generado": "2026-12-17T17:10:24.855Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -61,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
+    "enlaces": 155,
     "leidas": 66,
     "errores": 0,
     "robots": 0
@@ -82,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/17/inacap-premio-al-mejor-pan-de-pascua-del-gran-concepcion",
+   "titulo": "Inacap premió al mejor pan de pascua del Gran Concepción",
+   "resumen": "La marca Dulce y Semillas se quedó con el primer lugar en la elección del mejor pan de Pascua de la región del Biobío 2026, iniciativa organizada por INACAP y realizada en su sede Concepción-Talcahuano. El segundo puesto fue para la panadería La Única, de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/PAN-DE-PASCUA.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-17T17:10:24.855Z",
+   "visto": "2026-12-17T17:10:24.855Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/17/perez-democratas-rechaza-ife-universal-pero-dice-que-es-un-llamado-a-sentarse-a-buscar-solucion.shtml",
    "titulo": "Diputada Joanna Pérez rechaza IFE Universal pero dice que es un llamado a \"sentarse a buscar solución\"",
@@ -792,20 +805,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/16/familia-de-cristobal-miranda-anuncia-demanda-civil-contra-imputados-encubridores-y-padres-por-crimen",
-   "titulo": "Familia de Cristóbal Miranda demandará a imputados, presuntos encubridores y padres por el crimen",
-   "resumen": "La familia de Cristóbal Miranda, quien falleció después de recibir una brutal golpiza durante una fiesta de Año Nuevo en Talcahuano, en la región del Bío Bío, anunció que emprenderá una nueva acción judicial, ahora por la vía civil, para reclamar…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/crimen-cristobal-miranda-familia-demanda-civil-indemnizacion.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-16T23:00:28.160Z",
-   "visto": "2026-12-16T23:00:28.160Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/16/sifup-denuncia-graves-incumplimientos-universidad-de-concepcion-con-su-plantel",
    "titulo": "El Sifup denuncia graves incumplimientos de Universidad de Concepción con sus jugadores",
    "resumen": "Universidad de Concepción, que finalizó en el último lugar de la Liga de Primera 2026 y perdió la categoría, deberá jugar en “Primera B”. Ahora, el club enfrenta problemas fuera del campo. El Sindicato de Futbolistas Profesionales (Sifup) acusó al equipo…",
@@ -816,6 +815,20 @@
    "visto": "2026-12-16T23:00:28.160Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/16/familia-de-cristobal-miranda-anuncia-demanda-civil-contra-imputados-encubridores-y-padres-por-crimen",
+   "titulo": "Familia de Cristóbal Miranda demandará a imputados, presuntos encubridores y padres por el crimen",
+   "resumen": "La familia de Cristóbal Miranda, quien falleció después de recibir una brutal golpiza durante una fiesta de Año Nuevo en Talcahuano, en la región del Bío Bío, anunció que emprenderá una nueva acción judicial, ahora por la vía civil, para reclamar…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/crimen-cristobal-miranda-familia-demanda-civil-indemnizacion.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-16T23:00:28.160Z",
+   "visto": "2026-12-16T23:00:28.160Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1545,20 +1558,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-16T11:10:21.660Z",
    "visto": "2026-12-16T11:10:21.660Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/16/quilaco-cumple-266-anos-con-la-vivienda-y-los-servicios-basicos-como-desafios-pendientes",
-   "titulo": "Quilaco cumple 266 años con la vivienda y los servicios básicos como desafíos pendientes",
-   "resumen": "La comuna precordillerana de Quilaco, en la provincia de Bío Bío, cumplió 266 años de su creación con una serie de actividades sociales y con una agenda clara. Sus autoridades, encabezadas por el alcalde Pablo Urrutia, apuntaron a cubrir el déficit…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/PLAZA-QUILACO.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-16T10:50:22.117Z",
-   "visto": "2026-12-16T10:50:22.117Z",
    "cats": [
     "regional"
    ],
