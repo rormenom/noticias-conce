@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T17:20:25.821Z",
+ "generado": "2026-12-17T17:40:20.657Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/seis-iniciativas-biobio-manual-buenas-practicas-subdere.html",
+   "titulo": "Biobío suma seis iniciativas en manual de Subdere 2026",
+   "resumen": "Cañete, Coronel, San Pedro de la Paz, Santa Juana y Tucapel integran el Manual de Buenas Prácticas Municipales 2026 de Subdere, entre 45 casos del país.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/seis-iniciativas-biobio-manual-buenas-practicas-subdere-1-e1797528261554.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T17:40:20.657Z",
+   "visto": "2026-12-17T17:40:20.657Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/17/universidad-del-desarrollo-en-concepcion-incorpora-odontologia-digital-con-impresion-3d-de-piezas-dentales",
    "titulo": "Universidad del Desarrollo en Concepción incorpora odontología digital con impresión 3D de piezas dentales",
@@ -1530,20 +1544,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-16T11:50:38.100Z",
    "visto": "2026-12-16T11:50:38.100Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/dragon-rojo-17-detenidos-robo-cobre.html",
-   "titulo": "Incluye diligencias en Biobío: operación “Dragón Rojo” lleva 17 detenidos por robo de cobre y exportación a China",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/08/pag-8-pdi-foto-pdi-contexto.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T11:40:21.231Z",
-   "visto": "2026-12-16T11:40:21.231Z",
    "cats": [
     "regional"
    ],
