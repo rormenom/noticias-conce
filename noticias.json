@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T22:40:27.917Z",
+ "generado": "2026-12-17T23:00:48.285Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 61,
+    "enlaces": 157,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/17/presidente-kast-designa-a-francisco-lagos-como-nuevo-delegado-presidencial-provincial-de-bio-bio.shtml",
+   "titulo": "Presidente Kast designa a Francisco Lagos como nuevo Delegado Presidencial Provincial de Bío Bío",
+   "resumen": "El presidente de la República, José Antonio Kast, designó este jueves a Francisco Javier Lagos Arriagada como nuevo Delegado...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7058088-ahora-288.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-17T22:54:50.000Z",
+   "visto": "2026-12-17T23:00:48.285Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/mesa-tecnica-fauna-nativa-talcahuano.html",
    "titulo": "Crean mesa para proteger fauna nativa en Brisa del Sol",
@@ -1545,20 +1560,6 @@
    "fuenteId": "tvu",
    "fecha": "2026-12-16T14:50:27.953Z",
    "visto": "2026-12-16T14:50:27.953Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/16/coronel-confirman-cierre-temporal-de-playa-blanca-por-presencia-de-fragata-portuguesa",
-   "titulo": "Coronel: confirman cierre temporal de Playa Blanca por presencia de fragata portuguesa",
-   "resumen": "El cierre temporal de Playa Blanca, en la comuna de Coronel, fue confirmado tras detectarse la presencia de fragata portuguesa (Physalia physalis), hidrozoo marino nocivo para la salud humana. De acuerdo con los antecedentes recabados, la Seremi de Salud del…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/fragata-portuguesa.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-16T14:40:27.996Z",
-   "visto": "2026-12-16T14:40:27.996Z",
    "cats": [
     "regional"
    ],
