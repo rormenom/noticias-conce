@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T16:30:47.362Z",
+ "generado": "2026-12-17T16:40:27.805Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 4,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/17/sociedad-nacional-agricultura-stegmeier-presidente.html",
+   "titulo": "José Miguel Stegmeier asumió la presidencia de la SNA tras elección de Antonio Walker como presidente de la CPC",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-17-at-11.23.00-e1797525055380.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T16:40:27.805Z",
+   "visto": "2026-12-17T16:40:27.805Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/17/festival-plural-llega-a-su-undecima-edicion-con-musica-gratis-en-la-fabrica-bellavista-oveja-de-tome",
    "titulo": "Festival Plural llega a su undécima edición con música gratis en la Fábrica Bellavista Oveja de Tomé",
@@ -1524,20 +1539,6 @@
    "titulo": "Bío Bío reporta baja en homicidios, más de 700 detenidos en una semana y 300 armas retiradas",
    "resumen": "Los homicidios siguen en descenso en la región del Bío Bío, según las autoridades regionales, que se reunieron en un nuevo comité policial para revisar los últimos hechos delictivos. En ese encuentro también se informó de más de 700 detenciones durante la…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/carabineros-3.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-16T10:30:26.117Z",
-   "visto": "2026-12-16T10:30:26.117Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/16/ampliacion-de-la-costanera-a-chiguayante-no-abriria-este-ano-pese-a-superar-el-80-de-avance",
-   "titulo": "Ampliación de la Costanera a Chiguayante no abriría este año pese a superar el 80% de avance",
-   "resumen": "La ampliación de la Avenida Costanera de Chiguayante, en la Región del Bío Bío, no se habilitaría este año. Aunque el tramo entre 8 Oriente y Binimellis acumula poco más de un 80% de avance, las obras pendientes obligan a postergar la apertura al tránsito,…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/COSTANERA-CHIGUAYANTE.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-16T10:30:26.117Z",
