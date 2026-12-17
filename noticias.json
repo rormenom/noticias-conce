@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T14:30:26.752Z",
+ "generado": "2026-12-17T14:50:27.231Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 19,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
+    "enlaces": 158,
     "leidas": 62,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 7,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/17/homicidio-en-playa-de-lebu-detienen-a-sospechoso-de-30-anos-que-intento-huir-por-el-mar-tras-muerte-de-adulto-mayor",
+   "titulo": "Homicidio en Playa de Lebu: detienen a sospechoso de 30 años que intentó huir por el mar tras muerte de adulto mayor",
+   "resumen": "Un homicidio ocurrido la mañana de este jueves en el sector de Playa Larga, en la comuna de Lebu, provincia de Arauco, es investigado por Carabineros. La víctima, un hombre de 71 años, falleció en el lugar a raíz de las lesiones sufridas, mientras que el…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/OIP-1.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-17T14:50:27.231Z",
+   "visto": "2026-12-17T14:50:27.231Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.radioudec.cl/expo-biobio-2026-abre-espacio-para-discutir-el-potencial-de-la-macrozona-sur-en-el-desarrollo-de-la-industria-de-tierras-raras/",
+   "titulo": "Expo Biobío 2026 abre espacio para discutir el potencial de la macrozona sur en el desarrollo de la industria de tierras raras",
+   "resumen": "El subsecretario de Minería, Álvaro González, participó en Expo Biobío […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/ExpoBiobio-1-768x512.jpg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-17T14:48:43.000Z",
+   "visto": "2026-12-17T14:50:27.231Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/17/en-medio-de-crisis-de-desempleo-gobierno-confirma-salida-de-tomas-rau-como-ministro-del-trabajo.html",
    "titulo": "En medio de crisis de desempleo: Gobierno confirma salida de Tomás Rau como ministro del Trabajo",
@@ -1604,20 +1632,6 @@
    "visto": "2026-12-15T22:40:24.625Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/15/armas-escuchas-y-una-emboscada-a-tiros-asi-cayo-cupula-de-sindicato-vinculado-a-crimen-organizado",
-   "titulo": "Una emboscada armada y escuchas telefónicas llevaron a caída de cúpula sindical ligada al crimen organizado",
-   "resumen": "“Mátalo de inmediato”. “Mándalos al cajón, sin asco”. Esas fueron las instrucciones que Robinson Romero Mardones, presidente del Sindicato Nacional Interempresa de Faeneros de Chile (Fadechi), transmitió por teléfono a Felipe Lara Bustos, conocido como…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/fadechi-romero-dirigente-armas.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-15T22:40:24.625Z",
-   "visto": "2026-12-15T22:40:24.625Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
