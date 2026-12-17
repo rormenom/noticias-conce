@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T23:00:48.285Z",
+ "generado": "2026-12-17T23:10:19.999Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 157,
-    "leidas": 62,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 8,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/17/presidente-kast-designa-a-francisco-lagos-como-nuevo-delegado-presidencial-provincial-de-bio-bio",
+   "titulo": "Kast nombra a Francisco Lagos como delegado presidencial provincial de Bío Bío",
+   "resumen": "Este jueves, el presidente de la República, José Antonio Kast, nombró a Francisco Javier Lagos Arriagada como Delegado Presidencial Provincial de Bío Bío. La autoridad entrante es ingeniero agrónomo de la Universidad Austral de Chile, cuenta con un magíster…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/ahora-c9.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-17T23:10:19.999Z",
+   "visto": "2026-12-17T23:10:19.999Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/17/presidente-kast-designa-a-francisco-lagos-como-nuevo-delegado-presidencial-provincial-de-bio-bio.shtml",
    "titulo": "Presidente Kast designa a Francisco Lagos como nuevo Delegado Presidencial Provincial de Bío Bío",
@@ -1546,20 +1561,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-16T15:00:00.000Z",
    "visto": "2026-12-17T15:59:34.089Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/16/congreso-biobio-activo-reunio-a-actores-educativos-para-preparar-antesala-de-ley-de-los-60-minutos-de-actividad-fisica.html",
-   "titulo": "Congreso Biobío Activo reunió a actores educativos para preparar antesala de Ley de los 60 minutos de actividad física",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/IMG_6539.JPG.jpeg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-16T14:50:27.953Z",
-   "visto": "2026-12-16T14:50:27.953Z",
    "cats": [
     "regional"
    ],
