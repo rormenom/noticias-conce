@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T16:20:24.252Z",
+ "generado": "2026-12-17T16:30:47.362Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 65,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,29 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 33,
-    "leidas": 5,
+    "enlaces": 32,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/17/festival-plural-llega-a-su-undecima-edicion-con-musica-gratis-en-la-fabrica-bellavista-oveja-de-tome",
+   "titulo": "Festival Plural llega a su undécima edición con música gratis en la Fábrica Bellavista Oveja de Tomé",
+   "resumen": "Cuando caiga la tarde del sábado 19 de diciembre, la histórica Fábrica Bellavista Oveja Tomé volverá a llenarse de música. El Festival Plural celebrará su undécima edición con acceso liberado y una jornada que parte a las 15:00 horas. La cita está organizada…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/festival-plural.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-17T16:30:47.362Z",
+   "visto": "2026-12-17T16:30:47.362Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/17/anfa-confirma-desafiliacion-definitiva-del-real-jose-maria-club-de-dirigente-de-sindicato-allanado",
    "titulo": "ANFA ratifica la salida definitiva del Real José María, equipo vinculado a dirigente sindical allanado",
@@ -1527,20 +1542,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-16T10:30:26.117Z",
    "visto": "2026-12-16T10:30:26.117Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/16/penco-inicia-nueva-etapa-de-reconstruccion-esta-semana-comienzan-demoliciones-en-vipla-y-geochile",
-   "titulo": "Penco comienza esta semana la demolición de estructuras en Vipla y Geochile como parte de su reconstrucción",
-   "resumen": "Las autoridades confirmaron que entre jueves y viernes empezarán las demoliciones en los sectores Vipla y Geochile de Penco, en la región del Bío Bío. Ambos lugares quedaron casi completamente destruidos por los incendios forestales de enero. El comienzo de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bbcl-85.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-16T10:20:26.281Z",
-   "visto": "2026-12-16T10:20:26.281Z",
    "cats": [
     "regional"
    ],
