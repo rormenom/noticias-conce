@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T02:00:32.929Z",
+ "generado": "2026-12-17T03:00:29.192Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
+    "enlaces": 156,
     "leidas": 56,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/16/con-arresto-domiciliario-nocturno-quedan-8-imputados-por-sindicato-minero-vinculado-a-red-criminal.shtml",
+   "titulo": "Con arresto domiciliario nocturno quedan 8 imputados por sindicato minero vinculado a red criminal",
+   "resumen": "Este miércoles comenzó la formalización en el denominado Caso Fadechi, donde se investigan diversos delitos vinculados al crimen organizado, cometidos...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7056670-a-1-cntxt-por-con-arresto-domiciliario-nocturno-quedan-8-imputados-por-sindicato-minero-vinculado-a-red-criminal.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-17T02:58:32.000Z",
+   "visto": "2026-12-17T03:00:29.192Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/locatarios-y-transeuntes-penquistas-expectantes-por-el-funcionamiento-de-las-38-camaras-ubicadas-en-galerias.html",
    "titulo": "Locatarios y transeúntes penquistas expectantes por el funcionamiento de las 38 cámaras ubicadas en galerías",
@@ -1587,20 +1601,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-15T16:40:29.497Z",
    "visto": "2026-12-15T16:40:29.497Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/15/indap-y-corfo-firman-acuerdo-que-tendra-impacto-en-el-mundo-agro-de-la-region-del-biobio/",
-   "titulo": "INDAP y CORFO firman acuerdo que tendrá impacto en el mundo agro de la Región del Biobío",
-   "resumen": "Convenio busca fortalecer la Agricultura Familiar Campesina mediante innovación, tecnología, agregación de valor y acceso a nuevos mercados, potenciando además el trabajo que Corfo desarrolla en el sector agrícola regional a través de sus programas…",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/FIRMA-ALIANZA-INDAP-CORFO-768x578.jpg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-15T16:22:06.000Z",
-   "visto": "2026-12-15T19:20:21.133Z",
    "cats": [
     "regional"
    ],
