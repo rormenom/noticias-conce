@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T18:00:31.356Z",
+ "generado": "2026-12-17T18:12:55.417Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 69,
+    "leidas": 67,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,28 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 31,
-    "leidas": 0,
+    "enlaces": 30,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/17/al-borde-de-la-desafiliacion-el-lapidario-informe-de-la-anfp-que-deja-a-limache-contra-las-cuerdas",
+   "titulo": "El informe de la ANFP que pone a Limache al borde de la desafiliación",
+   "resumen": "La situación judicial de Deportes Limache, equipo que recientemente logró una histórica clasificación a una copa internacional, enfrenta un nuevo episodio. Bio-Bio Deportes conoció la denuncia que la ANFP presentó ante el Tribunal de Disciplina. El escrito…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/deportes-limache-anfp-tribunal.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-17T18:12:55.417Z",
+   "visto": "2026-12-17T18:12:55.417Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/homicidio-playa-larga-lebu-detenido.html",
    "titulo": "Homicidio en Playa Larga de Lebu: detienen a sospechoso",
