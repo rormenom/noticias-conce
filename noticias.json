@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T11:40:19.643Z",
+ "generado": "2026-12-17T12:00:30.174Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 57,
+    "enlaces": 159,
+    "leidas": 55,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 10,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/17/225-veces-mas-caro-el-excura-expulsado-por-abusos-que-hizo-negocio-del-siglo-con-gore-bio-bio-en-2023",
+   "titulo": "225 veces más caro: el excura expulsado por abusos que hizo negocio del siglo con GORE Bío Bío en 2023",
+   "resumen": "La Contraloría Regional del Bío Bío objetó el pago de más de $451 millones que el Gobierno Regional, durante la administración de Rodrigo Díaz Wörner, realizó en 2023 a un exsacerdote expulsado de la Iglesia por abusos sexuales. A cambio, recibió un terreno…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/rodrigo-diaz-terrenos-gore-biobio-contraloria.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-17T12:00:30.174Z",
+   "visto": "2026-12-17T12:00:30.174Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/deportes/basquetbol/2026/12/17/nba-los-lakers-asaltan-minnesota-con-un-doncic-impresionante-de-31-puntos-en-el-primer-cuarto.shtml",
    "titulo": "NBA: Los Lakers asaltan Minnesota con un Doncic impresionante de 31 puntos en el primer cuarto",
@@ -380,7 +395,7 @@
   },
   {
    "url": "https://www.elconquistadorconcepcion.cl/2026/12/17/operativo-conjunto-de-la-pdi-y-aduana-logra-la-detencion-de-17-miembros-de-una-organizacion-que-exportaba-cobre-robado/",
-   "titulo": "Operativo conjunto de la PDI y Aduana logra la detención de 17 miembros de una organización que exportaba cobre robado",
+   "titulo": "PDI y Aduanas detienen a 17 integrantes de banda que exportaba cobre robado",
    "resumen": "Generaron $37 mil millones en ganancias.",
    "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/operacion-dragon-biobio-768x512.jpeg",
    "fuente": "El Conquistador",
@@ -388,7 +403,8 @@
    "fecha": "2026-12-17T08:27:03.000Z",
    "visto": "2026-12-17T11:40:19.643Z",
    "cats": [
-    "regional"
+    "regional",
+    "cultura"
    ],
    "local": true
   },
@@ -1628,20 +1644,6 @@
    "fuenteId": "radioudec",
    "fecha": "2026-12-15T20:00:59.000Z",
    "visto": "2026-12-15T20:10:20.299Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/15/linea-las-galaxias-estrena-nuevo-recorrido-entre-chiguayante-y-concepcion-sumo-8-buses-electricos.shtml",
-   "titulo": "Línea Las Galaxias estrena nuevo recorrido entre Chiguayante y Concepción: sumó 8 buses eléctricos",
-   "resumen": "Este miércoles comienza un nuevo recorrido de la línea de microbuses Las Galaxias, que conectará los sectores de Valle...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7054895-linea-las-galaxias-estrena-nuevo-recorrido-entre-chiguayante-y-concepcion_-sumo-8-buses-electricos.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-15T19:59:04.000Z",
-   "visto": "2026-12-15T20:00:36.819Z",
    "cats": [
     "regional"
    ],
