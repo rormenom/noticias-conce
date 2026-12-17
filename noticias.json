@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-17T13:50:21.548Z",
+ "generado": "2026-12-17T14:00:34.449Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -35,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 3,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +49,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 18,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 56,
+    "enlaces": 157,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -366,10 +367,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/fragata-portuguesa-biobio-lagos-rios-alternativas.html",
-   "titulo": "Cierre por fragata portuguesa: lagos y ríos en el Biobío",
-   "resumen": "Ante el cierre preventivo de playas en el Biobío por fragata portuguesa, Sernatur y especialistas recomiendan visitar lagos, ríos y lagunas de la región.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-saltos-del-laja-foto-isidoro.jpg-e1797466378897.jpeg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/17/resolucion-144-sii-logistica-biobio.html",
+   "titulo": "Resolución 144 del SII: desafíos logísticos en el Biobío",
+   "resumen": "Exportadores, camioneros y firmas tecnológicas del Biobío analizan la Resolución 144 del SII, sus nuevos estándares de trazabilidad y sus riesgos operativos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-puerto-san-vicente-foto-cedida.jpg-e1797466689495.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-17T08:40:20.851Z",
@@ -380,10 +381,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/17/resolucion-144-sii-logistica-biobio.html",
-   "titulo": "Resolución 144 del SII: desafíos logísticos en el Biobío",
-   "resumen": "Exportadores, camioneros y firmas tecnológicas del Biobío analizan la Resolución 144 del SII, sus nuevos estándares de trazabilidad y sus riesgos operativos.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-puerto-san-vicente-foto-cedida.jpg-e1797466689495.jpeg",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/fragata-portuguesa-biobio-lagos-rios-alternativas.html",
+   "titulo": "Cierre por fragata portuguesa: lagos y ríos en el Biobío",
+   "resumen": "Ante el cierre preventivo de playas en el Biobío por fragata portuguesa, Sernatur y especialistas recomiendan visitar lagos, ríos y lagunas de la región.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-saltos-del-laja-foto-isidoro.jpg-e1797466378897.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-17T08:40:20.851Z",
