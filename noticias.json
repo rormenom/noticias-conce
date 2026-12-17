@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T08:40:20.851Z",
+ "generado": "2026-12-17T08:50:23.313Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 9,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 157,
-    "leidas": 52,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,27 +74,13 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 9,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/17/senado-nudos-reforma-admision-escolar-sae.html",
-   "titulo": "Senado aprueba en general reforma al SAE: votos del Biobío",
-   "resumen": "El Senado aprobó en general la reforma al Sistema de Admisión Escolar (SAE). En el Biobío, Keitel y Van Rysselberghe votaron a favor y Saavedra se abstuvo.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/sala-de-clases-e1797466018929.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-17T08:40:20.851Z",
-   "visto": "2026-12-17T08:40:20.851Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/17/tierras-raras-santa-juana-biobio.html",
    "titulo": "Tierras raras en Santa Juana: solicitudes y potencial minero",
@@ -106,6 +92,20 @@
    "visto": "2026-12-17T08:40:20.851Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/17/senado-nudos-reforma-admision-escolar-sae.html",
+   "titulo": "Senado aprueba en general reforma al SAE: votos del Biobío",
+   "resumen": "El Senado aprobó en general la reforma al Sistema de Admisión Escolar (SAE). En el Biobío, Keitel y Van Rysselberghe votaron a favor y Saavedra se abstuvo.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/sala-de-clases-e1797466018929.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T08:40:20.851Z",
+   "visto": "2026-12-17T08:40:20.851Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
