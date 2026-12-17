@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T22:30:49.561Z",
+ "generado": "2026-12-17T22:40:27.917Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 0,
+    "enlaces": 58,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 62,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/mesa-tecnica-fauna-nativa-talcahuano.html",
+   "titulo": "Crean mesa para proteger fauna nativa en Brisa del Sol",
+   "resumen": "Vecinos, universidades y servicios públicos se reúnen este 18 de diciembre en Talcahuano para proteger la fauna del canal Ifarle tras muerte de coipos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/06-28-coipo-e1797546929894.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T22:40:27.917Z",
+   "visto": "2026-12-17T22:40:27.917Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/concepcion-lidera-proyectos-subdere-teleferico-caracol.html",
    "titulo": "Concepción lidera proyectos Subdere y avanza en teleférico",
@@ -1543,20 +1557,6 @@
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/fragata-portuguesa.webp",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
-   "fecha": "2026-12-16T14:40:27.996Z",
-   "visto": "2026-12-16T14:40:27.996Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/congreso-biobio-activo-convoco-a-actores-educativos-para-preparar-antesala-de-ley-de-los-60-minutos-de-actividad-fisica.html",
-   "titulo": "Congreso Biobío Activo convocó a actores educativos para preparar antesala de Ley de los 60 minutos de actividad física",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/IMG_6541.JPG-e1797431440117.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-16T14:40:27.996Z",
    "visto": "2026-12-16T14:40:27.996Z",
    "cats": [
