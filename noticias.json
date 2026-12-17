@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T15:20:23.161Z",
+ "generado": "2026-12-17T15:30:31.488Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -18,7 +18,8 @@
    "id": "radioudec",
    "nombre": "Radio UdeC",
    "url": "https://www.radioudec.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 503",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -60,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 63,
+    "enlaces": 154,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +74,42 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 31,
-    "leidas": 7,
+    "enlaces": 32,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/17/red-de-colegios-por-la-calidad-alerta-por-crisis-de-natalidad-y-piden-mantener-recursos-en-educacion",
+   "titulo": "Red de Colegios por la Calidad alerta por crisis de natalidad y piden mantener recursos en educación",
+   "resumen": "La Red de Colegios por la Calidad reúne a la Red de Colegios Particulares del Biobío (Redcol), la Corporación Educacional Masónica de Concepción (Coemco), la Red de Colegios del Arzobispado de la Santísima Concepción, los Colegios Almondale y la Federación de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/RED-COL.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-17T15:30:31.488Z",
+   "visto": "2026-12-17T15:30:31.488Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/17/asesinan-a-hombre-de-71-anos-en-playa-de-lebu-presunto-autor-se-lanzo-al-mar-y-termino-detenido.shtml",
+   "titulo": "Asesinan a hombre de 71 años en playa de Lebu: presunto autor se lanzó al mar y terminó detenido",
+   "resumen": "Un homicidio se registró este jueves en la comuna de Lebu, provincia de Arauco, específicamente en...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7057207-asesinan-a-hombre-71-anos-en-playa-de-lebu_-presunto-autor-se-lanzo-al-mar-y-termino-detenido.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-17T15:28:07.000Z",
+   "visto": "2026-12-17T15:30:31.488Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/17/penco-inician-demolicion-de-86-viviendas-en-sector-vipla-tras-incendios-forestales",
    "titulo": "Penco: inician demolición de 86 viviendas en sector Vipla tras incendios forestales",
@@ -2332,21 +2361,6 @@
    "visto": "2026-12-13T08:40:18.025Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/12/ministro-de-seguridad-descarta-desescalada-del-estado-de-excepcion-en-la-macrozona-sur/",
-   "titulo": "Ministro de Seguridad descarta desescalada del estado de excepción en la macrozona sur",
-   "resumen": "La autoridad de Gobierno desarrolló una agenda con distintos alcaldes locales y autoridades policiales, replicando su participación en operativos de seguridad y acudiendo a penales.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/ministro-arrau-en-biobio--768x431.webp",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-12T15:21:55.000Z",
-   "visto": "2026-12-12T17:00:30.722Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
