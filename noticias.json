@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-17T16:50:22.666Z",
+ "generado": "2026-12-17T17:00:31.455Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -35,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +61,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
+    "enlaces": 154,
     "leidas": 66,
     "errores": 0,
     "robots": 0
@@ -74,13 +75,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/17/perez-democratas-rechaza-ife-universal-pero-dice-que-es-un-llamado-a-sentarse-a-buscar-solucion.shtml",
+   "titulo": "Diputada Joanna Pérez rechaza IFE Universal pero dice que es un llamado a \"sentarse a buscar solución\"",
+   "resumen": "La diputada Joanna Pérez sostuvo que se necesitan medidas urgentes para reactivar el empleo y descartó respaldar la entrega de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7057505-agenciauno-46.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-17T16:53:50.000Z",
+   "visto": "2026-12-17T17:00:31.455Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/dias-de-esperanza-el-libro-que-rescata-la-infancia-de-los-70-y-80-con-perspectiva-familiar.html",
    "titulo": "“Días de esperanza”, el libro que rescata la infancia de los 70 y 80 con perspectiva familiar",
@@ -1543,20 +1559,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-16T10:50:22.117Z",
    "visto": "2026-12-16T10:50:22.117Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/16/bio-bio-reporta-baja-en-homicidios-mas-de-700-detenidos-en-una-semana-y-300-armas-retiradas",
-   "titulo": "Bío Bío reporta baja en homicidios, más de 700 detenidos en una semana y 300 armas retiradas",
-   "resumen": "Los homicidios siguen en descenso en la región del Bío Bío, según las autoridades regionales, que se reunieron en un nuevo comité policial para revisar los últimos hechos delictivos. En ese encuentro también se informó de más de 700 detenciones durante la…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/carabineros-3.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-16T10:30:26.117Z",
-   "visto": "2026-12-16T10:30:26.117Z",
    "cats": [
     "regional"
    ],
