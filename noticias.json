@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T17:40:20.657Z",
+ "generado": "2026-12-17T18:00:31.356Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 68,
+    "enlaces": 158,
+    "leidas": 69,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/homicidio-playa-larga-lebu-detenido.html",
+   "titulo": "Homicidio en Playa Larga de Lebu: detienen a sospechoso",
+   "resumen": "Un hombre de 71 años falleció en Playa Larga de Lebu. El presunto autor fue rescatado del mar por la Armada y detenido junto a Carabineros. Investiga la PDI.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/homicidio-playa-larga-lebu-detenido.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T18:00:31.356Z",
+   "visto": "2026-12-17T18:00:31.356Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/seis-iniciativas-biobio-manual-buenas-practicas-subdere.html",
    "titulo": "Biobío suma seis iniciativas en manual de Subdere 2026",
@@ -1530,20 +1544,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-16T12:30:25.758Z",
    "visto": "2026-12-16T12:30:25.758Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/campanil-enciende-navidad-udec.html",
-   "titulo": "Con villancicos y luces: El Campanil se ilumina y da la bienvenida a la Navidad en Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-15-at-8.22.02-PM.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T11:50:38.100Z",
-   "visto": "2026-12-16T11:50:38.100Z",
    "cats": [
     "regional"
    ],
