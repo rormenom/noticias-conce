@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T23:10:19.999Z",
+ "generado": "2026-12-17T23:20:25.619Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
+    "enlaces": 57,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 19,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 9,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
@@ -933,6 +933,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/expo-de-mar-a-cordillera-concepcion.html",
+   "titulo": "Expo De Mar a Cordillera llega a Plaza Perú en Concepción",
+   "resumen": "Este 19 de diciembre la Expo De Mar a Cordillera reunirá a más de 300 expositores en Plaza Perú, Concepción. Actividad gratuita desde las 11:00 horas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Seremi-de-las-Culturas-Biob%C3%ADo-e1797466520133.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T08:40:20.851Z",
+   "visto": "2026-12-17T08:40:20.851Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/17/resolucion-144-sii-logistica-biobio.html",
    "titulo": "Resolución 144 del SII: desafíos logísticos en el Biobío",
    "resumen": "Exportadores, camioneros y firmas tecnológicas del Biobío analizan la Resolución 144 del SII, sus nuevos estándares de trazabilidad y sus riesgos operativos.",
@@ -971,20 +985,6 @@
    "visto": "2026-12-17T08:40:20.851Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/expo-de-mar-a-cordillera-concepcion.html",
-   "titulo": "Expo De Mar a Cordillera llega a Plaza Perú en Concepción",
-   "resumen": "Este 19 de diciembre la Expo De Mar a Cordillera reunirá a más de 300 expositores en Plaza Perú, Concepción. Actividad gratuita desde las 11:00 horas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida-Seremi-de-las-Culturas-Biob%C3%ADo-e1797466520133.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-17T08:40:20.851Z",
-   "visto": "2026-12-17T08:40:20.851Z",
-   "cats": [
-    "cultura"
    ],
    "local": true
   },
