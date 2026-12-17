@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T14:20:22.662Z",
+ "generado": "2026-12-17T14:30:26.752Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 18,
-    "leidas": 0,
+    "enlaces": 19,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 60,
+    "enlaces": 159,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 10,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/17/en-medio-de-crisis-de-desempleo-gobierno-confirma-salida-de-tomas-rau-como-ministro-del-trabajo.html",
+   "titulo": "En medio de crisis de desempleo: Gobierno confirma salida de Tomás Rau como ministro del Trabajo",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/tomas-rau-850x500.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-17T14:30:26.752Z",
+   "visto": "2026-12-17T14:30:26.752Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/17/mas-de-20-detenidos-deja-despliegue-policial-en-el-centro-de-concepcion",
    "titulo": "Más de 20 detenidos deja despliegue policial en el centro de Concepción",
@@ -1618,20 +1633,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/15/caso-colegio-aleman-padres-de-victima-confirman-agresion-de-indole-sexual-en-presentacion-de-recurso",
-   "titulo": "Caso Colegio Alemán: Padres de víctima confirman agresión de índole sexual en presentación de recurso",
-   "resumen": "Los padres del estudiante que fue agredido en el Colegio Alemán de San Pedro de la Paz acusaron ante la Corte de Apelaciones de Concepción que el establecimiento no habría reaccionado tras conocer el grave hecho de violencia que afectó a su hijo. De acuerdo…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/colegio-aleman-padres-victima-agresion-indole-sexual-recurso-proteccion.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-15T22:00:31.302Z",
-   "visto": "2026-12-15T22:00:31.302Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
