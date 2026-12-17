@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T18:50:19.771Z",
+ "generado": "2026-12-17T19:20:40.531Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 1,
+    "enlaces": 55,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
+    "enlaces": 156,
     "leidas": 66,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/17/comienza-demolicion-de-viviendas-en-poblacion-vipla-de-penco-para-avanzar-en-reconstruccion-tras-incendios",
+   "titulo": "Comienza demolición de viviendas en población Vipla de Penco para avanzar en reconstrucción tras incendios",
+   "resumen": "Con una inversión superior a los $490 millones, comenzaron los trabajos de demolición de 86 edificaciones en la población Vipla de Penco, uno de los sectores afectados por los incendios forestales de principios de 2026. El proyecto, gestionado mediante trato…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-17-at-12.06.42-PM-scaled.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-17T19:20:40.531Z",
+   "visto": "2026-12-17T19:20:40.531Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/reconstruccion-penco-lirquen-demolicion-vipla.html",
    "titulo": "Reconstrucción en Penco: inicia demolición de Vipla",
@@ -1530,20 +1544,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-16T13:40:27.478Z",
    "visto": "2026-12-16T13:40:27.478Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/menor-atropellado-caravana-navidena-hospitalizado.html",
-   "titulo": "San Pedro de la Paz: menor atropellado en caravana navideña permanece hospitalizado",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-50.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T13:30:26.881Z",
-   "visto": "2026-12-16T13:30:26.881Z",
    "cats": [
     "regional"
    ],
