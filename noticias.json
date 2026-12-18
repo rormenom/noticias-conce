@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-18T15:40:24.946Z",
+ "generado": "2026-12-18T16:00:36.978Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -62,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 66,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 3,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/18/hermana-de-katia-schulten-aclaro-rumores-en-torno-a-su-muerte-no-crean-lo-que-sale-en-redes",
+   "titulo": "Hermana de Katia Schulten pidió no creer los rumores difundidos en redes sobre su causa de muerte",
+   "resumen": "Anne Schulten, hermana de Katia Schulten, la joven médica penquista que murió durante unas vacaciones en Brasil, aportó nuevos antecedentes sobre el fallecimiento de la profesional y llamó a no especular. En un video publicado en redes sociales, agradeció las…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/hermana-de-katia-schulten-aclaro-rumores-en-torno-a-su-muerte-no-crean-lo-que-sale-en-redes.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-18T16:00:36.978Z",
+   "visto": "2026-12-18T16:00:36.978Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/18/prochile-biobio-exportaciones-medio-oriente-logistica.html",
    "titulo": "Destacan oportunidades comerciales de la Región del Biobío en Medio Oriente",
