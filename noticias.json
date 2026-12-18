@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T10:40:20.392Z",
+ "generado": "2026-12-18T10:50:33.410Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
+    "enlaces": 59,
     "leidas": 2,
     "errores": 0,
     "robots": 0
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 19,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 58,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,49 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/18/cerca-de-7-mil-personas-llegaron-a-la-inauguracion-del-gran-tunel-navideno-de-hualqui",
+   "titulo": "Cerca de 7 mil personas llegaron a la inauguración del Gran Túnel Navideño de Hualqui",
+   "resumen": "Cerca de 7 mil personas llegaron hasta la Plaza de Armas de Hualqui, en la Región del Bío Bío, para la inauguración del Gran Túnel Navideño, un recorrido con más de 100 metros de iluminación y varias estaciones temáticas pensado para disfrutar en familia. La…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-18-a-las-7.38.48%E2%80%AFa.-m.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-18T10:50:33.410Z",
+   "visto": "2026-12-18T10:50:33.410Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/18/el-emprendimiento-de-una-fiscal-de-los-angeles-que-abrio-una-pugna-judicial-con-el-sii.shtml",
+   "titulo": "El emprendimiento de una fiscal de Los Ángeles que abrió una pugna judicial con el SII",
+   "resumen": "Una pugna judicial enfrenta a una fiscal de Los Ángeles, región del Bío Bío, con el Servicio de Impuestos...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7058265-servicio-impuestos-internos.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-18T10:49:09.000Z",
+   "visto": "2026-12-18T10:50:33.410Z",
+   "cats": [
+    "regional",
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/18/esto-es-mas-grave-timonel-de-udec-insiste-en-desafiliacion-de-cobresal-y-aclara-lio-de-sueldos.shtml",
+   "titulo": "\"Esto es más grave\": timonel de UdeC insiste en desafiliación de Cobresal y aclara lío de sueldos",
+   "resumen": "El presidente de Universidad de Concepción (UdeC), Agustín Lorenzetti, sacó la voz en Bio Bío Deportes para referirse a la...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7058274-udec-vs-cobresal.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-18T10:46:00.000Z",
+   "visto": "2026-12-18T10:50:33.410Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/18/locatarios-de-la-vega-techada-de-los-angeles-esperan-repunte-de-ventas-en-fiestas-de-fin-de-ano",
    "titulo": "Locatarios de la Vega Techada de Los Ángeles esperan repunte de ventas en fiestas de fin de año",
@@ -734,20 +777,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/17/saludos-a-osvaldo-andrade-frase-del-lider-de-sindicato-vinculado-a-red-criminal-ahora-sin-abogado",
-   "titulo": "\"Saludos a Osvaldo Andrade\": frase del líder de sindicato vinculado a red criminal, ahora sin abogado",
-   "resumen": "Durante la segunda jornada de formalizaciones del caso Fadechi, en que se indagan distintos delitos asociados al crimen organizado, Juan Silva, quien había representado al presidente del Sindicato de Faeneros de Chile, dejó la defensa. En tanto, el líder de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/audiencia-caso-fadechi.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-17T16:10:21.251Z",
-   "visto": "2026-12-17T16:10:21.251Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/17/copa-sudamericana-catolica-limache-nublense-la-serena",
    "titulo": "La Copa Sudamericana ya tiene sus partidos de primera ronda entre los equipos chilenos",
    "resumen": "Este jueves tuvo lugar el sorteo de la Copa Sudamericana 2027, certamen en el que competirán cuatro clubes chilenos. Universidad Católica, Deportes Limache, Deportes La Serena y Ñublense representarán al país en esta edición del campeonato. Los cuatro equipos…",
@@ -758,6 +787,20 @@
    "visto": "2026-12-17T16:10:21.251Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/17/saludos-a-osvaldo-andrade-frase-del-lider-de-sindicato-vinculado-a-red-criminal-ahora-sin-abogado",
+   "titulo": "\"Saludos a Osvaldo Andrade\": frase del líder de sindicato vinculado a red criminal, ahora sin abogado",
+   "resumen": "Durante la segunda jornada de formalizaciones del caso Fadechi, en que se indagan distintos delitos asociados al crimen organizado, Juan Silva, quien había representado al presidente del Sindicato de Faeneros de Chile, dejó la defensa. En tanto, el líder de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/audiencia-caso-fadechi.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-17T16:10:21.251Z",
+   "visto": "2026-12-17T16:10:21.251Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1497,20 +1540,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/16/fragata-portuguesa-en-el-biobio-prohiben-el-bano-en-22-sectores-del-borde-costero-de-la-region",
-   "titulo": "Fragata portuguesa en el Biobío: prohíben el baño en 22 sectores del borde costero de la región",
-   "resumen": "La autoridad sanitaria actualizó el listado de playas afectadas por la presencia de la especie, reiterando el llamado a evitar el ingreso al mar. La medida no implica la suspensión de las actividades comerciales ni turísticas. La Seremi de Salud del Biobío…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-16-at-4.12.33-PM-e1797452897485.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-16T20:30:27.871Z",
-   "visto": "2026-12-16T20:30:27.871Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/16/gobierno-destaca-el-potencial-minero-de-proyectos-de-tierras-raras-en-la-region-del-bio-bio.shtml",
    "titulo": "Gobierno destaca el potencial minero de proyectos de tierras raras en la región del Bío Bío",
    "resumen": "El subsecretario de Minería, Álvaro González, destacó el potencial minero de la región del Bío Bío ligado a la industria...",
@@ -1535,20 +1564,6 @@
    "visto": "2026-12-16T20:00:29.119Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/16/corte-de-agua-en-chiguayante-conoce-los-sectores-afectados-y-horarios-de-reposicion-del-servicio",
-   "titulo": "Corte de agua en Chiguayante: conoce los sectores afectados y horarios de reposición del servicio",
-   "resumen": "Essbio informó que durante la noche de este miércoles 16 de diciembre realizará un corte extraordinario del suministro de agua potable en seis sectores de Chiguayante, debido a trabajos asociados a un socavamiento registrado en el sector Lonco. La…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/comunas-corte-agua.jpg__1440x2000_q70_subsampling-2.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-16T19:30:40.134Z",
-   "visto": "2026-12-16T19:30:40.134Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
