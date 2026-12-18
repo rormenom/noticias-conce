@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T15:00:41.229Z",
+ "generado": "2026-12-18T15:10:27.459Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
-    "leidas": 0,
+    "enlaces": 57,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 66,
+    "enlaces": 156,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 4,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/18/expofosis-biobio-emprendimientos-navidad-concepcion.html",
+   "titulo": "ExpoFOSIS Biobío Navidad 2026 reunirá 64 emprendimientos de diversas comunas del Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/FOTO-6.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-18T15:10:27.459Z",
+   "visto": "2026-12-18T15:10:27.459Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/18/parque-pedro-del-rio-zanartu-refuerza-prevencion-de-incendios-forestales-en-hualpen",
    "titulo": "Parque Pedro del Río Zañartu refuerza prevención de incendios forestales en Hualpén",
@@ -579,20 +593,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/18/banco-central-alza-tpm-impacto-economia-biobio.html",
-   "titulo": "Alza de la TPM a 4,75%: impacto en la economía del Biobío",
-   "resumen": "Iván Araya (UdeC) analiza el alza de la TPM a 4,75% y el IPoM de diciembre: mayor inflación y una posible recuperación más lenta en el Biobío.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-17-at-16.16.58-e1797554735752.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-18T08:40:32.150Z",
-   "visto": "2026-12-18T08:40:32.150Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/18/reconstruccion-lirquen-demolicion-viviendas-vipla.html",
    "titulo": "Demolición en Vipla: plazos y pendientes en Penco-Lirquén",
    "resumen": "Comenzó la demolición de 86 edificaciones en Vipla (sobre $497 millones y hasta 120 días). La reconstrucción avanza, pero aún sin fecha de construcción.",
@@ -603,6 +603,20 @@
    "visto": "2026-12-18T08:40:32.150Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/18/banco-central-alza-tpm-impacto-economia-biobio.html",
+   "titulo": "Alza de la TPM a 4,75%: impacto en la economía del Biobío",
+   "resumen": "Iván Araya (UdeC) analiza el alza de la TPM a 4,75% y el IPoM de diciembre: mayor inflación y una posible recuperación más lenta en el Biobío.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-17-at-16.16.58-e1797554735752.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-18T08:40:32.150Z",
+   "visto": "2026-12-18T08:40:32.150Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1173,6 +1187,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/17/resolucion-144-sii-logistica-biobio.html",
+   "titulo": "Resolución 144 del SII: desafíos logísticos en el Biobío",
+   "resumen": "Exportadores, camioneros y firmas tecnológicas del Biobío analizan la Resolución 144 del SII, sus nuevos estándares de trazabilidad y sus riesgos operativos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-puerto-san-vicente-foto-cedida.jpg-e1797466689495.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T15:00:00.000Z",
+   "visto": "2026-12-18T15:10:27.459Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.canal9.cl/episodios/2026/12/17/homicidio-en-playa-de-lebu-detienen-a-sospechoso-de-30-anos-que-intento-huir-por-el-mar-tras-muerte-de-adulto-mayor",
    "titulo": "Homicidio en Playa de Lebu: detienen a sospechoso de 30 años que intentó huir por el mar tras muerte de adulto mayor",
    "resumen": "Un homicidio ocurrido la mañana de este jueves en el sector de Playa Larga, en la comuna de Lebu, provincia de Arauco, es investigado por Carabineros. La víctima, un hombre de 71 años, falleció en el lugar a raíz de las lesiones sufridas, mientras que el…",
@@ -1444,20 +1472,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/17/con-arresto-domiciliario-nocturno-quedan-8-imputados-por-sindicato-minero-vinculado-a-red-criminal",
-   "titulo": "Ocho imputados por vínculo entre sindicato minero y red criminal quedan con arresto domiciliario nocturno",
-   "resumen": "La formalización del denominado Caso Fadechi comenzó este miércoles. La investigación aborda distintos delitos asociados al crimen organizado que, según la causa, se habrían cometido al amparo del Sindicato Nacional Interempresa de Faeneros de Chile, que…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/a-1-cntxt-por-con-arresto-domiciliario-nocturno-quedan-8-imputados-por-sindicato-minero-vinculado-a-red-criminal.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-17T09:00:30.449Z",
-   "visto": "2026-12-17T09:00:30.449Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/17/225-veces-mas-caro-el-excura-expulsado-por-abusos-que-hizo-negocio-del-siglo-con-gore-bio-bio-en-2023.shtml",
    "titulo": "225 veces más caro: el excura expulsado por abusos que hizo negocio del siglo con GORE Bío Bío en 2023",
    "resumen": "Un año después de ser expulsado del sacerdocio por abusos sexuales contra una menor de edad, Roberto Salazar Soto compró por $2 millones un terreno en Lebu a la misma congregación religiosa que había encabezado en Chile. Ocho años más tarde, se lo vendió al…",
@@ -1482,20 +1496,6 @@
    "visto": "2026-12-17T08:40:20.851Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/17/tierras-raras-santa-juana-biobio.html",
-   "titulo": "Tierras raras en Santa Juana: solicitudes y potencial minero",
-   "resumen": "Santa Juana suma solicitudes de exploración de tierras raras en el Biobío. La Seremi de Minería precisa que aún son trámites y no proyectos aprobados.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-Santa-Juana-foto-Municipalidad-de-Santa-Juana.jpg-e1797465972633.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-17T08:40:20.851Z",
-   "visto": "2026-12-17T08:40:20.851Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
