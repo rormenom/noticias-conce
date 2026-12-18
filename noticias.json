@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-18T15:30:32.542Z",
+ "generado": "2026-12-18T15:40:24.946Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -35,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 67,
+    "enlaces": 153,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +82,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/18/prochile-biobio-exportaciones-medio-oriente-logistica.html",
+   "titulo": "Destacan oportunidades comerciales de la Región del Biobío en Medio Oriente",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-18-at-12.03.48.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-18T15:40:24.946Z",
+   "visto": "2026-12-18T15:40:24.946Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/18/hermana-de-katia-schulten-aclaro-rumores-en-torno-a-su-muerte-no-crean-lo-que-sale-en-redes.shtml",
+   "titulo": "Hermana de Katia Schulten aclaró rumores en torno a su muerte: \"No crean lo que sale en redes\"",
+   "resumen": "La hermana de Katia Schulten, la joven médica penquista que falleció mientras se encontraba de vacaciones en Brasil, entregó nuevos...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7058740-hermana-de-katia-schulten-aclaro-rumores-en-torno-a-su-muerte-no-crean-lo-que-sale-en-redes.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-18T15:31:33.000Z",
+   "visto": "2026-12-18T15:40:24.946Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/18/expofosis-biobio-navidad-2026-gran-feria-del-emprendimiento-regional-estara-este-22-y-23-de-diciembre-en-concepcion",
    "titulo": "ExpoFOSIS Biobío, Navidad 2026: Gran feria del emprendimiento regional estará este 22 y 23 de diciembre en Concepción",
@@ -1459,20 +1488,6 @@
    "local": true
   },
   {
-   "url": "https://www.radioudec.cl/operacion-dragon-rojo-incautan-mas-de-200-toneladas-de-cobre-robado/",
-   "titulo": "Operación Dragón Rojo: incautan más de 200 toneladas de cobre robado",
-   "resumen": "En el Puerto de Lirquén, comuna de Penco, el delegado […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/086bc586-7c1d-4a79-b4d9-9d5b881d1c96-768x579.jpeg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-17T09:52:22.000Z",
-   "visto": "2026-12-17T10:00:36.684Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/17/225-veces-mas-caro-el-excura-expulsado-por-abusos-que-hizo-negocio-del-siglo-con-gore-bio-bio-en-2023.shtml",
    "titulo": "225 veces más caro: el excura expulsado por abusos que hizo negocio del siglo con GORE Bío Bío en 2023",
    "resumen": "Un año después de ser expulsado del sacerdocio por abusos sexuales contra una menor de edad, Roberto Salazar Soto compró por $2 millones un terreno en Lebu a la misma congregación religiosa que había encabezado en Chile. Ocho años más tarde, se lo vendió al…",
@@ -2611,21 +2626,6 @@
    "visto": "2026-12-13T17:20:21.846Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/13/vecinos-de-isla-santa-maria-piden-al-seremi-de-transportes-mejor-antena-y-un-barco-mas-rapido",
-   "titulo": "Vecinos de Isla Santa María piden al seremi de Transportes mejor antena y un barco más rápido",
-   "resumen": "Residentes y dirigentes de Puerto Norte y Puerto Sur, en Isla Santa María, se reunieron con el seremi de Transportes y Telecomunicaciones del Bío Bío, Henry Campos, para plantearle las demandas de conectividad y comunicaciones que arrastra el territorio. La…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2020/02/Isla-Santa-Maria-jose-leniz-850x400.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-13T15:40:20.798Z",
-   "visto": "2026-12-13T15:40:20.798Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
