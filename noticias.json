@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T09:40:39.610Z",
+ "generado": "2026-12-18T10:30:30.357Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 59,
-    "leidas": 1,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 59,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/18/alcaldes-cordilleranos-de-bio-bio-celebran-el-nombramiento-de-francisco-lagos-como-delegado",
+   "titulo": "Alcaldes cordilleranos de Bío Bío celebran el nombramiento de Francisco Lagos como delegado",
+   "resumen": "Los municipios cordilleranos de la provincia de Bío Bío, agrupados en la Asociación de Municipios Cordilleranos (Amcordi), recibieron con buenos ojos el nombramiento de Francisco Lagos como delegado presidencial provincial titular. La Moneda informó mediante…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-18-a-las-7.26.29%E2%80%AFa.-m.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-18T10:30:30.357Z",
+   "visto": "2026-12-18T10:30:30.357Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/18/ministros-de-transporte-e-interior-llegan-a-los-angeles-para-seminario-con-camioneros-de-todo-el-pais",
    "titulo": "Ministros de Transporte e Interior llegan a Los Ángeles para seminario con camioneros de todo el país",
@@ -1545,20 +1560,6 @@
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-16T18:40:25.402Z",
-   "visto": "2026-12-16T18:40:25.402Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/16/tras-18-meses-cerrada-y-con-obras-pendientes-al-fin-se-abrio-la-plaza-peru-de-concepcion.shtml",
-   "titulo": "Tras 18 meses cerrada y con obras pendientes...al fin se abrió la Plaza Perú de Concepción",
-   "resumen": "Con un 95% de avance se abrió -por fin- la Plaza Perú de Concepción, región del Bío Bío, mientras que...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7056123-plaza-peru.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-16T18:33:40.000Z",
    "visto": "2026-12-16T18:40:25.402Z",
    "cats": [
     "regional"
