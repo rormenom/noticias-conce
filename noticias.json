@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T11:00:34.621Z",
+ "generado": "2026-12-18T11:10:24.681Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 59,
+    "enlaces": 58,
     "leidas": 2,
     "errores": 0,
     "robots": 0
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 57,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,28 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 31,
-    "leidas": 10,
+    "enlaces": 32,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/18/un-control-preventivo-y-una-alerta-de-televigilancia-dejaron-tres-detenidos-en-los-angeles",
+   "titulo": "Un control preventivo y una alerta de televigilancia dejaron tres detenidos en Los Ángeles",
+   "resumen": "Tres personas fueron detenidas en Los Ángeles en dos procedimientos de Carabineros de la Tenencia Centauro Bío Bío. Uno de ellos tenía una orden de detención vigente por robo con intimidación, y los otros dos fueron sorprendidos con un celular sustraído desde…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/09/detenidos-robo-penco.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-18T11:10:24.681Z",
+   "visto": "2026-12-18T11:10:24.681Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/18/reactivan-en-los-angeles-causa-contra-hombre-acusado-de-atacar-a-un-perro-con-una-motosierra",
    "titulo": "Reactivan en Los Ángeles causa contra hombre acusado de atacar a un perro con una motosierra",
