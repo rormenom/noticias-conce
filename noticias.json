@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T14:00:36.572Z",
+ "generado": "2026-12-18T14:10:24.148Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 7,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/18/comienza-segundo-proceso-de-demolicion-en-penco-obras-en-geo-chile-contemplan-inversion-660-millones",
+   "titulo": "Comienza segundo proceso de demolición en Penco: obras en Geo Chile contemplan inversión $660 millones",
+   "resumen": "En los próximos minutos se dará inicio a un segundo proceso de demolición en la comuna de Penco, esta vez correspondiente al sector de Geo Chile. Se trata de conjuntos habitacionales que resultaron completamente destruidos a raíz de los incendios forestales…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-18-at-11.08.45-e1797603038471.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-18T14:10:24.148Z",
+   "visto": "2026-12-18T14:10:24.148Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/18/juegos-de-agua-chiguayante-verano.html",
    "titulo": "FOTOS | Chiguayante inaugura temporada de Juegos de Agua en Parque Ribera del Biobío",
@@ -1535,20 +1549,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-17T02:58:32.000Z",
    "visto": "2026-12-17T03:00:29.192Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/locatarios-y-transeuntes-penquistas-expectantes-por-el-funcionamiento-de-las-38-camaras-ubicadas-en-galerias.html",
-   "titulo": "Locatarios y transeúntes penquistas expectantes por el funcionamiento de las 38 cámaras ubicadas en galerías",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/C%C3%A1maras-de-vigilancia-en-galer%C3%ADa-de-Concepci%C3%B3n.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T23:20:19.986Z",
-   "visto": "2026-12-16T23:20:19.986Z",
    "cats": [
     "regional"
    ],
