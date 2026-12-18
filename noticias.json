@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-18T20:00:33.978Z",
+ "generado": "2026-12-18T20:30:31.719Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -35,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -47,8 +48,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 18,
-    "leidas": 0,
+    "enlaces": 19,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 150,
-    "leidas": 64,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +75,55 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 6,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/18/elige-tu-espacio-de-formacion-la-udec-te-invita-a-crecer-en-sus-campus-de-concepcion-chillan-y-los-angeles.html",
+   "titulo": "Elige tu espacio de formación: la UdeC te invita a crecer en sus campus de Concepción, Chillán y Los Ángeles",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/UdeC.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-18T20:30:31.719Z",
+   "visto": "2026-12-18T20:30:31.719Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/18/elige-tu-espacio-de-formacion-la-udec-te-invita-a-crecer-en-sus-campus-de-concepcion-chillan-y-los-angeles.html",
+   "titulo": "Elige tu espacio de formación: la UdeC te invita a crecer en sus campus de Concepción, Chillán y Los Ángeles",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/02/pag-1-Vida-diaria-en-UdeC-foto-Esteban-Paredes-Drake-Dircom-UdeC.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-18T20:30:31.719Z",
+   "visto": "2026-12-18T20:30:31.719Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/18/incautan-mas-de-190-millones-en-drogas-a-asociacion-criminal-en-bio-bio-hay-13-detenidos",
+   "titulo": "Desarticulan asociación criminal en Bío Bío e incautan drogas avaluadas en más de $190 millones: 13 detenidos",
+   "resumen": "El OS7 de Carabineros desmanteló una organización criminal dedicada al narcotráfico, con operaciones en Los Ángeles y Laja. El operativo culminó con 13 detenidos y el decomiso de más de 29 mil dosis de droga, avaluadas en más de $190 millones. Además, se…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/droga-incautada-asociacion-criminal.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-18T20:30:31.719Z",
+   "visto": "2026-12-18T20:30:31.719Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.elconquistadorconcepcion.cl/2026/12/18/gobierno-y-camioneros-fortalecen-trabajo-conjunto-y-proyectan-nuevos-desafios-para-el-transporte-de-carga-en-2027/",
    "titulo": "Gobierno y camioneros fortalecen trabajo conjunto y proyectan nuevos desafíos para el transporte de carga en 2027",
@@ -1450,34 +1493,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-17T13:10:20.865Z",
    "visto": "2026-12-17T13:10:20.865Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/17/doble-incidente-vial-en-el-centro-de-concepcion-genera-congestion-en-avenida-ohiggins",
-   "titulo": "Centro de Concepción: Doble incidente vial genera congestión en Avenida O'Higgins",
-   "resumen": "Una camioneta quedó detenida en la mitad de la calzada en plena Avenida Bernardo O’Higgins, en el centro de Concepción, luego de que presuntamente perdiera una de sus ruedas mientras circulaba por el sector. El incidente ocurrió en el tramo comprendido entre…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-17-at-09.42.09-e1797511404228.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-17T12:50:23.153Z",
-   "visto": "2026-12-17T12:50:23.153Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/17/aguas-servidas-complican-a-vecinos-de-talcamavida-en-hualqui-planta-de-tratamiento-opero-solo-6-meses.shtml",
-   "titulo": "Aguas servidas complican a vecinos de Talcamávida en Hualqui: planta de tratamiento operó solo 6 meses",
-   "resumen": "Vecinos de Talcamávida, en Hualqui, enfrentan serios problemas con el sistema de alcantarillado. Si bien el municipio invirtió más de $100 millones en una planta de tratamiento de aguas servidas, esta solo funcionó durante seis meses y actualmente genera un…",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7056834-aguas-servidas-complican-a-vecinos-de-talcamavida-en-hualqui_-planta-de-tratamiento-opero-solo-6-meses.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-17T12:14:30.000Z",
-   "visto": "2026-12-17T12:20:21.185Z",
    "cats": [
     "regional"
    ],
