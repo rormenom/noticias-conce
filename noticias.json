@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-18T20:40:26.723Z",
+ "generado": "2026-12-18T20:49:36.060Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -62,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 151,
-    "leidas": 61,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/18/gobierno-veto-ley-incendios-multas-prevencion.html",
+   "titulo": "Gobierno ingresa veto a la Ley de Incendios: modifica régimen de multas y obligaciones preventivas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/veto-presidencial-ley-incendios.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-18T20:49:36.060Z",
+   "visto": "2026-12-18T20:49:36.060Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/18/huachipato-reconocio-a-los-mejores-del-ano-con-agustin-santander-como-gran-figura.html",
    "titulo": "Huachipato reconoció a los mejores del año con Agustín Santander como gran figura",
@@ -2013,20 +2026,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/16/cronica-boris-chamorro-arresto-domiciliario-fiscalia-apelacion.html",
-   "titulo": "Arresto domiciliario para Chamorro y un nuevo frente judicial: Fiscalía insistirá en prisión preventiva",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Boris-Chamorro-alcalde-de-Coronel-e1797384389553.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T08:40:29.069Z",
-   "visto": "2026-12-16T08:40:29.069Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/16/con-canciones-de-ayer-y-hoy-inti-illimani-regresa-a-concepcion-clasicos-nuevo-disco-caminos.html",
    "titulo": "Con canciones de ayer y hoy: Inti-Illimani regresa a Concepción para presentar sus clásicos y el nuevo disco “Caminos”",
    "resumen": "",
@@ -2037,6 +2036,20 @@
    "visto": "2026-12-16T08:40:29.069Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/16/cronica-boris-chamorro-arresto-domiciliario-fiscalia-apelacion.html",
+   "titulo": "Arresto domiciliario para Chamorro y un nuevo frente judicial: Fiscalía insistirá en prisión preventiva",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Boris-Chamorro-alcalde-de-Coronel-e1797384389553.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-16T08:40:29.069Z",
+   "visto": "2026-12-16T08:40:29.069Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
