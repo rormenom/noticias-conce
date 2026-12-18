@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T20:30:31.719Z",
+ "generado": "2026-12-18T20:40:26.723Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -49,7 +49,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 19,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
-    "leidas": 60,
+    "enlaces": 151,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +82,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/18/huachipato-reconocio-a-los-mejores-del-ano-con-agustin-santander-como-gran-figura.html",
+   "titulo": "Huachipato reconoció a los mejores del año con Agustín Santander como gran figura",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Agustin-Santander-e1797625989725.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-18T20:40:26.723Z",
+   "visto": "2026-12-18T20:40:26.723Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/18/sigue-la-tercera-jornada-de-formalizacion-contra-cupula-de-sindicato-minero-vinculado-a-red-criminal",
+   "titulo": "Continúa la tercera jornada de formalización de dirigentes del sindicato minero ligado a una red criminal",
+   "resumen": "Este viernes las defensas iniciaron sus alegatos durante la tercera jornada de formalización del denominado caso Fadechi, en oposición a la prisión preventiva que el Ministerio Público pidió para los principales acusados del sindicato minero presuntamente…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/captura-rbb-por-sigue-la-tercera-jornada-de-formalizacion-contra-cupula-de-sindicato-minero-vinculado-a-red-criminal.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-18T20:40:26.723Z",
+   "visto": "2026-12-18T20:40:26.723Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/18/elige-tu-espacio-de-formacion-la-udec-te-invita-a-crecer-en-sus-campus-de-concepcion-chillan-y-los-angeles.html",
    "titulo": "Elige tu espacio de formación: la UdeC te invita a crecer en sus campus de Concepción, Chillán y Los Ángeles",
@@ -1481,20 +1509,6 @@
    "visto": "2026-12-17T14:10:23.164Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/playa-blanca-cierre-preventivo-fragata-portuguesa-biobio.html",
-   "titulo": "Playa Blanca se suma a playas cerradas en Biobío por fragata portuguesa",
-   "resumen": "La Seremi de Salud sumó a Playa Blanca al cierre preventivo en Biobío por fragata portuguesa. Revisa las 22 playas cerradas y qué pasa con el comercio.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/2560px-karabela-portugesa-zumaiako-itzurun-hondartzan-e1797512795109.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-17T13:10:20.865Z",
-   "visto": "2026-12-17T13:10:20.865Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
