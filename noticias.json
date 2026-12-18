@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T13:10:22.331Z",
+ "generado": "2026-12-18T13:20:29.427Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 63,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,28 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 31,
-    "leidas": 7,
+    "enlaces": 32,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/18/fiscalia-pide-prision-preventiva-para-13-de-los-imputados-en-caso-fadechi-incluido-el-lider-sindical",
+   "titulo": "La Fiscalía solicita prisión preventiva para 13 acusados del caso Fadechi, entre ellos el líder sindical",
+   "resumen": "La Fiscalía pidió prisión preventiva para 13 de los acusados en el llamado caso Fadechi. Entre ellos figuran el dirigente sindical, su esposa y su hijo, además de los directivos del sindicato minero y las personas que, según la investigación, conformarían su…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/fiscalia-pide-prision-preventiva-para-13-de-los-imputados-en-caso-fadechi-incluido-el-lider-sindical.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-18T13:20:29.427Z",
+   "visto": "2026-12-18T13:20:29.427Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/18/fiscalia-pide-prision-preventiva-para-13-de-los-imputados-en-caso-fadechi-incluido-el-lider-sindical.shtml",
    "titulo": "Fiscalía pide prisión preventiva para 13 de los imputados en caso Fadechi, incluido el líder sindical",
@@ -1561,20 +1575,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-16T22:23:38.000Z",
    "visto": "2026-12-16T22:30:26.089Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/reconstruccion-puente-piedra-lisa-curanilahue-nacimiento.html",
-   "titulo": "Reconstruyen puente Piedra Lisa entre Curanilahue y Nacimiento",
-   "resumen": "Vialidad avanza en la reconstrucción del puente Piedra Lisa en la ruta Q-44-P. Según cifras del MOP, la obra implica $38.211.120 y concluiría el 23 de diciembre.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/reconstruccion-puente-piedra-lisa-curanilahue-nacimiento-2-e1797455341485.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T21:20:21.088Z",
-   "visto": "2026-12-16T21:20:21.088Z",
    "cats": [
     "regional"
    ],
