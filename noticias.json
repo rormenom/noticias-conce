@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T09:10:25.874Z",
+ "generado": "2026-12-18T09:20:21.620Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 59,
-    "leidas": 4,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 57,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 8,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/18/fiscal-de-los-angeles-litiga-contra-impuestos-internos-por-su-negocio-de-arriendo-de-departamentos",
+   "titulo": "Fiscal de Los Ángeles litiga contra Impuestos Internos por su negocio de arriendo de departamentos",
+   "resumen": "La fiscal de Los Ángeles Paola Otárola enfrenta una disputa judicial con el Servicio de Impuestos Internos (SII) por un negocio paralelo de arriendo de departamentos amoblados. La Fiscalía Regional del Bío Bío descartó que esa actividad sea incompatible con…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2019/08/jueza.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-18T09:20:21.620Z",
+   "visto": "2026-12-18T09:20:21.620Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/18/equipos-de-la-region-y-sus-10-mejores-partidos-de-2026.html",
    "titulo": "Equipos de la región y sus 10 mejores partidos de 2026",
@@ -1590,20 +1604,6 @@
    "visto": "2026-12-16T17:10:22.246Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/16/gamuza-el-duo-del-neobolero-que-llega-a-concepcion-dentro-de-su-gira-nacional",
-   "titulo": "Gamuza, el dúo del neobolero que llega a Concepción dentro de su gira nacional",
-   "resumen": "El sábado 19 de diciembre, a las 19:30, el dúo chileno Gamuza subirá al escenario de Casa de Salud, en Brasil 574, Concepción. La cita es parte de su gira nacional 2026/2027. Los músicos Gonzalo Anais y Joaquín Mayer llegan a la ciudad con su cuarta gira…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/hooo.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-16T16:30:32.076Z",
-   "visto": "2026-12-16T16:30:32.076Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
