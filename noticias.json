@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-18T11:10:24.681Z",
+ "generado": "2026-12-18T11:50:19.487Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -48,7 +49,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 19,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 58,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -73,7 +74,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 32,
+    "enlaces": 31,
     "leidas": 9,
     "errores": 0,
     "robots": 0
@@ -81,6 +82,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/18/gabinete-kast-schalper-ramirez-rincon.html",
+   "titulo": "Nuevos cambios en gabinete de Presidente Kast: Schalper y Ramírez se suman al Gobierno",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-53.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-18T11:50:19.487Z",
+   "visto": "2026-12-18T11:50:19.487Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/18/un-control-preventivo-y-una-alerta-de-televigilancia-dejaron-tres-detenidos-en-los-angeles",
    "titulo": "Un control preventivo y una alerta de televigilancia dejaron tres detenidos en Los Ángeles",
@@ -337,20 +352,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/18/tortuga-orejas-rojas-humedales-gran-concepcion-centro-iris.html",
-   "titulo": "Tortuga de orejas rojas en el Gran Concepción: alerta IRIS",
-   "resumen": "El Centro IRIS advierte riesgos ecológicos y sanitarios por tortugas de orejas rojas en humedales del Gran Concepción y plantea siete recomendaciones.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-tortuga-de-oreja-roja-foto-zoo-cordoba-e1797535039713.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-18T08:40:32.150Z",
-   "visto": "2026-12-18T08:40:32.150Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/18/reconstruccion-lirquen-demolicion-viviendas-vipla.html",
    "titulo": "Demolición en Vipla: plazos y pendientes en Penco-Lirquén",
    "resumen": "Comenzó la demolición de 86 edificaciones en Vipla (sobre $497 millones y hasta 120 días). La reconstrucción avanza, pero aún sin fecha de construcción.",
@@ -383,6 +384,20 @@
    "titulo": "Alza de la TPM a 4,75%: impacto en la economía del Biobío",
    "resumen": "Iván Araya (UdeC) analiza el alza de la TPM a 4,75% y el IPoM de diciembre: mayor inflación y una posible recuperación más lenta en el Biobío.",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-17-at-16.16.58-e1797554735752.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-18T08:40:32.150Z",
+   "visto": "2026-12-18T08:40:32.150Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/18/tortuga-orejas-rojas-humedales-gran-concepcion-centro-iris.html",
+   "titulo": "Tortuga de orejas rojas en el Gran Concepción: alerta IRIS",
+   "resumen": "El Centro IRIS advierte riesgos ecológicos y sanitarios por tortugas de orejas rojas en humedales del Gran Concepción y plantea siete recomendaciones.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-tortuga-de-oreja-roja-foto-zoo-cordoba-e1797535039713.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T08:40:32.150Z",
