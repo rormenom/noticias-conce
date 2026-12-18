@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T18:40:26.127Z",
+ "generado": "2026-12-18T19:20:25.529Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
-    "leidas": 1,
+    "enlaces": 57,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 67,
+    "enlaces": 154,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 2,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/18/accidente-fatal-en-el-trebol-provoca-congestion-hacia-talcahuano",
+   "titulo": "Accidente fatal en El Trébol provoca congestión hacia Talcahuano",
+   "resumen": "Un fatal accidente de tránsito registrado durante la tarde de este viernes en el paso inferior de la rotonda El Trébol, en dirección a Talcahuano, ha generado una importante congestión vehicular en avenida Jorge Alessandri. Personal de Carabineros se…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/AHORA-CANAL-9-1.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-18T19:20:25.529Z",
+   "visto": "2026-12-18T19:20:25.529Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/18/motociclista-muere-tras-colision-con-camion-a-la-altura-de-mallplaza-trebol-en-talcahuano.shtml",
+   "titulo": "Motociclista muere tras colisión con camión a la altura de Mallplaza Trébol en Talcahuano",
+   "resumen": "Un motociclista murió este viernes en un accidente de tránsito ocurrido en Avenida Alessandri, a la altura de Mallplaza Trébol,...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7059191-motorista-muere-colision-camion.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-18T19:14:45.000Z",
+   "visto": "2026-12-18T19:20:25.529Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/18/reclamaciones-sea-sandra-oliva-humedal-paicavi.html",
    "titulo": "Humedal Paicaví de Concepción: reclaman RCA de Sandra Oliva I y II",
@@ -1451,34 +1479,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-17T11:00:29.507Z",
    "visto": "2026-12-17T11:00:29.507Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/17/recovertiran-el-ex-edificio-de-caja-los-andes-en-departamentos-en-pleno-centro-de-concepcion.shtml",
-   "titulo": "Recovertirán el ex edificio de Caja Los Andes en departamentos en pleno centro de Concepción",
-   "resumen": "El emblemático ex edificio de Caja Los Andes, ubicado en el centro de Concepción, región del Bío Bío, en...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7056785-edificio-caja-los-andes.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-17T10:55:25.000Z",
-   "visto": "2026-12-17T11:00:29.507Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/17/cut-denuncia-a-directora-de-salud-de-los-angeles-por-impulsar-un-nuevo-gremio-entre-funcionarios",
-   "titulo": "CUT denuncia a directora de salud de Los Ángeles por impulsar un nuevo gremio entre funcionarios",
-   "resumen": "La Central Unitaria de Trabajadores (CUT) de la Provincia de Bío Bío denunció a la Dirección de Salud Municipal de Los Ángeles por hechos que, a su juicio, podrían constituir un atentado contra la libertad sindical y la probidad administrativa, mediante…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/MARTA-ARAVENA-SALUD-LOS-ANGELES-.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-17T10:50:20.414Z",
-   "visto": "2026-12-17T10:50:20.414Z",
    "cats": [
     "regional"
    ],
