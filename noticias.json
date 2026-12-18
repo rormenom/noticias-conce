@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T23:40:20.976Z",
+ "generado": "2026-12-18T01:10:40.064Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
-    "leidas": 1,
+    "enlaces": 59,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 60,
+    "enlaces": 157,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -586,6 +586,20 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-17T15:11:45.000Z",
    "visto": "2026-12-17T15:20:23.161Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/levantan-prohibicion-de-bano-por-fragata-portuguesa-en-siete-sectores-de-penco-y-tome.html",
+   "titulo": "Fragata Portuguesa: levantan prohibición en Penco y Tomé",
+   "resumen": "La Seremi de Salud del Biobío levantó la prohibición de baño por Fragata Portuguesa en siete sectores costeros de Penco y Tomé tras 48 horas sin ejemplares.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/levantan-prohibicion-de-bano-por-fragata-portuguesa-en-siete-sectores-de-penco-y-tome-e1797555747876.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T15:00:00.000Z",
+   "visto": "2026-12-18T01:10:40.064Z",
    "cats": [
     "regional"
    ],
@@ -1549,20 +1563,6 @@
    "visto": "2026-12-16T15:00:39.546Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/16/reconvertiran-el-ex-edificio-caja-los-andes-en-departamentos-en-pleno-centro-de-concepcion",
-   "titulo": "Reconvertirán el ex edificio Caja Los Andes en departamentos en pleno centro de Concepción",
-   "resumen": "El emblemático ex edificio de Caja Los Andes, ubicado en el centro de Concepción, en la intersección de calle Tucapel, avenida O’Higgins y Diagonal Pedro Aguirre Cerda, frente a la Plaza Tribunales, será reconvertido en un proyecto habitacional de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-16-at-09.54.55-e1797432877255.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-16T15:00:39.546Z",
-   "visto": "2026-12-16T15:00:39.546Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
