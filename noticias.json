@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T10:30:30.357Z",
+ "generado": "2026-12-18T10:40:20.392Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 59,
+    "enlaces": 58,
     "leidas": 2,
     "errores": 0,
     "robots": 0
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 30,
+    "enlaces": 31,
     "leidas": 9,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/18/locatarios-de-la-vega-techada-de-los-angeles-esperan-repunte-de-ventas-en-fiestas-de-fin-de-ano",
+   "titulo": "Locatarios de la Vega Techada de Los Ángeles esperan repunte de ventas en fiestas de fin de año",
+   "resumen": "Los locatarios de la sección de frutas y verduras de la Vega Techada de Los Ángeles esperan que las ventas repunten durante las fiestas de fin de año, en un escenario en que, aseguran, los precios se han mantenido bajos pese al alza de los fletes, es decir,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/VEGA-TECHADA-LOS-ANGELES-RBB.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-18T10:40:20.392Z",
+   "visto": "2026-12-18T10:40:20.392Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/18/alcaldes-cordilleranos-de-bio-bio-celebran-el-nombramiento-de-francisco-lagos-como-delegado",
    "titulo": "Alcaldes cordilleranos de Bío Bío celebran el nombramiento de Francisco Lagos como delegado",
@@ -1549,20 +1563,6 @@
    "visto": "2026-12-16T18:40:25.402Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/sernameg-prepara-querella-acoso-sexual-concepcion.html",
-   "titulo": "SernamEG prepara querella por acoso sexual contra funcionario municipal de Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/08/Municipalidad-de-Concepci%C3%B3n-e1787095360499.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T18:40:25.402Z",
-   "visto": "2026-12-16T18:40:25.402Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
