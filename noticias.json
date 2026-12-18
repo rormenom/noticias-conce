@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T08:50:26.149Z",
+ "generado": "2026-12-18T09:00:46.212Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
+    "enlaces": 59,
     "leidas": 1,
     "errores": 0,
     "robots": 0
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 60,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 8,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/18/giacaman-carga-contra-exgore-por-compras-de-terreno-a-narcotraficante-y-excura-condenado-por-pedofilia",
+   "titulo": "Giacaman critica a exGore por comprar terrenos a un narcotraficante y a un excura condenado por pedofilia",
+   "resumen": "Tras las revelaciones de un reportaje de BioBioChile, el gobernador regional Sergio Giacaman puso el foco en las personas con las que la administración de Rodrigo Díaz se relacionó para comprar terrenos en Arauco. Ya se habían conocido gestiones con un…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/a1-a-archiv-por-giacaman-carga-contra-exgore-por-compras-de-terreno-a-narcotraficante-y-excura-condenado-por-pedofilia.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-18T09:00:46.212Z",
+   "visto": "2026-12-18T09:00:46.212Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/18/giacaman-carga-contra-exgore-por-compras-de-terreno-a-narcotraficante-y-excura-condenado-por-pedofilia.shtml",
    "titulo": "Giacaman carga contra exGore por compras de terreno a narcotraficante y excura condenado por pedofilia",
@@ -1546,20 +1560,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-16T16:30:32.076Z",
    "visto": "2026-12-16T16:30:32.076Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/16/wwf-chile-y-cmpc-acuerdan-colaboracion-para-el-diseno-de-nuevas-iniciativas-para-la-conectividad-ecologica/",
-   "titulo": "WWF CHILE y CMPC acuerdan colaboración para el diseño de nuevas iniciativas para la conectividad ecológica",
-   "resumen": "Con foco en biodiversidad y comunidades, la colaboración contempla una hoja de ruta técnica para Chile y el diseño de un piloto en Nahuelbuta, con foco en identificar prioridades, actores y condiciones para futuras acciones.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/IMG_6020-300x225.jpg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-16T16:26:59.000Z",
-   "visto": "2026-12-16T23:20:19.986Z",
    "cats": [
     "regional"
    ],
