@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T12:50:27.042Z",
+ "generado": "2026-12-18T13:10:22.331Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
+    "enlaces": 57,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 62,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 31,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/18/fiscalia-pide-prision-preventiva-para-13-de-los-imputados-en-caso-fadechi-incluido-el-lider-sindical.shtml",
+   "titulo": "Fiscalía pide prisión preventiva para 13 de los imputados en caso Fadechi, incluido el líder sindical",
+   "resumen": "La Fiscalía solicitó la prisión preventiva para 13 de los imputados en el denominado caso Fadechi, entre ellos el...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7058332-fiscalia-pide-prision-preventiva-para-13-de-los-imputados-en-caso-fadechi-incluido-el-lider-sindical.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-18T13:02:14.000Z",
+   "visto": "2026-12-18T13:10:22.331Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/18/limache-manda-al-frente-a-milad-y-sale-al-paso-de-anfp-por-sumarse-a-denuncia-acusan-filtracion",
    "titulo": "Limache cuestiona a Milad y responde a la ANFP tras sumarse a la denuncia por presunta filtración",
@@ -351,6 +365,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/18/tortuga-orejas-rojas-humedales-gran-concepcion-centro-iris.html",
+   "titulo": "Tortuga de orejas rojas en el Gran Concepción: alerta IRIS",
+   "resumen": "El Centro IRIS advierte riesgos ecológicos y sanitarios por tortugas de orejas rojas en humedales del Gran Concepción y plantea siete recomendaciones.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-tortuga-de-oreja-roja-foto-zoo-cordoba-e1797535039713.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-18T08:40:32.150Z",
+   "visto": "2026-12-18T08:40:32.150Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/18/municipios-biobio-rendiciones-pmu.html",
    "titulo": "Auditorías PMU en el Biobío: saldos y proyectos sin cierre",
    "resumen": "Auditorías PMU en el Biobío: 872 proyectos sin cierre en Subdere y observaciones que alcanzan a Coronel, Lota, Curanilahue, Los Álamos y Lebu.",
@@ -397,20 +425,6 @@
    "titulo": "Alza de la TPM a 4,75%: impacto en la economía del Biobío",
    "resumen": "Iván Araya (UdeC) analiza el alza de la TPM a 4,75% y el IPoM de diciembre: mayor inflación y una posible recuperación más lenta en el Biobío.",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-17-at-16.16.58-e1797554735752.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-18T08:40:32.150Z",
-   "visto": "2026-12-18T08:40:32.150Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/18/tortuga-orejas-rojas-humedales-gran-concepcion-centro-iris.html",
-   "titulo": "Tortuga de orejas rojas en el Gran Concepción: alerta IRIS",
-   "resumen": "El Centro IRIS advierte riesgos ecológicos y sanitarios por tortugas de orejas rojas en humedales del Gran Concepción y plantea siete recomendaciones.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-tortuga-de-oreja-roja-foto-zoo-cordoba-e1797535039713.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T08:40:32.150Z",
@@ -1560,20 +1574,6 @@
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-16T21:20:21.088Z",
-   "visto": "2026-12-16T21:20:21.088Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/16/con-total-tranquilidad-graban-a-delincuentes-robando-especies-desde-autos-en-el-gran-concepcion.shtml",
-   "titulo": "Con total tranquilidad: graban a delincuentes robando especies desde autos en el Gran Concepción",
-   "resumen": "Cuatro delincuentes fueron captados robando especies desde vehículos estacionados en el supermercado Unimarc del sector Andalué, en San Pedro de...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7056423-foto-contexto-nota-bbcl-26-1.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-16T21:18:26.000Z",
    "visto": "2026-12-16T21:20:21.088Z",
    "cats": [
     "regional"
