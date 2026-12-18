@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T14:20:29.033Z",
+ "generado": "2026-12-18T14:30:35.138Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 62,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/18/san-pedro-de-la-paz-vecinos-de-los-canelos-contratan-guardias-privados-ante-ola-de-robos-en-viviendas",
+   "titulo": "San Pedro de la Paz: vecinos de Los Canelos contratan guardias privados ante ola de robos en viviendas",
+   "resumen": "Residentes del sector de Los Canelos, en la comuna de San Pedro de la Paz, contrataron guardias privados con el fin de sentirse más seguros ante lo que denuncian como una ola de robos en las casas del sector. La comunidad se organizó para contratar a los…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-18-at-11.20.47-e1797603706229.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-18T14:30:35.138Z",
+   "visto": "2026-12-18T14:30:35.138Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/futuro-mujer-la-plataforma-que-conecta-capacitacion-gratuita-y-certificada-con-empleos-tecnologicos-y-remotos/",
    "titulo": "Futuro Mujer: La plataforma que conecta capacitación gratuita y certificada con empleos tecnológicos y remotos",
@@ -1537,20 +1551,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/17/mop-supera-pavimentacion-de-caminos-en-nuble-con-equipos-propios/",
-   "titulo": "MOP supera pavimentación de caminos en Ñuble con equipos propios",
-   "resumen": "16 kilómetros este año y ya proyecta otros 12 el primer semestre de 2027.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/asfaltado-caminos-nuble--768x576.jpg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-17T08:03:02.000Z",
-   "visto": "2026-12-17T12:40:21.630Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
