@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T14:50:28.787Z",
+ "generado": "2026-12-18T15:00:41.229Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 65,
+    "enlaces": 157,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/18/parque-pedro-del-rio-zanartu-refuerza-prevencion-de-incendios-forestales-en-hualpen",
+   "titulo": "Parque Pedro del Río Zañartu refuerza prevención de incendios forestales en Hualpén",
+   "resumen": "El recinto de 552 hectáreas, ubicado en la península de Hualpén, mantiene un trabajo coordinado con los equipos de emergencia para proteger su patrimonio natural durante la temporada estival. Ante el riesgo de incendios forestales durante los próximos meses,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/images.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-18T15:00:41.229Z",
+   "visto": "2026-12-18T15:00:41.229Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/18/revisa-las-novedades-que-trae-biobio-expo-navidad-2026",
    "titulo": "Revisa las novedades que trae Biobío Expo Navidad 2026",
@@ -1476,20 +1490,6 @@
    "titulo": "Tierras raras en Santa Juana: solicitudes y potencial minero",
    "resumen": "Santa Juana suma solicitudes de exploración de tierras raras en el Biobío. La Seremi de Minería precisa que aún son trámites y no proyectos aprobados.",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-Santa-Juana-foto-Municipalidad-de-Santa-Juana.jpg-e1797465972633.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-17T08:40:20.851Z",
-   "visto": "2026-12-17T08:40:20.851Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/17/resolucion-144-sii-logistica-biobio.html",
-   "titulo": "Resolución 144 del SII: desafíos logísticos en el Biobío",
-   "resumen": "Exportadores, camioneros y firmas tecnológicas del Biobío analizan la Resolución 144 del SII, sus nuevos estándares de trazabilidad y sus riesgos operativos.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-puerto-san-vicente-foto-cedida.jpg-e1797466689495.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-17T08:40:20.851Z",
