@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-18T13:20:29.427Z",
+ "generado": "2026-12-18T13:30:42.227Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -81,6 +82,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/18/tiempo-en-concepcion-revisa-el-pronostico-para-este-sabado-19-y-domingo-20-de-diciembre",
+   "titulo": "Tiempo en Concepción: revisa el pronóstico para este sábado 19 y domingo 20 de diciembre",
+   "resumen": "Durante el último fin de semana previo a Navidad, las temperaturas máximas bordearán los 20 °C en la capital regional, con nubosidad parcial y sin precipitaciones previstas. A pocos días de Navidad, el tiempo acompañaría a quienes planean realizar sus últimas…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/concepcion_chile.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-18T13:30:42.227Z",
+   "visto": "2026-12-18T13:30:42.227Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/18/fiscalia-pide-prision-preventiva-para-13-de-los-imputados-en-caso-fadechi-incluido-el-lider-sindical",
    "titulo": "La Fiscalía solicita prisión preventiva para 13 acusados del caso Fadechi, entre ellos el líder sindical",
@@ -1560,20 +1575,6 @@
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-16T22:30:26.089Z",
-   "visto": "2026-12-16T22:30:26.089Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/16/familia-de-cristobal-miranda-anuncia-demanda-civil-contra-imputados-encubridores-y-padres-por-crimen.shtml",
-   "titulo": "Familia de Cristóbal Miranda anuncia demanda civil contra imputados, encubridores y padres por crimen",
-   "resumen": "La familia de Cristóbal Miranda, el joven que murió tras ser brutalmente golpeado en una fiesta de Año Nuevo en...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7056492-crimen-cristobal-miranda-familia-demanda-civil-indemnizacion.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-16T22:23:38.000Z",
    "visto": "2026-12-16T22:30:26.089Z",
    "cats": [
     "regional"
