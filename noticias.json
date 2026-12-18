@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T22:20:29.405Z",
+ "generado": "2026-12-18T22:35:20.646Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
+    "enlaces": 151,
     "leidas": 61,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 9,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/18/humedal-paicavi-fotografias-obras-sandra-oliva.html",
+   "titulo": "Humedal Paicaví: evalúan cautelar contra Sandra Oliva",
+   "resumen": "Fernando Cortés evalúa una cautelar para suspender la RCA de Sandra Oliva I y II en el Humedal Paicaví y explica las vías para restaurar el ecosistema.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/humedalpaicavi-fotografias-Movimiento-Defensa-Humedal-Paicav%C3%AD.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-18T22:35:20.646Z",
+   "visto": "2026-12-18T22:35:20.646Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/18/dos-muertos-deja-colision-entre-vehiculo-y-camion-en-ruta-nahuelbuta-en-negrete",
    "titulo": "Choque entre auto y camión en la Ruta Nahuelbuta deja dos fallecidos en Negrete",
@@ -1490,20 +1504,6 @@
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-17T14:50:27.231Z",
-   "visto": "2026-12-17T14:50:27.231Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/expo-biobio-2026-abre-espacio-para-discutir-el-potencial-de-la-macrozona-sur-en-el-desarrollo-de-la-industria-de-tierras-raras/",
-   "titulo": "Expo Biobío 2026 abre espacio para discutir el potencial de la macrozona sur en el desarrollo de la industria de tierras raras",
-   "resumen": "El subsecretario de Minería, Álvaro González, participó en Expo Biobío […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/ExpoBiobio-1-768x512.jpg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-17T14:48:43.000Z",
    "visto": "2026-12-17T14:50:27.231Z",
    "cats": [
     "regional"
