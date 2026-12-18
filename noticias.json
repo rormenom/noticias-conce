@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T19:20:25.529Z",
+ "generado": "2026-12-18T19:40:26.567Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 56,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
-    "leidas": 63,
+    "enlaces": 152,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,55 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 7,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/18/gobierno-y-camioneros-fortalecen-trabajo-conjunto-y-proyectan-nuevos-desafios-para-el-transporte-de-carga-en-2027/",
+   "titulo": "Gobierno y camioneros fortalecen trabajo conjunto y proyectan nuevos desafíos para el transporte de carga en 2027",
+   "resumen": "Con la participación del Ministro del Interior, Claudio Alvarado, y del Biministro de Obras Públicas y Transportes, Louis de Grange, se desarrolló en Los Ángeles la sexta versión de Chile sobre Ruedas, instancia en la que se abordaron los avances de los…",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/autoridades-camioneros-losnageles--768x512.jpeg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-18T19:37:00.000Z",
+   "visto": "2026-12-18T19:40:26.567Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/18/incautan-mas-de-190-millones-en-drogas-a-asociacion-criminal-en-bio-bio-hay-13-detenidos.shtml",
+   "titulo": "Incautan más de $190 millones en drogas a asociación criminal en Bío Bío: hay 13 detenidos",
+   "resumen": "El OS7 de Carabineros desarticuló una asociación criminal dedicada al tráfico de drogas que operaba en Los Ángeles y Laja,...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7059163-droga-incautada-asociacion-criminal.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-18T19:35:51.000Z",
+   "visto": "2026-12-18T19:40:26.567Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/18/sigue-la-tercera-jornada-de-formalizacion-contra-cupula-de-sindicato-minero-vinculado-a-red-criminal.shtml",
+   "titulo": "Sigue la tercera jornada de formalización contra cúpula de sindicato minero vinculado a red criminal",
+   "resumen": "Este viernes comenzaron las intervenciones de las defensas en la tercera jornada de formalización en el llamado caso Fadechi, donde...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7059209-captura-rbb-por-sigue-la-tercera-jornada-de-formalizacion-contra-cupula-de-sindicato-minero-vinculado-a-red-criminal.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-18T19:35:51.000Z",
+   "visto": "2026-12-18T19:40:26.567Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/18/accidente-fatal-en-el-trebol-provoca-congestion-hacia-talcahuano",
    "titulo": "Accidente fatal en El Trébol provoca congestión hacia Talcahuano",
@@ -1467,20 +1509,6 @@
    "visto": "2026-12-17T11:30:43.276Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/17/los-angeles-sumara-134-camaras-de-televigilancia-y-llegara-a-334-en-toda-la-comuna",
-   "titulo": "Los Ángeles sumará 134 cámaras de televigilancia y llegará a 334 en toda la comuna",
-   "resumen": "El concejo municipal de Los Ángeles aprobó los recursos para instalar 134 nuevas cámaras de televigilancia, con lo que la comuna llegará a un total de 334 equipos, incluidos sectores rurales. Así lo informó Bío Bío tras la última sesión del año, realizada el…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2018/10/camara-televigilancia.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-17T11:00:29.507Z",
-   "visto": "2026-12-17T11:00:29.507Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
