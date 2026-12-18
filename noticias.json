@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-18T13:40:26.470Z",
+ "generado": "2026-12-18T13:50:25.978Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -60,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 62,
+    "enlaces": 155,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +75,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 8,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
