@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T15:20:27.110Z",
+ "generado": "2026-12-18T15:30:32.542Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
-    "leidas": 66,
+    "enlaces": 155,
+    "leidas": 67,
     "errores": 0,
     "robots": 0
    }
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 34,
+    "enlaces": 33,
     "leidas": 3,
     "errores": 0,
     "robots": 0
@@ -1202,20 +1202,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/17/resolucion-144-sii-logistica-biobio.html",
-   "titulo": "Resolución 144 del SII: desafíos logísticos en el Biobío",
-   "resumen": "Exportadores, camioneros y firmas tecnológicas del Biobío analizan la Resolución 144 del SII, sus nuevos estándares de trazabilidad y sus riesgos operativos.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-puerto-san-vicente-foto-cedida.jpg-e1797466689495.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-17T15:00:00.000Z",
-   "visto": "2026-12-18T15:10:27.459Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/17/tierras-raras-santa-juana-biobio.html",
    "titulo": "Tierras raras en Santa Juana: solicitudes y potencial minero",
    "resumen": "Santa Juana suma solicitudes de exploración de tierras raras en el Biobío. La Seremi de Minería precisa que aún son trámites y no proyectos aprobados.",
@@ -1224,6 +1210,20 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-17T15:00:00.000Z",
    "visto": "2026-12-18T15:20:27.110Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/17/resolucion-144-sii-logistica-biobio.html",
+   "titulo": "Resolución 144 del SII: desafíos logísticos en el Biobío",
+   "resumen": "Exportadores, camioneros y firmas tecnológicas del Biobío analizan la Resolución 144 del SII, sus nuevos estándares de trazabilidad y sus riesgos operativos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-puerto-san-vicente-foto-cedida.jpg-e1797466689495.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T15:00:00.000Z",
+   "visto": "2026-12-18T15:10:27.459Z",
    "cats": [
     "regional"
    ],
