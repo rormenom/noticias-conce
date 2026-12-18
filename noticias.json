@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T09:00:46.212Z",
+ "generado": "2026-12-18T09:10:25.874Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 59,
-    "leidas": 1,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 59,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,55 @@
    "diag": {
     "paginas": 3,
     "enlaces": 30,
-    "leidas": 9,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/18/equipos-de-la-region-y-sus-10-mejores-partidos-de-2026.html",
+   "titulo": "Equipos de la región y sus 10 mejores partidos de 2026",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/06/pag-15-Ignacio-Mesias-Deportes-Concepcion-vs-Huachipato-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-18T09:10:25.874Z",
+   "visto": "2026-12-18T09:10:25.874Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/18/cote-mailliard-y-magdalena-munoz-en-los-premios-del-ano-en-gala-olimpica-del-coch.html",
+   "titulo": "“Cote” Mailliard y Magdalena Muñoz en los premios del año en Gala Olímpica del Coch",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/maria-jose-mailliard.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-18T09:10:25.874Z",
+   "visto": "2026-12-18T09:10:25.874Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/18/aplausos-para-deporte-escolar-con-medallistas-sudamericanos-a-la-cabeza.html",
+   "titulo": "Aplausos para Deporte Escolar con medallistas sudamericanos a la cabeza",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/deportistas-escolares.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-18T09:10:25.874Z",
+   "visto": "2026-12-18T09:10:25.874Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/18/giacaman-carga-contra-exgore-por-compras-de-terreno-a-narcotraficante-y-excura-condenado-por-pedofilia",
    "titulo": "Giacaman critica a exGore por comprar terrenos a un narcotraficante y a un excura condenado por pedofilia",
@@ -194,20 +236,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/18/un-millon-de-satelites-en-orbita-la-amenaza-que-podria-opacar-los-privilegiados-cielos-de-chile.html",
-   "titulo": "SpaceX y Starmind: astrónomos UdeC alertan riesgo en Chile",
-   "resumen": "Astrónomos UdeC alertan por la autorización a SpaceX para desplegar hasta un millón de satélites Starmind y su amenaza para la astronomía en Chile.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-spacex-satelites-foto-cc-e1797554881811.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-18T08:40:32.150Z",
-   "visto": "2026-12-18T08:40:32.150Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/obra-petit-llegara-hoy-a-chiguayante-con-una-propuesta-que-mezcla-circo-y-teatro.html",
    "titulo": "Frutillas con Crema presenta “Petit” gratis en Chiguayante",
    "resumen": "Este 18 de diciembre a las 19:30, Frutillas con Crema presenta “Petit” en la Casa de la Cultura de Chiguayante. Entrada liberada con descarga en Welcu.",
@@ -218,6 +246,20 @@
    "visto": "2026-12-18T08:40:32.150Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/18/un-millon-de-satelites-en-orbita-la-amenaza-que-podria-opacar-los-privilegiados-cielos-de-chile.html",
+   "titulo": "SpaceX y Starmind: astrónomos UdeC alertan riesgo en Chile",
+   "resumen": "Astrónomos UdeC alertan por la autorización a SpaceX para desplegar hasta un millón de satélites Starmind y su amenaza para la astronomía en Chile.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-spacex-satelites-foto-cc-e1797554881811.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-18T08:40:32.150Z",
+   "visto": "2026-12-18T08:40:32.150Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
@@ -2098,20 +2140,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/15/federacion-de-canotaje-queremos-volver-a-san-pedro-con-otro-nacional.html",
-   "titulo": "Nacional de Canotaje brilló en Laguna Chica de San Pedro",
-   "resumen": "Con nueve clubes de todo Chile, el Nacional de Canotaje de Velocidad cerró el año en la Laguna Chica de San Pedro de la Paz con positivo balance.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-foto-secundaria-canotaje-canotaje-en-Laja-foto-municipalidad-de-Laja-e1797298121101.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-15T08:36:00.533Z",
-   "visto": "2026-12-15T08:36:00.533Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/15/udec-cuarto-lugar-nacional-infraestructura-sies-2026.html",
    "titulo": "UdeC lidera infraestructura universitaria fuera de Santiago",
    "resumen": "La Universidad de Concepción ocupó el cuarto lugar nacional y el primero en regiones en el informe de Infraestructura y Recursos Educacionales 2026 del SIES.",
@@ -2122,6 +2150,20 @@
    "visto": "2026-12-15T08:36:00.533Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/15/federacion-de-canotaje-queremos-volver-a-san-pedro-con-otro-nacional.html",
+   "titulo": "Nacional de Canotaje brilló en Laguna Chica de San Pedro",
+   "resumen": "Con nueve clubes de todo Chile, el Nacional de Canotaje de Velocidad cerró el año en la Laguna Chica de San Pedro de la Paz con positivo balance.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-16-foto-secundaria-canotaje-canotaje-en-Laja-foto-municipalidad-de-Laja-e1797298121101.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-15T08:36:00.533Z",
+   "visto": "2026-12-15T08:36:00.533Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
