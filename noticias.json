@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-18T13:50:25.978Z",
+ "generado": "2026-12-18T14:00:36.572Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -35,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 0,
+    "enlaces": 58,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 61,
+    "enlaces": 156,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,14 +73,58 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 32,
-    "leidas": 9,
+    "enlaces": 33,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/18/juegos-de-agua-chiguayante-verano.html",
+   "titulo": "FOTOS | Chiguayante inaugura temporada de Juegos de Agua en Parque Ribera del Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-54.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-18T14:00:36.572Z",
+   "visto": "2026-12-18T14:00:36.572Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/18/calle-salas-cortada-municipio-de-concepcion-inicia-mitigacion-de-veredas-entre-rozas-y-heras",
+   "titulo": "Calle Salas cortada: municipio de Concepción inicia mitigación de veredas entre Rozas y Heras",
+   "resumen": "La Municipalidad de Concepción puso en marcha trabajos de mitigación en las veredas de calle Salas, en el tramo comprendido entre Rozas y Heras, con el objetivo de devolver transitabilidad a un sector del casco antiguo que acumulaba cerca de un año, o incluso…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-18-at-10.13.40-1-e1797602162707.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-18T14:00:36.572Z",
+   "visto": "2026-12-18T14:00:36.572Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/18/conoce-la-cartelera-navidena-y-de-verano-del-teatro-biobio",
+   "titulo": "Conoce la cartelera navideña y de verano del Teatro Biobío",
+   "resumen": "Una variada programación para cerrar el año y dar la bienvenida al verano prepara el Teatro Biobío, con espectáculos familiares como los ballets La Cenicienta y El Cascanueces, además de una nueva versión del Conce a Mil y el Congreso Futuro. La cartelera…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/CarteleraTBB-La-Cenicienta-en-Concepcion-%F0%9F%A9%B0El-Ballet-de-la-Corporacion-Cultural-Municipal-de-L.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-18T14:00:36.572Z",
+   "visto": "2026-12-18T14:00:36.572Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/18/tiempo-en-concepcion-revisa-el-pronostico-para-este-sabado-19-y-domingo-20-de-diciembre",
    "titulo": "Tiempo en Concepción: revisa el pronóstico para este sábado 19 y domingo 20 de diciembre",
@@ -422,20 +465,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/18/reconstruccion-lirquen-demolicion-viviendas-vipla.html",
-   "titulo": "Demolición en Vipla: plazos y pendientes en Penco-Lirquén",
-   "resumen": "Comenzó la demolición de 86 edificaciones en Vipla (sobre $497 millones y hasta 120 días). La reconstrucción avanza, pero aún sin fecha de construcción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/demolicion-de-vipla-e1797554521483.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-18T08:40:32.150Z",
-   "visto": "2026-12-18T08:40:32.150Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/elisa-lencina-voces-protagonistas-festivo-concierto-navijazz.html",
    "titulo": "NaviJazz: Sinfónica UdeC y Big Band Jazz cierran el 2026",
    "resumen": "Sinfónica y Coro UdeC junto a la Big Band Jazz presentan NaviJazz, concierto con Elisa Lencina y entrada liberada en Chillán, Los Ángeles y Concepción.",
@@ -460,6 +489,20 @@
    "visto": "2026-12-18T08:40:32.150Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/18/reconstruccion-lirquen-demolicion-viviendas-vipla.html",
+   "titulo": "Demolición en Vipla: plazos y pendientes en Penco-Lirquén",
+   "resumen": "Comenzó la demolición de 86 edificaciones en Vipla (sobre $497 millones y hasta 120 días). La reconstrucción avanza, pero aún sin fecha de construcción.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/demolicion-de-vipla-e1797554521483.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-18T08:40:32.150Z",
+   "visto": "2026-12-18T08:40:32.150Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
@@ -1526,34 +1569,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/segunda-division-motorizada-cuartel-general-concepcion.html",
-   "titulo": "II División Motorizada instala cuartel general en Concepción",
-   "resumen": "Bajo el mando del general Cristián Cerda, la II División Motorizada del Ejército estableció su cuartel general en Concepción en exdependencias del COT.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Con-jurisdicci%C3%B3n-entre-Coquimbo-y-Biob%C3%ADo-II-Divisi%C3%B3n-Motorizada-inicia-operaciones-desde-Concepci%C3%B3n-e1797461897523.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T23:00:28.160Z",
-   "visto": "2026-12-16T23:00:28.160Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/16/familia-de-cristobal-miranda-anuncia-demanda-civil-contra-imputados-encubridores-y-padres-por-crimen",
-   "titulo": "Familia de Cristóbal Miranda demandará a imputados, presuntos encubridores y padres por el crimen",
-   "resumen": "La familia de Cristóbal Miranda, quien falleció después de recibir una brutal golpiza durante una fiesta de Año Nuevo en Talcahuano, en la región del Bío Bío, anunció que emprenderá una nueva acción judicial, ahora por la vía civil, para reclamar…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/crimen-cristobal-miranda-familia-demanda-civil-indemnizacion.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-16T23:00:28.160Z",
-   "visto": "2026-12-16T23:00:28.160Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/16/sifup-denuncia-graves-incumplimientos-universidad-de-concepcion-con-su-plantel.shtml",
    "titulo": "’Campanil’ bajo la lupa: Sifup acusa graves incumplimientos de Universidad de Concepción con plantel",
    "resumen": "Universidad de Concepción, equipo que terminó colista en la Liga de Primera 2026 y descendió a “Primera B”, enfrenta nuevos...",
@@ -1564,20 +1579,6 @@
    "visto": "2026-12-16T22:40:25.706Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/16/crustasur-tome-avance-cuota-crustaceos-el-nino.html",
-   "titulo": "Pesquera de Tomé logra 84% de cuota pese a El Niño",
-   "resumen": "Pese a 68 días sin pesca por El Niño, Crustasur reportó 4.153 toneladas capturadas desde Tomé y proyecta completar su cuota de crustáceos el 23 de diciembre.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/crustasur-tome-avance-cuota-crustaceos-el-nino-1-e1797460115868.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T22:30:26.089Z",
-   "visto": "2026-12-16T22:30:26.089Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
