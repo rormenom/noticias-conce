@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T02:40:25.953Z",
+ "generado": "2026-12-19T08:40:24.698Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 150,
-    "leidas": 60,
+    "enlaces": 151,
+    "leidas": 51,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,132 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/19/infraestructura-policial-biobio.html",
+   "titulo": "Infraestructura policial: PDI y Carabineros proyectan nuevos cuarteles en nueve comunas del Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-quinta-comiseria-de-Yumbel-foto-mop-biob%C3%ADo.jpg-e1797640103427.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-19T08:40:24.698Z",
+   "visto": "2026-12-19T08:40:24.698Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/19/tiburones-biobio-fenomeno-el-nino.html",
+   "titulo": "Tiburones y El Niño: ¿podrían aparecer en el Biobío?",
+   "resumen": "Por El Niño, COPAS Coastal (UdeC) confirma alza térmica del mar y aborda si podrían verse tiburones en el Biobío. Sernapesca descarta reportes recientes.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-TIBURONES-DIVERSIDAD-OC%C3%89ANO-foto-freepik-e1797638990546.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-19T08:40:24.698Z",
+   "visto": "2026-12-19T08:40:24.698Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/19/ramiro-pavez-despues-de-la-bengala-creo-que-la-sancion-a-vial-es-muy-dura.html",
+   "titulo": "Ramiro Pavez después de la bengala: “Creo que la sanción a Vial es muy dura”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Ramiro-Pavez-e1797640287136.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-19T08:40:24.698Z",
+   "visto": "2026-12-19T08:40:24.698Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/19/lolein-profundiza-propuesta-musical-con-el-oscuro-universo-conceptual-de-magdalenas.html",
+   "titulo": "Lolein profundiza su propuesta musical con el oscuro universo conceptual de “Magdalenas”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-cedida-Lolein-e1797640358583.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-19T08:40:24.698Z",
+   "visto": "2026-12-19T08:40:24.698Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/19/biobio-reacciones-cuarto-cambio-gabinete.html",
+   "titulo": "Gusto a poco y respaldos al giro político: las reacciones del Biobío al cuarto cambio de gabinete",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/presidente-kast-cambio-gabinete-e1797640215866.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-19T08:40:24.698Z",
+   "visto": "2026-12-19T08:40:24.698Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/19/los-cuatro-mejores-del-basquet-definen-campeon-en-concepcion.html",
+   "titulo": "Los cuatro mejores del Básquet definen campeón en Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/basket-UdeC-vs-CD-Aleman-e1797640427733.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-19T08:40:24.698Z",
+   "visto": "2026-12-19T08:40:24.698Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/19/futuro-mujer-lanzan-programa-para-capacitar-y-fomentar-la-empleabilidad-en-areas-tecnologicas.html",
+   "titulo": "Futuro Mujer: lanzan programa para capacitar y fomentar la empleabilidad en áreas tecnológicas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-futuro-mujer-aprender-tecnologia-abre-oportunidades-foto-carolina-e1797640481726.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-19T08:40:24.698Z",
+   "visto": "2026-12-19T08:40:24.698Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/19/biobio-mesa-investigacion-politicas-educativas-observatorio.html",
+   "titulo": "En Biobío crean mesa de trabajo para vincular investigación y políticas educativas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-ciencias-para-la-ciudadania-foto-cecilia-bast%C3%ADas.jpg-e1797640511520.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-19T08:40:24.698Z",
+   "visto": "2026-12-19T08:40:24.698Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/19/ministros-camioneros-acuerdos-fogain-los-angeles.html",
+   "titulo": "Camioneros en Los Ángeles: acuerdos y FOGAIN Transporte",
+   "resumen": "En Los Ángeles, los ministros Alvarado y De Grange revisaron junto a camioneros acuerdos de seguridad, costos y FOGAIN Transporte en Chile sobre ruedas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-chile-sabre-ruedas-foto-dpr-bio-bio-e1797639139900.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-19T08:40:24.698Z",
+   "visto": "2026-12-19T08:40:24.698Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/18/festival-rec-ya-tiene-productora-hasta-2029-unica-empresa-que-presento-oferta-se-adjudica-el-evento.shtml",
    "titulo": "Festival REC ya tiene productora hasta 2029: única empresa que presentó oferta se adjudica el evento",
@@ -862,10 +988,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/18/cote-mailliard-y-magdalena-munoz-en-los-premios-del-ano-en-gala-olimpica-del-coch.html",
-   "titulo": "“Cote” Mailliard y Magdalena Muñoz en los premios del año en Gala Olímpica del Coch",
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/18/aplausos-para-deporte-escolar-con-medallistas-sudamericanos-a-la-cabeza.html",
+   "titulo": "Aplausos para Deporte Escolar con medallistas sudamericanos a la cabeza",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/maria-jose-mailliard.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/deportistas-escolares.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T09:10:25.874Z",
@@ -876,10 +1002,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/18/aplausos-para-deporte-escolar-con-medallistas-sudamericanos-a-la-cabeza.html",
-   "titulo": "Aplausos para Deporte Escolar con medallistas sudamericanos a la cabeza",
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/18/cote-mailliard-y-magdalena-munoz-en-los-premios-del-ano-en-gala-olimpica-del-coch.html",
+   "titulo": "“Cote” Mailliard y Magdalena Muñoz en los premios del año en Gala Olímpica del Coch",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/deportistas-escolares.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/maria-jose-mailliard.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T09:10:25.874Z",
@@ -918,6 +1044,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/18/banco-central-alza-tpm-impacto-economia-biobio.html",
+   "titulo": "Alza de la TPM a 4,75%: impacto en la economía del Biobío",
+   "resumen": "Iván Araya (UdeC) analiza el alza de la TPM a 4,75% y el IPoM de diciembre: mayor inflación y una posible recuperación más lenta en el Biobío.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-17-at-16.16.58-e1797554735752.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-18T08:40:32.150Z",
+   "visto": "2026-12-18T08:40:32.150Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/18/tortuga-orejas-rojas-humedales-gran-concepcion-centro-iris.html",
    "titulo": "Tortuga de orejas rojas en el Gran Concepción: alerta IRIS",
    "resumen": "El Centro IRIS advierte riesgos ecológicos y sanitarios por tortugas de orejas rojas en humedales del Gran Concepción y plantea siete recomendaciones.",
@@ -932,10 +1072,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/18/municipios-biobio-rendiciones-pmu.html",
-   "titulo": "Auditorías PMU en el Biobío: saldos y proyectos sin cierre",
-   "resumen": "Auditorías PMU en el Biobío: 872 proyectos sin cierre en Subdere y observaciones que alcanzan a Coronel, Lota, Curanilahue, Los Álamos y Lebu.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-Nuestra-Regi%C3%B3n-Sector-Lagunillas-en-Coronel-foto-carolina.jpg-e1797554394190.jpeg",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/18/fiesta-frutilla-blanca-contulmo-25.html",
+   "titulo": "Contulmo celebra 25 años de la Fiesta de la Frutilla Blanca",
+   "resumen": "Del 18 al 20 de diciembre, la Fiesta de la Frutilla Blanca reúne gastronomía, música y emprendimientos locales en Contulmo y abre el verano en Arauco.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-fiesta-de-la-frutilla-foto-Municipalidad-de-Contulmo.jpg.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T08:40:32.150Z",
@@ -960,24 +1100,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/18/banco-central-alza-tpm-impacto-economia-biobio.html",
-   "titulo": "Alza de la TPM a 4,75%: impacto en la economía del Biobío",
-   "resumen": "Iván Araya (UdeC) analiza el alza de la TPM a 4,75% y el IPoM de diciembre: mayor inflación y una posible recuperación más lenta en el Biobío.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-17-at-16.16.58-e1797554735752.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-18T08:40:32.150Z",
-   "visto": "2026-12-18T08:40:32.150Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/18/fiesta-frutilla-blanca-contulmo-25.html",
-   "titulo": "Contulmo celebra 25 años de la Fiesta de la Frutilla Blanca",
-   "resumen": "Del 18 al 20 de diciembre, la Fiesta de la Frutilla Blanca reúne gastronomía, música y emprendimientos locales en Contulmo y abre el verano en Arauco.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-fiesta-de-la-frutilla-foto-Municipalidad-de-Contulmo.jpg.jpeg",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/18/municipios-biobio-rendiciones-pmu.html",
+   "titulo": "Auditorías PMU en el Biobío: saldos y proyectos sin cierre",
+   "resumen": "Auditorías PMU en el Biobío: 872 proyectos sin cierre en Subdere y observaciones que alcanzan a Coronel, Lota, Curanilahue, Los Álamos y Lebu.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-Nuestra-Regi%C3%B3n-Sector-Lagunillas-en-Coronel-foto-carolina.jpg-e1797554394190.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T08:40:32.150Z",
@@ -1506,62 +1632,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-17T15:28:07.000Z",
    "visto": "2026-12-17T15:30:31.488Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/17/penco-inician-demolicion-de-86-viviendas-en-sector-vipla-tras-incendios-forestales",
-   "titulo": "Penco: inician demolición de 86 viviendas en sector Vipla tras incendios forestales",
-   "resumen": "Este jueves se dio inicio a la demolición de bloques en el sector de Vipla, en la comuna de Penco, una de las zonas afectadas por los incendios forestales. Esta etapa contempla la demolición de 86 edificaciones y cuenta con una inversión superior a los 490…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-17-at-12.06.40-e1797520139139.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-17T15:20:23.161Z",
-   "visto": "2026-12-17T15:20:23.161Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/17/saludos-a-osvaldo-andrade-frase-del-lider-de-sindicato-vinculado-a-red-criminal-ahora-sin-abogado.shtml",
-   "titulo": "\"Saludos a Osvaldo Andrade\": frase del líder de sindicato vinculado a red criminal, ahora sin abogado",
-   "resumen": "En el marco de la segunda jornada de formalizaciones por el caso Fadechi, donde se investigan diversos delitos vinculados al...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7057145-audiencia-caso-fadechi.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-17T15:11:45.000Z",
-   "visto": "2026-12-17T15:20:23.161Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/levantan-prohibicion-de-bano-por-fragata-portuguesa-en-siete-sectores-de-penco-y-tome.html",
-   "titulo": "Fragata Portuguesa: levantan prohibición en Penco y Tomé",
-   "resumen": "La Seremi de Salud del Biobío levantó la prohibición de baño por Fragata Portuguesa en siete sectores costeros de Penco y Tomé tras 48 horas sin ejemplares.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/levantan-prohibicion-de-bano-por-fragata-portuguesa-en-siete-sectores-de-penco-y-tome-e1797555747876.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-17T15:00:00.000Z",
-   "visto": "2026-12-18T01:10:40.064Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/17/tierras-raras-santa-juana-biobio.html",
-   "titulo": "Tierras raras en Santa Juana: solicitudes y potencial minero",
-   "resumen": "Santa Juana suma solicitudes de exploración de tierras raras en el Biobío. La Seremi de Minería precisa que aún son trámites y no proyectos aprobados.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-Santa-Juana-foto-Municipalidad-de-Santa-Juana.jpg-e1797465972633.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-17T15:00:00.000Z",
-   "visto": "2026-12-18T15:20:27.110Z",
    "cats": [
     "regional"
    ],
@@ -2710,76 +2780,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/14/beneficios-de-los-banos-de-bosque-todavia-falta-investigar-y-precisar-sus-efectos-terapeuticos.html",
-   "titulo": "Beneficios de los baños de bosque: todavía falta investigar y precisar sus efectos terapéuticos",
-   "resumen": "Alex Gesse, director ejecutivo de Forest Therapy Hub, abordó los límites de la evidencia y la formación de quienes dirigen estas experiencias.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/primera-p%C3%A1gina.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T08:40:21.909Z",
-   "visto": "2026-12-14T08:40:21.909Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/14/jorge-gonzalez-evans-y-radio-la-discusion-la-complicidad-sonora-entre-el-arquitecto-de-los-angeles-negros-y-la-cuna-radial-de-nuble.html",
-   "titulo": "Jorge González Evans y Radio La Discusión: la complicidad sonora entre el arquitecto de Los Ángeles Negros y la cuna radial de Ñuble",
-   "resumen": "La partida del histórico tecladista a los 83 años reaviva el recuerdo de la estrecha alianza.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/PRIMERA-P%C3%81GINA-DIEGO-CHACANA.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T08:40:21.909Z",
-   "visto": "2026-12-14T08:40:21.909Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/14/ensena-chile-y-slep-costa-firmaron-una-alianza-para-fortalecer-la-educacion-publica-a-nivel-local.html",
-   "titulo": "Enseña Chile y SLEP Costa firmaron una alianza para fortalecer la educación pública a nivel local",
-   "resumen": "Las organizaciones colaborarán para robustecer la gestión y el apoyo pedagógico con el objetivo de mejorar los resultados educativos los próximos años.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/breve.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T08:40:21.909Z",
-   "visto": "2026-12-14T08:40:21.909Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/14/ministerio-mujer-judith-marin-balance-gestion-2026.html",
-   "titulo": "Ministerio de la Mujer: nueve meses de pragmatismo e identidad aún en construcción",
-   "resumen": "Las tensiones presupuestarias y las controversias internas han puesto a prueba la conducción y el sello de la institución, en medio de presiones oficialistas por una reestructuración mayor del gabinete.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-mujeres-foto-carolina.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T08:40:21.909Z",
-   "visto": "2026-12-14T08:40:21.909Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/14/pedaleo-por-el-casco-historico-cientos-de-penquistas-se-sumaron-a-la-cicletada-navidena-2026.html",
-   "titulo": "Pedaleo por el casco histórico: cientos de penquistas se sumaron a la Cicletada Navideña 2026",
-   "resumen": "El evento fue organizado por la Oficina Ciudadana de la Bicicleta de la Municipalidad de Concepción, y también congregó una feria de emprendedores y presentaciones artísticas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/cicletada.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T08:40:21.909Z",
-   "visto": "2026-12-14T08:40:21.909Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
