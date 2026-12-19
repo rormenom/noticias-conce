@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T08:40:24.698Z",
+ "generado": "2026-12-19T08:50:36.578Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 10,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 151,
-    "leidas": 51,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +82,20 @@
  ],
  "items": [
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/19/tiburones-biobio-fenomeno-el-nino.html",
+   "titulo": "Tiburones y El Niño: ¿podrían aparecer en el Biobío?",
+   "resumen": "Por El Niño, COPAS Coastal (UdeC) confirma alza térmica del mar y aborda si podrían verse tiburones en el Biobío. Sernapesca descarta reportes recientes.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-TIBURONES-DIVERSIDAD-OC%C3%89ANO-foto-freepik-e1797638990546.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-19T08:40:24.698Z",
+   "visto": "2026-12-19T08:40:24.698Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/19/infraestructura-policial-biobio.html",
    "titulo": "Infraestructura policial: PDI y Carabineros proyectan nuevos cuarteles en nueve comunas del Biobío",
    "resumen": "",
@@ -96,16 +110,16 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/19/tiburones-biobio-fenomeno-el-nino.html",
-   "titulo": "Tiburones y El Niño: ¿podrían aparecer en el Biobío?",
-   "resumen": "Por El Niño, COPAS Coastal (UdeC) confirma alza térmica del mar y aborda si podrían verse tiburones en el Biobío. Sernapesca descarta reportes recientes.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-TIBURONES-DIVERSIDAD-OC%C3%89ANO-foto-freepik-e1797638990546.jpg",
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/19/biobio-reacciones-cuarto-cambio-gabinete.html",
+   "titulo": "Gusto a poco y respaldos al giro político: las reacciones del Biobío al cuarto cambio de gabinete",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/presidente-kast-cambio-gabinete-e1797640215866.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-19T08:40:24.698Z",
    "visto": "2026-12-19T08:40:24.698Z",
    "cats": [
-    "regional"
+    "politica"
    ],
    "local": true
   },
@@ -134,20 +148,6 @@
    "visto": "2026-12-19T08:40:24.698Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/19/biobio-reacciones-cuarto-cambio-gabinete.html",
-   "titulo": "Gusto a poco y respaldos al giro político: las reacciones del Biobío al cuarto cambio de gabinete",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/presidente-kast-cambio-gabinete-e1797640215866.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-19T08:40:24.698Z",
-   "visto": "2026-12-19T08:40:24.698Z",
-   "cats": [
-    "politica"
    ],
    "local": true
   },
