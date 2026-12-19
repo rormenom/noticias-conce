@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T15:50:24.450Z",
+ "generado": "2026-12-19T16:20:23.284Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 19,
-    "leidas": 0,
+    "enlaces": 20,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 149,
-    "leidas": 59,
+    "enlaces": 151,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,69 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 10,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/19/tiburones-en-chile-podria-replicarse-en-la-region.html",
+   "titulo": "Tiburones en Chile: ¿Podría replicarse en la Región?",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-1-foto-portada-chica-abajo-TIBURONES-DIVERSIDAD-OC%C3%89ANO-foto-freepik.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-19T16:20:23.284Z",
+   "visto": "2026-12-19T16:20:23.284Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/19/infraestructura-policial-pdi-y-carabineros-proyectan-nuevos-cuarteles-en-nueve-comunas-de-la-region.html",
+   "titulo": "Infraestructura policial: PDI y Carabineros proyectan nuevos cuarteles en nueve comunas de la Región",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-12-quinta-comiseria-de-Yumbel-foto-mop-biob%C3%ADo.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-19T16:20:23.284Z",
+   "visto": "2026-12-19T16:20:23.284Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/19/ramiro-pavez-tras-la-bengala-creo-que-la-sancion-a-vial-es-muy-dura.html",
+   "titulo": "Ramiro Pavez tras la bengala: “Creo que la sanción a Vial es muy dura”",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-17-Ramiro-Pavez-fernandez-vial-foto-carolina.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-19T16:20:23.284Z",
+   "visto": "2026-12-19T16:20:23.284Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/19/gusto-a-poco-y-respaldos-al-giro-politico-las-reacciones-del-biobio-al-nuevo-cambio-de-gabinete.html",
+   "titulo": "Gusto a poco y respaldos al giro político: las reacciones del Biobío al nuevo cambio de gabinete",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-4-presidente-Jose-Antonio-Kast-cambio-gabinete-foto-presidencia.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-19T16:20:23.284Z",
+   "visto": "2026-12-19T16:20:23.284Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/19/colision-en-ruta-del-itata-conductor-de-auto-esta-en-riesgo-vital-y-revelan-como-ocurrio-accidente.shtml",
    "titulo": "Colisión en Ruta del Itata: Conductor de auto está en riesgo vital y revelan cómo ocurrió accidente",
@@ -1592,34 +1648,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/17/anfa-confirma-desafiliacion-definitiva-del-real-jose-maria-club-de-dirigente-de-sindicato-allanado",
-   "titulo": "ANFA ratifica la salida definitiva del Real José María, equipo vinculado a dirigente sindical allanado",
-   "resumen": "El Real José María F.C., perteneciente a la comuna de Arauco, recibió en las últimas horas la notificación de su “desafiliación definitiva” del fútbol amateur. La decisión fue ratificada por ANFA Bío Bío tras una sesión del directorio regional. Lee también……",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/anfa-bio-bio-desafiliacion-real-jose-maria-club-dirigente-de-sindicato-allanado.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-17T16:20:24.252Z",
-   "visto": "2026-12-17T16:20:24.252Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/17/la-magia-de-la-navidad-llega-al-gran-concepcion-circo-gratuito-para-regalar-sonrisas-a-las-familias",
-   "titulo": "La magia de la Navidad llega al Gran Concepción: circo gratuito para regalar sonrisas a las familias",
-   "resumen": "Para muchos niños del Gran Concepción, un circo es algo que sólo conocen por fotos o por la tele. Esta Navidad, una campaña solidaria les abrirá la carpa sin costo. La iniciativa une a la Fundación Un Sueño para Chile, una organización sin fines de lucro, con…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/circooo.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-17T16:10:21.251Z",
-   "visto": "2026-12-17T16:10:21.251Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
