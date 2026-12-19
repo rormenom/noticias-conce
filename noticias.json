@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T14:20:25.511Z",
+ "generado": "2026-12-19T14:40:27.581Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 59,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/19/el-piloto-de-madera-que-proyecta-biobio-para-odesur-2030-cinco-brechas-clave-y-el-llamado-a-la-alianza-publico-privada.html",
+   "titulo": "El piloto de madera que proyecta Biobío para Odesur 2030: cinco brechas clave y el llamado a la alianza público-privada",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-18-at-16.48.44.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-19T14:40:27.581Z",
+   "visto": "2026-12-19T14:40:27.581Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/19/tres-lesionados-tras-colision-frontal-en-ruta-del-itata-auto-quedo-destruido-tras-impacto-con-micro.shtml",
    "titulo": "Tres lesionados tras colisión frontal en Ruta del Itata: auto quedó destruido tras impacto con micro",
@@ -1620,20 +1634,6 @@
    "visto": "2026-12-17T15:59:34.089Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/vecinos-de-lirquen-aprueban-curso-de-senapred-en-prevencion-de-riesgos-y-emergencias/",
-   "titulo": "Vecinos de Lirquén aprueban curso de Senapred en prevención de riesgos y emergencias",
-   "resumen": "La identificación de riesgos, la elaboración de planes familiares para […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/FOTOS-Curso-CERT-QMB-Lord-Cochrane-6-768x576.jpg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-17T15:46:34.000Z",
-   "visto": "2026-12-17T15:50:26.742Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
