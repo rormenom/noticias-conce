@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T09:10:25.786Z",
+ "generado": "2026-12-19T10:30:29.087Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 58,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 9,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/19/caso-fadechi-decretan-prision-preventiva-para-lider-sindical-su-hijo-y-otros-siete-imputados",
+   "titulo": "Caso Fadechi: ordenan prisión preventiva para líderes sindicales y miembros de su grupo armado",
+   "resumen": "Este viernes, el Juzgado de Garantía de Lota ordenó la prisión preventiva de nueve personas formalizadas en el caso Fadechi, incluidos el presidente de la organización sindical, su hijo y quienes serían parte del brazo armado de una estructura criminal que…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/caso-fadechi.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-19T10:30:29.087Z",
+   "visto": "2026-12-19T10:30:29.087Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/19/tiburones-biobio-fenomeno-el-nino.html",
    "titulo": "Tiburones y El Niño: ¿podrían aparecer en el Biobío?",
@@ -1617,20 +1631,6 @@
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-17T15:30:31.488Z",
-   "visto": "2026-12-17T15:30:31.488Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/17/asesinan-a-hombre-de-71-anos-en-playa-de-lebu-presunto-autor-se-lanzo-al-mar-y-termino-detenido.shtml",
-   "titulo": "Asesinan a hombre de 71 años en playa de Lebu: presunto autor se lanzó al mar y terminó detenido",
-   "resumen": "Un homicidio se registró este jueves en la comuna de Lebu, provincia de Arauco, específicamente en...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7057207-asesinan-a-hombre-71-anos-en-playa-de-lebu_-presunto-autor-se-lanzo-al-mar-y-termino-detenido.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-17T15:28:07.000Z",
    "visto": "2026-12-17T15:30:31.488Z",
    "cats": [
     "regional"
