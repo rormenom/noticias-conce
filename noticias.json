@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T15:10:29.484Z",
+ "generado": "2026-12-19T15:50:24.450Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 58,
+    "enlaces": 149,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/19/colision-en-ruta-del-itata-conductor-de-auto-esta-en-riesgo-vital-y-revelan-como-ocurrio-accidente.shtml",
+   "titulo": "Colisión en Ruta del Itata: Conductor de auto está en riesgo vital y revelan cómo ocurrió accidente",
+   "resumen": "La información es de John Vallejos.",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7059794-colision-vehiculo-micro-ruta-del-itata-tome-1-1.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-19T15:48:10.000Z",
+   "visto": "2026-12-19T15:50:24.450Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/ciencia/2026/12/19/de-munecos-didacticos-a-energia-limpia-estudiantes-del-ipvg-presentan-innovaciones-en-demoday-2026.shtml",
    "titulo": "Estudiantes del IP Virginio Gómez transforman desafíos del entorno en soluciones innovadoras",
@@ -1624,20 +1638,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/17/saludos-a-osvaldo-andrade-frase-del-lider-de-sindicato-vinculado-a-red-criminal-ahora-sin-abogado",
-   "titulo": "\"Saludos a Osvaldo Andrade\": frase del líder de sindicato vinculado a red criminal, ahora sin abogado",
-   "resumen": "Durante la segunda jornada de formalizaciones del caso Fadechi, en que se indagan distintos delitos asociados al crimen organizado, Juan Silva, quien había representado al presidente del Sindicato de Faeneros de Chile, dejó la defensa. En tanto, el líder de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/audiencia-caso-fadechi.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-17T16:10:21.251Z",
-   "visto": "2026-12-17T16:10:21.251Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/17/anfa-confirma-desafiliacion-definitiva-del-real-jose-maria-club-de-dirigente-de-sindicato-allanado.shtml",
    "titulo": "ANFA confirma \"desafiliación definitiva\" del Real José María, club de dirigente de sindicato allanado",
    "resumen": "El Real José María F.C., de la comuna de Arauco, fue notificado de su “desafiliación definitiva” del fútbol amateur en...",
@@ -2709,20 +2709,6 @@
    "visto": "2026-12-14T17:20:22.191Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/artes-y-cultura/musica/2026/12/14/la-oreja-de-van-gogh-suma-nuevos-conciertos-en-concepcion-vina-del-mar-y-santiago-fechas-y-precios.shtml",
-   "titulo": "La Oreja de Van Gogh suma nuevos conciertos en Concepción, Viña del Mar y Santiago: fechas y precios",
-   "resumen": "La banda española La Oreja de Van Gogh confirmó tres nuevos conciertos en Chile para noviembre de 2027. Las presentaciones...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7052841-la-oreja-de-van-gogh-nuevos-conciertos-concepcion-vina-del-mar-santiago-.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-14T15:46:28.000Z",
-   "visto": "2026-12-14T15:50:26.520Z",
-   "cats": [
-    "cultura"
    ],
    "local": true
   }
