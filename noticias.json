@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T16:30:27.513Z",
+ "generado": "2026-12-19T16:40:25.446Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 20,
-    "leidas": 0,
+    "enlaces": 21,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 151,
-    "leidas": 60,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,55 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 10,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/19/lolein-profundiza-su-propuesta-musical-con-magdalenas.html",
+   "titulo": "Lolein profundiza su propuesta musical con “Magdalenas”",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-16-foto-principal-foto-cedida-lolein.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-19T16:40:25.446Z",
+   "visto": "2026-12-19T16:40:25.446Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/19/ordenan-a-servicio-de-salud-talcahuano-pagar-80-millones-por-muerte-de-paciente-por-tardia-atencion",
+   "titulo": "Servicio de Salud Talcahuano deberá pagar $80 millones por la muerte de un paciente tras una atención tardía",
+   "resumen": "El Servicio de Salud Talcahuano deberá pagar 80 millones de pesos por daño moral a la hija y la nieta de un paciente que fue hospitalizado en Las Higueras por un absceso cervical y falleció una semana más tarde, tras demorarse la atención médica. La Corte de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/hospital-las-higueras-talcahuano.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-19T16:40:25.446Z",
+   "visto": "2026-12-19T16:40:25.446Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/19/tres-lesionados-tras-colision-frontal-en-ruta-del-itata-auto-quedo-destruido-tras-impacto-con-micro",
+   "titulo": "Seis heridos en un choque frontal en la Ruta del Itata: un auto quedó destruido al colisionar con un microbus",
+   "resumen": "El choque frontal entre una micro de la línea Cóndor y un automóvil en la Ruta del Itata, en Tomé, dejó seis personas heridas, una de ellas de gravedad, en la región del Bío Bío. El accidente se produjo a la altura del kilómetro 49, en el sector de Rafael.…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/colision-vehiculo-micro-ruta-del-itata.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-19T16:40:25.446Z",
+   "visto": "2026-12-19T16:40:25.446Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/19/tiburones-en-chile-podria-replicarse-en-la-region.html",
    "titulo": "Tiburones en Chile: ¿Podría replicarse en la Región?",
@@ -1545,34 +1587,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-17T17:40:20.657Z",
    "visto": "2026-12-17T17:40:20.657Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/17/universidad-del-desarrollo-en-concepcion-incorpora-odontologia-digital-con-impresion-3d-de-piezas-dentales",
-   "titulo": "Universidad del Desarrollo en Concepción incorpora odontología digital con impresión 3D de piezas dentales",
-   "resumen": "La carrera de Odontología de la Universidad del Desarrollo (UDD) en Concepción cuenta con tecnología de punta para la formación de los futuros profesiones del área, con la innovación de la odontología digital, la cual permite reducir considerablemente los…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/udd.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-17T17:20:25.821Z",
-   "visto": "2026-12-17T17:20:25.821Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/17/inacap-premio-al-mejor-pan-de-pascua-del-gran-concepcion",
-   "titulo": "Inacap premió al mejor pan de pascua del Gran Concepción",
-   "resumen": "La marca Dulce y Semillas se quedó con el primer lugar en la elección del mejor pan de Pascua de la región del Biobío 2026, iniciativa organizada por INACAP y realizada en su sede Concepción-Talcahuano. El segundo puesto fue para la panadería La Única, de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/PAN-DE-PASCUA.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-17T17:10:24.855Z",
-   "visto": "2026-12-17T17:10:24.855Z",
    "cats": [
     "regional"
    ],
