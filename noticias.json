@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T23:40:23.257Z",
+ "generado": "2026-12-19T00:10:42.076Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 60,
+    "enlaces": 149,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/18/festival-rec-ya-tiene-productora-hasta-2029-unica-empresa-que-presento-oferta-se-adjudica-el-evento.shtml",
+   "titulo": "Festival REC ya tiene productora hasta 2029: única empresa que presentó oferta se adjudica el evento",
+   "resumen": "La empresa Pow Marketing se adjudicó las versiones 2027, 2028 y 2029 del festival Rock en Conce (REC).\nSe trata de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7059513-ahora-288.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-19T00:08:42.000Z",
+   "visto": "2026-12-19T00:10:42.076Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/18/biobio-lidero-destruccion-empleo-junio-ine.html",
    "titulo": "Biobío lideró destrucción de empleo en junio según el INE",
