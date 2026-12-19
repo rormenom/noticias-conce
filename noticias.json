@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T16:50:25.492Z",
+ "generado": "2026-12-19T17:20:28.798Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 150,
-    "leidas": 60,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 10,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/deportes/basquetbol/2026/12/19/nba-bulls-sorprenden-en-su-visita-a-spurs-y-lakers-dominan-a-minnesota-con-la-dupla-doncic-reaves.shtml",
+   "titulo": "NBA: Bulls sorprenden en su visita a Spurs y Lakers dominan a Minnesota con la dupla Doncic-Reaves",
+   "resumen": "Los Ángeles Lakers ganaron este viernes por segunda ocasión consecutiva a los Minnesota Timberwolves por un marcador final de 116-131....",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7059890-nba_-bulls-sorprenden-en-su-visita-a-spurs-y-lakers-dominan-a-minnesota-con-la-dupla-doncic-reaves-1200x633.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-19T17:17:16.000Z",
+   "visto": "2026-12-19T17:20:28.798Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/19/colision-en-ruta-del-itata-conductor-de-auto-esta-en-riesgo-vital-y-revelan-como-ocurrio-accidente",
    "titulo": "Accidente en la Ruta del Itata deja a un automovilista en riesgo vital y revelan cómo ocurrió",
@@ -138,10 +152,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/19/tiburones-en-chile-podria-replicarse-en-la-region.html",
-   "titulo": "Tiburones en Chile: ¿Podría replicarse en la Región?",
+   "url": "https://www.tvu.cl/prensa/2026/12/19/infraestructura-policial-pdi-y-carabineros-proyectan-nuevos-cuarteles-en-nueve-comunas-de-la-region.html",
+   "titulo": "Infraestructura policial: PDI y Carabineros proyectan nuevos cuarteles en nueve comunas de la Región",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-1-foto-portada-chica-abajo-TIBURONES-DIVERSIDAD-OC%C3%89ANO-foto-freepik.jpg",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-12-quinta-comiseria-de-Yumbel-foto-mop-biob%C3%ADo.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-19T16:20:23.284Z",
@@ -152,10 +166,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/19/infraestructura-policial-pdi-y-carabineros-proyectan-nuevos-cuarteles-en-nueve-comunas-de-la-region.html",
-   "titulo": "Infraestructura policial: PDI y Carabineros proyectan nuevos cuarteles en nueve comunas de la Región",
+   "url": "https://www.tvu.cl/prensa/2026/12/19/tiburones-en-chile-podria-replicarse-en-la-region.html",
+   "titulo": "Tiburones en Chile: ¿Podría replicarse en la Región?",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-12-quinta-comiseria-de-Yumbel-foto-mop-biob%C3%ADo.jpg",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-1-foto-portada-chica-abajo-TIBURONES-DIVERSIDAD-OC%C3%89ANO-foto-freepik.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-19T16:20:23.284Z",
@@ -2737,20 +2751,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/14/udec-traslado-desde-universidades-chilenas.html",
-   "titulo": "Continúa tu carrera en la UdeC y descubre la vía de ingreso especial “Traslado desde Universidades Chilenas”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/campanilB-e1711564064918.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-14T17:20:22.191Z",
-   "visto": "2026-12-14T17:20:22.191Z",
-   "cats": [
-    "tecnologia"
    ],
    "local": true
   }
