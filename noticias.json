@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T00:10:42.076Z",
+ "generado": "2026-12-19T00:40:27.329Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 149,
-    "leidas": 61,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 9,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
@@ -458,6 +458,21 @@
    "visto": "2026-12-18T15:00:41.229Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/18/festival-rec-ya-tiene-productora-hasta-2029-unica-empresa-que-presento-oferta-se-adjudica-el-evento",
+   "titulo": "La única oferente se adjudica la producción del Festival REC hasta 2029",
+   "resumen": "Pow Marketing obtuvo la adjudicación para producir las próximas tres versiones del festival Rock en Conce (REC), previstas para 2027, 2028 y 2029, luego de que Desarrolla Biobío aprobara su propuesta. La productora fue la única participante que presentó una…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/ahora-c9.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-18T15:00:00.000Z",
+   "visto": "2026-12-19T00:40:27.329Z",
+   "cats": [
+    "regional",
+    "cultura"
    ],
    "local": true
   },
@@ -1547,20 +1562,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-17T15:00:00.000Z",
    "visto": "2026-12-18T15:20:27.110Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/17/resolucion-144-sii-logistica-biobio.html",
-   "titulo": "Resolución 144 del SII: desafíos logísticos en el Biobío",
-   "resumen": "Exportadores, camioneros y firmas tecnológicas del Biobío analizan la Resolución 144 del SII, sus nuevos estándares de trazabilidad y sus riesgos operativos.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-puerto-san-vicente-foto-cedida.jpg-e1797466689495.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-17T15:00:00.000Z",
-   "visto": "2026-12-18T15:10:27.459Z",
    "cats": [
     "regional"
    ],
@@ -2779,21 +2780,6 @@
    "visto": "2026-12-14T08:40:21.909Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/gobierno-regional-completa-entrega-de-kits-de-emergencia-a-municipios-del-biobio/",
-   "titulo": "Gobierno Regional completa entrega de kits de emergencia a municipios del Biobío",
-   "resumen": "En una ceremonia realizada en la Plaza Bicentenario de Concepción, […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-12.29.05-768x512.jpeg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-14T00:33:40.000Z",
-   "visto": "2026-12-14T00:40:21.092Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
