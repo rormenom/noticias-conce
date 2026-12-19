@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-19T18:40:26.846Z",
+ "generado": "2026-12-19T18:50:25.154Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -2708,20 +2707,6 @@
    "visto": "2026-12-14T19:00:29.235Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/deportes/basquetbol/2026/12/14/silva-estalla-contra-udec-tras-eliminarla-con-los-leones-no-tenian-ni-una-lnb-antes-que-yo-llegara.shtml",
-   "titulo": "Silva estalla contra UdeC tras eliminarla con Los Leones: \"No tenían ni una LNB antes que yo llegara\"",
-   "resumen": "El basquetbolista y seleccionado nacional, Diego Silva, se desahogó tras ser parte de la clasificación de Los Leones de Quilpué...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7053197-diego-silva-estalla-contra-udec.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-14T18:50:20.000Z",
-   "visto": "2026-12-14T19:00:29.235Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
