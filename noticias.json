@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T14:10:24.884Z",
+ "generado": "2026-12-19T14:20:25.511Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
+    "enlaces": 153,
     "leidas": 59,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/19/tres-lesionados-tras-colision-frontal-en-ruta-del-itata-auto-quedo-destruido-tras-impacto-con-micro.shtml",
+   "titulo": "Tres lesionados tras colisión frontal en Ruta del Itata: auto quedó destruido tras impacto con micro",
+   "resumen": "La información es de John Vallejos.",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7059720-colision-vehiculo-micro-ruta-del-itata.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-19T14:13:24.000Z",
+   "visto": "2026-12-19T14:20:25.511Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/19/caso-fadechi-decretan-prision-preventiva-para-lider-sindical-su-hijo-y-otros-siete-imputados",
    "titulo": "Caso Fadechi: ordenan prisión preventiva para líderes sindicales y miembros de su grupo armado",
@@ -1618,20 +1632,6 @@
    "fuenteId": "radioudec",
    "fecha": "2026-12-17T15:46:34.000Z",
    "visto": "2026-12-17T15:50:26.742Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/17/red-de-colegios-por-la-calidad-alerta-por-crisis-de-natalidad-y-piden-mantener-recursos-en-educacion",
-   "titulo": "Red de Colegios por la Calidad alerta por crisis de natalidad y piden mantener recursos en educación",
-   "resumen": "La Red de Colegios por la Calidad reúne a la Red de Colegios Particulares del Biobío (Redcol), la Corporación Educacional Masónica de Concepción (Coemco), la Red de Colegios del Arzobispado de la Santísima Concepción, los Colegios Almondale y la Federación de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/RED-COL.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-17T15:30:31.488Z",
-   "visto": "2026-12-17T15:30:31.488Z",
    "cats": [
     "regional"
    ],
