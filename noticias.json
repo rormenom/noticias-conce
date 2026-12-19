@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T16:40:25.446Z",
+ "generado": "2026-12-19T16:50:25.492Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 61,
+    "enlaces": 150,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 8,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/19/colision-en-ruta-del-itata-conductor-de-auto-esta-en-riesgo-vital-y-revelan-como-ocurrio-accidente",
+   "titulo": "Accidente en la Ruta del Itata deja a un automovilista en riesgo vital y revelan cómo ocurrió",
+   "resumen": "El conductor de un automóvil Kia Soluto permanece en riesgo vital luego de que este sábado chocara contra una micro que transportaba a 30 pasajeros por la Ruta del Itata, en la región del Bío Bío. El accidente se produjo en el sector de Rafael, a la altura…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/colision-vehiculo-micro-ruta-del-itata-tome-1-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-19T16:50:25.492Z",
+   "visto": "2026-12-19T16:50:25.492Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/19/lolein-profundiza-su-propuesta-musical-con-magdalenas.html",
    "titulo": "Lolein profundiza su propuesta musical con “Magdalenas”",
@@ -1573,20 +1587,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-17T18:00:31.356Z",
    "visto": "2026-12-17T18:00:31.356Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/seis-iniciativas-biobio-manual-buenas-practicas-subdere.html",
-   "titulo": "Biobío suma seis iniciativas en manual de Subdere 2026",
-   "resumen": "Cañete, Coronel, San Pedro de la Paz, Santa Juana y Tucapel integran el Manual de Buenas Prácticas Municipales 2026 de Subdere, entre 45 casos del país.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/seis-iniciativas-biobio-manual-buenas-practicas-subdere-1-e1797528261554.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-17T17:40:20.657Z",
-   "visto": "2026-12-17T17:40:20.657Z",
    "cats": [
     "regional"
    ],
