@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T22:10:24.817Z",
+ "generado": "2026-12-20T22:20:21.710Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 58,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,28 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 34,
-    "leidas": 12,
+    "enlaces": 35,
+    "leidas": 13,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/20/hombre-de-54-anos-salio-a-pescar-y-es-encontrado-muerto-horas-despues-en-los-angeles",
+   "titulo": "Encuentran sin vida en Los Ángeles a un hombre de 54 años que había salido a pescar",
+   "resumen": "Durante la mañana de este sábado, voluntarios del grupo de rescate de la Primera Compañía de Bomberos de Los Ángeles llegaron al final de calle Los Cardos con El Espino, en villa Los Profesores. Allí encontraron el cuerpo de un hombre de 54 años, quien horas…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/hombre-de-54-anos-que-habia-salido-a-pescar-fue-encontrado-muerto-en-los-angeles.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-20T22:20:21.710Z",
+   "visto": "2026-12-20T22:20:21.710Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/20/hombre-de-54-anos-salio-a-pescar-y-es-encontrado-muerto-horas-despues-en-los-angeles.shtml",
    "titulo": "Hombre de 54 años salió a pescar y fue encontrado muerto horas después en Los Ángeles",
@@ -1478,20 +1492,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/18/tiempo-en-concepcion-revisa-el-pronostico-para-este-sabado-19-y-domingo-20-de-diciembre",
-   "titulo": "Tiempo en Concepción: revisa el pronóstico para este sábado 19 y domingo 20 de diciembre",
-   "resumen": "Durante el último fin de semana previo a Navidad, las temperaturas máximas bordearán los 20 °C en la capital regional, con nubosidad parcial y sin precipitaciones previstas. A pocos días de Navidad, el tiempo acompañaría a quienes planean realizar sus últimas…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/concepcion_chile.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-18T13:30:42.227Z",
-   "visto": "2026-12-18T13:30:42.227Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
