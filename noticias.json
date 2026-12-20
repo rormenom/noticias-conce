@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T07:30:30.466Z",
+ "generado": "2026-12-20T08:30:29.464Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 63,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/20/municipalidad-de-talcahuano-solicita-a-seremi-de-salud-definir-medidas-y-evaluar-declaratoria-de-plaga-sanitaria-ante-proliferacion-de-zancudos.html",
+   "titulo": "Municipalidad de Talcahuano solicita a Seremi de Salud definir medidas y evaluar declaratoria de plaga sanitaria ante proliferación de zancudos",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/LARVICIDA-ZANCUDOS-SAN-MARCOS-MEDIO-AMBIENTE.-IMG_2905.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-20T08:30:29.464Z",
+   "visto": "2026-12-20T08:30:29.464Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/deportes/basquetbol/2026/12/19/nba-bulls-sorprenden-en-su-visita-a-spurs-y-lakers-dominan-a-minnesota-con-la-dupla-doncic-reaves.shtml",
    "titulo": "NBA: Bulls sorprenden en su visita a Spurs y Lakers dominan a Minnesota con la dupla Doncic-Reaves",
@@ -1589,20 +1604,6 @@
    "visto": "2026-12-17T18:12:55.417Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/homicidio-playa-larga-lebu-detenido.html",
-   "titulo": "Homicidio en Playa Larga de Lebu: detienen a sospechoso",
-   "resumen": "Un hombre de 71 años falleció en Playa Larga de Lebu. El presunto autor fue rescatado del mar por la Armada y detenido junto a Carabineros. Investiga la PDI.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/homicidio-playa-larga-lebu-detenido.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-17T18:00:31.356Z",
-   "visto": "2026-12-17T18:00:31.356Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
