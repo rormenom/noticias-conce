@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T20:10:26.211Z",
+ "generado": "2026-12-20T20:20:24.348Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 1,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 57,
+    "enlaces": 158,
+    "leidas": 55,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,49 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/20/sinfonica-y-coro-udec-junto-a-big-band-jazz-de-concepcion-emocionaron-a-mas-de-10-mil-asistentes-con-el-concierto-navijazz.html",
+   "titulo": "Sinfónica y Coro UdeC junto a Big Band Jazz de Concepción emocionaron a más de 10 mil asistentes con el concierto “NaviJazz”",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-14-concierto-NaviJazz-foto-carolina.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-20T20:20:24.348Z",
+   "visto": "2026-12-20T20:20:24.348Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/20/drogas-de-sumision-quimica-sustancias-legales-bajo-la-amenaza-del-uso-indebido-y-criminal.html",
+   "titulo": "Drogas de sumisión química: sustancias legales bajo la amenaza del uso indebido y criminal",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-9-tratamiento-de-benzodiacepinas-foto-cc.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-20T20:20:24.348Z",
+   "visto": "2026-12-20T20:20:24.348Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/20/decano-de-odontologia-udec-hemos-mantenido-en-el-tiempo-esta-excelencia.html",
+   "titulo": "Decano de Odontología UdeC: “Hemos mantenido en el tiempo esta excelencia”",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-1-Ra%C3%BAl-Alcantara-decano-de-odontologia-UdeC-foto-cedida.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-20T20:20:24.348Z",
+   "visto": "2026-12-20T20:20:24.348Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/20/camaras-de-vigilancia-refuerzan-la-seguridad-en-24-galerias-del-centro-de-concepcion.html",
    "titulo": "Cámaras de vigilancia refuerzan la seguridad en 24 galerías del centro de Concepción",
@@ -592,6 +635,20 @@
    "local": true
   },
   {
+   "url": "https://www.tvu.cl/prensa/2026/12/19/ramiro-pavez-tras-la-bengala-creo-que-la-sancion-a-vial-es-muy-dura.html",
+   "titulo": "Ramiro Pavez tras la bengala: “Creo que la sanción a Vial es muy dura”",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-17-Ramiro-Pavez-fernandez-vial-foto-carolina.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-19T16:20:23.284Z",
+   "visto": "2026-12-19T16:20:23.284Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.tvu.cl/prensa/2026/12/19/infraestructura-policial-pdi-y-carabineros-proyectan-nuevos-cuarteles-en-nueve-comunas-de-la-region.html",
    "titulo": "Infraestructura policial: PDI y Carabineros proyectan nuevos cuarteles en nueve comunas de la Región",
    "resumen": "",
@@ -610,20 +667,6 @@
    "titulo": "Gusto a poco y respaldos al giro político: las reacciones del Biobío al nuevo cambio de gabinete",
    "resumen": "",
    "imagen": "https://assets.tvu.cl/2026/12/pag-4-presidente-Jose-Antonio-Kast-cambio-gabinete-foto-presidencia.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-19T16:20:23.284Z",
-   "visto": "2026-12-19T16:20:23.284Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/19/ramiro-pavez-tras-la-bengala-creo-que-la-sancion-a-vial-es-muy-dura.html",
-   "titulo": "Ramiro Pavez tras la bengala: “Creo que la sanción a Vial es muy dura”",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-17-Ramiro-Pavez-fernandez-vial-foto-carolina.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-19T16:20:23.284Z",
@@ -1481,34 +1524,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/18/un-control-preventivo-y-una-alerta-de-televigilancia-dejaron-tres-detenidos-en-los-angeles",
-   "titulo": "Un control preventivo y una alerta de televigilancia dejaron tres detenidos en Los Ángeles",
-   "resumen": "Tres personas fueron detenidas en Los Ángeles en dos procedimientos de Carabineros de la Tenencia Centauro Bío Bío. Uno de ellos tenía una orden de detención vigente por robo con intimidación, y los otros dos fueron sorprendidos con un celular sustraído desde…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/09/detenidos-robo-penco.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-18T11:10:24.681Z",
-   "visto": "2026-12-18T11:10:24.681Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/18/reactivan-en-los-angeles-causa-contra-hombre-acusado-de-atacar-a-un-perro-con-una-motosierra",
-   "titulo": "Reactivan en Los Ángeles causa contra hombre acusado de atacar a un perro con una motosierra",
-   "resumen": "La causa por maltrato animal contra un hombre querellado por agredir con una motosierra a un perro llamado Rocky volvió a moverse en Los Ángeles. En las últimas horas, la Fiscalía hizo algunas citaciones para continuar la investigación, según contó el abogado…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/lobo-marino-mordio-a-perro-en-plena-costanera-de-valdivia_-can-tuvo-que-ser-eutanasiado.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-18T11:00:34.621Z",
-   "visto": "2026-12-18T11:00:34.621Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/18/esto-es-mas-grave-timonel-de-udec-insiste-en-desafiliacion-de-cobresal-y-aclara-lio-de-sueldos",
    "titulo": "UdeC insiste en desafiliar a Cobresal y advierte que el problema salarial es más grave",
    "resumen": "Agustín Lorenzetti, presidente de Universidad de Concepción (UdeC), abordó en Bio Bío Deportes la denuncia que impulsa junto a Unión La Calera contra Limache y Cobresal. Ambos clubes son acusados de entregar a la ANFP documentos falsos o alterados…",
@@ -1519,20 +1534,6 @@
    "visto": "2026-12-18T11:00:34.621Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/18/cerca-de-7-mil-personas-llegaron-a-la-inauguracion-del-gran-tunel-navideno-de-hualqui",
-   "titulo": "Cerca de 7 mil personas llegaron a la inauguración del Gran Túnel Navideño de Hualqui",
-   "resumen": "Cerca de 7 mil personas llegaron hasta la Plaza de Armas de Hualqui, en la Región del Bío Bío, para la inauguración del Gran Túnel Navideño, un recorrido con más de 100 metros de iluminación y varias estaciones temáticas pensado para disfrutar en familia. La…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-18-a-las-7.38.48%E2%80%AFa.-m.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-18T10:50:33.410Z",
-   "visto": "2026-12-18T10:50:33.410Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
