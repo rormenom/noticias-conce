@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T17:40:26.665Z",
+ "generado": "2026-12-20T18:00:31.774Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 59,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,42 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 11,
+    "leidas": 13,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/20/gre-bio-bio-aprueba-380-millones-para-semaforos-en-idahue-y-el-recodo-en-la-ruta-de-la-madera",
+   "titulo": "GORE Bío Bío aprueba $380 millones para semáforos en Idahue y El Recodo, en la Ruta de la Madera",
+   "resumen": "El Consejo Regional del Bío Bío aprobó más de 380 millones de pesos para poner semáforos en Idahue y El Recodo, dos barrios residenciales que dan a la Ruta de la Madera, en San Pedro de la Paz. Así lo informó a Bío Bío el gobernador regional, Sergio Giacaman.…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2024/08/INGRESO-RECODO.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-20T18:00:31.774Z",
+   "visto": "2026-12-20T18:00:31.774Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/20/tras-denuncias-al-movilh-hospital-de-concepcion-reactivara-cirugias-de-transicion-de-genero-en-enero",
+   "titulo": "Tras denuncias al Movilh: hospital de Concepción reactivará cirugías de transición de género en enero",
+   "resumen": "Las operaciones de cambio corporal para personas trans volverán a realizarse en el Hospital Guillermo Grant Benavente, de Concepción, a partir de enero. Estaban suspendidas desde hacía algunas semanas. La decisión se adoptó luego de que pacientes perjudicados…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2022/07/Captura-de-Pantalla-2022-07-28-a-las-20.55.34.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-20T18:00:31.774Z",
+   "visto": "2026-12-20T18:00:31.774Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/20/padre-es-apunalado-por-su-hijo-en-lota-se-habria-negado-a-darle-dinero",
    "titulo": "Un hijo habría apuñalado a su padre en Lota tras negarse este a entregarle dinero",
@@ -1054,20 +1083,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/18/revisa-las-novedades-que-trae-biobio-expo-navidad-2026",
-   "titulo": "Revisa las novedades que trae Biobío Expo Navidad 2026",
-   "resumen": "Este lunes 21, martes 22 y miércoles 23 de diciembre se realizará la Biobío Expo Navidad 2026, bajo el slogan “Regala con sentido”.",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/PARA-CONTEXTO-5-e1797603758441.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-18T14:50:28.787Z",
-   "visto": "2026-12-18T14:50:28.787Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/18/ife-para-cesantes-pdg-insta-al-gobierno-a-entregar-ayuda-economica-urgente-a-familias-sin-empleo",
    "titulo": "IFE para cesantes: PDG insta al Gobierno a entregar ayuda económica urgente a familias sin empleo",
    "resumen": "Desde la bancada del Partido de la Gente solicitaron al Ejecutivo presentar alternativas concretas para enfrentar el desempleo y acelerar la implementación de sus planes de generación de empleo. En medio del debate por la implementación de un Ingreso Familiar…",
@@ -1079,6 +1094,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/18/revisa-las-novedades-que-trae-biobio-expo-navidad-2026",
+   "titulo": "Revisa las novedades que trae Biobío Expo Navidad 2026",
+   "resumen": "Este lunes 21, martes 22 y miércoles 23 de diciembre se realizará la Biobío Expo Navidad 2026, bajo el slogan “Regala con sentido”.",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/PARA-CONTEXTO-5-e1797603758441.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-18T14:50:28.787Z",
+   "visto": "2026-12-18T14:50:28.787Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
