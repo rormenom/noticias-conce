@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T19:50:25.179Z",
+ "generado": "2026-12-20T20:10:26.211Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 58,
+    "enlaces": 157,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/20/camaras-de-vigilancia-refuerzan-la-seguridad-en-24-galerias-del-centro-de-concepcion.html",
+   "titulo": "Cámaras de vigilancia refuerzan la seguridad en 24 galerías del centro de Concepción",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-6-centro-de-camaras-de-vigilancia-en-Concepcion-foto-Mat%C3%ADas-del-R%C3%ADo.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-20T20:10:26.211Z",
+   "visto": "2026-12-20T20:10:26.211Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/20/postergan-preparacion-del-juicio-contra-hermanos-acusados-de-contratar-sicario-para-matar-a-su-padre",
    "titulo": "Postergan preparación del juicio contra hermanos acusados de contratar sicario para matar a su padre",
@@ -578,20 +592,6 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/19/tiburones-en-chile-podria-replicarse-en-la-region.html",
-   "titulo": "Tiburones en Chile: ¿Podría replicarse en la Región?",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-1-foto-portada-chica-abajo-TIBURONES-DIVERSIDAD-OC%C3%89ANO-foto-freepik.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-19T16:20:23.284Z",
-   "visto": "2026-12-19T16:20:23.284Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.tvu.cl/prensa/2026/12/19/infraestructura-policial-pdi-y-carabineros-proyectan-nuevos-cuarteles-en-nueve-comunas-de-la-region.html",
    "titulo": "Infraestructura policial: PDI y Carabineros proyectan nuevos cuarteles en nueve comunas de la Región",
    "resumen": "",
@@ -624,6 +624,20 @@
    "titulo": "Ramiro Pavez tras la bengala: “Creo que la sanción a Vial es muy dura”",
    "resumen": "",
    "imagen": "https://assets.tvu.cl/2026/12/pag-17-Ramiro-Pavez-fernandez-vial-foto-carolina.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-19T16:20:23.284Z",
+   "visto": "2026-12-19T16:20:23.284Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/19/tiburones-en-chile-podria-replicarse-en-la-region.html",
+   "titulo": "Tiburones en Chile: ¿Podría replicarse en la Región?",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-1-foto-portada-chica-abajo-TIBURONES-DIVERSIDAD-OC%C3%89ANO-foto-freepik.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-19T16:20:23.284Z",
@@ -1012,12 +1026,12 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/18/elige-tu-espacio-de-formacion-la-udec-te-invita-a-crecer-en-sus-campus-de-concepcion-chillan-y-los-angeles.html",
-   "titulo": "Elige tu espacio de formación: la UdeC te invita a crecer en sus campus de Concepción, Chillán y Los Ángeles",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/02/pag-1-Vida-diaria-en-UdeC-foto-Esteban-Paredes-Drake-Dircom-UdeC.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
+   "url": "https://www.canal9.cl/episodios/2026/12/18/incautan-mas-de-190-millones-en-drogas-a-asociacion-criminal-en-bio-bio-hay-13-detenidos",
+   "titulo": "Desarticulan asociación criminal en Bío Bío e incautan drogas avaluadas en más de $190 millones: 13 detenidos",
+   "resumen": "El OS7 de Carabineros desmanteló una organización criminal dedicada al narcotráfico, con operaciones en Los Ángeles y Laja. El operativo culminó con 13 detenidos y el decomiso de más de 29 mil dosis de droga, avaluadas en más de $190 millones. Además, se…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/droga-incautada-asociacion-criminal.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
    "fecha": "2026-12-18T20:30:31.719Z",
    "visto": "2026-12-18T20:30:31.719Z",
    "cats": [
@@ -1026,12 +1040,12 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/18/incautan-mas-de-190-millones-en-drogas-a-asociacion-criminal-en-bio-bio-hay-13-detenidos",
-   "titulo": "Desarticulan asociación criminal en Bío Bío e incautan drogas avaluadas en más de $190 millones: 13 detenidos",
-   "resumen": "El OS7 de Carabineros desmanteló una organización criminal dedicada al narcotráfico, con operaciones en Los Ángeles y Laja. El operativo culminó con 13 detenidos y el decomiso de más de 29 mil dosis de droga, avaluadas en más de $190 millones. Además, se…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/droga-incautada-asociacion-criminal.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
+   "url": "https://www.tvu.cl/prensa/2026/12/18/elige-tu-espacio-de-formacion-la-udec-te-invita-a-crecer-en-sus-campus-de-concepcion-chillan-y-los-angeles.html",
+   "titulo": "Elige tu espacio de formación: la UdeC te invita a crecer en sus campus de Concepción, Chillán y Los Ángeles",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/02/pag-1-Vida-diaria-en-UdeC-foto-Esteban-Paredes-Drake-Dircom-UdeC.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
    "fecha": "2026-12-18T20:30:31.719Z",
    "visto": "2026-12-18T20:30:31.719Z",
    "cats": [
