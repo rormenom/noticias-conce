@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T11:00:32.831Z",
+ "generado": "2026-12-20T11:20:25.221Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 63,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 7,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/20/exjefe-de-la-pdi-de-canete-sufre-tercer-atentado-incendiario-ya-le-han-quemado-siete-viviendas",
+   "titulo": "Exjefe de la PDI en Cañete enfrenta un tercer ataque incendiario; siete de sus cabañas han sido quemadas",
+   "resumen": "Durante la madrugada de este domingo, desconocidos incendiaron dos cabañas de veraneo de un exjefe de la Policía de Investigaciones (PDI) en la comuna de Cañete, región del Bío Bío. El ataque tuvo lugar en el sector rural de Las Quilas, al sur de la comuna, y…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/1797763084794-imagen-bbcl.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-20T11:20:25.221Z",
+   "visto": "2026-12-20T11:20:25.221Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/20/exjefe-de-la-pdi-de-canete-sufre-tercer-atentado-incendiario-ya-le-han-quemado-siete-viviendas.shtml",
    "titulo": "Exjefe de la PDI de Cañete sufre tercer atentado incendiario: ya le han quemado siete viviendas",
@@ -1630,20 +1644,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-17T20:24:16.000Z",
    "visto": "2026-12-17T20:29:38.322Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/17/no-le-dieron-cigarros-los-golpeo-mato-a-adulto-mayor-y-huyo-al-mar-los-detalles-de-crimen-en-lebu.shtml",
-   "titulo": "No le dieron cigarros, los golpeó, mató a adulto mayor y huyó al mar: los detalles de crimen en Lebu",
-   "resumen": "Tras informarse del asesinato de un hombre de 71 años en el sector de Playa Larga de Lebu, provincia de...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7057828-no-le-dieron-cigarros-los-golpeo-mato-a-adulto-mayor-y-huyo-al-mar_-los-detalles-de-crimen-en-lebu.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-17T20:11:54.000Z",
-   "visto": "2026-12-17T20:20:28.637Z",
    "cats": [
     "regional"
    ],
