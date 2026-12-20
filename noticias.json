@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T18:40:22.608Z",
+ "generado": "2026-12-20T18:50:37.243Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,43 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 32,
-    "leidas": 13,
+    "enlaces": 33,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/20/coronel-crea-un-banco-comunitario-de-semillas-para-huertos-familiares-escolares-y-comunitarios",
+   "titulo": "Coronel crea un banco comunitario de semillas para huertos familiares, escolares y comunitarios",
+   "resumen": "La Dirección de Medio Ambiente de la Municipalidad de Coronel impulsa un banco comunitario de semillas, que se presentó en un establecimiento de larga estadía para adultos mayores, donde se intercambiaron semillas que luego serán plantadas en el recinto. Cómo…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2018/11/semillas-diferencias-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-20T18:50:37.243Z",
+   "visto": "2026-12-20T18:50:37.243Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/20/municipio-de-talcahuano-pide-al-gobierno-declarar-plaga-sanitaria-por-zancudos-en-el-gran-concepcion.shtml",
+   "titulo": "Municipio de Talcahuano pide al Gobierno declarar \"plaga sanitaria\" por zancudos en el Gran Concepción",
+   "resumen": "El municipio de Talcahuano solicitó a la Seremi de Salud definir medidas y evaluar la declaración de plaga sanitaria ante...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7060384-zancudos-concepcion-talcahuano-plaga.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-20T18:42:39.000Z",
+   "visto": "2026-12-20T18:50:37.243Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/20/municipio-de-talcahuano-pide-ayuda-a-salud-ante-zancudos-y-propone-plan-para-todo-el-gran-concepcion",
    "titulo": "Municipio de Talcahuano pide ayuda a Salud ante zancudos y propone plan para todo el Gran Concepción",
@@ -337,20 +366,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/20/concepcion-camaras-seguridad-24-galerias-centro.html",
-   "titulo": "Cámaras de vigilancia refuerzan la seguridad en 24 galerías del centro de Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-19-at-15.49.37-1.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-20T08:40:26.791Z",
-   "visto": "2026-12-20T08:40:26.791Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/20/drogas-de-sumision-quimica-sustancias-legales-bajo-la-amenaza-del-uso-indebido-y-criminal.html",
    "titulo": "Drogas de sumisión química: sustancias legales bajo la amenaza del uso indebido y criminal",
    "resumen": "",
@@ -361,6 +376,20 @@
    "visto": "2026-12-20T08:40:26.791Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/20/concepcion-camaras-seguridad-24-galerias-centro.html",
+   "titulo": "Cámaras de vigilancia refuerzan la seguridad en 24 galerías del centro de Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-19-at-15.49.37-1.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-20T08:40:26.791Z",
+   "visto": "2026-12-20T08:40:26.791Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1140,6 +1169,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/18/municipios-biobio-rendiciones-pmu.html",
+   "titulo": "Auditorías PMU en el Biobío: saldos y proyectos sin cierre",
+   "resumen": "Auditorías PMU en el Biobío: 872 proyectos sin cierre en Subdere y observaciones que alcanzan a Coronel, Lota, Curanilahue, Los Álamos y Lebu.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-Nuestra-Regi%C3%B3n-Sector-Lagunillas-en-Coronel-foto-carolina.jpg-e1797554394190.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-18T15:00:00.000Z",
+   "visto": "2026-12-20T18:50:37.243Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.canal9.cl/episodios/2026/12/18/ife-para-cesantes-pdg-insta-al-gobierno-a-entregar-ayuda-economica-urgente-a-familias-sin-empleo",
    "titulo": "IFE para cesantes: PDG insta al Gobierno a entregar ayuda económica urgente a familias sin empleo",
    "resumen": "Desde la bancada del Partido de la Gente solicitaron al Ejecutivo presentar alternativas concretas para enfrentar el desempleo y acelerar la implementación de sus planes de generación de empleo. En medio del debate por la implementación de un Ingreso Familiar…",
@@ -1549,48 +1592,6 @@
    "visto": "2026-12-18T09:10:25.874Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/18/giacaman-carga-contra-exgore-por-compras-de-terreno-a-narcotraficante-y-excura-condenado-por-pedofilia",
-   "titulo": "Giacaman critica a exGore por comprar terrenos a un narcotraficante y a un excura condenado por pedofilia",
-   "resumen": "Tras las revelaciones de un reportaje de BioBioChile, el gobernador regional Sergio Giacaman puso el foco en las personas con las que la administración de Rodrigo Díaz se relacionó para comprar terrenos en Arauco. Ya se habían conocido gestiones con un…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/a1-a-archiv-por-giacaman-carga-contra-exgore-por-compras-de-terreno-a-narcotraficante-y-excura-condenado-por-pedofilia.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-18T09:00:46.212Z",
-   "visto": "2026-12-18T09:00:46.212Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/18/giacaman-carga-contra-exgore-por-compras-de-terreno-a-narcotraficante-y-excura-condenado-por-pedofilia.shtml",
-   "titulo": "Giacaman carga contra exGore por compras de terreno a narcotraficante y excura condenado por pedofilia",
-   "resumen": "Ante las revelaciones de un reportaje de BioBioChile, el gobernador regional Sergio Giacaman subrayó en el nivel de las personas...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7058196-a1-a-archiv-por-giacaman-carga-contra-exgore-por-compras-de-terreno-a-narcotraficante-y-excura-condenado-por-pedofilia.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-18T08:45:40.000Z",
-   "visto": "2026-12-18T08:50:26.149Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/18/banco-central-alza-tpm-impacto-economia-biobio.html",
-   "titulo": "Alza de la TPM a 4,75%: impacto en la economía del Biobío",
-   "resumen": "Iván Araya (UdeC) analiza el alza de la TPM a 4,75% y el IPoM de diciembre: mayor inflación y una posible recuperación más lenta en el Biobío.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-17-at-16.16.58-e1797554735752.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-18T08:40:32.150Z",
-   "visto": "2026-12-18T08:40:32.150Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
