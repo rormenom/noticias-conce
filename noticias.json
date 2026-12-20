@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T08:40:26.791Z",
+ "generado": "2026-12-20T08:50:36.711Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 7,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 56,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -82,20 +82,6 @@
  ],
  "items": [
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/20/sinfonica-coro-udec-junto-a-big-band-jazz-de-concepcion-emocionaron-a-mas-de-10-mil-asistentes-con-navijazz.html",
-   "titulo": "Sinfónica y Coro UdeC junto a Big Band Jazz de Concepción emocionaron a más de 10 mil asistentes con el concierto “NaviJazz”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Principal-Caro-Echag%C3%BCe-Mauriera.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-20T08:40:26.791Z",
-   "visto": "2026-12-20T08:40:26.791Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/20/concepcion-camaras-seguridad-24-galerias-centro.html",
    "titulo": "Cámaras de vigilancia refuerzan la seguridad en 24 galerías del centro de Concepción",
    "resumen": "",
@@ -110,16 +96,30 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/20/drogas-de-sumision-quimica-sustancias-legales-bajo-la-amenaza-del-uso-indebido-y-criminal.html",
-   "titulo": "Drogas de sumisión química: sustancias legales bajo la amenaza del uso indebido y criminal",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/20/sinfonica-coro-udec-junto-a-big-band-jazz-de-concepcion-emocionaron-a-mas-de-10-mil-asistentes-con-navijazz.html",
+   "titulo": "Sinfónica y Coro UdeC junto a Big Band Jazz de Concepción emocionaron a más de 10 mil asistentes con el concierto “NaviJazz”",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-tratamiento-de-benzodiacepinas-foto-cc.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Principal-Caro-Echag%C3%BCe-Mauriera.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-20T08:40:26.791Z",
    "visto": "2026-12-20T08:40:26.791Z",
    "cats": [
-    "tecnologia"
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/20/nuble-biobio-proyectos-bioregionales-conservacion-ecosistemas.html",
+   "titulo": "Ñuble y Biobío: advierten falta de proyectos bioregionales para proteger ecosistemas compartidos",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-19-at-16.25.02.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-20T08:40:26.791Z",
+   "visto": "2026-12-20T08:40:26.791Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -138,16 +138,16 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/20/nuble-biobio-proyectos-bioregionales-conservacion-ecosistemas.html",
-   "titulo": "Ñuble y Biobío: advierten falta de proyectos bioregionales para proteger ecosistemas compartidos",
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/20/drogas-de-sumision-quimica-sustancias-legales-bajo-la-amenaza-del-uso-indebido-y-criminal.html",
+   "titulo": "Drogas de sumisión química: sustancias legales bajo la amenaza del uso indebido y criminal",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-19-at-16.25.02.jpeg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-tratamiento-de-benzodiacepinas-foto-cc.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-20T08:40:26.791Z",
    "visto": "2026-12-20T08:40:26.791Z",
    "cats": [
-    "regional"
+    "tecnologia"
    ],
    "local": true
   },
