@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-20T15:00:32.222Z",
+ "generado": "2026-12-20T15:20:24.578Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -81,6 +82,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/20/exjefe-pdi-dueno-de-cabanas-incendiadas-en-canete-acusa-abandono-del-estado-y-el-gobierno.shtml",
+   "titulo": "Exjefe PDI dueño de cabañas incendiadas en Cañete acusa \"abandono del Estado y del Gobierno\"",
+   "resumen": "Un nuevo ataque incendiario ocurrió durante la madrugada en un predio ubicado 10 kilómetros al sur de Cañete, que pertenece...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7060275-ataque-incendiario-canete-pdi.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-20T15:17:01.000Z",
+   "visto": "2026-12-20T15:20:24.578Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/20/fallece-mariano-campos-destacado-empresario-vinculado-a-loteria-diario-concepcion-y-la-udec.shtml",
    "titulo": "Fallece Mariano Campos, destacado empresario vinculado a Lotería, Diario Concepción y la UdeC",
@@ -166,20 +182,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/20/concepcion-camaras-seguridad-24-galerias-centro.html",
-   "titulo": "Cámaras de vigilancia refuerzan la seguridad en 24 galerías del centro de Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-19-at-15.49.37-1.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-20T08:40:26.791Z",
-   "visto": "2026-12-20T08:40:26.791Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/20/sinfonica-coro-udec-junto-a-big-band-jazz-de-concepcion-emocionaron-a-mas-de-10-mil-asistentes-con-navijazz.html",
    "titulo": "Sinfónica y Coro UdeC junto a Big Band Jazz de Concepción emocionaron a más de 10 mil asistentes con el concierto “NaviJazz”",
    "resumen": "",
@@ -190,6 +192,20 @@
    "visto": "2026-12-20T08:40:26.791Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/20/concepcion-camaras-seguridad-24-galerias-centro.html",
+   "titulo": "Cámaras de vigilancia refuerzan la seguridad en 24 galerías del centro de Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-19-at-15.49.37-1.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-20T08:40:26.791Z",
+   "visto": "2026-12-20T08:40:26.791Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1630,20 +1646,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-17T21:40:38.483Z",
    "visto": "2026-12-17T21:40:38.483Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/17/detienen-a-21-sujetos-por-robo-a-camiones-en-la-rm-indagan-presunto-vinculo-de-imputado-con-la-cam",
-   "titulo": "Detienen a 21 personas por asaltos a camiones e investigan posible nexo con la CAM",
-   "resumen": "La PDI y la Fiscalía Occidente arrestaron a 21 integrantes de una organización criminal que cometía robos con violencia e intimidación para apoderarse de la carga transportada por camiones de alto tonelaje en la región Metropolitana. Uno de los detenidos es…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/detienen-a-21-sujetos-por-robo-a-camiones-en-la-rm_-indagan-presunto-vinculo-de-imputado-con-la-cam.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-17T20:50:21.751Z",
-   "visto": "2026-12-17T20:50:21.751Z",
    "cats": [
     "regional"
    ],
