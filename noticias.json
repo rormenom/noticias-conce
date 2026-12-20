@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T13:10:23.994Z",
+ "generado": "2026-12-20T13:20:26.593Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
+    "enlaces": 153,
     "leidas": 62,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/20/reducidas-a-cenizas-asi-quedaron-las-cabanas-de-exjefe-de-la-pdi-que-sufrieron-ataque-en-canete.shtml",
+   "titulo": "Reducidas a cenizas: así quedaron las cabañas de exjefe de la PDI que sufrieron ataque en Cañete",
+   "resumen": "Imágenes captadas tras el siniestro dan cuenta de la destrucción causada por desconocidos contra las últimas dos viviendas que permanecían...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7060248-canete-incendio-pdi-cabanas.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-20T13:20:01.000Z",
+   "visto": "2026-12-20T13:20:26.593Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/20/exjefe-de-la-pdi-de-canete-sufre-tercer-atentado-incendiario-ya-le-han-quemado-siete-viviendas",
    "titulo": "Exjefe de la PDI en Cañete enfrenta un tercer ataque incendiario; siete de sus cabañas han sido quemadas",
@@ -1630,20 +1644,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-17T20:50:21.751Z",
    "visto": "2026-12-17T20:50:21.751Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/17/comienza-demolicion-de-86-viviendas-en-poblacion-vipla-de-penco-a-11-meses-del-devastador-incendio.shtml",
-   "titulo": "Comienza demolición de 86 viviendas en población Vipla de Penco a 11 meses del devastador incendio",
-   "resumen": "Once meses después de los incendios forestales del verano pasado, comenzó la demolición de 86 edificaciones en la población Vipla,...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7057867-foto-contexto-nota-bbcl-35-1.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-17T20:24:16.000Z",
-   "visto": "2026-12-17T20:29:38.322Z",
    "cats": [
     "regional"
    ],
