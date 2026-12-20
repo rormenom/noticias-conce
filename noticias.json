@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T14:40:26.315Z",
+ "generado": "2026-12-20T15:00:32.222Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
+    "enlaces": 153,
     "leidas": 61,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/20/fallece-mariano-campos-destacado-empresario-vinculado-a-loteria-diario-concepcion-y-la-udec.shtml",
+   "titulo": "Fallece Mariano Campos, destacado empresario vinculado a Lotería, Diario Concepción y la UdeC",
+   "resumen": "La noche de este sábado falleció Mariano Campos, emblemático penquista vinculado a distintas actividades en la ciudad de Concepción. Sus...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7060280-ahora-288.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-20T14:56:08.000Z",
+   "visto": "2026-12-20T15:00:32.222Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/20/reducidas-a-cenizas-asi-quedaron-las-cabanas-de-exjefe-de-la-pdi-que-sufrieron-ataque-en-canete.shtml",
    "titulo": "Reducidas a cenizas: así quedaron las cabañas de exjefe de la PDI que sufrieron ataque en Cañete",
@@ -1626,20 +1640,6 @@
    "titulo": "Detienen a 21 personas por asaltos a camiones e investigan posible nexo con la CAM",
    "resumen": "La PDI y la Fiscalía Occidente arrestaron a 21 integrantes de una organización criminal que cometía robos con violencia e intimidación para apoderarse de la carga transportada por camiones de alto tonelaje en la región Metropolitana. Uno de los detenidos es…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/detienen-a-21-sujetos-por-robo-a-camiones-en-la-rm_-indagan-presunto-vinculo-de-imputado-con-la-cam.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-17T20:50:21.751Z",
-   "visto": "2026-12-17T20:50:21.751Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/17/pronostican-tormentas-electricas-en-5-regiones-del-centro-y-sur-entre-la-tarde-y-noche-de-este-jueves",
-   "titulo": "Advierten tormentas eléctricas en cinco regiones del centro y sur durante la tarde y noche del jueves",
-   "resumen": "Durante la tarde de este jueves, la Dirección Meteorológica de Chile alertó sobre la posibilidad de tormentas eléctricas hacia el final del día en Ñuble y Bío Bío. Según el reporte meteorológico, la situación estaría asociada a condiciones de inestabilidad…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/tormentas-electricas-17-de-diciembre.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-17T20:50:21.751Z",
