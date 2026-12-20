@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T16:30:27.798Z",
+ "generado": "2026-12-20T16:40:27.879Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
+    "enlaces": 156,
     "leidas": 61,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/20/padre-es-apunalado-por-su-hijo-en-lota-se-habria-negado-a-darle-dinero.shtml",
+   "titulo": "Padre es apuñalado por su hijo en Lota: se habría negado a darle dinero",
+   "resumen": "Este sábado, un hijo apuñaló a su padre de 60 años en el sector de Fuerte Viejo en Colcura, Lota....",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7060329-apunalado-lota-hijo-padre.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-20T16:34:48.000Z",
+   "visto": "2026-12-20T16:40:27.879Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/20/exjefe-pdi-dueno-de-cabanas-incendiadas-en-canete-acusa-abandono-del-estado-y-el-gobierno.shtml",
    "titulo": "Exjefe PDI dueño de cabañas incendiadas en Cañete acusa \"abandono del Estado y del Gobierno\"",
@@ -1631,20 +1645,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-17T21:50:21.385Z",
    "visto": "2026-12-17T21:50:21.385Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/via-lactea-boletos-pokemon-gran-concepcion.html",
-   "titulo": "Vía Láctea estrena boletos de Pokémon en el Gran Concepción",
-   "resumen": "Transportes Vía Láctea lanzó boletos inspirados en Pokémon en el Gran Concepción, antes de que el pago electrónico ponga fin al boleto físico en marzo de 2027.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/via-lactea-boletos-pokemon-gran-concepcion.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-17T21:40:38.483Z",
-   "visto": "2026-12-17T21:40:38.483Z",
    "cats": [
     "regional"
    ],
