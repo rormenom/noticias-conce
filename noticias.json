@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T08:40:25.249Z",
+ "generado": "2026-12-21T08:50:34.535Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 9,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 49,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -82,20 +82,6 @@
  ],
  "items": [
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/21/serviu-biobio-fallas-control-asistencia-funcionarios.html",
-   "titulo": "Peritajes en jornada laboral y horas pendientes: detectan fallas en control de asistencia del Serviu Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-4-edificio-serviu-foto-carolina.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T08:40:25.249Z",
-   "visto": "2026-12-21T08:40:25.249Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/sostenedores-del-biobio-piden-cambios-en-subvencion-por-caida-de-matricula.html",
    "titulo": "Sostenedores del Biobío piden cambios en subvención por caída de matrícula",
    "resumen": "",
@@ -106,6 +92,34 @@
    "visto": "2026-12-21T08:40:25.249Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/mariano-campos-ramirez-el-legado-de-un-hombre-que-contribuyo-a-construir-concepcion.html",
+   "titulo": "Mariano Campos Ramírez: el legado de un hombre que contribuyó a construir Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/IVM0577-Mariano-Campos-foto-isidoro.JPG-copia.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T08:40:25.249Z",
+   "visto": "2026-12-21T08:40:25.249Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/21/serviu-biobio-fallas-control-asistencia-funcionarios.html",
+   "titulo": "Peritajes en jornada laboral y horas pendientes: detectan fallas en control de asistencia del Serviu Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-4-edificio-serviu-foto-carolina.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T08:40:25.249Z",
+   "visto": "2026-12-21T08:40:25.249Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
@@ -191,20 +205,6 @@
    "visto": "2026-12-21T08:40:25.249Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/mariano-campos-ramirez-el-legado-de-un-hombre-que-contribuyo-a-construir-concepcion.html",
-   "titulo": "Mariano Campos Ramírez: el legado de un hombre que contribuyó a construir Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/IVM0577-Mariano-Campos-foto-isidoro.JPG-copia.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T08:40:25.249Z",
-   "visto": "2026-12-21T08:40:25.249Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
