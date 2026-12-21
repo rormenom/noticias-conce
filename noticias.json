@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T11:50:37.642Z",
+ "generado": "2026-12-21T12:00:38.207Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
-    "leidas": 52,
+    "enlaces": 155,
+    "leidas": 54,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 13,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
@@ -253,20 +253,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/sostenedores-del-biobio-piden-cambios-en-subvencion-por-caida-de-matricula.html",
-   "titulo": "Sostenedores del Biobío piden cambios en subvención por caída de matrícula",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-sala-de-clases-ense%C3%B1anza-media-foto-cecilia-bast%C3%ADas.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T08:40:25.249Z",
-   "visto": "2026-12-21T08:40:25.249Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/21/serviu-biobio-fallas-control-asistencia-funcionarios.html",
    "titulo": "Peritajes en jornada laboral y horas pendientes: detectan fallas en control de asistencia del Serviu Biobío",
    "resumen": "",
@@ -277,6 +263,20 @@
    "visto": "2026-12-21T08:40:25.249Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/sostenedores-del-biobio-piden-cambios-en-subvencion-por-caida-de-matricula.html",
+   "titulo": "Sostenedores del Biobío piden cambios en subvención por caída de matrícula",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-sala-de-clases-ense%C3%B1anza-media-foto-cecilia-bast%C3%ADas.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T08:40:25.249Z",
+   "visto": "2026-12-21T08:40:25.249Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
