@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T09:30:31.113Z",
+ "generado": "2026-12-21T09:40:27.246Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
-    "leidas": 57,
+    "enlaces": 152,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 13,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
@@ -155,10 +155,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/sostenedores-del-biobio-piden-cambios-en-subvencion-por-caida-de-matricula.html",
-   "titulo": "Sostenedores del Biobío piden cambios en subvención por caída de matrícula",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/mariano-campos-ramirez-el-legado-de-un-hombre-que-contribuyo-a-construir-concepcion.html",
+   "titulo": "Mariano Campos Ramírez: el legado de un hombre que contribuyó a construir Concepción",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-sala-de-clases-ense%C3%B1anza-media-foto-cecilia-bast%C3%ADas.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/IVM0577-Mariano-Campos-foto-isidoro.JPG-copia.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-21T08:40:25.249Z",
@@ -169,10 +169,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/mariano-campos-ramirez-el-legado-de-un-hombre-que-contribuyo-a-construir-concepcion.html",
-   "titulo": "Mariano Campos Ramírez: el legado de un hombre que contribuyó a construir Concepción",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/sostenedores-del-biobio-piden-cambios-en-subvencion-por-caida-de-matricula.html",
+   "titulo": "Sostenedores del Biobío piden cambios en subvención por caída de matrícula",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/IVM0577-Mariano-Campos-foto-isidoro.JPG-copia.jpeg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-sala-de-clases-ense%C3%B1anza-media-foto-cecilia-bast%C3%ADas.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-21T08:40:25.249Z",
@@ -2494,48 +2494,6 @@
    "fuenteId": "conquistador",
    "fecha": "2026-12-16T10:00:42.000Z",
    "visto": "2026-12-17T02:00:32.929Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/16/liga-desarrollo-definira-campeon-en-la-casa-del-deporte-con-basquet-udec-como-favorito.html",
-   "titulo": "Liga Desarrollo definirá campeón en la Casa del Deporte con Básquet UdeC como favorito",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/11/sebastian-pereira.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T09:40:25.995Z",
-   "visto": "2026-12-16T09:40:25.995Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/16/martina-siebert-cierra-el-ano-con-doble-festejo-en-torneo-de-dallas.html",
-   "titulo": "Martina Siebert cierra el año con doble festejo en torneo de Dallas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/martina-siebert.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T09:40:25.995Z",
-   "visto": "2026-12-16T09:40:25.995Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/16/zaracho-entre-la-tormenta-guarani-y-la-ilusion-de-ascender-con-sus-leonas.html",
-   "titulo": "Zaracho: entre la tormenta guaraní y la ilusión de ascender con sus leonas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2023/05/pag-23-Antonio-Zaracho-foto-carolina.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T09:40:25.995Z",
-   "visto": "2026-12-16T09:40:25.995Z",
    "cats": [
     "deportes"
    ],
