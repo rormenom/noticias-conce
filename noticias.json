@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T17:10:27.533Z",
+ "generado": "2026-12-21T17:50:28.214Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 61,
+    "enlaces": 156,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/alerta-temprana-preventiva-biobio-evento-meteorologico.html",
+   "titulo": "SENAPRED declara Alerta Temprana Preventiva en el Biobío",
+   "resumen": "SENAPRED declaró Alerta Temprana Preventiva en el Biobío por lluvias, tormentas eléctricas, granizos, marejadas anormales y posibles trombas marinas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/alerta-temprana-preventiva-biobio-evento-meteorologico.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T17:50:28.214Z",
+   "visto": "2026-12-21T17:50:28.214Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/21/convocatoria-premio-atenea-2026-requisitos-plazo.html",
    "titulo": "Premio Atenea 2026: cierra convocatoria con premio de US$5.000",
@@ -1158,20 +1172,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/20/concepcion-camaras-seguridad-24-galerias-centro.html",
-   "titulo": "Cámaras de vigilancia refuerzan la seguridad en 24 galerías del centro de Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-19-at-15.49.37-1.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-20T08:40:26.791Z",
-   "visto": "2026-12-20T08:40:26.791Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/20/corrida-en-chiguayante-cierra-la-temporada-2026-del-running-en-el-gran-concepcion.html",
    "titulo": "Corrida en Chiguayante cierra la temporada 2026 del running en el Gran Concepción",
    "resumen": "",
@@ -1210,6 +1210,20 @@
    "visto": "2026-12-20T08:40:26.791Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/20/concepcion-camaras-seguridad-24-galerias-centro.html",
+   "titulo": "Cámaras de vigilancia refuerzan la seguridad en 24 galerías del centro de Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-19-at-15.49.37-1.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-20T08:40:26.791Z",
+   "visto": "2026-12-20T08:40:26.791Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1519,20 +1533,6 @@
    "visto": "2026-12-19T08:40:24.698Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/19/biobio-mesa-investigacion-politicas-educativas-observatorio.html",
-   "titulo": "En Biobío crean mesa de trabajo para vincular investigación y políticas educativas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-ciencias-para-la-ciudadania-foto-cecilia-bast%C3%ADas.jpg-e1797640511520.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-19T08:40:24.698Z",
-   "visto": "2026-12-19T08:40:24.698Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -2409,35 +2409,6 @@
    "fecha": "2026-12-16T18:30:32.811Z",
    "visto": "2026-12-16T18:30:32.811Z",
    "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/16/charlas-virtuales-udec-becas-carreras-admision-2027.html",
-   "titulo": "Charlas virtuales UdeC: becas, carreras y Admisión 2027",
-   "resumen": "Revisa las charlas virtuales de la UdeC para la Admisión 2027 sobre las 13 becas internas, 28 vías de ingreso especial, carreras y fechas de postulación.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Vida-diaria-en-la-UdeC-2025-9-e1797443072937.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T17:50:25.506Z",
-   "visto": "2026-12-16T17:50:25.506Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/16/charlas-virtuales-udec-becas-carreras-admision-2027.html",
-   "titulo": "¿Dudas sobre la UdeC? Resuelve tus consultas y explora nuestras carreras con nuestras charlas virtuales",
-   "resumen": "Revisa las charlas virtuales de la UdeC para la Admisión 2027 sobre las 13 becas internas, 28 vías de ingreso especial, carreras y fechas de postulación.",
-   "imagen": "https://assets.tvu.cl/2026/12/UdeC-Archivo-e1797443080614.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-16T17:50:25.506Z",
-   "visto": "2026-12-16T17:50:25.506Z",
-   "cats": [
-    "regional",
     "cultura"
    ],
    "local": true
