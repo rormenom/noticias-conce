@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T12:20:27.496Z",
+ "generado": "2026-12-21T12:30:34.081Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 54,
+    "leidas": 53,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/pronostico-dmc-previa-navidad-biobio.html",
+   "titulo": "Pronóstico DMC previa de Navidad: así estará el Biobío",
+   "resumen": "Revisa el pronóstico de la DMC para Concepción, Talcahuano, Lota, Lebu y Los Ángeles en la previa de Navidad: lluvias el miércoles y tregua el 24 y 25.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pronostico-dmc-previa-navidad-biobio.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T12:30:34.081Z",
+   "visto": "2026-12-21T12:30:34.081Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/camion-volcado-av-alessandri-concepcion.html",
    "titulo": "Camión volcado bloquea Av. Alessandri en Concepción",
@@ -906,20 +920,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/20/corrida-en-chiguayante-cierra-la-temporada-2026-del-running-en-el-gran-concepcion.html",
-   "titulo": "Corrida en Chiguayante cierra la temporada 2026 del running en el Gran Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-zeo-sport-challenger-foto-Cedida-Zeo-Sport-Challenger.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-20T08:40:26.791Z",
-   "visto": "2026-12-20T08:40:26.791Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/20/nuble-biobio-proyectos-bioregionales-conservacion-ecosistemas.html",
    "titulo": "Ñuble y Biobío: advierten falta de proyectos bioregionales para proteger ecosistemas compartidos",
    "resumen": "",
@@ -944,6 +944,20 @@
    "visto": "2026-12-20T08:40:26.791Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/20/corrida-en-chiguayante-cierra-la-temporada-2026-del-running-en-el-gran-concepcion.html",
+   "titulo": "Corrida en Chiguayante cierra la temporada 2026 del running en el Gran Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-zeo-sport-challenger-foto-Cedida-Zeo-Sport-Challenger.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-20T08:40:26.791Z",
+   "visto": "2026-12-20T08:40:26.791Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -1243,20 +1257,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/19/ministros-camioneros-acuerdos-fogain-los-angeles.html",
-   "titulo": "Camioneros en Los Ángeles: acuerdos y FOGAIN Transporte",
-   "resumen": "En Los Ángeles, los ministros Alvarado y De Grange revisaron junto a camioneros acuerdos de seguridad, costos y FOGAIN Transporte en Chile sobre ruedas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-chile-sabre-ruedas-foto-dpr-bio-bio-e1797639139900.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-19T08:40:24.698Z",
-   "visto": "2026-12-19T08:40:24.698Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/19/infraestructura-policial-biobio.html",
    "titulo": "Infraestructura policial: PDI y Carabineros proyectan nuevos cuarteles en nueve comunas del Biobío",
    "resumen": "",
@@ -1323,6 +1323,20 @@
    "visto": "2026-12-19T08:40:24.698Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/19/ministros-camioneros-acuerdos-fogain-los-angeles.html",
+   "titulo": "Camioneros en Los Ángeles: acuerdos y FOGAIN Transporte",
+   "resumen": "En Los Ángeles, los ministros Alvarado y De Grange revisaron junto a camioneros acuerdos de seguridad, costos y FOGAIN Transporte en Chile sobre ruedas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-chile-sabre-ruedas-foto-dpr-bio-bio-e1797639139900.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-19T08:40:24.698Z",
+   "visto": "2026-12-19T08:40:24.698Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1572,20 +1586,6 @@
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-18T19:20:25.529Z",
-   "visto": "2026-12-18T19:20:25.529Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/18/motociclista-muere-tras-colision-con-camion-a-la-altura-de-mallplaza-trebol-en-talcahuano.shtml",
-   "titulo": "Motociclista muere tras colisión con camión a la altura de Mallplaza Trébol en Talcahuano",
-   "resumen": "Un motociclista murió este viernes en un accidente de tránsito ocurrido en Avenida Alessandri, a la altura de Mallplaza Trébol,...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7059191-motorista-muere-colision-camion.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-18T19:14:45.000Z",
    "visto": "2026-12-18T19:20:25.529Z",
    "cats": [
     "regional"
