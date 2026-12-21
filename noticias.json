@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T15:30:43.542Z",
+ "generado": "2026-12-21T15:40:26.862Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
+    "enlaces": 155,
     "leidas": 60,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 9,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/21/delegado-de-arauco-reconoce-necesidad-de-revisar-estrategias-de-seguridad-tras-atentado-en-canete",
+   "titulo": "Delegado de Arauco plantea revisar las estrategias de seguridad tras el atentado en Cañete",
+   "resumen": "Pedro Marileo, delegado presidencial de la provincia de Arauco, admitió que se deben examinar y fortalecer las medidas de seguridad en la zona luego del nuevo ataque incendiario registrado en Cañete, que dañó dos viviendas pertenecientes al ex prefecto de la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/capturas-2.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-21T15:40:26.862Z",
+   "visto": "2026-12-21T15:40:26.862Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/21/carmen-ortega-tome-copa-mundial-marruecos.html",
    "titulo": "Carmen Ortega gana en Copa Mundial de aguas gélidas",
@@ -889,10 +903,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/20/piden-presidio-perpetuo-calificado-para-acusado-de-matar-a-su-expareja-nicole-breve-en-coronel",
-   "titulo": "Piden presidio perpetuo calificado para acusado de matar a su expareja Nicole Breve en Coronel",
-   "resumen": "El Ministerio Público pide presidio perpetuo calificado para Luciano Reyes Jara, de 30 años, acusado del femicidio íntimo de su expareja, Nicole Breve, de 25. El crimen ocurrió la noche del 4 de septiembre de 2024 en el sector Playa Negra, en Coronel. Qué…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/06/nicole-breve.jpg",
+   "url": "https://www.canal9.cl/episodios/2026/12/20/comienzan-obras-para-recuperar-la-ruta-a-caleta-cocholgue-cerrada-desde-el-terremoto-de-2010",
+   "titulo": "Comienzan obras para recuperar la ruta a Caleta Cocholgüe, cerrada desde el terremoto de 2010",
+   "resumen": "Comenzó la recuperación de la Ruta O-274, el camino original hacia Caleta Cocholgüe, en la comuna de Tomé. El Ministerio de Obras Públicas (MOP) informó el inicio de los trabajos en una vía que lleva 16 años sin poder usarse, desde que el terremoto de 2010…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-20-a-las-3.25.16%E2%80%AFp.-m.png",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-20T18:30:28.514Z",
@@ -903,10 +917,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/20/comienzan-obras-para-recuperar-la-ruta-a-caleta-cocholgue-cerrada-desde-el-terremoto-de-2010",
-   "titulo": "Comienzan obras para recuperar la ruta a Caleta Cocholgüe, cerrada desde el terremoto de 2010",
-   "resumen": "Comenzó la recuperación de la Ruta O-274, el camino original hacia Caleta Cocholgüe, en la comuna de Tomé. El Ministerio de Obras Públicas (MOP) informó el inicio de los trabajos en una vía que lleva 16 años sin poder usarse, desde que el terremoto de 2010…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-20-a-las-3.25.16%E2%80%AFp.-m.png",
+   "url": "https://www.canal9.cl/episodios/2026/12/20/piden-presidio-perpetuo-calificado-para-acusado-de-matar-a-su-expareja-nicole-breve-en-coronel",
+   "titulo": "Piden presidio perpetuo calificado para acusado de matar a su expareja Nicole Breve en Coronel",
+   "resumen": "El Ministerio Público pide presidio perpetuo calificado para Luciano Reyes Jara, de 30 años, acusado del femicidio íntimo de su expareja, Nicole Breve, de 25. El crimen ocurrió la noche del 4 de septiembre de 2024 en el sector Playa Negra, en Coronel. Qué…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/06/nicole-breve.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-20T18:30:28.514Z",
@@ -1499,20 +1513,6 @@
    "titulo": "Tiburones y El Niño: ¿podrían aparecer en el Biobío?",
    "resumen": "Por El Niño, COPAS Coastal (UdeC) confirma alza térmica del mar y aborda si podrían verse tiburones en el Biobío. Sernapesca descarta reportes recientes.",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-TIBURONES-DIVERSIDAD-OC%C3%89ANO-foto-freepik-e1797638990546.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-19T08:40:24.698Z",
-   "visto": "2026-12-19T08:40:24.698Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/19/ministros-camioneros-acuerdos-fogain-los-angeles.html",
-   "titulo": "Camioneros en Los Ángeles: acuerdos y FOGAIN Transporte",
-   "resumen": "En Los Ángeles, los ministros Alvarado y De Grange revisaron junto a camioneros acuerdos de seguridad, costos y FOGAIN Transporte en Chile sobre ruedas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-chile-sabre-ruedas-foto-dpr-bio-bio-e1797639139900.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-19T08:40:24.698Z",
