@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T11:30:36.674Z",
+ "generado": "2026-12-21T11:40:27.499Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
+    "enlaces": 153,
     "leidas": 55,
     "errores": 0,
     "robots": 0
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 13,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
@@ -267,6 +267,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/21/morados-auricielos-y-rojos-todos-esperando-que-pasara-con-limache.html",
+   "titulo": "Morados, auricielos y rojos: todos esperando qué pasará con LImache",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-UdeC-vs-Deportes-Limache-foto-Ricardo-Tapia-Comunicaciones-F%C3%BAtbol-UdeC.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T08:40:25.249Z",
+   "visto": "2026-12-21T08:40:25.249Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/dos-planetas-gigantes-de-densidad-excepcionalmente-baja-sorprenden-en-el-disco-grueso-de-la-via-lactea.html",
    "titulo": "Dos planetas gigantes de densidad excepcionalmente baja sorprenden en el disco grueso de la Vía Láctea",
    "resumen": "",
@@ -338,16 +352,30 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/21/morados-auricielos-y-rojos-todos-esperando-que-pasara-con-limache.html",
-   "titulo": "Morados, auricielos y rojos: todos esperando qué pasará con LImache",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-UdeC-vs-Deportes-Limache-foto-Ricardo-Tapia-Comunicaciones-F%C3%BAtbol-UdeC.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T08:40:25.249Z",
-   "visto": "2026-12-21T08:40:25.249Z",
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/21/se-registra-un-ataque-incendiario-en-la-provincia-de-arauco-tras-siete-meses-sin-este-tipo-de-hechos/",
+   "titulo": "Se registra un ataque incendiario en la Provincia de Arauco tras siete meses sin este tipo de hechos",
+   "resumen": "Se encontraron lienzos alusivos al caso Grollmus.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/atentado-canete-800x450-1-768x432.webp",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-21T08:31:00.000Z",
+   "visto": "2026-12-21T11:40:27.499Z",
    "cats": [
-    "deportes"
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/21/municipalidad-de-talcahuano-pide-declarar-plaga-sanitaria-por-zancudos/",
+   "titulo": "Municipalidad de Talcahuano pide declarar plaga sanitaria por zancudos",
+   "resumen": "El jefe comunal emplaza a las autoridades de salud a articular una estrategia provincial para enfrentar la situación.",
+   "imagen": "",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-21T07:35:40.000Z",
+   "visto": "2026-12-21T11:40:27.499Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -821,6 +849,35 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/20/odontologia-udec-acreditacion.html",
+   "titulo": "Decano de Odontología UdeC: “Hemos mantenido en el tiempo esta excelencia”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-4-Ra%C3%BAl-Alcantara-decano-de-odontologia-UdeC-foto-cedida.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-20T08:40:26.791Z",
+   "visto": "2026-12-20T08:40:26.791Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/20/tierras-raras-mineria-biobio.html",
+   "titulo": "Subsecretario de Minería: “El Biobío tiene un muy buen piso para desarrollar la minería del futuro”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-Alvaro-Gonz%C3%A1lez-Gorro%C3%B1o-subsecretario-de-mineria-foto-ministerio-de-miner%C3%ADa.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-20T08:40:26.791Z",
+   "visto": "2026-12-20T08:40:26.791Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/20/corrida-en-chiguayante-cierra-la-temporada-2026-del-running-en-el-gran-concepcion.html",
    "titulo": "Corrida en Chiguayante cierra la temporada 2026 del running en el Gran Concepción",
    "resumen": "",
@@ -859,35 +916,6 @@
    "visto": "2026-12-20T08:40:26.791Z",
    "cats": [
     "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/20/odontologia-udec-acreditacion.html",
-   "titulo": "Decano de Odontología UdeC: “Hemos mantenido en el tiempo esta excelencia”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-4-Ra%C3%BAl-Alcantara-decano-de-odontologia-UdeC-foto-cedida.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-20T08:40:26.791Z",
-   "visto": "2026-12-20T08:40:26.791Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/20/tierras-raras-mineria-biobio.html",
-   "titulo": "Subsecretario de Minería: “El Biobío tiene un muy buen piso para desarrollar la minería del futuro”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-Alvaro-Gonz%C3%A1lez-Gorro%C3%B1o-subsecretario-de-mineria-foto-ministerio-de-miner%C3%ADa.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-20T08:40:26.791Z",
-   "visto": "2026-12-20T08:40:26.791Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   },
@@ -1145,6 +1173,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/19/biobio-reacciones-cuarto-cambio-gabinete.html",
+   "titulo": "Gusto a poco y respaldos al giro político: las reacciones del Biobío al cuarto cambio de gabinete",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/presidente-kast-cambio-gabinete-e1797640215866.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-19T08:40:24.698Z",
+   "visto": "2026-12-19T08:40:24.698Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/19/biobio-mesa-investigacion-politicas-educativas-observatorio.html",
    "titulo": "En Biobío crean mesa de trabajo para vincular investigación y políticas educativas",
    "resumen": "",
@@ -1183,20 +1225,6 @@
    "visto": "2026-12-19T08:40:24.698Z",
    "cats": [
     "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/19/biobio-reacciones-cuarto-cambio-gabinete.html",
-   "titulo": "Gusto a poco y respaldos al giro político: las reacciones del Biobío al cuarto cambio de gabinete",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/presidente-kast-cambio-gabinete-e1797640215866.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-19T08:40:24.698Z",
-   "visto": "2026-12-19T08:40:24.698Z",
-   "cats": [
-    "politica"
    ],
    "local": true
   },
@@ -1580,34 +1608,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/18/prochile-biobio-exportaciones-medio-oriente-logistica.html",
-   "titulo": "Destacan oportunidades comerciales de la Región del Biobío en Medio Oriente",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-18-at-12.03.48.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-18T15:40:24.946Z",
-   "visto": "2026-12-18T15:40:24.946Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/18/hermana-de-katia-schulten-aclaro-rumores-en-torno-a-su-muerte-no-crean-lo-que-sale-en-redes.shtml",
-   "titulo": "Hermana de Katia Schulten aclaró rumores en torno a su muerte: \"No crean lo que sale en redes\"",
-   "resumen": "La hermana de Katia Schulten, la joven médica penquista que falleció mientras se encontraba de vacaciones en Brasil, entregó nuevos...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7058740-hermana-de-katia-schulten-aclaro-rumores-en-torno-a-su-muerte-no-crean-lo-que-sale-en-redes.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-18T15:31:33.000Z",
-   "visto": "2026-12-18T15:40:24.946Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/18/expofosis-biobio-navidad-2026-gran-feria-del-emprendimiento-regional-estara-este-22-y-23-de-diciembre-en-concepcion",
    "titulo": "ExpoFOSIS Biobío, Navidad 2026: Gran feria del emprendimiento regional estará este 22 y 23 de diciembre en Concepción",
    "resumen": "El próximo 22 y 23 de diciembre se realizará la ExpoFOSIS Biobío 2026 en Plaza Tribunales de Concepción, entre las 9:00 y las 21:00 horas.",
@@ -1855,10 +1855,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/obra-petit-llegara-hoy-a-chiguayante-con-una-propuesta-que-mezcla-circo-y-teatro.html",
-   "titulo": "Frutillas con Crema presenta “Petit” gratis en Chiguayante",
-   "resumen": "Este 18 de diciembre a las 19:30, Frutillas con Crema presenta “Petit” en la Casa de la Cultura de Chiguayante. Entrada liberada con descarga en Welcu.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Petit-e1797555003541.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/elisa-lencina-voces-protagonistas-festivo-concierto-navijazz.html",
+   "titulo": "NaviJazz: Sinfónica UdeC y Big Band Jazz cierran el 2026",
+   "resumen": "Sinfónica y Coro UdeC junto a la Big Band Jazz presentan NaviJazz, concierto con Elisa Lencina y entrada liberada en Chillán, Los Ángeles y Concepción.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-2-detalle-Facebook-corcudec-e1797554649268.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T08:40:32.150Z",
@@ -1869,10 +1869,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/elisa-lencina-voces-protagonistas-festivo-concierto-navijazz.html",
-   "titulo": "NaviJazz: Sinfónica UdeC y Big Band Jazz cierran el 2026",
-   "resumen": "Sinfónica y Coro UdeC junto a la Big Band Jazz presentan NaviJazz, concierto con Elisa Lencina y entrada liberada en Chillán, Los Ángeles y Concepción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-2-detalle-Facebook-corcudec-e1797554649268.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/obra-petit-llegara-hoy-a-chiguayante-con-una-propuesta-que-mezcla-circo-y-teatro.html",
+   "titulo": "Frutillas con Crema presenta “Petit” gratis en Chiguayante",
+   "resumen": "Este 18 de diciembre a las 19:30, Frutillas con Crema presenta “Petit” en la Casa de la Cultura de Chiguayante. Entrada liberada con descarga en Welcu.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Petit-e1797555003541.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T08:40:32.150Z",
