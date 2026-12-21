@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T11:40:27.499Z",
+ "generado": "2026-12-21T11:50:37.642Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 3,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 55,
+    "leidas": 52,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 12,
+    "leidas": 13,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/camion-volcado-av-alessandri-concepcion.html",
+   "titulo": "Camión volcado bloquea Av. Alessandri en Concepción",
+   "resumen": "Un camión tres cuartos volcó en Av. Jorge Alessandri, cerca de la Vega Monumental, bloqueando ambas vías hacia Concepción y ralentizando el tránsito.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/camion-volcado-av-alessandri-concepcion.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T11:50:37.642Z",
+   "visto": "2026-12-21T11:50:37.642Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/21/mas-de-37-mil-clientes-fueron-afectados-por-corte-de-luz-en-el-sector-centrico-de-concepcion",
+   "titulo": "Corte eléctrico en el centro de Concepción afectó a más de 37 mil clientes",
+   "resumen": "Durante esta mañana, un corte de energía dejó a más de 37 mil clientes sin electricidad en sectores céntricos de Concepción. El suministro, no obstante, se ha recuperado gradualmente. Por ahora, no se ha determinado qué provocó la interrupción. La falla…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/contexto-agenciauno-4.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-21T11:50:37.642Z",
+   "visto": "2026-12-21T11:50:37.642Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/21/concepcion-camion-volco-en-salida-del-puente-juan-pablo-ii",
    "titulo": "Concepción: camión volcó en salida del puente Juan Pablo II bloqueando ambas vías",
@@ -369,7 +397,7 @@
    "url": "https://www.elconquistadorconcepcion.cl/2026/12/21/municipalidad-de-talcahuano-pide-declarar-plaga-sanitaria-por-zancudos/",
    "titulo": "Municipalidad de Talcahuano pide declarar plaga sanitaria por zancudos",
    "resumen": "El jefe comunal emplaza a las autoridades de salud a articular una estrategia provincial para enfrentar la situación.",
-   "imagen": "",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/11/zancudos-en-ccp--768x364.png",
    "fuente": "El Conquistador",
    "fuenteId": "conquistador",
    "fecha": "2026-12-21T07:35:40.000Z",
@@ -1565,20 +1593,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/18/reclamaciones-sea-sandra-oliva-humedal-paicavi.html",
-   "titulo": "Humedal Paicaví de Concepción: reclaman RCA de Sandra Oliva I y II",
-   "resumen": "Comunidad y abogados ingresaron reclamaciones ante el SEA de Concepción contra la RCA de Sandra Oliva I y II en el Humedal Paicaví.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Terreno-Humedal-Paicav%C3%AD-e1797618845439.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-18T18:40:26.127Z",
-   "visto": "2026-12-18T18:40:26.127Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/18/festival-rec-pow-marketing-adjudicacion.html",
    "titulo": "Festival REC 2027-2029: aseguran que POW Marketing se adjudicó producción del evento",
    "resumen": "",
@@ -1590,20 +1604,6 @@
    "cats": [
     "politica",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/18/hermana-de-katia-schulten-aclaro-rumores-en-torno-a-su-muerte-no-crean-lo-que-sale-en-redes",
-   "titulo": "Hermana de Katia Schulten pidió no creer los rumores difundidos en redes sobre su causa de muerte",
-   "resumen": "Anne Schulten, hermana de Katia Schulten, la joven médica penquista que murió durante unas vacaciones en Brasil, aportó nuevos antecedentes sobre el fallecimiento de la profesional y llamó a no especular. En un video publicado en redes sociales, agradeció las…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/hermana-de-katia-schulten-aclaro-rumores-en-torno-a-su-muerte-no-crean-lo-que-sale-en-redes.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-18T16:00:36.978Z",
-   "visto": "2026-12-18T16:00:36.978Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
