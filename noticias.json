@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T15:00:40.988Z",
+ "generado": "2026-12-21T15:10:27.831Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -47,7 +47,7 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 21,
+    "enlaces": 20,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
-    "leidas": 56,
+    "enlaces": 153,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 13,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
@@ -2466,20 +2466,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-16T16:00:34.533Z",
    "visto": "2026-12-16T16:00:34.533Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/16/presidente-de-vial-estamos-golpeados-pero-esperanzados.html",
-   "titulo": "Presidente de Vial: “Estamos golpeados, pero esperanzados”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-51.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T15:10:26.687Z",
-   "visto": "2026-12-16T15:10:26.687Z",
    "cats": [
     "deportes"
    ],
