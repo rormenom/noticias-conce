@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T22:40:40.810Z",
+ "generado": "2026-12-21T22:50:25.017Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 10,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/21/viaducto-chacabuco-este-martes-se-habilita-conexion-entre-puente-bicentenario-y-centro-de-concepcion",
+   "titulo": "Viaducto Chacabuco: este martes abrirá conexión entre Puente Bicentenario y centro de Concepción",
+   "resumen": "A partir de este martes 22 de diciembre, los vehículos podrán circular por el viaducto Chacabuco. La estructura, de 540 metros, conecta el puente Bicentenario con la avenida Chacabuco de Concepción, en la región del Bío Bío, y permitirá un trayecto más…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/viaducto-chacabuco.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-21T22:50:25.017Z",
+   "visto": "2026-12-21T22:50:25.017Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/zancudos-talcahuano-alerta-sanitaria.html",
    "titulo": "Descartan alerta sanitaria por zancudos en Talcahuano",
@@ -1448,20 +1462,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-20T11:20:25.221Z",
    "visto": "2026-12-20T11:20:25.221Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/20/exjefe-de-la-pdi-de-canete-sufre-tercer-atentado-incendiario-ya-le-han-quemado-siete-viviendas.shtml",
-   "titulo": "Exjefe de la PDI de Cañete sufre tercer atentado incendiario: ya le han quemado siete viviendas",
-   "resumen": "Un nuevo ataque incendiario se registró durante la madrugada de este domingo en la comuna de Cañete, región del Bío...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7060191-ahora-288.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-20T10:06:00.000Z",
-   "visto": "2026-12-20T10:10:21.377Z",
    "cats": [
     "regional"
    ],
