@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T20:00:40.766Z",
+ "generado": "2026-12-21T20:10:24.183Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 11,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/21/zancudos-en-talcahuano-seremi-de-salud-realizara-muestreo-para-determinar-posibles-riesgos-sanitarios",
+   "titulo": "Zancudos en Talcahuano: Seremi de Salud realizará muestreo para determinar posibles riesgos sanitarios",
+   "resumen": "La Autoridad Sanitaria coordinará acciones con el municipio para recolectar muestras en humedales, lagunas y sectores con aguas estancadas, las que serán analizadas por el Instituto de Salud Pública (ISP). Ante la presencia de zancudos en Talcahuano, la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/zancudos-concepcion-talcahuano-plaga-1.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-21T20:10:24.183Z",
+   "visto": "2026-12-21T20:10:24.183Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/21/lilas-sacan-pecho-promediaron-mas-de-9-mil-hinchas-por-partido.html",
    "titulo": "Lilas sacan pecho: promediaron más de 9 mil hinchas por partido",
@@ -1525,20 +1540,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/19/ordenan-a-servicio-de-salud-talcahuano-pagar-80-millones-por-muerte-de-paciente-por-tardia-atencion",
-   "titulo": "Servicio de Salud Talcahuano deberá pagar $80 millones por la muerte de un paciente tras una atención tardía",
-   "resumen": "El Servicio de Salud Talcahuano deberá pagar 80 millones de pesos por daño moral a la hija y la nieta de un paciente que fue hospitalizado en Las Higueras por un absceso cervical y falleció una semana más tarde, tras demorarse la atención médica. La Corte de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/hospital-las-higueras-talcahuano.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-19T16:40:25.446Z",
-   "visto": "2026-12-19T16:40:25.446Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/ciencia/2026/12/19/de-munecos-didacticos-a-energia-limpia-estudiantes-del-ipvg-presentan-innovaciones-en-demoday-2026.shtml",
    "titulo": "Estudiantes del IP Virginio Gómez transforman desafíos del entorno en soluciones innovadoras",
    "resumen": "Recientemente, diez equipos finalistas de Concepción, Chillán y Los Ángeles fueron parte de la final del Demoday Desafíos IPVG...",
@@ -2439,20 +2440,6 @@
    "visto": "2026-12-16T21:00:38.235Z",
    "cats": [
     "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/16/gobierno-destaca-el-potencial-minero-de-proyectos-de-tierras-raras-en-la-region-del-bio-bio.shtml",
-   "titulo": "Gobierno destaca el potencial minero de proyectos de tierras raras en la región del Bío Bío",
-   "resumen": "El subsecretario de Minería, Álvaro González, destacó el potencial minero de la región del Bío Bío ligado a la industria...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7056252-gobierno-destaca-el-potencial-minero-de-proyectos-de-tierras-raras-en-la-region-del-bio-bio-1.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-16T20:07:33.000Z",
-   "visto": "2026-12-16T20:10:21.436Z",
-   "cats": [
     "politica"
    ],
    "local": true
