@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T18:10:23.602Z",
+ "generado": "2026-12-21T18:20:34.740Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 20,
-    "leidas": 0,
+    "enlaces": 21,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 61,
+    "enlaces": 154,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,48 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/21/campus-bienestar-vida-universitaria-udec.html",
+   "titulo": "El campus como espacio de bienestar: la infraestructura deportiva, cultural y de salud al servicio de la comunidad UdeC",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/04/Universidad-de-Concepci%C3%B3n-conmemora-centenario-de-sus-bibliotecas-2-e1775862960121.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-21T18:20:34.740Z",
+   "visto": "2026-12-21T18:20:34.740Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/vida-universitaria-udec-espacio-bienestar.html",
+   "titulo": "El campus como espacio de bienestar: la infraestructura deportiva, cultural y de salud al servicio de la comunidad UdeC",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/baes_0.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T18:20:34.740Z",
+   "visto": "2026-12-21T18:20:34.740Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/21/fiscalia-formalizara-a-tres-extranjeros-y-un-chileno-por-el-homicidio-de-interno-de-carcel-penquista.shtml",
+   "titulo": "Fiscalía formalizará a tres extranjeros y un chileno por el homicidio de interno de cárcel penquista",
+   "resumen": "Cuatro reclusos del penal Bío Bío serán formalizados por el homicidio calificado de Cristian de la Jara, interno que...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7061429-penal-bio-bio.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-21T18:14:42.000Z",
+   "visto": "2026-12-21T18:20:34.740Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/seminario-espacio-y-defensa-udec.html",
    "titulo": "Espacio y Defensa: seminario permitió analizar el desarrollo de capacidades espaciales estratégicas para Chile",
@@ -604,10 +646,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/greenidea-aplicacion-digital-permite-evaluar-la-sustentabilidad-de-procesos-quimicos.html",
-   "titulo": "GreenIdea: aplicación digital permite evaluar la sustentabilidad de procesos químicos",
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/dos-planetas-gigantes-de-densidad-excepcionalmente-baja-sorprenden-en-el-disco-grueso-de-la-via-lactea.html",
+   "titulo": "Dos planetas gigantes de densidad excepcionalmente baja sorprenden en el disco grueso de la Vía Láctea",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-APP-GreenIdea-foto-Esteban-Paredes-Drake-DirCom-UdeC.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-John-Yana-acad%C3%A9mico-Astronom%C3%ADa-UdeC-identifica-inuales-planetas-foto-Robert-Lea.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-21T08:40:25.249Z",
@@ -618,10 +660,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/dos-planetas-gigantes-de-densidad-excepcionalmente-baja-sorprenden-en-el-disco-grueso-de-la-via-lactea.html",
-   "titulo": "Dos planetas gigantes de densidad excepcionalmente baja sorprenden en el disco grueso de la Vía Láctea",
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/greenidea-aplicacion-digital-permite-evaluar-la-sustentabilidad-de-procesos-quimicos.html",
+   "titulo": "GreenIdea: aplicación digital permite evaluar la sustentabilidad de procesos químicos",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-John-Yana-acad%C3%A9mico-Astronom%C3%ADa-UdeC-identifica-inuales-planetas-foto-Robert-Lea.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-APP-GreenIdea-foto-Esteban-Paredes-Drake-DirCom-UdeC.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-21T08:40:25.249Z",
@@ -1453,20 +1495,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/19/caso-fadechi-decretan-prision-preventiva-para-lider-sindical-su-hijo-y-otros-siete-imputados",
-   "titulo": "Caso Fadechi: ordenan prisión preventiva para líderes sindicales y miembros de su grupo armado",
-   "resumen": "Este viernes, el Juzgado de Garantía de Lota ordenó la prisión preventiva de nueve personas formalizadas en el caso Fadechi, incluidos el presidente de la organización sindical, su hijo y quienes serían parte del brazo armado de una estructura criminal que…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/caso-fadechi.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-19T10:30:29.087Z",
-   "visto": "2026-12-19T10:30:29.087Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/19/biobio-reacciones-cuarto-cambio-gabinete.html",
    "titulo": "Gusto a poco y respaldos al giro político: las reacciones del Biobío al cuarto cambio de gabinete",
    "resumen": "",
@@ -1477,20 +1505,6 @@
    "visto": "2026-12-19T08:40:24.698Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/19/infraestructura-policial-biobio.html",
-   "titulo": "Infraestructura policial: PDI y Carabineros proyectan nuevos cuarteles en nueve comunas del Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-quinta-comiseria-de-Yumbel-foto-mop-biob%C3%ADo.jpg-e1797640103427.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-19T08:40:24.698Z",
-   "visto": "2026-12-19T08:40:24.698Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
