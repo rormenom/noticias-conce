@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T11:20:27.249Z",
+ "generado": "2026-12-21T11:30:36.674Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 56,
+    "leidas": 55,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 12,
+    "leidas": 13,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/21/concepcion-camion-volco-en-salida-del-puente-juan-pablo-ii",
+   "titulo": "Concepción: camión volcó en salida del puente Juan Pablo II bloqueando ambas vías",
+   "resumen": "Un accidente de tránsito afecta el desplazamiento vehicular entre San Pedro de la Paz y Concepción, luego de que un camión tres cuartos volcara y quedara obstruyendo ambas vías a la salida del Puente Juan Pablo II. La emergencia se registra en Avenida Jorge…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-21-at-08.12.44-e1797852223589.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-21T11:30:36.674Z",
+   "visto": "2026-12-21T11:30:36.674Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/21/camion-termina-volcado-en-cercanias-de-puente-juan-pablo-ii-en-direccion-a-concepcion.shtml",
+   "titulo": "Camión termina volcado en cercanías de Puente Juan Pablo II en dirección a Concepción",
+   "resumen": "Un camión tres cuartos resultó volcado la mañana de este lunes en cercanías del Puente Juan Pablo II, en la...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7060727-ahora-288.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-21T11:25:37.000Z",
+   "visto": "2026-12-21T11:30:36.674Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/21/mas-de-37-mil-clientes-fueron-afectados-por-corte-de-luz-en-el-sector-centrico-de-concepcion.shtml",
    "titulo": "Más de 37 mil clientes fueron afectados por corte de luz en el sector céntrico de Concepción",
@@ -1591,20 +1619,6 @@
    "cats": [
     "regional",
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/18/expofosis-biobio-emprendimientos-navidad-concepcion.html",
-   "titulo": "ExpoFOSIS Biobío Navidad 2026 reunirá 64 emprendimientos de diversas comunas del Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/FOTO-6.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-18T15:10:27.459Z",
-   "visto": "2026-12-18T15:10:27.459Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
