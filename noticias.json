@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T10:20:25.483Z",
+ "generado": "2026-12-21T10:30:41.387Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 152,
-    "leidas": 58,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 12,
+    "leidas": 13,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/21/prision-preventiva-para-hombre-que-asalto-botilleria-en-laja-con-su-pareja-y-huyo-a-los-angeles",
+   "titulo": "Prisión preventiva para hombre que asaltó botillería en Laja con su pareja y huyó a Los Ángeles",
+   "resumen": "Un hombre quedó en prisión preventiva luego de ser presentado ante el tribunal de Los Ángeles por el asalto a una conocida botillería en la comuna de Laja, que cometió junto a su pareja. Tras el robo, ambos escaparon hacia Los Ángeles. Allí fueron ubicados y…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/detenido-contexto-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-21T10:30:41.387Z",
+   "visto": "2026-12-21T10:30:41.387Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/21/pdte-s-corte-de-apelaciones-de-concepcion-y-causas-de-ddhh-estan-muriendo-imputados-y-victimas.shtml",
    "titulo": "Pdte. (s) Corte de Apelaciones de Concepción y causas de DDHH: \"Están muriendo imputados y víctimas\"",
@@ -1589,20 +1603,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-18T15:00:41.229Z",
    "visto": "2026-12-18T15:00:41.229Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/18/banco-central-alza-tpm-impacto-economia-biobio.html",
-   "titulo": "Alza de la TPM a 4,75%: impacto en la economía del Biobío",
-   "resumen": "Iván Araya (UdeC) analiza el alza de la TPM a 4,75% y el IPoM de diciembre: mayor inflación y una posible recuperación más lenta en el Biobío.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-17-at-16.16.58-e1797554735752.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-18T15:00:00.000Z",
-   "visto": "2026-12-20T19:00:35.070Z",
    "cats": [
     "regional"
    ],
