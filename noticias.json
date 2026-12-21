@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T14:00:34.657Z",
+ "generado": "2026-12-21T14:10:28.181Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
-    "leidas": 54,
+    "enlaces": 152,
+    "leidas": 53,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,55 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 13,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/21/puntos-de-musica-concepcion-permisos.html",
+   "titulo": "Puntos musicales en Concepción: reabren permisos para tocar música en la vía pública",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/file_20150620111710.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T14:10:28.181Z",
+   "visto": "2026-12-21T14:10:28.181Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/21/dengue-biobio-aedes-aegypti-udec.html",
+   "titulo": "Dengue en Chile: académico de la UdeC llama a la calma en el Biobío y descarta que zancudos locales transmitan el virus",
+   "resumen": "El Dr. Francisco Fuentes, del Departamento de Microbiología de la UdeC, precisó que los ejemplares presentes en la zona corresponden al género Culex y no al Aedes aegypti, vector de la enfermedad. Además, explicó por qué no se recomienda vacunar a quienes…",
+   "imagen": "https://assets.tvu.cl/2026/12/editorial-zancudos-gran-concepcion-prevencion.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-21T14:10:28.181Z",
+   "visto": "2026-12-21T14:10:28.181Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/21/delegado-de-arauco-reconoce-necesidad-de-revisar-estrategias-de-seguridad-tras-atentado-en-canete.shtml",
+   "titulo": "Delegado de Arauco reconoce necesidad de revisar estrategias de seguridad tras atentado en Cañete",
+   "resumen": "El delegado presidencial de la provincia de Arauco, Pedro Marileo, reconoció la necesidad de revisar y reforzar las estrategias de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7060965-capturas-2.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-21T14:04:16.000Z",
+   "visto": "2026-12-21T14:10:28.181Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/21/incendio-consume-local-comercial-en-calle-manuel-rodriguez-de-chiguayante-y-obliga-a-desviar-el-transito",
    "titulo": "Chiguayante: incendio consume local comercial en calle Manuel Rodríguez y obliga a desviar el tránsito",
@@ -1551,20 +1593,6 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/18/elige-tu-espacio-de-formacion-la-udec-te-invita-a-crecer-en-sus-campus-de-concepcion-chillan-y-los-angeles.html",
-   "titulo": "Elige tu espacio de formación: la UdeC te invita a crecer en sus campus de Concepción, Chillán y Los Ángeles",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/02/pag-1-Vida-diaria-en-UdeC-foto-Esteban-Paredes-Drake-Dircom-UdeC.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-18T20:30:31.719Z",
-   "visto": "2026-12-18T20:30:31.719Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.elconquistadorconcepcion.cl/2026/12/18/gobierno-y-camioneros-fortalecen-trabajo-conjunto-y-proyectan-nuevos-desafios-para-el-transporte-de-carga-en-2027/",
    "titulo": "Gobierno y camioneros proyectan desafíos para el transporte de carga en 2027",
    "resumen": "Con la participación del Ministro del Interior, Claudio Alvarado, y del Biministro de Obras Públicas y Transportes, Louis de Grange, se desarrolló en Los Ángeles la sexta versión de Chile sobre Ruedas, instancia en la que se abordaron los avances de los…",
@@ -1575,20 +1603,6 @@
    "visto": "2026-12-18T19:40:26.567Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/18/incautan-mas-de-190-millones-en-drogas-a-asociacion-criminal-en-bio-bio-hay-13-detenidos.shtml",
-   "titulo": "Incautan más de $190 millones en drogas a asociación criminal en Bío Bío: hay 13 detenidos",
-   "resumen": "El OS7 de Carabineros desarticuló una asociación criminal dedicada al tráfico de drogas que operaba en Los Ángeles y Laja,...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7059163-droga-incautada-asociacion-criminal.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-18T19:35:51.000Z",
-   "visto": "2026-12-18T19:40:26.567Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
