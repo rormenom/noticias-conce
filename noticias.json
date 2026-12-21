@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-21T15:50:28.920Z",
+ "generado": "2026-12-21T16:00:37.372Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 61,
+    "enlaces": 154,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 34,
+    "enlaces": 35,
     "leidas": 9,
     "errores": 0,
     "robots": 0
@@ -82,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/alerta-temprana-biobio-marejadas-anormales.html",
+   "titulo": "Por marejadas anormales: declaran Alerta Temprana Preventiva en Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2025/01/pag-9-marejadas-en-Talcahuano-foto-raphael-e1736905412705.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T16:00:37.372Z",
+   "visto": "2026-12-21T16:00:37.372Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/21/delegado-de-arauco-reconoce-necesidad-de-revisar-estrategias-de-seguridad-tras-atentado-en-canete",
    "titulo": "Delegado de Arauco plantea revisar las estrategias de seguridad tras el atentado en Cañete",
@@ -932,6 +945,20 @@
    "local": true
   },
   {
+   "url": "https://www.canal9.cl/episodios/2026/12/20/tras-denuncias-al-movilh-hospital-de-concepcion-reactivara-cirugias-de-transicion-de-genero-en-enero",
+   "titulo": "Tras denuncias al Movilh: hospital de Concepción reactivará cirugías de transición de género en enero",
+   "resumen": "Las operaciones de cambio corporal para personas trans volverán a realizarse en el Hospital Guillermo Grant Benavente, de Concepción, a partir de enero. Estaban suspendidas desde hacía algunas semanas. La decisión se adoptó luego de que pacientes perjudicados…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2022/07/Captura-de-Pantalla-2022-07-28-a-las-20.55.34.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-20T18:00:31.774Z",
+   "visto": "2026-12-20T18:00:31.774Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.canal9.cl/episodios/2026/12/20/gre-bio-bio-aprueba-380-millones-para-semaforos-en-idahue-y-el-recodo-en-la-ruta-de-la-madera",
    "titulo": "GORE Bío Bío aprueba $380 millones para semáforos en Idahue y El Recodo, en la Ruta de la Madera",
    "resumen": "El Consejo Regional del Bío Bío aprobó más de 380 millones de pesos para poner semáforos en Idahue y El Recodo, dos barrios residenciales que dan a la Ruta de la Madera, en San Pedro de la Paz. Así lo informó a Bío Bío el gobernador regional, Sergio Giacaman.…",
@@ -943,20 +970,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/20/tras-denuncias-al-movilh-hospital-de-concepcion-reactivara-cirugias-de-transicion-de-genero-en-enero",
-   "titulo": "Tras denuncias al Movilh: hospital de Concepción reactivará cirugías de transición de género en enero",
-   "resumen": "Las operaciones de cambio corporal para personas trans volverán a realizarse en el Hospital Guillermo Grant Benavente, de Concepción, a partir de enero. Estaban suspendidas desde hacía algunas semanas. La decisión se adoptó luego de que pacientes perjudicados…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2022/07/Captura-de-Pantalla-2022-07-28-a-las-20.55.34.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-20T18:00:31.774Z",
-   "visto": "2026-12-20T18:00:31.774Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -1500,20 +1513,6 @@
    "titulo": "En Biobío crean mesa de trabajo para vincular investigación y políticas educativas",
    "resumen": "",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-ciencias-para-la-ciudadania-foto-cecilia-bast%C3%ADas.jpg-e1797640511520.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-19T08:40:24.698Z",
-   "visto": "2026-12-19T08:40:24.698Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/19/tiburones-biobio-fenomeno-el-nino.html",
-   "titulo": "Tiburones y El Niño: ¿podrían aparecer en el Biobío?",
-   "resumen": "Por El Niño, COPAS Coastal (UdeC) confirma alza térmica del mar y aborda si podrían verse tiburones en el Biobío. Sernapesca descarta reportes recientes.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-TIBURONES-DIVERSIDAD-OC%C3%89ANO-foto-freepik-e1797638990546.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-19T08:40:24.698Z",
@@ -2455,34 +2454,6 @@
    "cats": [
     "regional",
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/16/derecho-udec-asignatura-inteligencia-artificial.html",
-   "titulo": "Con veinte herramientas jurídicas: Derecho UdeC cierra innovadora asignatura de Inteligencia Artificial y Derecho",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/DERECHO-UDEC.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T16:00:34.533Z",
-   "visto": "2026-12-16T16:00:34.533Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/16/tras-espaldarazo-de-anfp-a-denuncias-tribunal-suspende-audiencia-por-casos-de-limache-y-cobresal",
-   "titulo": "ANFP respalda las denuncias y el Tribunal aplaza la audiencia por los casos de Limache y Cobresal",
-   "resumen": "El Tribunal de Disciplina postergó la audiencia prevista para este miércoles, relacionada con la denuncia presentada por Unión La Calera y Universidad de Concepción, clubes que descendieron de la Liga de Primera. La acusación apunta a una presunta entrega de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/cobresal-vs-deportes-limache.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-16T16:00:34.533Z",
-   "visto": "2026-12-16T16:00:34.533Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
