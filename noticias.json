@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T01:10:39.384Z",
+ "generado": "2026-12-21T01:20:20.338Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/20/arroyo-pdg-a-favor-de-regular-apuestas-ilegales-pero-pide-prohibir-su-vinculo-con-clubes-de-futbol.shtml",
+   "titulo": "Arroyo (PDG) a favor de regular apuestas ilegales, pero pide prohibir su vínculo con clubes de fútbol",
+   "resumen": "Los casinos ilegales online mantienen divididos a los parlamentarios. Mientras hay algunos que buscan regular la actividad otros quieren prohibirla,...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7060565-diputado-arroyo-pdg-a-favor-de-regular-apuestas-ilegales-y-de-terminar-vinculo-con-clubes-deportivos-1200x633.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-21T01:15:59.000Z",
+   "visto": "2026-12-21T01:20:20.338Z",
+   "cats": [
+    "regional",
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/20/diputada-francesca-munoz-pcc-en-contra-de-las-apuestas-ilegales-es-un-tema-que-a-mi-no-me-gusta.shtml",
    "titulo": "Diputada Francesca Muñoz (PCC) en contra de las apuestas ilegales: \"es un tema que a mí no me gusta\"",
@@ -550,20 +565,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/20/drogas-de-sumision-quimica-sustancias-legales-bajo-la-amenaza-del-uso-indebido-y-criminal.html",
-   "titulo": "Drogas de sumisión química: sustancias legales bajo la amenaza del uso indebido y criminal",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-tratamiento-de-benzodiacepinas-foto-cc.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-20T08:40:26.791Z",
-   "visto": "2026-12-20T08:40:26.791Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/20/sinfonica-coro-udec-junto-a-big-band-jazz-de-concepcion-emocionaron-a-mas-de-10-mil-asistentes-con-navijazz.html",
    "titulo": "Sinfónica y Coro UdeC junto a Big Band Jazz de Concepción emocionaron a más de 10 mil asistentes con el concierto “NaviJazz”",
    "resumen": "",
@@ -574,6 +575,20 @@
    "visto": "2026-12-20T08:40:26.791Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/20/drogas-de-sumision-quimica-sustancias-legales-bajo-la-amenaza-del-uso-indebido-y-criminal.html",
+   "titulo": "Drogas de sumisión química: sustancias legales bajo la amenaza del uso indebido y criminal",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-tratamiento-de-benzodiacepinas-foto-cc.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-20T08:40:26.791Z",
+   "visto": "2026-12-20T08:40:26.791Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
