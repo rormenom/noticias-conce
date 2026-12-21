@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T12:50:27.056Z",
+ "generado": "2026-12-21T13:10:27.766Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
+    "enlaces": 158,
     "leidas": 54,
     "errores": 0,
     "robots": 0
@@ -323,20 +323,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/dos-planetas-gigantes-de-densidad-excepcionalmente-baja-sorprenden-en-el-disco-grueso-de-la-via-lactea.html",
-   "titulo": "Dos planetas gigantes de densidad excepcionalmente baja sorprenden en el disco grueso de la Vía Láctea",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-John-Yana-acad%C3%A9mico-Astronom%C3%ADa-UdeC-identifica-inuales-planetas-foto-Robert-Lea.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T08:40:25.249Z",
-   "visto": "2026-12-21T08:40:25.249Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/21/incendios-impuestos-y-demanda-las-trabas-de-la-construccion-industrializada.html",
    "titulo": "Incendios, impuestos y demanda: las trabas de la construcción industrializada",
    "resumen": "",
@@ -347,6 +333,20 @@
    "visto": "2026-12-21T08:40:25.249Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/dos-planetas-gigantes-de-densidad-excepcionalmente-baja-sorprenden-en-el-disco-grueso-de-la-via-lactea.html",
+   "titulo": "Dos planetas gigantes de densidad excepcionalmente baja sorprenden en el disco grueso de la Vía Láctea",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-John-Yana-acad%C3%A9mico-Astronom%C3%ADa-UdeC-identifica-inuales-planetas-foto-Robert-Lea.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T08:40:25.249Z",
+   "visto": "2026-12-21T08:40:25.249Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
