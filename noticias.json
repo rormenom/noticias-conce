@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T09:10:26.140Z",
+ "generado": "2026-12-21T09:20:25.037Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 55,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 15,
+    "leidas": 13,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/21/familiares-de-detenidos-desaparecidos-responden-en-bio-bio-la-verdad-no-depende-del-tiempo",
+   "titulo": "Familiares de detenidos desaparecidos responden en Bío Bío: la verdad no depende del tiempo",
+   "resumen": "Las declaraciones del presidente (s) de la Corte de Apelaciones de Concepción, Hadolff Ascencio, generaron reacciones inmediatas entre víctimas y familiares de detenidos desaparecidos. El ministro planteó que las investigaciones por violaciones de derechos…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/09/memorial.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-21T09:20:25.037Z",
+   "visto": "2026-12-21T09:20:25.037Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/21/nadadora-chilena-carmen-ortega-gana-el-oro-en-la-copa-mundial-de-aguas-gelidas-en-marruecos",
    "titulo": "Nadadora chilena Carmen Ortega gana el oro en la Copa Mundial de aguas gélidas en Marruecos",
@@ -140,20 +154,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/21/serviu-biobio-fallas-control-asistencia-funcionarios.html",
-   "titulo": "Peritajes en jornada laboral y horas pendientes: detectan fallas en control de asistencia del Serviu Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-4-edificio-serviu-foto-carolina.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T08:40:25.249Z",
-   "visto": "2026-12-21T08:40:25.249Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/mariano-campos-ramirez-el-legado-de-un-hombre-que-contribuyo-a-construir-concepcion.html",
    "titulo": "Mariano Campos Ramírez: el legado de un hombre que contribuyó a construir Concepción",
    "resumen": "",
@@ -168,6 +168,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/21/serviu-biobio-fallas-control-asistencia-funcionarios.html",
+   "titulo": "Peritajes en jornada laboral y horas pendientes: detectan fallas en control de asistencia del Serviu Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-4-edificio-serviu-foto-carolina.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T08:40:25.249Z",
+   "visto": "2026-12-21T08:40:25.249Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/dos-planetas-gigantes-de-densidad-excepcionalmente-baja-sorprenden-en-el-disco-grueso-de-la-via-lactea.html",
    "titulo": "Dos planetas gigantes de densidad excepcionalmente baja sorprenden en el disco grueso de la Vía Láctea",
    "resumen": "",
@@ -178,6 +192,20 @@
    "visto": "2026-12-21T08:40:25.249Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/21/morados-auricielos-y-rojos-todos-esperando-que-pasara-con-limache.html",
+   "titulo": "Morados, auricielos y rojos: todos esperando qué pasará con LImache",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-UdeC-vs-Deportes-Limache-foto-Ricardo-Tapia-Comunicaciones-F%C3%BAtbol-UdeC.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T08:40:25.249Z",
+   "visto": "2026-12-21T08:40:25.249Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -235,20 +263,6 @@
    "visto": "2026-12-21T08:40:25.249Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/21/morados-auricielos-y-rojos-todos-esperando-que-pasara-con-limache.html",
-   "titulo": "Morados, auricielos y rojos: todos esperando qué pasará con LImache",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-UdeC-vs-Deportes-Limache-foto-Ricardo-Tapia-Comunicaciones-F%C3%BAtbol-UdeC.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T08:40:25.249Z",
-   "visto": "2026-12-21T08:40:25.249Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   },
