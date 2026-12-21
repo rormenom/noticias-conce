@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T13:40:26.076Z",
+ "generado": "2026-12-21T14:00:34.657Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 4,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
+    "enlaces": 154,
     "leidas": 54,
     "errores": 0,
     "robots": 0
@@ -73,14 +73,28 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 36,
-    "leidas": 12,
+    "enlaces": 35,
+    "leidas": 13,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/21/incendio-consume-local-comercial-en-calle-manuel-rodriguez-de-chiguayante-y-obliga-a-desviar-el-transito",
+   "titulo": "Chiguayante: incendio consume local comercial en calle Manuel Rodríguez y obliga a desviar el tránsito",
+   "resumen": "Un incendio afecta a un local comercial ubicado en calle Manuel Rodríguez, en la comuna de Chiguayante, a la altura del paradero Monseñor Emilio Rojas. El recinto, que preliminarmente habría quedado completamente destruido por la acción de las llamas, fue…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-21-at-10.52.03-e1797861505962.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-21T14:00:34.657Z",
+   "visto": "2026-12-21T14:00:34.657Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/ataque-incendiario-canete-lienzo-grollmus-pdi.html",
    "titulo": "Esto es lo que se sabe del ataque incendiario en Cañete que destruyó dos cabañas de un exjefe de la PDI",
@@ -1569,20 +1583,6 @@
    "titulo": "Incautan más de $190 millones en drogas a asociación criminal en Bío Bío: hay 13 detenidos",
    "resumen": "El OS7 de Carabineros desarticuló una asociación criminal dedicada al tráfico de drogas que operaba en Los Ángeles y Laja,...",
    "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7059163-droga-incautada-asociacion-criminal.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-18T19:35:51.000Z",
-   "visto": "2026-12-18T19:40:26.567Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/18/sigue-la-tercera-jornada-de-formalizacion-contra-cupula-de-sindicato-minero-vinculado-a-red-criminal.shtml",
-   "titulo": "Sigue la tercera jornada de formalización contra cúpula de sindicato minero vinculado a red criminal",
-   "resumen": "Este viernes comenzaron las intervenciones de las defensas en la tercera jornada de formalización en el llamado caso Fadechi, donde...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7059209-captura-rbb-por-sigue-la-tercera-jornada-de-formalizacion-contra-cupula-de-sindicato-minero-vinculado-a-red-criminal.png",
    "fuente": "BioBioChile",
    "fuenteId": "biobiochile",
    "fecha": "2026-12-18T19:35:51.000Z",
