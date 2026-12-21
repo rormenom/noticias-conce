@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T22:30:33.348Z",
+ "generado": "2026-12-21T22:40:40.810Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
+    "enlaces": 154,
     "leidas": 59,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 11,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/zancudos-talcahuano-alerta-sanitaria.html",
+   "titulo": "Descartan alerta sanitaria por zancudos en Talcahuano",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/editorial-zancudos-gran-concepcion-prevencion.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T22:40:40.810Z",
+   "visto": "2026-12-21T22:40:40.810Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/21/viaducto-chacabuco-este-martes-se-habilita-conexion-entre-puente-bicentenario-y-centro-de-concepcion.shtml",
    "titulo": "Viaducto Chacabuco: Este martes se habilita conexión entre Puente Bicentenario y centro de Concepción",
@@ -2012,10 +2026,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/obra-petit-llegara-hoy-a-chiguayante-con-una-propuesta-que-mezcla-circo-y-teatro.html",
-   "titulo": "Frutillas con Crema presenta “Petit” gratis en Chiguayante",
-   "resumen": "Este 18 de diciembre a las 19:30, Frutillas con Crema presenta “Petit” en la Casa de la Cultura de Chiguayante. Entrada liberada con descarga en Welcu.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Petit-e1797555003541.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/elisa-lencina-voces-protagonistas-festivo-concierto-navijazz.html",
+   "titulo": "NaviJazz: Sinfónica UdeC y Big Band Jazz cierran el 2026",
+   "resumen": "Sinfónica y Coro UdeC junto a la Big Band Jazz presentan NaviJazz, concierto con Elisa Lencina y entrada liberada en Chillán, Los Ángeles y Concepción.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-2-detalle-Facebook-corcudec-e1797554649268.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T08:40:32.150Z",
@@ -2026,10 +2040,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/elisa-lencina-voces-protagonistas-festivo-concierto-navijazz.html",
-   "titulo": "NaviJazz: Sinfónica UdeC y Big Band Jazz cierran el 2026",
-   "resumen": "Sinfónica y Coro UdeC junto a la Big Band Jazz presentan NaviJazz, concierto con Elisa Lencina y entrada liberada en Chillán, Los Ángeles y Concepción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-2-detalle-Facebook-corcudec-e1797554649268.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/obra-petit-llegara-hoy-a-chiguayante-con-una-propuesta-que-mezcla-circo-y-teatro.html",
+   "titulo": "Frutillas con Crema presenta “Petit” gratis en Chiguayante",
+   "resumen": "Este 18 de diciembre a las 19:30, Frutillas con Crema presenta “Petit” en la Casa de la Cultura de Chiguayante. Entrada liberada con descarga en Welcu.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Petit-e1797555003541.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T08:40:32.150Z",
@@ -2424,20 +2438,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-16T23:00:28.160Z",
    "visto": "2026-12-16T23:00:28.160Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/16/sifup-denuncia-graves-incumplimientos-universidad-de-concepcion-con-su-plantel.shtml",
-   "titulo": "’Campanil’ bajo la lupa: Sifup acusa graves incumplimientos de Universidad de Concepción con plantel",
-   "resumen": "Universidad de Concepción, equipo que terminó colista en la Liga de Primera 2026 y descendió a “Primera B”, enfrenta nuevos...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7056509-sifup-denuncia-graves-incumplimientos-universidad-de-concepcion-con-su-plantel.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-16T22:39:04.000Z",
-   "visto": "2026-12-16T22:40:25.706Z",
    "cats": [
     "deportes"
    ],
