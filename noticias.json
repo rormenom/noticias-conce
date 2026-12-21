@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T01:00:37.208Z",
+ "generado": "2026-12-21T01:10:39.384Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
+    "enlaces": 155,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -550,20 +550,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/20/sinfonica-coro-udec-junto-a-big-band-jazz-de-concepcion-emocionaron-a-mas-de-10-mil-asistentes-con-navijazz.html",
-   "titulo": "Sinfónica y Coro UdeC junto a Big Band Jazz de Concepción emocionaron a más de 10 mil asistentes con el concierto “NaviJazz”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Principal-Caro-Echag%C3%BCe-Mauriera.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-20T08:40:26.791Z",
-   "visto": "2026-12-20T08:40:26.791Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/20/drogas-de-sumision-quimica-sustancias-legales-bajo-la-amenaza-del-uso-indebido-y-criminal.html",
    "titulo": "Drogas de sumisión química: sustancias legales bajo la amenaza del uso indebido y criminal",
    "resumen": "",
@@ -574,6 +560,20 @@
    "visto": "2026-12-20T08:40:26.791Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/20/sinfonica-coro-udec-junto-a-big-band-jazz-de-concepcion-emocionaron-a-mas-de-10-mil-asistentes-con-navijazz.html",
+   "titulo": "Sinfónica y Coro UdeC junto a Big Band Jazz de Concepción emocionaron a más de 10 mil asistentes con el concierto “NaviJazz”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Principal-Caro-Echag%C3%BCe-Mauriera.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-20T08:40:26.791Z",
+   "visto": "2026-12-20T08:40:26.791Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
