@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T14:30:32.226Z",
+ "generado": "2026-12-21T14:40:37.666Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 153,
-    "leidas": 55,
+    "leidas": 53,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 12,
+    "leidas": 13,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/21/accidente-fatal-en-los-angeles-colision-frontal-deja-un-muerto-y-dos-heridos-graves",
+   "titulo": "Accidente fatal en Los Ángeles: colisión frontal deja un muerto y dos heridos graves",
+   "resumen": "El accidente ocurrió a la altura del puente Diuto, camino a Santa Clara. La SIAT de Carabineros investiga las causas de la colisión. Una persona fallecida y dos heridos de gravedad dejó una colisión frontal entre una camioneta y un automóvil, registrada cerca…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/carabineros-contexto.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-21T14:40:37.666Z",
+   "visto": "2026-12-21T14:40:37.666Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/21/video-tromba-marina-se-registra-en-las-costas-de-tirua.shtml",
    "titulo": "VIDEO | Tromba marina se registra en las costas de Tirúa",
@@ -502,6 +516,20 @@
    "visto": "2026-12-21T11:40:27.499Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/21/udec-aplasto-a-sportiva-italiana-y-se-corono-campeon-nacional-sub-21/",
+   "titulo": "UdeC aplastó a Sportiva Italiana y se coronó campeón nacional Sub 21",
+   "resumen": "El quinteto universitario se impuso por un contundente 87-61 ante Sportiva Italiana en la gran final disputada en la Casa del Deporte de Concepción, coronando una destacada campaña a nivel nacional.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/triunfo-udec-sub21-basket--768x453.png",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-21T08:30:12.000Z",
+   "visto": "2026-12-21T14:40:37.666Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -1531,20 +1559,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-18T22:20:29.405Z",
    "visto": "2026-12-18T22:20:29.405Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/18/dos-muertos-deja-colision-entre-vehiculo-y-camion-en-ruta-nahuelbuta-en-negrete.shtml",
-   "titulo": "Dos muertos deja colisión entre vehículo y camión en Ruta Nahuelbuta en Negrete",
-   "resumen": "Dos personas murieron en una colisión registrada este viernes que involucró a un automóvil y un camión en la Ruta...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7059419-ahora-288.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-18T21:40:39.000Z",
-   "visto": "2026-12-18T21:50:24.095Z",
    "cats": [
     "regional"
    ],
