@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T04:30:31.289Z",
+ "generado": "2026-12-21T08:40:25.249Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 58,
+    "leidas": 49,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,133 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/21/serviu-biobio-fallas-control-asistencia-funcionarios.html",
+   "titulo": "Peritajes en jornada laboral y horas pendientes: detectan fallas en control de asistencia del Serviu Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-4-edificio-serviu-foto-carolina.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T08:40:25.249Z",
+   "visto": "2026-12-21T08:40:25.249Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/sostenedores-del-biobio-piden-cambios-en-subvencion-por-caida-de-matricula.html",
+   "titulo": "Sostenedores del Biobío piden cambios en subvención por caída de matrícula",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-sala-de-clases-ense%C3%B1anza-media-foto-cecilia-bast%C3%ADas.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T08:40:25.249Z",
+   "visto": "2026-12-21T08:40:25.249Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/dos-planetas-gigantes-de-densidad-excepcionalmente-baja-sorprenden-en-el-disco-grueso-de-la-via-lactea.html",
+   "titulo": "Dos planetas gigantes de densidad excepcionalmente baja sorprenden en el disco grueso de la Vía Láctea",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-John-Yana-acad%C3%A9mico-Astronom%C3%ADa-UdeC-identifica-inuales-planetas-foto-Robert-Lea.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T08:40:25.249Z",
+   "visto": "2026-12-21T08:40:25.249Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/21/incendios-impuestos-y-demanda-las-trabas-de-la-construccion-industrializada.html",
+   "titulo": "Incendios, impuestos y demanda: las trabas de la construcción industrializada",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-trabajo-forestal-foto-carolina.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T08:40:25.249Z",
+   "visto": "2026-12-21T08:40:25.249Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/21/uribe-y-calfilaf-los-mas-rapidos-de-otra-zeo-sport.html",
+   "titulo": "Uribe y Calfilaf: los más rápidos de otra Zeo Sport",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-corrida-zeo-sport-challenger-foto-@inforunning.arg_.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T08:40:25.249Z",
+   "visto": "2026-12-21T08:40:25.249Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/21/javi-banda-su-sonrisa-y-suenos-al-mover-cada-pieza.html",
+   "titulo": "“Javi” Banda: su sonrisa y sueños al mover cada pieza",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-Javiera-Banda-foto-cedida.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T08:40:25.249Z",
+   "visto": "2026-12-21T08:40:25.249Z",
+   "cats": [
+    "deportes",
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/greenidea-aplicacion-digital-permite-evaluar-la-sustentabilidad-de-procesos-quimicos.html",
+   "titulo": "GreenIdea: aplicación digital permite evaluar la sustentabilidad de procesos químicos",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-APP-GreenIdea-foto-Esteban-Paredes-Drake-DirCom-UdeC.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T08:40:25.249Z",
+   "visto": "2026-12-21T08:40:25.249Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/21/morados-auricielos-y-rojos-todos-esperando-que-pasara-con-limache.html",
+   "titulo": "Morados, auricielos y rojos: todos esperando qué pasará con LImache",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-UdeC-vs-Deportes-Limache-foto-Ricardo-Tapia-Comunicaciones-F%C3%BAtbol-UdeC.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T08:40:25.249Z",
+   "visto": "2026-12-21T08:40:25.249Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/mariano-campos-ramirez-el-legado-de-un-hombre-que-contribuyo-a-construir-concepcion.html",
+   "titulo": "Mariano Campos Ramírez: el legado de un hombre que contribuyó a construir Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/IVM0577-Mariano-Campos-foto-isidoro.JPG-copia.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T08:40:25.249Z",
+   "visto": "2026-12-21T08:40:25.249Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/20/arroyo-pdg-a-favor-de-regular-apuestas-ilegales-pero-pide-prohibir-su-vinculo-con-clubes-de-futbol.shtml",
    "titulo": "Arroyo (PDG) a favor de regular apuestas ilegales, pero pide prohibir su vínculo con clubes de fútbol",
@@ -551,44 +678,16 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/20/odontologia-udec-acreditacion.html",
-   "titulo": "Decano de Odontología UdeC: “Hemos mantenido en el tiempo esta excelencia”",
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/20/corrida-en-chiguayante-cierra-la-temporada-2026-del-running-en-el-gran-concepcion.html",
+   "titulo": "Corrida en Chiguayante cierra la temporada 2026 del running en el Gran Concepción",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-4-Ra%C3%BAl-Alcantara-decano-de-odontologia-UdeC-foto-cedida.jpg.jpeg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-zeo-sport-challenger-foto-Cedida-Zeo-Sport-Challenger.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-20T08:40:26.791Z",
    "visto": "2026-12-20T08:40:26.791Z",
    "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/20/drogas-de-sumision-quimica-sustancias-legales-bajo-la-amenaza-del-uso-indebido-y-criminal.html",
-   "titulo": "Drogas de sumisión química: sustancias legales bajo la amenaza del uso indebido y criminal",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-tratamiento-de-benzodiacepinas-foto-cc.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-20T08:40:26.791Z",
-   "visto": "2026-12-20T08:40:26.791Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/20/sinfonica-coro-udec-junto-a-big-band-jazz-de-concepcion-emocionaron-a-mas-de-10-mil-asistentes-con-navijazz.html",
-   "titulo": "Sinfónica y Coro UdeC junto a Big Band Jazz de Concepción emocionaron a más de 10 mil asistentes con el concierto “NaviJazz”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Principal-Caro-Echag%C3%BCe-Mauriera.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-20T08:40:26.791Z",
-   "visto": "2026-12-20T08:40:26.791Z",
-   "cats": [
-    "cultura"
+    "deportes"
    ],
    "local": true
   },
@@ -621,6 +720,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/20/odontologia-udec-acreditacion.html",
+   "titulo": "Decano de Odontología UdeC: “Hemos mantenido en el tiempo esta excelencia”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-4-Ra%C3%BAl-Alcantara-decano-de-odontologia-UdeC-foto-cedida.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-20T08:40:26.791Z",
+   "visto": "2026-12-20T08:40:26.791Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/20/tierras-raras-mineria-biobio.html",
    "titulo": "Subsecretario de Minería: “El Biobío tiene un muy buen piso para desarrollar la minería del futuro”",
    "resumen": "",
@@ -636,16 +749,30 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/20/corrida-en-chiguayante-cierra-la-temporada-2026-del-running-en-el-gran-concepcion.html",
-   "titulo": "Corrida en Chiguayante cierra la temporada 2026 del running en el Gran Concepción",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/20/sinfonica-coro-udec-junto-a-big-band-jazz-de-concepcion-emocionaron-a-mas-de-10-mil-asistentes-con-navijazz.html",
+   "titulo": "Sinfónica y Coro UdeC junto a Big Band Jazz de Concepción emocionaron a más de 10 mil asistentes con el concierto “NaviJazz”",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-zeo-sport-challenger-foto-Cedida-Zeo-Sport-Challenger.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Principal-Caro-Echag%C3%BCe-Mauriera.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-20T08:40:26.791Z",
    "visto": "2026-12-20T08:40:26.791Z",
    "cats": [
-    "deportes"
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/20/drogas-de-sumision-quimica-sustancias-legales-bajo-la-amenaza-del-uso-indebido-y-criminal.html",
+   "titulo": "Drogas de sumisión química: sustancias legales bajo la amenaza del uso indebido y criminal",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-tratamiento-de-benzodiacepinas-foto-cc.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-20T08:40:26.791Z",
+   "visto": "2026-12-20T08:40:26.791Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
@@ -875,20 +1002,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/19/los-cuatro-mejores-del-basquet-definen-campeon-en-concepcion.html",
-   "titulo": "Los cuatro mejores del Básquet definen campeón en Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/basket-UdeC-vs-CD-Aleman-e1797640427733.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-19T08:40:24.698Z",
-   "visto": "2026-12-19T08:40:24.698Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/19/biobio-mesa-investigacion-politicas-educativas-observatorio.html",
    "titulo": "En Biobío crean mesa de trabajo para vincular investigación y políticas educativas",
    "resumen": "",
@@ -963,6 +1076,20 @@
    "titulo": "Ramiro Pavez después de la bengala: “Creo que la sanción a Vial es muy dura”",
    "resumen": "",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/Ramiro-Pavez-e1797640287136.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-19T08:40:24.698Z",
+   "visto": "2026-12-19T08:40:24.698Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/19/los-cuatro-mejores-del-basquet-definen-campeon-en-concepcion.html",
+   "titulo": "Los cuatro mejores del Básquet definen campeón en Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/basket-UdeC-vs-CD-Aleman-e1797640427733.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-19T08:40:24.698Z",
@@ -1482,48 +1609,6 @@
    "local": true
   },
   {
-   "url": "https://www.radioudec.cl/futuro-mujer-la-plataforma-que-conecta-capacitacion-gratuita-y-certificada-con-empleos-tecnologicos-y-remotos/",
-   "titulo": "Futuro Mujer: La plataforma que conecta capacitación gratuita y certificada con empleos tecnológicos y remotos",
-   "resumen": "El Ministerio de Ciencia, Tecnología, Conocimiento e Innovación (CTCI) lanzó […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/FUTUROOO-e1797603093380-768x476.webp",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-18T14:14:05.000Z",
-   "visto": "2026-12-18T14:20:29.033Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/18/comienza-segundo-proceso-de-demolicion-en-penco-obras-en-geo-chile-contemplan-inversion-660-millones",
-   "titulo": "Comienza segundo proceso de demolición en Penco: obras en Geo Chile contemplan inversión $660 millones",
-   "resumen": "En los próximos minutos se dará inicio a un segundo proceso de demolición en la comuna de Penco, esta vez correspondiente al sector de Geo Chile. Se trata de conjuntos habitacionales que resultaron completamente destruidos a raíz de los incendios forestales…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-18-at-11.08.45-e1797603038471.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-18T14:10:24.148Z",
-   "visto": "2026-12-18T14:10:24.148Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/18/juegos-de-agua-chiguayante-verano.html",
-   "titulo": "FOTOS | Chiguayante inaugura temporada de Juegos de Agua en Parque Ribera del Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-54.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-18T14:00:36.572Z",
-   "visto": "2026-12-18T14:00:36.572Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/18/calle-salas-cortada-municipio-de-concepcion-inicia-mitigacion-de-veredas-entre-rozas-y-heras",
    "titulo": "Calle Salas cortada: municipio de Concepción inicia mitigación de veredas entre Rozas y Heras",
    "resumen": "La Municipalidad de Concepción puso en marcha trabajos de mitigación en las veredas de calle Salas, en el tramo comprendido entre Rozas y Heras, con el objetivo de devolver transitabilidad a un sector del casco antiguo que acumulaba cerca de un año, o incluso…",
@@ -1655,10 +1740,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/18/aplausos-para-deporte-escolar-con-medallistas-sudamericanos-a-la-cabeza.html",
-   "titulo": "Aplausos para Deporte Escolar con medallistas sudamericanos a la cabeza",
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/18/equipos-de-la-region-y-sus-10-mejores-partidos-de-2026.html",
+   "titulo": "Equipos de la región y sus 10 mejores partidos de 2026",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/deportistas-escolares.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/06/pag-15-Ignacio-Mesias-Deportes-Concepcion-vs-Huachipato-foto-carolina.jpg.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T09:10:25.874Z",
@@ -1669,10 +1754,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/18/equipos-de-la-region-y-sus-10-mejores-partidos-de-2026.html",
-   "titulo": "Equipos de la región y sus 10 mejores partidos de 2026",
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/18/aplausos-para-deporte-escolar-con-medallistas-sudamericanos-a-la-cabeza.html",
+   "titulo": "Aplausos para Deporte Escolar con medallistas sudamericanos a la cabeza",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/06/pag-15-Ignacio-Mesias-Deportes-Concepcion-vs-Huachipato-foto-carolina.jpg.jpeg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/deportistas-escolares.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T09:10:25.874Z",
@@ -2044,20 +2129,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/17/francisco-saravia-udec-liga-desarrollo.html",
-   "titulo": "Francisco Saravia apunta a la Liga Desarrollo con la UdeC",
-   "resumen": "A sus 18 años, Francisco Saravia combinó la selección chilena, la PAES y el básquetbol UdeC. Ahora busca la Liga Desarrollo en Casa del Deporte.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-18-Francisco-Saravia-jugando-por-basket-UdeC-foto-isidoro-e1797470690245.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-17T08:40:20.851Z",
-   "visto": "2026-12-17T08:40:20.851Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/17/expo-de-mar-a-cordillera-concepcion.html",
    "titulo": "Expo De Mar a Cordillera llega a Plaza Perú en Concepción",
    "resumen": "Este 19 de diciembre la Expo De Mar a Cordillera reunirá a más de 300 expositores en Plaza Perú, Concepción. Actividad gratuita desde las 11:00 horas.",
@@ -2068,6 +2139,20 @@
    "visto": "2026-12-17T08:40:20.851Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/17/francisco-saravia-udec-liga-desarrollo.html",
+   "titulo": "Francisco Saravia apunta a la Liga Desarrollo con la UdeC",
+   "resumen": "A sus 18 años, Francisco Saravia combinó la selección chilena, la PAES y el básquetbol UdeC. Ahora busca la Liga Desarrollo en Casa del Deporte.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-18-Francisco-Saravia-jugando-por-basket-UdeC-foto-isidoro-e1797470690245.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-17T08:40:20.851Z",
+   "visto": "2026-12-17T08:40:20.851Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -2438,49 +2523,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/16/con-canciones-de-ayer-y-hoy-inti-illimani-regresa-a-concepcion-clasicos-nuevo-disco-caminos.html",
-   "titulo": "Con canciones de ayer y hoy: Inti-Illimani regresa a Concepción para presentar sus clásicos y el nuevo disco “Caminos”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Principal-cedida-e1797384638849.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T08:40:29.069Z",
-   "visto": "2026-12-16T08:40:29.069Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/16/cronica-boris-chamorro-arresto-domiciliario-fiscalia-apelacion.html",
-   "titulo": "Arresto domiciliario para Chamorro y un nuevo frente judicial: Fiscalía insistirá en prisión preventiva",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Boris-Chamorro-alcalde-de-Coronel-e1797384389553.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T08:40:29.069Z",
-   "visto": "2026-12-16T08:40:29.069Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/16/estadio-de-gaete-deterioro-e-inseguridad-marcan-el-presente-de-recinto-deportivo-ubicado-en-talcahuano.html",
-   "titulo": "Estadio de Gaete: deterioro e inseguridad marcan el presente de recinto deportivo ubicado en Talcahuano",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-foto-princiapal-estadio-gaete-foto-isidoro-e1797384498178.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T08:40:29.069Z",
-   "visto": "2026-12-16T08:40:29.069Z",
-   "cats": [
-    "regional",
-    "deportes"
    ],
    "local": true
   }
