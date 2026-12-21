@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T20:20:27.511Z",
+ "generado": "2026-12-21T20:40:37.747Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
+    "enlaces": 57,
     "leidas": 1,
     "errores": 0,
     "robots": 0
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 58,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 11,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/recoleccion-basura-25-diciembre-1-enero.html",
+   "titulo": "Recolección de basura 25 de diciembre y 1 de enero Gran Concepción",
+   "resumen": "Revisa cómo funcionará la recolección de basura el 25 de diciembre y 1 de enero de 2027 en Concepción, Talcahuano, Chiguayante, Coronel, Penco, Hualqui, San Pedro de la Paz y Lota.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/recoleccion-basura-25-diciembre-1-enero.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T20:40:37.747Z",
+   "visto": "2026-12-21T20:40:37.747Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/21/zancudos-en-talcahuano-seremi-de-salud-realizara-muestreo-para-determinar-posibles-riesgos-sanitarios",
    "titulo": "Zancudos en Talcahuano: Seremi de Salud realizará muestreo para determinar posibles riesgos sanitarios",
@@ -1520,20 +1534,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-19T16:50:25.492Z",
    "visto": "2026-12-19T16:50:25.492Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/19/lolein-profundiza-su-propuesta-musical-con-magdalenas.html",
-   "titulo": "Lolein profundiza su propuesta musical con “Magdalenas”",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-16-foto-principal-foto-cedida-lolein.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-19T16:40:25.446Z",
-   "visto": "2026-12-19T16:40:25.446Z",
    "cats": [
     "regional"
    ],
