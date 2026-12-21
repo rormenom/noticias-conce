@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T18:20:34.740Z",
+ "generado": "2026-12-21T18:30:45.715Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
-    "leidas": 59,
+    "enlaces": 156,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 9,
+    "leidas": 13,
     "errores": 0,
     "robots": 0
    }
@@ -82,16 +82,87 @@
  ],
  "items": [
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/21/campus-bienestar-vida-universitaria-udec.html",
-   "titulo": "El campus como espacio de bienestar: la infraestructura deportiva, cultural y de salud al servicio de la comunidad UdeC",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/21/subsidio-electrico-postulacion-biobio-diciembre.html",
+   "titulo": "Este miércoles 23 de diciembre vence el plazo para postular al Subsidio Eléctrico en Biobío",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/04/Universidad-de-Concepci%C3%B3n-conmemora-centenario-de-sus-bibliotecas-2-e1775862960121.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-21T18:20:34.740Z",
-   "visto": "2026-12-21T18:20:34.740Z",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/3-2.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T18:30:45.715Z",
+   "visto": "2026-12-21T18:30:45.715Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/21/navidad-lejos-de-la-costa-emiten-aviso-de-marejadas-anormales-para-11-regiones-desde-el-miercoles",
+   "titulo": "Marejadas anormales afectarán a 11 regiones desde el miércoles, en plena Navidad lejos de la costa",
+   "resumen": "Este lunes, el Centro Zonal de Meteorología Marina de Valparaíso emitió un aviso por marejadas anormales que afectarían desde Arica hasta el Golfo de Arauco. Según lo reportado, el fenómeno se produciría por el avance de un sistema frontal en el hemisferio…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/marejadas-23-a-27-de-diciembre.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-21T18:30:45.715Z",
+   "visto": "2026-12-21T18:30:45.715Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/21/preven-probables-nubes-convectivas-factibles-de-generar-trombas-marinas-en-6-regiones-desde-este-lunes",
+   "titulo": "Pronostican nubosidad con posibilidad de trombas marinas en siete regiones a partir del lunes",
+   "resumen": "Este lunes, el Servicio Meteorológico de la Armada de Chile publicó dos avisos ante la posibilidad de que se formen nubes convectivas capaces de producir trombas marinas, las que podrían afectar a varios sectores entre las regiones del Maule y Aysén. El…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/nubes-convectivas-trombas-marinas.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-21T18:30:45.715Z",
+   "visto": "2026-12-21T18:30:45.715Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/21/carmen-ortega-la-tomecina-que-conquisto-las-aguas-gelidas-el-2026/",
+   "titulo": "Carmen Ortega: La tomecina que conquistó las aguas gélidas el 2026",
+   "resumen": "Tras coronarse campeona mundial en Finlandia, recibir la distinción de Hija Ilustre de Tomé y ser homenajeada por la Cámara de Diputadas y Diputados, continúa demostrando que la perseverancia no tiene límites, ni siquiera bajo cero.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/carmen-ortega-nadadora.tomecina-2026-768x512.jpeg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-21T18:29:23.000Z",
+   "visto": "2026-12-21T18:30:45.715Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/21/gobierno-se-querella-por-ley-antiterrorista-tras-atentado-en-canete-y-refuerza-patrullajes-en-la-zona.shtml",
+   "titulo": "Gobierno se querella por Ley Antiterrorista tras atentado en Cañete y refuerza patrullajes en la zona",
+   "resumen": "El Gobierno, a través del Ministerio de Seguridad Pública, presentó una querella por Ley Antiterrorista contra todos...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7061236-gobierno-se-querella-por-ley-antiterrorista-tras-atentado-en-canete.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-21T18:29:23.000Z",
+   "visto": "2026-12-21T18:30:45.715Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/21/udec-exige-desafiliacion-de-limache-y-cobresal-por-denuncias-ante-anfp.shtml",
+   "titulo": "UdeC se la juega porque ANFP \"coincidirá\" con ellos y desafiliará a Cobresal y Limache tras denuncias",
+   "resumen": "Desafiliaciones. Eso exige Universidad de Concepción como castigo para Deportes Limache y Cobresal, elencos que enfrentan sendas denuncias ante la...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7061411-udec-exige-desafiliacion-de-limache-y-cobresal-por-denuncias-ante-anfp.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-21T18:26:51.000Z",
+   "visto": "2026-12-21T18:30:45.715Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -106,6 +177,20 @@
    "visto": "2026-12-21T18:20:34.740Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/21/campus-bienestar-vida-universitaria-udec.html",
+   "titulo": "El campus como espacio de bienestar: la infraestructura deportiva, cultural y de salud al servicio de la comunidad UdeC",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/04/Universidad-de-Concepci%C3%B3n-conmemora-centenario-de-sus-bibliotecas-2-e1775862960121.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-21T18:20:34.740Z",
+   "visto": "2026-12-21T18:20:34.740Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1425,20 +1510,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/19/colision-en-ruta-del-itata-conductor-de-auto-esta-en-riesgo-vital-y-revelan-como-ocurrio-accidente.shtml",
-   "titulo": "Colisión en Ruta del Itata: Conductor de auto está en riesgo vital y revelan cómo ocurrió accidente",
-   "resumen": "La información es de John Vallejos.",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7059794-colision-vehiculo-micro-ruta-del-itata-tome-1-1.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-19T15:48:10.000Z",
-   "visto": "2026-12-19T15:50:24.450Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/ciencia/2026/12/19/de-munecos-didacticos-a-energia-limpia-estudiantes-del-ipvg-presentan-innovaciones-en-demoday-2026.shtml",
    "titulo": "Estudiantes del IP Virginio Gómez transforman desafíos del entorno en soluciones innovadoras",
    "resumen": "Recientemente, diez equipos finalistas de Concepción, Chillán y Los Ángeles fueron parte de la final del Demoday Desafíos IPVG...",
@@ -1449,48 +1520,6 @@
    "visto": "2026-12-19T15:00:47.055Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/19/ordenan-a-servicio-de-salud-talcahuano-pagar-80-millones-por-muerte-de-paciente-por-tardia-atencion.shtml",
-   "titulo": "Ordenan a Servicio de Salud Talcahuano pagar $80 millones por muerte de paciente por tardía atención",
-   "resumen": "Una indemnización total de 80 millones de pesos deberá pagar por concepto de daño moral el Servicio de Salud Talcahuano...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7059762-hospital-las-higueras-talcahuano.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-19T14:45:07.000Z",
-   "visto": "2026-12-19T14:50:26.865Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/19/el-piloto-de-madera-que-proyecta-biobio-para-odesur-2030-cinco-brechas-clave-y-el-llamado-a-la-alianza-publico-privada.html",
-   "titulo": "El piloto de madera que proyecta Biobío para Odesur 2030: cinco brechas clave y el llamado a la alianza público-privada",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-18-at-16.48.44.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-19T14:40:27.581Z",
-   "visto": "2026-12-19T14:40:27.581Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/19/tres-lesionados-tras-colision-frontal-en-ruta-del-itata-auto-quedo-destruido-tras-impacto-con-micro.shtml",
-   "titulo": "Tres lesionados tras colisión frontal en Ruta del Itata: auto quedó destruido tras impacto con micro",
-   "resumen": "La información es de John Vallejos.",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7059720-colision-vehiculo-micro-ruta-del-itata.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-19T14:13:24.000Z",
-   "visto": "2026-12-19T14:20:25.511Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -2424,20 +2453,6 @@
    "visto": "2026-12-16T18:40:25.402Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/16/regreso-a-hogwarts-san-pedro-de-la-paz.html",
-   "titulo": "San Pedro de la Paz vivirá Feria “Regreso a Hogwarts” este fin de semana",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-52.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-16T18:30:32.811Z",
-   "visto": "2026-12-16T18:30:32.811Z",
-   "cats": [
-    "cultura"
    ],
    "local": true
   }
