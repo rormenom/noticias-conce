@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T01:20:20.338Z",
+ "generado": "2026-12-21T01:30:25.448Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
+    "enlaces": 154,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -889,20 +889,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/19/ramiro-pavez-despues-de-la-bengala-creo-que-la-sancion-a-vial-es-muy-dura.html",
-   "titulo": "Ramiro Pavez después de la bengala: “Creo que la sanción a Vial es muy dura”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Ramiro-Pavez-e1797640287136.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-19T08:40:24.698Z",
-   "visto": "2026-12-19T08:40:24.698Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/19/biobio-mesa-investigacion-politicas-educativas-observatorio.html",
    "titulo": "En Biobío crean mesa de trabajo para vincular investigación y políticas educativas",
    "resumen": "",
@@ -969,6 +955,20 @@
    "visto": "2026-12-19T08:40:24.698Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/19/ramiro-pavez-despues-de-la-bengala-creo-que-la-sancion-a-vial-es-muy-dura.html",
+   "titulo": "Ramiro Pavez después de la bengala: “Creo que la sanción a Vial es muy dura”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Ramiro-Pavez-e1797640287136.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-19T08:40:24.698Z",
+   "visto": "2026-12-19T08:40:24.698Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
