@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T21:00:30.732Z",
+ "generado": "2026-12-21T21:10:24.951Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 59,
+    "enlaces": 153,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/21/bancoestado-fogape-licitacion-financiamiento-pymes.html",
+   "titulo": "FOGAPE destina cerca de $416 mil millones para apoyar el financiamiento de las mipymes",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/10/pag-11-pensionado-trabajando-comercio-negocio-de-barrio-foto-raphael.jpg-e1792156609337.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T21:10:24.951Z",
+   "visto": "2026-12-21T21:10:24.951Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/21/viaducto-chacabuco-este-martes-se-habilitara-conexion-directa-entre-el-puente-bicentenario-y-el-centro-de-concepcion",
    "titulo": "Viaducto Chacabuco: mañana se habilitará conexión entre Puente Bicentenario y el centro de Concepción",
