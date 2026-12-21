@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T20:10:24.183Z",
+ "generado": "2026-12-21T20:20:27.511Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -47,7 +47,7 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 21,
+    "enlaces": 20,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 12,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
@@ -1015,20 +1015,6 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/20/decano-de-odontologia-udec-hemos-mantenido-en-el-tiempo-esta-excelencia.html",
-   "titulo": "Decano de Odontología UdeC: “Hemos mantenido en el tiempo esta excelencia”",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-1-Ra%C3%BAl-Alcantara-decano-de-odontologia-UdeC-foto-cedida.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-20T20:20:24.348Z",
-   "visto": "2026-12-20T20:20:24.348Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.tvu.cl/prensa/2026/12/20/sinfonica-y-coro-udec-junto-a-big-band-jazz-de-concepcion-emocionaron-a-mas-de-10-mil-asistentes-con-el-concierto-navijazz.html",
    "titulo": "Sinfónica y Coro UdeC junto a Big Band Jazz de Concepción emocionaron a más de 10 mil asistentes con el concierto “NaviJazz”",
    "resumen": "",
@@ -1048,6 +1034,20 @@
    "titulo": "Drogas de sumisión química: sustancias legales bajo la amenaza del uso indebido y criminal",
    "resumen": "",
    "imagen": "https://assets.tvu.cl/2026/12/pag-9-tratamiento-de-benzodiacepinas-foto-cc.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-20T20:20:24.348Z",
+   "visto": "2026-12-20T20:20:24.348Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/20/decano-de-odontologia-udec-hemos-mantenido-en-el-tiempo-esta-excelencia.html",
+   "titulo": "Decano de Odontología UdeC: “Hemos mantenido en el tiempo esta excelencia”",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-1-Ra%C3%BAl-Alcantara-decano-de-odontologia-UdeC-foto-cedida.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-20T20:20:24.348Z",
