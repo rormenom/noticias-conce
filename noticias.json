@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T15:10:27.831Z",
+ "generado": "2026-12-21T15:30:43.542Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
-    "leidas": 57,
+    "enlaces": 156,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 12,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/21/carmen-ortega-tome-copa-mundial-marruecos.html",
+   "titulo": "Carmen Ortega gana en Copa Mundial de aguas gélidas",
+   "resumen": "La nadadora de Tomé Carmen Ortega logró el primer lugar en los 500 metros de la Copa Mundial de aguas gélidas en Marruecos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/carmen-ortega-tome-copa-mundial-marruecos-portada-foto-cedida.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T15:30:43.542Z",
+   "visto": "2026-12-21T15:30:43.542Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/21/video-tromba-marina-se-registra-en-las-costas-de-tirua",
    "titulo": "VIDEO | Una tromba marina sorprende frente a las costas de Tirúa",
