@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T23:10:26.737Z",
+ "generado": "2026-12-21T23:30:25.976Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 0,
+    "enlaces": 58,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 9,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/reabrio-el-balneario-de-la-laguna-chica-en-san-pedro-de-la-paz-con-aforo-de-3-000-personas.html",
+   "titulo": "Reabrió el Balneario de la Laguna Chica en San Pedro de la Paz con aforo de 3.000 personas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-foto-portada-principal-laguna-chica-de-san-pedro-de-la-paz-foto-isidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T23:30:25.976Z",
+   "visto": "2026-12-21T23:30:25.976Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/21/viaducto-chacabuco-este-martes-se-habilita-conexion-entre-puente-bicentenario-y-centro-de-concepcion",
    "titulo": "Viaducto Chacabuco: este martes abrirá conexión entre Puente Bicentenario y centro de Concepción",
@@ -1454,20 +1468,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/20/exjefe-de-la-pdi-de-canete-sufre-tercer-atentado-incendiario-ya-le-han-quemado-siete-viviendas",
-   "titulo": "Exjefe de la PDI en Cañete enfrenta un tercer ataque incendiario; siete de sus cabañas han sido quemadas",
-   "resumen": "Durante la madrugada de este domingo, desconocidos incendiaron dos cabañas de veraneo de un exjefe de la Policía de Investigaciones (PDI) en la comuna de Cañete, región del Bío Bío. El ataque tuvo lugar en el sector rural de Las Quilas, al sur de la comuna, y…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/1797763084794-imagen-bbcl.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-20T11:20:25.221Z",
-   "visto": "2026-12-20T11:20:25.221Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/20/odontologia-udec-acreditacion.html",
    "titulo": "Decano de Odontología UdeC: “Hemos mantenido en el tiempo esta excelencia”",
    "resumen": "",
@@ -2026,10 +2026,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/elisa-lencina-voces-protagonistas-festivo-concierto-navijazz.html",
-   "titulo": "NaviJazz: Sinfónica UdeC y Big Band Jazz cierran el 2026",
-   "resumen": "Sinfónica y Coro UdeC junto a la Big Band Jazz presentan NaviJazz, concierto con Elisa Lencina y entrada liberada en Chillán, Los Ángeles y Concepción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-2-detalle-Facebook-corcudec-e1797554649268.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/obra-petit-llegara-hoy-a-chiguayante-con-una-propuesta-que-mezcla-circo-y-teatro.html",
+   "titulo": "Frutillas con Crema presenta “Petit” gratis en Chiguayante",
+   "resumen": "Este 18 de diciembre a las 19:30, Frutillas con Crema presenta “Petit” en la Casa de la Cultura de Chiguayante. Entrada liberada con descarga en Welcu.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Petit-e1797555003541.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T08:40:32.150Z",
@@ -2040,10 +2040,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/obra-petit-llegara-hoy-a-chiguayante-con-una-propuesta-que-mezcla-circo-y-teatro.html",
-   "titulo": "Frutillas con Crema presenta “Petit” gratis en Chiguayante",
-   "resumen": "Este 18 de diciembre a las 19:30, Frutillas con Crema presenta “Petit” en la Casa de la Cultura de Chiguayante. Entrada liberada con descarga en Welcu.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Petit-e1797555003541.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/elisa-lencina-voces-protagonistas-festivo-concierto-navijazz.html",
+   "titulo": "NaviJazz: Sinfónica UdeC y Big Band Jazz cierran el 2026",
+   "resumen": "Sinfónica y Coro UdeC junto a la Big Band Jazz presentan NaviJazz, concierto con Elisa Lencina y entrada liberada en Chillán, Los Ángeles y Concepción.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-2-detalle-Facebook-corcudec-e1797554649268.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T08:40:32.150Z",
