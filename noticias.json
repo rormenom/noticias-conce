@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T19:10:33.733Z",
+ "generado": "2026-12-21T19:40:25.688Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 56,
+    "enlaces": 157,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 12,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.radioudec.cl/biobio-y-la-araucania-refuerzan-estrategia-macrozonal-de-seguridad-y-prevencion-de-incendios-forestales/",
+   "titulo": "Biobío y La Araucanía refuerzan estrategia macrozonal de seguridad y prevención de incendios forestales",
+   "resumen": "En la Región del Biobío se desarrolló la quinta sesión […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-3.41.20-PM-768x512.jpeg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-21T19:36:36.000Z",
+   "visto": "2026-12-21T19:40:25.688Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/21/udec-exige-desafiliacion-de-limache-y-cobresal-por-denuncias-ante-anfp",
    "titulo": "UdeC espera que la ANFP coincida con su postura y desafilie a Cobresal y Limache tras las denuncias",
@@ -1501,20 +1515,6 @@
    "titulo": "Servicio de Salud Talcahuano deberá pagar $80 millones por la muerte de un paciente tras una atención tardía",
    "resumen": "El Servicio de Salud Talcahuano deberá pagar 80 millones de pesos por daño moral a la hija y la nieta de un paciente que fue hospitalizado en Las Higueras por un absceso cervical y falleció una semana más tarde, tras demorarse la atención médica. La Corte de…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/hospital-las-higueras-talcahuano.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-19T16:40:25.446Z",
-   "visto": "2026-12-19T16:40:25.446Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/19/tres-lesionados-tras-colision-frontal-en-ruta-del-itata-auto-quedo-destruido-tras-impacto-con-micro",
-   "titulo": "Seis heridos en un choque frontal en la Ruta del Itata: un auto quedó destruido al colisionar con un microbus",
-   "resumen": "El choque frontal entre una micro de la línea Cóndor y un automóvil en la Ruta del Itata, en Tomé, dejó seis personas heridas, una de ellas de gravedad, en la región del Bío Bío. El accidente se produjo a la altura del kilómetro 49, en el sector de Rafael.…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/colision-vehiculo-micro-ruta-del-itata.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-19T16:40:25.446Z",
