@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T11:50:27.047Z",
+ "generado": "2026-12-22T12:00:32.407Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 150,
-    "leidas": 64,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 6,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/22/esa-presion-de-ser-favoritos-la-tomamos-como-motivacion.html",
+   "titulo": "“Esa presión de ser favoritos la tomamos como motivación”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-foto-principal-udec-sub-20-foto-carolina-e1797940813874.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-22T12:00:32.407Z",
+   "visto": "2026-12-22T12:00:32.407Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/22/investigan-ataque-incendiario-en-mulchen-encapuchados-armados-queman-camion-cargado-con-madera",
    "titulo": "Investigan quema de un camión maderero por encapuchados armados en Mulchén",
@@ -1727,20 +1741,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/19/ramiro-pavez-despues-de-la-bengala-creo-que-la-sancion-a-vial-es-muy-dura.html",
-   "titulo": "Ramiro Pavez después de la bengala: “Creo que la sanción a Vial es muy dura”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Ramiro-Pavez-e1797640287136.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-19T08:40:24.698Z",
-   "visto": "2026-12-19T08:40:24.698Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/19/lolein-profundiza-propuesta-musical-con-el-oscuro-universo-conceptual-de-magdalenas.html",
    "titulo": "Lolein profundiza su propuesta musical con el oscuro universo conceptual de “Magdalenas”",
    "resumen": "",
@@ -1765,6 +1765,20 @@
    "visto": "2026-12-19T08:40:24.698Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/19/ramiro-pavez-despues-de-la-bengala-creo-que-la-sancion-a-vial-es-muy-dura.html",
+   "titulo": "Ramiro Pavez después de la bengala: “Creo que la sanción a Vial es muy dura”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Ramiro-Pavez-e1797640287136.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-19T08:40:24.698Z",
+   "visto": "2026-12-19T08:40:24.698Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -2383,21 +2397,6 @@
    "fecha": "2026-12-17T14:10:23.164Z",
    "visto": "2026-12-17T14:10:23.164Z",
    "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/17/225-veces-mas-caro-el-excura-expulsado-por-abusos-que-hizo-negocio-del-siglo-con-gore-bio-bio-en-2023",
-   "titulo": "225 veces más caro: el excura expulsado por abusos que hizo negocio del siglo con GORE Bío Bío en 2023",
-   "resumen": "La Contraloría Regional del Bío Bío objetó el pago de más de $451 millones que el Gobierno Regional, durante la administración de Rodrigo Díaz Wörner, realizó en 2023 a un exsacerdote expulsado de la Iglesia por abusos sexuales. A cambio, recibió un terreno…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/rodrigo-diaz-terrenos-gore-biobio-contraloria.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-17T12:00:30.174Z",
-   "visto": "2026-12-17T12:00:30.174Z",
-   "cats": [
-    "regional",
     "politica"
    ],
    "local": true
