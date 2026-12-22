@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-22T02:00:31.629Z",
+ "generado": "2026-12-22T02:20:26.318Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -34,7 +35,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
+    "enlaces": 57,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -60,7 +61,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
+    "enlaces": 154,
     "leidas": 63,
     "errores": 0,
     "robots": 0
@@ -364,20 +365,6 @@
    "local": true
   },
   {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/21/carmen-ortega-la-tomecina-que-conquisto-las-aguas-gelidas-el-2026/",
-   "titulo": "Carmen Ortega: La tomecina que conquistó las aguas gélidas el 2026",
-   "resumen": "Tras coronarse campeona mundial en Finlandia, recibir la distinción de Hija Ilustre de Tomé y ser homenajeada por la Cámara de Diputadas y Diputados, continúa demostrando que la perseverancia no tiene límites, ni siquiera bajo cero.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/carmen-ortega-nadadora.tomecina-2026-768x512.jpeg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-21T18:29:23.000Z",
-   "visto": "2026-12-21T18:30:45.715Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/21/gobierno-se-querella-por-ley-antiterrorista-tras-atentado-en-canete-y-refuerza-patrullajes-en-la-zona.shtml",
    "titulo": "Gobierno se querella por Ley Antiterrorista tras atentado en Cañete y refuerza patrullajes en la zona",
    "resumen": "El Gobierno, a través del Ministerio de Seguridad Pública, presentó una querella por Ley Antiterrorista contra todos...",
@@ -389,6 +376,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/21/carmen-ortega-la-tomecina-que-conquisto-las-aguas-gelidas-el-2026/",
+   "titulo": "Carmen Ortega: La tomecina que conquistó las aguas gélidas el 2026",
+   "resumen": "Tras coronarse campeona mundial en Finlandia, recibir la distinción de Hija Ilustre de Tomé y ser homenajeada por la Cámara de Diputadas y Diputados, continúa demostrando que la perseverancia no tiene límites, ni siquiera bajo cero.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/carmen-ortega-nadadora.tomecina-2026-768x512.jpeg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-21T18:29:23.000Z",
+   "visto": "2026-12-21T18:30:45.715Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -2026,10 +2027,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/obra-petit-llegara-hoy-a-chiguayante-con-una-propuesta-que-mezcla-circo-y-teatro.html",
-   "titulo": "Frutillas con Crema presenta “Petit” gratis en Chiguayante",
-   "resumen": "Este 18 de diciembre a las 19:30, Frutillas con Crema presenta “Petit” en la Casa de la Cultura de Chiguayante. Entrada liberada con descarga en Welcu.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Petit-e1797555003541.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/elisa-lencina-voces-protagonistas-festivo-concierto-navijazz.html",
+   "titulo": "NaviJazz: Sinfónica UdeC y Big Band Jazz cierran el 2026",
+   "resumen": "Sinfónica y Coro UdeC junto a la Big Band Jazz presentan NaviJazz, concierto con Elisa Lencina y entrada liberada en Chillán, Los Ángeles y Concepción.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-2-detalle-Facebook-corcudec-e1797554649268.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T08:40:32.150Z",
@@ -2040,10 +2041,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/elisa-lencina-voces-protagonistas-festivo-concierto-navijazz.html",
-   "titulo": "NaviJazz: Sinfónica UdeC y Big Band Jazz cierran el 2026",
-   "resumen": "Sinfónica y Coro UdeC junto a la Big Band Jazz presentan NaviJazz, concierto con Elisa Lencina y entrada liberada en Chillán, Los Ángeles y Concepción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-2-detalle-Facebook-corcudec-e1797554649268.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/obra-petit-llegara-hoy-a-chiguayante-con-una-propuesta-que-mezcla-circo-y-teatro.html",
+   "titulo": "Frutillas con Crema presenta “Petit” gratis en Chiguayante",
+   "resumen": "Este 18 de diciembre a las 19:30, Frutillas con Crema presenta “Petit” en la Casa de la Cultura de Chiguayante. Entrada liberada con descarga en Welcu.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Petit-e1797555003541.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T08:40:32.150Z",
