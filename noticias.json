@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T17:00:37.143Z",
+ "generado": "2026-12-22T17:10:26.070Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 20,
-    "leidas": 0,
+    "enlaces": 21,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 68,
+    "enlaces": 160,
+    "leidas": 67,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/22/me-fui-a-vivir-con-mi-pareja-tarjeta-adicional-o-una-tarjeta-cada-uno.html",
+   "titulo": "Me fui a vivir con mi pareja: ¿tarjeta adicional o una tarjeta cada uno?",
+   "resumen": "Elegir una tarjeta de crédito en pareja parte por conversar. Revisa tres preguntas clave y los beneficios que rinden más cuando son dos.",
+   "imagen": "https://assets.tvu.cl/2026/12/me-fui-a-vivir-con-mi-pareja-tarjeta-adicional-o-una-tarjeta-cada-uno-147185.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-22T17:10:26.070Z",
+   "visto": "2026-12-22T17:10:26.070Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/22/y-si-jesus-hubiera-nacido-en-concepcion-grupo-nehuentue-presenta-hoy-en-san-pedro-de-la-paz-el-nacimiento-campesino-de-jesus",
    "titulo": "¿Y si Jesús hubiera nacido en Concepción?: Grupo Nehuentué presenta hoy en San Pedro de la Paz el \"Nacimiento Campesino de Jesús\"",
@@ -1404,20 +1419,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-21T14:00:34.657Z",
    "visto": "2026-12-21T14:00:34.657Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/ataque-incendiario-canete-lienzo-grollmus-pdi.html",
-   "titulo": "Esto es lo que se sabe del ataque incendiario en Cañete que destruyó dos cabañas de un exjefe de la PDI",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ataque-incendiario-canete-lienzo-grollmus-pdi-560x330.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T13:20:26.038Z",
-   "visto": "2026-12-21T13:20:26.038Z",
    "cats": [
     "regional"
    ],
