@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T13:00:40.702Z",
+ "generado": "2026-12-22T13:30:39.956Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
-    "leidas": 1,
+    "enlaces": 56,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 20,
-    "leidas": 0,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 152,
-    "leidas": 64,
+    "enlaces": 153,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/22/lluvias-en-visperas-de-navidad-en-el-biobio-que-es-un-rio-atmosferico-y-como-influye-en-las-precipitaciones",
+   "titulo": "Lluvias en vísperas de Navidad en el Biobío: qué es un río atmosférico y cómo influye en las precipitaciones",
+   "resumen": "El fenómeno meteorológico es responsable de más del 50% de las precipitaciones anuales en la zona centro-sur de Chile. Su presencia en el sur del país coincide con los avisos meteorológicos emitidos durante la semana de Navidad. En medio de las…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/un-sinfin-de-frentes-atlanticos-con-chaparrones-agitaran-la-navidad-1639994621447_1280-e1797945591421.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-22T13:30:39.956Z",
+   "visto": "2026-12-22T13:30:39.956Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/22/ley-40-horas-revision-schalper-flexibilidad-biobio.html",
    "titulo": "Tensión laboral en el Biobío: anuncio de Diego Schalper reabre el debate por las 40 horas",
@@ -352,6 +366,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/rio-biobio-historial-contaminacion-derrames-descargas.html",
+   "titulo": "Derrames industriales y aguas servidas: los episodios de contaminación que ha enfrentado el río Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2025/10/vertedero-en-Chiguayante-fotos-caro.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-22T08:40:28.191Z",
+   "visto": "2026-12-22T08:40:28.191Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/22/concepcion-mariano-campos-legado-trayectoria.html",
    "titulo": "Concepción despide a Mariano Campos: cercanos destacan su legado y trayectoria",
    "resumen": "",
@@ -384,20 +412,6 @@
    "titulo": "Seis de 33 comunas del Biobío mantienen sin ingresar sus planes comunales de gestión de desastres",
    "resumen": "",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/deslizamiento-de-tierra-e1797888035718.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-22T08:40:28.191Z",
-   "visto": "2026-12-22T08:40:28.191Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/rio-biobio-historial-contaminacion-derrames-descargas.html",
-   "titulo": "Derrames industriales y aguas servidas: los episodios de contaminación que ha enfrentado el río Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2025/10/vertedero-en-Chiguayante-fotos-caro.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-22T08:40:28.191Z",
@@ -2171,10 +2185,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/elisa-lencina-voces-protagonistas-festivo-concierto-navijazz.html",
-   "titulo": "NaviJazz: Sinfónica UdeC y Big Band Jazz cierran el 2026",
-   "resumen": "Sinfónica y Coro UdeC junto a la Big Band Jazz presentan NaviJazz, concierto con Elisa Lencina y entrada liberada en Chillán, Los Ángeles y Concepción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-2-detalle-Facebook-corcudec-e1797554649268.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/obra-petit-llegara-hoy-a-chiguayante-con-una-propuesta-que-mezcla-circo-y-teatro.html",
+   "titulo": "Frutillas con Crema presenta “Petit” gratis en Chiguayante",
+   "resumen": "Este 18 de diciembre a las 19:30, Frutillas con Crema presenta “Petit” en la Casa de la Cultura de Chiguayante. Entrada liberada con descarga en Welcu.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Petit-e1797555003541.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T08:40:32.150Z",
@@ -2185,10 +2199,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/obra-petit-llegara-hoy-a-chiguayante-con-una-propuesta-que-mezcla-circo-y-teatro.html",
-   "titulo": "Frutillas con Crema presenta “Petit” gratis en Chiguayante",
-   "resumen": "Este 18 de diciembre a las 19:30, Frutillas con Crema presenta “Petit” en la Casa de la Cultura de Chiguayante. Entrada liberada con descarga en Welcu.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Petit-e1797555003541.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/elisa-lencina-voces-protagonistas-festivo-concierto-navijazz.html",
+   "titulo": "NaviJazz: Sinfónica UdeC y Big Band Jazz cierran el 2026",
+   "resumen": "Sinfónica y Coro UdeC junto a la Big Band Jazz presentan NaviJazz, concierto con Elisa Lencina y entrada liberada en Chillán, Los Ángeles y Concepción.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-2-detalle-Facebook-corcudec-e1797554649268.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T08:40:32.150Z",
