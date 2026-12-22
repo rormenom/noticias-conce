@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T20:10:27.676Z",
+ "generado": "2026-12-22T20:20:26.480Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 0,
+    "enlaces": 58,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/fiscalizan-pan-de-pascua-gran-concepcion.html",
+   "titulo": "Previo a Navidad: fiscalizan elaboración y etiquetado de pan de pascua en el Gran Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotograf%C3%ADa_22-5.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-22T20:20:26.480Z",
+   "visto": "2026-12-22T20:20:26.480Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/22/puente-bicentenario-cronologia-de-una-obra-marcada-por-16-anos-de-espera",
    "titulo": "Puente Bicentenario: cronologia de una obra marcada por 16 años de espera",
@@ -1464,20 +1478,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-21T15:00:00.000Z",
    "visto": "2026-12-22T00:50:37.641Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/trombas-marinas-la-puntilla-tirua.html",
-   "titulo": "VIDEO | Reportan tromba marina en playa La Puntilla de Tirúa",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-55.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T14:50:24.295Z",
-   "visto": "2026-12-21T14:50:24.295Z",
    "cats": [
     "regional"
    ],
