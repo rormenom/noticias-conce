@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T21:30:29.177Z",
+ "generado": "2026-12-22T22:40:25.784Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 59,
-    "leidas": 2,
+    "enlaces": 58,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
+    "enlaces": 156,
     "leidas": 62,
     "errores": 0,
     "robots": 0
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 6,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
@@ -962,20 +962,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/22/caso-grollmus-despliegue-macrozona-sur.html",
-   "titulo": "Nuevas tensiones por el caso Grollmus: más de 900 efectivos desplegados en la Macrozona Sur",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/militares-macrozona-sur.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-22T08:40:28.191Z",
-   "visto": "2026-12-22T08:40:28.191Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/seis-comunas-biobio-planes-gestion-riesgo-desastres.html",
    "titulo": "Seis de 33 comunas del Biobío mantienen sin ingresar sus planes comunales de gestión de desastres",
    "resumen": "",
@@ -986,6 +972,20 @@
    "visto": "2026-12-22T08:40:28.191Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/22/caso-grollmus-despliegue-macrozona-sur.html",
+   "titulo": "Nuevas tensiones por el caso Grollmus: más de 900 efectivos desplegados en la Macrozona Sur",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/militares-macrozona-sur.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-22T08:40:28.191Z",
+   "visto": "2026-12-22T08:40:28.191Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
