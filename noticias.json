@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T13:50:22.750Z",
+ "generado": "2026-12-22T14:00:34.381Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 65,
+    "enlaces": 157,
+    "leidas": 67,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 4,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/22/tras-16-anos-de-espera-abren-de-forma-parcial-el-transito-vehicular-por-el-viaducto-chacabuco-en-concepcion.html",
+   "titulo": "Tras 16 años de espera, abren de forma parcial el tránsito vehicular por el viaducto Chacabuco en Concepción",
+   "resumen": "Tras 16 años de espera, se habilitó parcialmente el viaducto Chacabuco entre Concepción y San Pedro de la Paz. Revisa el balance de su apertura.",
+   "imagen": "https://assets.tvu.cl/2026/12/apertura-parcial-viaducto-chacabuco-concepcion-captura-de-pantalla-tvu-e1797947665994.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-22T14:00:34.381Z",
+   "visto": "2026-12-22T14:00:34.381Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/apertura-parcial-viaducto-chacabuco-concepcion.html",
+   "titulo": "Abren de forma parcial el viaducto Chacabuco en Concepción",
+   "resumen": "Tras 16 años de espera, se habilitó parcialmente el viaducto Chacabuco entre Concepción y San Pedro de la Paz. Revisa el balance de su apertura.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/apertura-parcial-viaducto-chacabuco-concepcion-captura-de-pantalla-tvu-e1797947640804.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-22T14:00:34.381Z",
+   "visto": "2026-12-22T14:00:34.381Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/recorridos-transporte-publico-viaducto-chacabuco.html",
    "titulo": "Por apertura del Viaducto Chacabuco: ajustan recorridos en transporte público",
@@ -408,20 +436,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/22/caso-grollmus-despliegue-macrozona-sur.html",
-   "titulo": "Nuevas tensiones por el caso Grollmus: más de 900 efectivos desplegados en la Macrozona Sur",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/militares-macrozona-sur.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-22T08:40:28.191Z",
-   "visto": "2026-12-22T08:40:28.191Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/seis-comunas-biobio-planes-gestion-riesgo-desastres.html",
    "titulo": "Seis de 33 comunas del Biobío mantienen sin ingresar sus planes comunales de gestión de desastres",
    "resumen": "",
@@ -432,6 +446,20 @@
    "visto": "2026-12-22T08:40:28.191Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/22/caso-grollmus-despliegue-macrozona-sur.html",
+   "titulo": "Nuevas tensiones por el caso Grollmus: más de 900 efectivos desplegados en la Macrozona Sur",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/militares-macrozona-sur.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-22T08:40:28.191Z",
+   "visto": "2026-12-22T08:40:28.191Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
@@ -1520,34 +1548,6 @@
    "visto": "2026-12-20T23:00:34.307Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/20/hombre-de-54-anos-salio-a-pescar-y-es-encontrado-muerto-horas-despues-en-los-angeles",
-   "titulo": "Encuentran sin vida en Los Ángeles a un hombre de 54 años que había salido a pescar",
-   "resumen": "Durante la mañana de este sábado, voluntarios del grupo de rescate de la Primera Compañía de Bomberos de Los Ángeles llegaron al final de calle Los Cardos con El Espino, en villa Los Profesores. Allí encontraron el cuerpo de un hombre de 54 años, quien horas…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/hombre-de-54-anos-que-habia-salido-a-pescar-fue-encontrado-muerto-en-los-angeles.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-20T22:20:21.710Z",
-   "visto": "2026-12-20T22:20:21.710Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/20/hombre-de-54-anos-salio-a-pescar-y-es-encontrado-muerto-horas-despues-en-los-angeles.shtml",
-   "titulo": "Hombre de 54 años salió a pescar y fue encontrado muerto horas después en Los Ángeles",
-   "resumen": "Este sábado por la mañana, bomberos del grupo de rescate de la Primera Compañía de Los Ángeles acudieron al final...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7060472-hombre-de-54-anos-que-habia-salido-a-pescar-fue-encontrado-muerto-en-los-angeles-1200x633.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-20T21:39:33.000Z",
-   "visto": "2026-12-20T21:40:25.063Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
