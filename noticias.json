@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T14:40:26.637Z",
+ "generado": "2026-12-22T14:50:27.399Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 67,
+    "enlaces": 158,
+    "leidas": 69,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,57 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 3,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/22/navidad-2026-a-que-hora-cierran-los-malls-del-gran-concepcion-el-24-de-diciembre",
+   "titulo": "Navidad 2026: ¿A qué hora cierran los malls del Gran Concepción el 24 de diciembre?",
+   "resumen": "Mall del Centro, Mallplaza Trébol y Mallplaza Biobío tendrán horarios especiales durante la víspera de Navidad, previo al feriado obligatorio e irrenunciable del viernes 25 de diciembre. A pocos días de Navidad, los centros comerciales del Gran Concepción se…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-11-at-11.50.11-1-e1797950814749.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-22T14:50:27.399Z",
+   "visto": "2026-12-22T14:50:27.399Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.radioudec.cl/mas-de-10-mil-personas-asistieron-al-foro-udec-en-navijazz-el-tradicional-concierto-de-navidad/",
+   "titulo": "Más de 10 mil personas asistieron al Foro UdeC en NaviJazz, el tradicional concierto de Navidad",
+   "resumen": "Más de 10 mil personas repletaron el Foro de la […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/IMG_1555-768x431.jpg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-22T14:42:45.000Z",
+   "visto": "2026-12-22T14:50:27.399Z",
+   "cats": [
+    "cultura",
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/22/gobierno-anuncia-querella-por-delito-de-incendio-tras-ataque-que-destruyo-camion-en-mulchen.shtml",
+   "titulo": "Gobierno anuncia querella por delito de incendio tras ataque que destruyó camión en Mulchén",
+   "resumen": "Una querella por el delito de incendio, enmarcada en la Ley Antiterrorista, anunció este martes el gobierno por el atentado...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7062494-ataque-incendiario-mulchen.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-22T14:41:36.000Z",
+   "visto": "2026-12-22T14:50:27.399Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/22/investigan-posible-contaminacion-y-proliferacion-de-algas-en-laguna-trupan-de-tucapel",
    "titulo": "Investigan posible contaminación y proliferación de algas en Laguna Trupán de Tucapel",
@@ -1466,20 +1510,6 @@
    "local": true
   },
   {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/21/se-registra-un-ataque-incendiario-en-la-provincia-de-arauco-tras-siete-meses-sin-este-tipo-de-hechos/",
-   "titulo": "Se registra un ataque incendiario en la Provincia de Arauco tras siete meses sin este tipo de hechos",
-   "resumen": "Se encontraron lienzos alusivos al caso Grollmus.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/atentado-canete-800x450-1-768x432.webp",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-21T08:31:00.000Z",
-   "visto": "2026-12-21T11:40:27.499Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.elconquistadorconcepcion.cl/2026/12/21/udec-aplasto-a-sportiva-italiana-y-se-corono-campeon-nacional-sub-21/",
    "titulo": "UdeC aplastó a Sportiva Italiana y se coronó campeón nacional Sub 21",
    "resumen": "El quinteto universitario se impuso por un contundente 87-61 ante Sportiva Italiana en la gran final disputada en la Casa del Deporte de Concepción, coronando una destacada campaña a nivel nacional.",
@@ -1490,20 +1520,6 @@
    "visto": "2026-12-21T14:40:37.666Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/21/municipalidad-de-talcahuano-pide-declarar-plaga-sanitaria-por-zancudos/",
-   "titulo": "Municipalidad de Talcahuano pide declarar plaga sanitaria por zancudos",
-   "resumen": "El jefe comunal emplaza a las autoridades de salud a articular una estrategia provincial para enfrentar la situación.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/11/zancudos-en-ccp--768x364.png",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-21T07:35:40.000Z",
-   "visto": "2026-12-21T11:40:27.499Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
