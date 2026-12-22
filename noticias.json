@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T18:30:30.120Z",
+ "generado": "2026-12-22T18:40:25.636Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
+    "enlaces": 155,
     "leidas": 67,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/22/embotelladora-llacolen-fiscalia-y-cde-apelan-contra-arresto-domiciliario-total-de-alcalde-de-coronel.shtml",
+   "titulo": "Embotelladora Llacolén: Fiscalía y CDE apelan contra arresto domiciliario total de alcalde de Coronel",
+   "resumen": "La Fiscalía y el Consejo de Defensa del Estado (CDE) apelaron contra el arresto domiciliario total decretado...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7063018-boris-chamorro-1.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-22T18:35:34.000Z",
+   "visto": "2026-12-22T18:40:25.636Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/22/ariel-caceres-renovacion-deportes-concepcion.html",
    "titulo": "El “Conce” blinda a Ariel Cáceres hasta 2028",
@@ -1421,20 +1436,6 @@
    "visto": "2026-12-21T14:10:28.181Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/21/dengue-biobio-aedes-aegypti-udec.html",
-   "titulo": "Dengue en Chile: académico de la UdeC llama a la calma en el Biobío y descarta que zancudos locales transmitan el virus",
-   "resumen": "El Dr. Francisco Fuentes, del Departamento de Microbiología de la UdeC, precisó que los ejemplares presentes en la zona corresponden al género Culex y no al Aedes aegypti, vector de la enfermedad. Además, explicó por qué no se recomienda vacunar a quienes…",
-   "imagen": "https://assets.tvu.cl/2026/12/editorial-zancudos-gran-concepcion-prevencion.png",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-21T14:10:28.181Z",
-   "visto": "2026-12-21T14:10:28.181Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
