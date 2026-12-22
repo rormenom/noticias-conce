@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T16:00:37.407Z",
+ "generado": "2026-12-22T16:10:23.011Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 69,
+    "leidas": 68,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 1,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/22/isla-mocha-lleva-dos-semanas-sin-conectividad-aerea-tras-fin-de-contrato-con-empresa-encargada",
+   "titulo": "Isla Mocha lleva dos semanas sin conectividad aérea tras fin de contrato con empresa encargada",
+   "resumen": "Los habitantes de Isla Mocha, en la provincia de Arauco, se encuentran sin conectividad aérea hace aproximadamente dos semanas, luego de que finalizara el contrato con la empresa encargada de operar el servicio subsidiado por el Ministerio de Transportes…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/isla-mocha-1.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-22T16:10:23.011Z",
+   "visto": "2026-12-22T16:10:23.011Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/chile-vuelve-seguro-la-campana-de-senda-para-reforzar-la-seguridad-vial-durante-fin-de-ano/",
    "titulo": "“Chile vuelve seguro”: La campaña de Senda para reforzar la seguridad vial durante fin de año",
@@ -1410,20 +1424,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/21/prision-preventiva-para-hombre-que-asalto-botilleria-en-laja-con-su-pareja-y-huyo-a-los-angeles",
-   "titulo": "Prisión preventiva para hombre que asaltó botillería en Laja con su pareja y huyó a Los Ángeles",
-   "resumen": "Un hombre quedó en prisión preventiva luego de ser presentado ante el tribunal de Los Ángeles por el asalto a una conocida botillería en la comuna de Laja, que cometió junto a su pareja. Tras el robo, ambos escaparon hacia Los Ángeles. Allí fueron ubicados y…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/detenido-contexto-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-21T10:30:41.387Z",
-   "visto": "2026-12-21T10:30:41.387Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/21/diputada-joanna-perez-pide-al-gobierno-reforzar-apoyo-a-pymes-para-generar-empleo-en-bio-bio",
    "titulo": "Diputada Joanna Pérez pide al Gobierno reforzar apoyo a pymes para generar empleo en Bío Bío",
    "resumen": "La diputada Joanna Pérez Olea, que representa al distrito 21 (Bío Bío, Arauco y Lota), afirmó en Los Ángeles que el Gobierno debe insistir en potenciar a las pequeñas y medianas empresas (pymes) y el emprendimiento para generar empleo. La parlamentaria…",
@@ -2415,20 +2415,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/17/copa-sudamericana-catolica-limache-nublense-la-serena",
-   "titulo": "La Copa Sudamericana ya tiene sus partidos de primera ronda entre los equipos chilenos",
-   "resumen": "Este jueves tuvo lugar el sorteo de la Copa Sudamericana 2027, certamen en el que competirán cuatro clubes chilenos. Universidad Católica, Deportes Limache, Deportes La Serena y Ñublense representarán al país en esta edición del campeonato. Los cuatro equipos…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/copa-sudamericana-catolica-limache-nublense-la-serena.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-17T16:10:21.251Z",
-   "visto": "2026-12-17T16:10:21.251Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
