@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T10:40:22.160Z",
+ "generado": "2026-12-22T10:50:24.841Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 64,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 6,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/22/aprueban-mas-de-890-millones-de-pesos-para-mejorar-la-urgencia-del-hospital-de-los-angeles",
+   "titulo": "Aprueban más de 890 millones de pesos para mejorar la Urgencia del Hospital de Los Ángeles",
+   "resumen": "El Gobierno Regional del Bío Bío aprobó más de 890 millones de pesos para mejorar la Unidad de Urgencias del Hospital de Los Ángeles, también conocido como Complejo Asistencial Víctor Ríos. Según se informó, los recursos no sólo favorecerán a la comuna, sino…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2025/05/Captura-de-pantalla-2025-05-29-a-las-12.58.44%E2%80%AFp.-m.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-22T10:50:24.841Z",
+   "visto": "2026-12-22T10:50:24.841Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/22/bancada-dc-entrega-a-la-moneda-plan-para-enfrentar-el-desempleo-de-mas-de-10-en-el-bio-bio",
    "titulo": "Bancada DC entrega a La Moneda plan para enfrentar el desempleo de más de 10% en el Bío Bío",
@@ -1525,20 +1539,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/20/coronel-crea-un-banco-comunitario-de-semillas-para-huertos-familiares-escolares-y-comunitarios",
-   "titulo": "Coronel crea un banco comunitario de semillas para huertos familiares, escolares y comunitarios",
-   "resumen": "La Dirección de Medio Ambiente de la Municipalidad de Coronel impulsa un banco comunitario de semillas, que se presentó en un establecimiento de larga estadía para adultos mayores, donde se intercambiaron semillas que luego serán plantadas en el recinto. Cómo…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2018/11/semillas-diferencias-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-20T18:50:37.243Z",
-   "visto": "2026-12-20T18:50:37.243Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/20/municipio-de-talcahuano-pide-al-gobierno-declarar-plaga-sanitaria-por-zancudos-en-el-gran-concepcion.shtml",
    "titulo": "Municipio de Talcahuano pide al Gobierno declarar \"plaga sanitaria\" por zancudos en el Gran Concepción",
    "resumen": "El municipio de Talcahuano solicitó a la Seremi de Salud definir medidas y evaluar la declaración de plaga sanitaria ante...",
@@ -2413,21 +2413,6 @@
    "visto": "2026-12-17T11:30:43.276Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/17/subsecretario-de-mineria-chile-podria-ser-top-5-mundial-en-tierras-raras-pesadas-desde-el-bio-bio",
-   "titulo": "Subsecretario de Minería: Chile podría ser top 5 mundial en tierras raras pesadas desde el Bío Bío",
-   "resumen": "El subsecretario de Minería, Álvaro González, aseguró que los proyectos de tierras raras de la región del Bío Bío podrían llevar a Chile a ubicarse entre los cinco mayores productores mundiales de tierras raras pesadas. Lo dijo durante la primera jornada de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/06/sea-recomienda-aprobar-proyecto-de-tierras-raras-de-la-minera-aclara-en-penco.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-17T10:50:20.414Z",
-   "visto": "2026-12-17T10:50:20.414Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
