@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T08:40:28.191Z",
+ "generado": "2026-12-22T08:50:25.524Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 59,
-    "leidas": 4,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 62,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 4,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
@@ -82,16 +82,16 @@
  ],
  "items": [
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/22/concepcion-mariano-campos-legado-trayectoria.html",
-   "titulo": "Concepción despide a Mariano Campos: cercanos destacan su legado y trayectoria",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/velatorio-mariano-campos.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-22T08:40:28.191Z",
-   "visto": "2026-12-22T08:40:28.191Z",
+   "url": "https://www.canal9.cl/episodios/2026/12/22/nublense-reconocio-prohibicion-temporal-de-registro-de-jugadores-explico-motivo-y-pasos-a-seguir",
+   "titulo": "Ñublense confirmó restricción temporal para inscribir jugadores: detalló sus causas y cómo la enfrentará",
+   "resumen": "Después de que se hiciera pública la sanción de la FIFA que le prohíbe fichar jugadores, Ñublense explicó las razones de la medida y detalló las acciones que lleva adelante para resolver el problema. RedGol dio a conocer el caso y reportó la difícil situación…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/nublense-reconocio-prohibicion-temporal-registro-jugadores.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-22T08:50:25.524Z",
+   "visto": "2026-12-22T08:50:25.524Z",
    "cats": [
-    "politica"
+    "deportes"
    ],
    "local": true
   },
@@ -110,10 +110,24 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/rio-biobio-historial-contaminacion-derrames-descargas.html",
-   "titulo": "Derrames industriales y aguas servidas: los episodios de contaminación que ha enfrentado el río Biobío",
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/22/concepcion-mariano-campos-legado-trayectoria.html",
+   "titulo": "Concepción despide a Mariano Campos: cercanos destacan su legado y trayectoria",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2025/10/vertedero-en-Chiguayante-fotos-caro.jpeg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/velatorio-mariano-campos.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-22T08:40:28.191Z",
+   "visto": "2026-12-22T08:40:28.191Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/seis-comunas-biobio-planes-gestion-riesgo-desastres.html",
+   "titulo": "Seis de 33 comunas del Biobío mantienen sin ingresar sus planes comunales de gestión de desastres",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/deslizamiento-de-tierra-e1797888035718.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-22T08:40:28.191Z",
@@ -124,10 +138,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/seis-comunas-biobio-planes-gestion-riesgo-desastres.html",
-   "titulo": "Seis de 33 comunas del Biobío mantienen sin ingresar sus planes comunales de gestión de desastres",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/rio-biobio-historial-contaminacion-derrames-descargas.html",
+   "titulo": "Derrames industriales y aguas servidas: los episodios de contaminación que ha enfrentado el río Biobío",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/deslizamiento-de-tierra-e1797888035718.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2025/10/vertedero-en-Chiguayante-fotos-caro.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-22T08:40:28.191Z",
