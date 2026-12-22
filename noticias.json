@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T17:29:04.927Z",
+ "generado": "2026-12-22T17:40:24.217Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 0,
+    "enlaces": 57,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
-    "leidas": 68,
+    "enlaces": 158,
+    "leidas": 67,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/playa-blanca-temporada-estival-simulacros-rescate.html",
+   "titulo": "Playa Blanca da inicio a la temporada estival con simulacros de rescate",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-22-at-2.18.15-PM.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-22T17:40:24.217Z",
+   "visto": "2026-12-22T17:40:24.217Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/22/abandonada-y-con-olor-a-orina-el-deplorable-estado-de-una-de-las-casas-mas-antiguas-de-concepcion.shtml",
    "titulo": "Abandonada y con olor a orina: El deplorable estado de una de las casas más antiguas de Concepción",
@@ -1404,20 +1418,6 @@
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-21T14:10:28.181Z",
-   "visto": "2026-12-21T14:10:28.181Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/21/delegado-de-arauco-reconoce-necesidad-de-revisar-estrategias-de-seguridad-tras-atentado-en-canete.shtml",
-   "titulo": "Delegado de Arauco reconoce necesidad de revisar estrategias de seguridad tras atentado en Cañete",
-   "resumen": "El delegado presidencial de la provincia de Arauco, Pedro Marileo, reconoció la necesidad de revisar y reforzar las estrategias de...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7060965-capturas-2.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-21T14:04:16.000Z",
    "visto": "2026-12-21T14:10:28.181Z",
    "cats": [
     "regional"
