@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T20:20:26.480Z",
+ "generado": "2026-12-22T20:30:33.092Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
+    "enlaces": 59,
     "leidas": 1,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/navidad-maternidad-infancia-carcel-arauco.html",
+   "titulo": "La otra Navidad: maternidad e infancia en cárcel de Arauco",
+   "resumen": "Dos madres y sus bebés celebran su primera Navidad en la única sección materno-infantil del Biobío, en Arauco. En agosto, 122 niños vivían en cárceles chilenas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/la-otra-navidad-maternidad-infancia-carcel-arauco-1-e1797970711406.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-22T20:30:33.092Z",
+   "visto": "2026-12-22T20:30:33.092Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/fiscalizan-pan-de-pascua-gran-concepcion.html",
    "titulo": "Previo a Navidad: fiscalizan elaboración y etiquetado de pan de pascua en el Gran Concepción",
@@ -1464,20 +1478,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-21T15:00:00.000Z",
    "visto": "2026-12-22T15:20:28.588Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/corte-confirma-arresto-domiciliario-total-de-asesor-juridico-municipal-imputado-por-fraude-al-fisco.html",
-   "titulo": "Corte confirma arresto domiciliario total de asesor jurídico municipal imputado por fraude al fisco",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/10/Corte-de-Apelaciones-1.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T15:00:00.000Z",
-   "visto": "2026-12-22T00:50:37.641Z",
    "cats": [
     "regional"
    ],
