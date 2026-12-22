@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T10:50:24.841Z",
+ "generado": "2026-12-22T11:10:25.328Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
-    "leidas": 65,
+    "enlaces": 153,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -304,6 +304,20 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-22T08:40:28.191Z",
    "visto": "2026-12-22T08:40:28.191Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/22/carabineros-detuvo-a-sujeto-por-abigeato-y-maltrato-animal-tras-sorprenderlo-arrastrando-un-caballo-desde-un-vehiculo/",
+   "titulo": "Carabineros detuvo a sujeto por abigeato y maltrato animal tras sorprenderlo arrastrando un caballo desde un vehículo",
+   "resumen": "En Coihueco.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/carabineros-detuvo-a-sujeto-por-abigeato-y-maltrato-animal-696x522-1-300x225.jpeg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-22T07:07:08.000Z",
+   "visto": "2026-12-22T11:10:25.328Z",
    "cats": [
     "regional"
    ],
@@ -1515,20 +1529,6 @@
    "titulo": "Presidente (s) Corte Apelaciones CCP y causas de DD.HH.: \"Se están muriendo los imputados y las víctimas\"",
    "resumen": "El ministro Hadolff Ascencio, quien preside de forma subrogante la Corte de Apelaciones de Concepción, planteó que, pasados más de cinco décadas desde las violaciones a los derechos humanos de la dictadura, indagar esos hechos se vuelve cada día más complejo…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2025/10/Captura-de-pantalla-2025-10-16-a-las-9.01.40%E2%80%AFp.-m.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-20T19:00:35.070Z",
-   "visto": "2026-12-20T19:00:35.070Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/20/concepcion-es-el-tercer-centro-de-regiones-con-trasplantes-de-medula-osea-tras-valdivia-y-talca",
-   "titulo": "Concepción es el tercer centro de regiones con trasplantes de médula ósea, tras Valdivia y Talca",
-   "resumen": "El Hospital Regional de Concepción alcanzó cinco pacientes con el procedimiento concluido con éxito en su programa de trasplantes autólogos de progenitores hematopoyéticos, conocido como trasplante de médula ósea e inaugurado el 18 de junio. Con ello, el…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-20-a-las-3.50.11%E2%80%AFp.-m.png",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-20T19:00:35.070Z",
