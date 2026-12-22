@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T16:10:23.011Z",
+ "generado": "2026-12-22T16:20:23.277Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 68,
+    "leidas": 69,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.radioudec.cl/entregaron-400-cenas-de-navidad-a-personas-vulnerables-en-concepcion/",
+   "titulo": "Entregaron 400 cenas de Navidad a personas vulnerables en Concepción",
+   "resumen": "El Ejército de Salvación, en conjunto con la Seremi de […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-15.34.20-1-768x418.jpeg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-22T16:12:37.000Z",
+   "visto": "2026-12-22T16:20:23.277Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/22/isla-mocha-lleva-dos-semanas-sin-conectividad-aerea-tras-fin-de-contrato-con-empresa-encargada",
    "titulo": "Isla Mocha lleva dos semanas sin conectividad aérea tras fin de contrato con empresa encargada",
@@ -1404,20 +1418,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-21T11:25:37.000Z",
    "visto": "2026-12-21T11:30:36.674Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/21/mas-de-37-mil-clientes-fueron-afectados-por-corte-de-luz-en-el-sector-centrico-de-concepcion.shtml",
-   "titulo": "Más de 37 mil clientes fueron afectados por corte de luz en el sector céntrico de Concepción",
-   "resumen": "Más de 37 mil clientes quedaron sin suministro eléctrico durante esta mañana debido a un corte de energía que afectó...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7060695-contexto-agenciauno-4.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-21T10:47:06.000Z",
-   "visto": "2026-12-21T10:50:27.865Z",
    "cats": [
     "regional"
    ],
