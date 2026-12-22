@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T15:10:29.568Z",
+ "generado": "2026-12-22T15:20:28.588Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 68,
+    "enlaces": 157,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 32,
+    "enlaces": 33,
     "leidas": 2,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/pago-electronico-transporte-operativo-venta-tarjetas.html",
+   "titulo": "Pago electrónico de transporte: realizarán operativos de venta y recarga de tarjetas en comunas del Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/08/WhatsApp-Image-2026-08-18-at-5.03.37-PM.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-22T15:20:28.588Z",
+   "visto": "2026-12-22T15:20:28.588Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/22/convenios-polizzi-cuestiona-4-anos-que-cumpliran-investigaciones-sin-que-haya-preparacion-de-juicio",
+   "titulo": "Convenios: Camila Polizzi critica que las investigaciones cumplan cuatro años sin siquiera preparar el juicio oral",
+   "resumen": "Camila Polizzi, la principal imputada en el caso Convenios, criticó que las investigaciones de sus distintas aristas estén por cumplir cuatro años, sin que hasta el momento se haya llevado a cabo siquiera la preparación del juicio oral. El Poder Judicial…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/camila-polizzi.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-22T15:20:28.588Z",
+   "visto": "2026-12-22T15:20:28.588Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/22/corporacion-teatro-pencopolitano-presenta-su-plan-de-desarrollo-integral-del-teatro-regional-del-biobio-y-su-entorno",
    "titulo": "Corporación Teatro Pencopolitano presenta su Plan de Desarrollo Integral del Teatro Regional del Biobío y su Entorno",
@@ -1116,6 +1144,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/21/incendios-impuestos-y-demanda-las-trabas-de-la-construccion-industrializada.html",
+   "titulo": "Incendios, impuestos y demanda: las trabas de la construcción industrializada",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-trabajo-forestal-foto-carolina.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T15:00:00.000Z",
+   "visto": "2026-12-22T15:20:28.588Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/trombas-marinas-la-puntilla-tirua.html",
    "titulo": "VIDEO | Reportan tromba marina en playa La Puntilla de Tirúa",
    "resumen": "",
@@ -1379,34 +1421,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/21/familiares-de-detenidos-desaparecidos-responden-en-bio-bio-la-verdad-no-depende-del-tiempo",
-   "titulo": "Familiares de detenidos desaparecidos responden en Bío Bío: la verdad no depende del tiempo",
-   "resumen": "Las declaraciones del presidente (s) de la Corte de Apelaciones de Concepción, Hadolff Ascencio, generaron reacciones inmediatas entre víctimas y familiares de detenidos desaparecidos. El ministro planteó que las investigaciones por violaciones de derechos…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/09/memorial.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-21T09:20:25.037Z",
-   "visto": "2026-12-21T09:20:25.037Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/21/nadadora-chilena-carmen-ortega-gana-el-oro-en-la-copa-mundial-de-aguas-gelidas-en-marruecos",
-   "titulo": "Nadadora chilena Carmen Ortega gana el oro en la Copa Mundial de aguas gélidas en Marruecos",
-   "resumen": "La nadadora chilena Carmen Ortega, oriunda de Tomé, ganó la medalla de oro en los 500 metros de la Copa Mundial de aguas gélidas que se disputó en Marruecos. Según informó Bío Bío, Ortega es la actual campeona mundial de la disciplina, título que consiguió…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/CARMEN-ORTEGA.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-21T09:10:26.140Z",
-   "visto": "2026-12-21T09:10:26.140Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
