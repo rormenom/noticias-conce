@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T16:20:23.277Z",
+ "generado": "2026-12-22T16:30:29.542Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 69,
+    "enlaces": 157,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,42 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 33,
-    "leidas": 1,
+    "enlaces": 34,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/22/segunda-division-motorizada-del-ejercito-instala-su-cuartel-general-en-concepcion",
+   "titulo": "Segunda División Motorizada del Ejército instala su cuartel general en Concepción",
+   "resumen": "La Segunda División Motorizada del Ejército de Chile trasladó su cuartel general desde Santiago a Concepción, estableciendo sus dependencias en el Regimiento Chacabuco. La medida busca fortalecer la coordinación con las autoridades regionales y acercar el…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-22-at-12.09.17.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-22T16:30:29.542Z",
+   "visto": "2026-12-22T16:30:29.542Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/22/pesca-industrial-del-biobio-los-siete-desafios-de-sostenibilidad-para-2027",
+   "titulo": "Pesca industrial del Biobío: los desafíos ambientales y productivos que marcarán 2027",
+   "resumen": "Los efectos del fenómeno de El Niño sobre la disponibilidad de recursos pesqueros y las crecientes exigencias de los mercados internacionales han llevado al gremio a reforzar su estrategia de sostenibilidad, aunque todavía no se han informado metas concretas…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/barquitos-e1797956371445.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-22T16:30:29.542Z",
+   "visto": "2026-12-22T16:30:29.542Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/entregaron-400-cenas-de-navidad-a-personas-vulnerables-en-concepcion/",
    "titulo": "Entregaron 400 cenas de Navidad a personas vulnerables en Concepción",
@@ -1396,34 +1424,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/21/concepcion-camion-volco-en-salida-del-puente-juan-pablo-ii",
-   "titulo": "Concepción: camión volcó en salida del puente Juan Pablo II bloqueando ambas vías",
-   "resumen": "Un accidente de tránsito afecta el desplazamiento vehicular entre San Pedro de la Paz y Concepción, luego de que un camión tres cuartos volcara y quedara obstruyendo ambas vías a la salida del Puente Juan Pablo II. La emergencia se registra en Avenida Jorge…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-21-at-08.12.44-e1797852223589.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-21T11:30:36.674Z",
-   "visto": "2026-12-21T11:30:36.674Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/21/camion-termina-volcado-en-cercanias-de-puente-juan-pablo-ii-en-direccion-a-concepcion.shtml",
-   "titulo": "Camión termina volcado en cercanías de Puente Juan Pablo II en dirección a Concepción",
-   "resumen": "Un camión tres cuartos resultó volcado la mañana de este lunes en cercanías del Puente Juan Pablo II, en la...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7060727-ahora-288.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-21T11:25:37.000Z",
-   "visto": "2026-12-21T11:30:36.674Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/21/diputada-joanna-perez-pide-al-gobierno-reforzar-apoyo-a-pymes-para-generar-empleo-en-bio-bio",
    "titulo": "Diputada Joanna Pérez pide al Gobierno reforzar apoyo a pymes para generar empleo en Bío Bío",
    "resumen": "La diputada Joanna Pérez Olea, que representa al distrito 21 (Bío Bío, Arauco y Lota), afirmó en Los Ángeles que el Gobierno debe insistir en potenciar a las pequeñas y medianas empresas (pymes) y el emprendimiento para generar empleo. La parlamentaria…",
@@ -2399,21 +2399,6 @@
    "fecha": "2026-12-17T16:35:33.000Z",
    "visto": "2026-12-17T21:10:24.570Z",
    "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/17/festival-plural-llega-a-su-undecima-edicion-con-musica-gratis-en-la-fabrica-bellavista-oveja-de-tome",
-   "titulo": "Festival Plural llega a su undécima edición con música gratis en la Fábrica Bellavista Oveja de Tomé",
-   "resumen": "Cuando caiga la tarde del sábado 19 de diciembre, la histórica Fábrica Bellavista Oveja Tomé volverá a llenarse de música. El Festival Plural celebrará su undécima edición con acceso liberado y una jornada que parte a las 15:00 horas. La cita está organizada…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/festival-plural.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-17T16:30:47.362Z",
-   "visto": "2026-12-17T16:30:47.362Z",
-   "cats": [
-    "regional",
     "cultura"
    ],
    "local": true
