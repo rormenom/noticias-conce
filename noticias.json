@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T19:40:32.532Z",
+ "generado": "2026-12-22T19:50:28.842Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 67,
+    "enlaces": 158,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/22/embotelladora-llacolen-fiscalia-y-cde-apelan-contra-arresto-domiciliario-total-de-alcalde-de-coronel",
+   "titulo": "Fiscalía y CDE recurren para conseguir prisión preventiva del alcalde de Coronel por caso Embotelladora Llacolén",
+   "resumen": "La Fiscalía y el Consejo de Defensa del Estado (CDE) recurrieron contra el arresto domiciliario total que el Juzgado de Garantía impuso al alcalde de Coronel, Boris Chamorro, en la causa por el caso Embotelladora Llacolén. La Corte de Apelaciones penquista…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/boris-chamorro-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-22T19:50:28.842Z",
+   "visto": "2026-12-22T19:50:28.842Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/una-programacion-record-con-poesia-literatura-musica-y-nuevos-publicos-marcaron-la-25-edicion-de-la-furia-del-libro/",
    "titulo": "Una programación récord con poesía, literatura, música y nuevos públicos marcaron la 25 edición de La Furia del Libro",
@@ -1449,20 +1464,6 @@
    "fuenteId": "radioudec",
    "fecha": "2026-12-21T14:48:14.000Z",
    "visto": "2026-12-21T14:50:24.295Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/21/accidente-fatal-en-los-angeles-colision-frontal-deja-un-muerto-y-dos-heridos-graves",
-   "titulo": "Accidente fatal en Los Ángeles: colisión frontal deja un muerto y dos heridos graves",
-   "resumen": "El accidente ocurrió a la altura del puente Diuto, camino a Santa Clara. La SIAT de Carabineros investiga las causas de la colisión. Una persona fallecida y dos heridos de gravedad dejó una colisión frontal entre una camioneta y un automóvil, registrada cerca…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/carabineros-contexto.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-21T14:40:37.666Z",
-   "visto": "2026-12-21T14:40:37.666Z",
    "cats": [
     "regional"
    ],
