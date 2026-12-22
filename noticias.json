@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T10:20:22.620Z",
+ "generado": "2026-12-22T10:30:33.558Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
-    "leidas": 63,
+    "enlaces": 153,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 7,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/22/nacimiento-vivo-advierte-que-15-modulos-mineros-destruirian-mas-de-100-emprendimientos-agricolas",
+   "titulo": "Nacimiento Vivo advierte que 15 módulos mineros destruirían más de 100 emprendimientos agrícolas",
+   "resumen": "El movimiento ciudadano Nacimiento Vivo continúa con acciones de rechazo a los proyectos mineros que impulsa el Estado en la comuna de Nacimiento. Su presidente, Daniel Poblete, aseguró que a las actividades se han sumado más dirigentes y juntas vecinales, y…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/05/sea-recomienda-aprobar-proyecto-de-tierras-raras-de-la-minera-aclara-en-penco.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-22T10:30:33.558Z",
+   "visto": "2026-12-22T10:30:33.558Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/22/quedamos-de-brazos-cruzados-dueno-de-juan-pescao-relata-momento-del-incendio-que-destruyo-su-local",
    "titulo": "Propietario de Juan Pescao cuenta cómo vivió el incendio que arrasó su local: «Quedamos de brazos cruzados»",
@@ -2396,21 +2410,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-17T10:50:20.414Z",
    "visto": "2026-12-17T10:50:20.414Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/17/gremio-forestal-espera-hace-seis-meses-respuesta-del-gobierno-a-su-plan-contra-incendios",
-   "titulo": "Gremio forestal espera hace seis meses respuesta del Gobierno a su plan contra incendios",
-   "resumen": "La Corporación Chilena de la Madera (Corma), el gremio que reúne a las empresas forestales, planteó cinco medidas para prevenir incendios forestales, entre ellas un protocolo nacional para condiciones extremas y la desconexión eléctrica preventiva en sectores…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/05/incendios-forestales-bio-bio.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-17T10:30:24.589Z",
-   "visto": "2026-12-17T10:30:24.589Z",
    "cats": [
     "regional",
     "politica"
