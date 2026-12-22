@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T20:00:33.294Z",
+ "generado": "2026-12-22T20:10:27.676Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/22/puente-bicentenario-cronologia-de-una-obra-marcada-por-16-anos-de-espera",
+   "titulo": "Puente Bicentenario: cronologia de una obra marcada por 16 años de espera",
+   "resumen": "Desde el terremoto del 27 de febrero de 2010 hasta la conexión con avenida Chacabuco, el proyecto estuvo marcado por anuncios, retrasos y cuestionamientos que evidencian las dificultades del Estado para concretar obras de infraestructura estratégica en…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/fsfd-e1797970021661.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-22T20:10:27.676Z",
+   "visto": "2026-12-22T20:10:27.676Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/22/reforma-mercado-capitales-mk4-despacho-ley.html",
    "titulo": "Hacienda se impone con la MK4: Congreso despacha a ley la reforma al mercado de capitales",
@@ -878,20 +892,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/seis-comunas-biobio-planes-gestion-riesgo-desastres.html",
-   "titulo": "Seis de 33 comunas del Biobío mantienen sin ingresar sus planes comunales de gestión de desastres",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/deslizamiento-de-tierra-e1797888035718.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-22T08:40:28.191Z",
-   "visto": "2026-12-22T08:40:28.191Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/22/caso-grollmus-despliegue-macrozona-sur.html",
    "titulo": "Nuevas tensiones por el caso Grollmus: más de 900 efectivos desplegados en la Macrozona Sur",
    "resumen": "",
@@ -902,6 +902,20 @@
    "visto": "2026-12-22T08:40:28.191Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/seis-comunas-biobio-planes-gestion-riesgo-desastres.html",
+   "titulo": "Seis de 33 comunas del Biobío mantienen sin ingresar sus planes comunales de gestión de desastres",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/deslizamiento-de-tierra-e1797888035718.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-22T08:40:28.191Z",
+   "visto": "2026-12-22T08:40:28.191Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1463,20 +1477,6 @@
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-21T14:50:24.295Z",
-   "visto": "2026-12-21T14:50:24.295Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/talcahuano-solicita-definir-medidas-y-evaluar-declaratoria-de-plaga-sanitaria-ante-proliferacion-de-zancudos/",
-   "titulo": "Talcahuano solicita definir medidas y evaluar declaratoria de plaga sanitaria ante proliferación de zancudos",
-   "resumen": "La Municipalidad de Talcahuano solicitó formalmente a la Secretaría Regional […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/Zancudo-picazon-1-2048x1365-1-768x512.webp",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-21T14:48:14.000Z",
    "visto": "2026-12-21T14:50:24.295Z",
    "cats": [
     "regional"
