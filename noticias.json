@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T12:30:31.126Z",
+ "generado": "2026-12-22T13:00:40.702Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 58,
     "leidas": 1,
     "errores": 0,
     "robots": 0
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 151,
-    "leidas": 65,
+    "enlaces": 152,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,55 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/22/ley-40-horas-revision-schalper-flexibilidad-biobio.html",
+   "titulo": "Tensión laboral en el Biobío: anuncio de Diego Schalper reabre el debate por las 40 horas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-trabajadores-del-comercio-foto-isidoro.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-22T13:00:40.702Z",
+   "visto": "2026-12-22T13:00:40.702Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/22/despues-de-16-anos-habilitan-conexion-del-puente-bicentenario-con-calle-chacabuco-en-concepcion",
+   "titulo": "Después de 16 años: habilitan conexión del Puente Bicentenario con calle Chacabuco en Concepción",
+   "resumen": "El viaducto, de cerca de 540 metros, abre al tránsito vehicular, peatonal y ciclista de forma gratuita y sin TAG, buscando descongestionar el sector del Puente Esmeralda y ofrecer una alternativa directa entre San Pedro de la Paz y el centro penquista. Tras…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-22-at-09.40.31-e1797944151930.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-22T13:00:40.702Z",
+   "visto": "2026-12-22T13:00:40.702Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/22/videos-muestran-historica-apertura-del-puente-chacabuco-en-concepcion.shtml",
+   "titulo": "Realizan histórica apertura del Puente Chacabuco en Concepción",
+   "resumen": "A eso de las 09:00 horas de este martes se habilitó el tránsito en ambos sentidos del viaducto Chacabuco, en...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7062322-capturas-4.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-22T12:53:55.000Z",
+   "visto": "2026-12-22T13:00:40.702Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/queman-camion-madera-mulchen-ataque-canete-grollmus.html",
    "titulo": "Queman camión con madera en Mulchén tras presunto ataque",
@@ -1241,20 +1283,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/21/incendios-impuestos-y-demanda-las-trabas-de-la-construccion-industrializada.html",
-   "titulo": "Incendios, impuestos y demanda: las trabas de la construcción industrializada",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-trabajo-forestal-foto-carolina.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T08:40:25.249Z",
-   "visto": "2026-12-21T08:40:25.249Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/21/morados-auricielos-y-rojos-todos-esperando-que-pasara-con-limache.html",
    "titulo": "Morados, auricielos y rojos: todos esperando qué pasará con LImache",
    "resumen": "",
@@ -1265,6 +1293,20 @@
    "visto": "2026-12-21T08:40:25.249Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/21/incendios-impuestos-y-demanda-las-trabas-de-la-construccion-industrializada.html",
+   "titulo": "Incendios, impuestos y demanda: las trabas de la construcción industrializada",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-trabajo-forestal-foto-carolina.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-21T08:40:25.249Z",
+   "visto": "2026-12-21T08:40:25.249Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1507,48 +1549,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/20/drogas-de-sumision-quimica-sustancias-legales-bajo-la-amenaza-del-uso-indebido-y-criminal.html",
-   "titulo": "Drogas de sumisión química: sustancias legales bajo la amenaza del uso indebido y criminal",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-9-tratamiento-de-benzodiacepinas-foto-cc.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-20T20:20:24.348Z",
-   "visto": "2026-12-20T20:20:24.348Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/20/decano-de-odontologia-udec-hemos-mantenido-en-el-tiempo-esta-excelencia.html",
-   "titulo": "Decano de Odontología UdeC: “Hemos mantenido en el tiempo esta excelencia”",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-1-Ra%C3%BAl-Alcantara-decano-de-odontologia-UdeC-foto-cedida.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-20T20:20:24.348Z",
-   "visto": "2026-12-20T20:20:24.348Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/20/camaras-de-vigilancia-refuerzan-la-seguridad-en-24-galerias-del-centro-de-concepcion.html",
-   "titulo": "Cámaras de vigilancia refuerzan la seguridad en 24 galerías del centro de Concepción",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-6-centro-de-camaras-de-vigilancia-en-Concepcion-foto-Mat%C3%ADas-del-R%C3%ADo.jpeg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-20T20:10:26.211Z",
-   "visto": "2026-12-20T20:10:26.211Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
