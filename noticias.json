@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-22T15:30:44.673Z",
+ "generado": "2026-12-22T15:40:24.127Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -61,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 160,
-    "leidas": 68,
+    "leidas": 69,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +75,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -961,20 +962,6 @@
    "local": true
   },
   {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/21/carmen-ortega-la-tomecina-que-conquisto-las-aguas-gelidas-el-2026/",
-   "titulo": "Carmen Ortega: La tomecina que conquistó las aguas gélidas el 2026",
-   "resumen": "Tras coronarse campeona mundial en Finlandia, recibir la distinción de Hija Ilustre de Tomé y ser homenajeada por la Cámara de Diputadas y Diputados, continúa demostrando que la perseverancia no tiene límites, ni siquiera bajo cero.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/carmen-ortega-nadadora.tomecina-2026-768x512.jpeg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-21T18:29:23.000Z",
-   "visto": "2026-12-21T18:30:45.715Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/21/gobierno-se-querella-por-ley-antiterrorista-tras-atentado-en-canete-y-refuerza-patrullajes-en-la-zona.shtml",
    "titulo": "Gobierno se querella por Ley Antiterrorista tras atentado en Cañete y refuerza patrullajes en la zona",
    "resumen": "El Gobierno, a través del Ministerio de Seguridad Pública, presentó una querella por Ley Antiterrorista contra todos...",
@@ -986,6 +973,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/21/carmen-ortega-la-tomecina-que-conquisto-las-aguas-gelidas-el-2026/",
+   "titulo": "Carmen Ortega: La tomecina que conquistó las aguas gélidas el 2026",
+   "resumen": "Tras coronarse campeona mundial en Finlandia, recibir la distinción de Hija Ilustre de Tomé y ser homenajeada por la Cámara de Diputadas y Diputados, continúa demostrando que la perseverancia no tiene límites, ni siquiera bajo cero.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/carmen-ortega-nadadora.tomecina-2026-768x512.jpeg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-21T18:29:23.000Z",
+   "visto": "2026-12-21T18:30:45.715Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
