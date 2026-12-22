@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T15:00:36.079Z",
+ "generado": "2026-12-22T15:10:29.568Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 69,
+    "enlaces": 156,
+    "leidas": 68,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,43 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 1,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/22/corporacion-teatro-pencopolitano-presenta-su-plan-de-desarrollo-integral-del-teatro-regional-del-biobio-y-su-entorno",
+   "titulo": "Corporación Teatro Pencopolitano presenta su Plan de Desarrollo Integral del Teatro Regional del Biobío y su Entorno",
+   "resumen": "La Corporación Teatro Pencopolitano presentará durante esta jornada su plan de desarrollo integral del Teatro Regional del Biobío y su entorno a autoridades públicas y privadas, en la Casa Metropolitana. Su presidente, Rodrigo del Valle García, explicó en…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Plan_Desarrollo_Integral_TRBB-y-su-Entorno-Oficial.-V.Final_page-0026.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-22T15:10:29.568Z",
+   "visto": "2026-12-22T15:10:29.568Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/22/gobierno-anuncia-querella-por-delito-de-incendio-tras-ataque-que-destruyo-camion-en-mulchen",
+   "titulo": "Gobierno presentará una querella por incendio tras el ataque que destruyó un camión en Mulchén.",
+   "resumen": "El Gobierno anunció este martes que presentará una querella por incendio, bajo la Ley Antiterrorista, tras el ataque ocurrido en Mulchén, en la región del Bío Bío, donde un camión que transportaba madera resultó completamente destruido por el fuego. El hecho…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ataque-incendiario-mulchen.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-22T15:10:29.568Z",
+   "visto": "2026-12-22T15:10:29.568Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/22/alerta-sanitaria-en-el-biobio-reportan-inusual-aumento-de-casos-de-influenza-ah1n1-en-pleno-inicio-del-verano",
    "titulo": "Alerta sanitaria en el Biobío: reportan inusual aumento de casos de influenza AH1N1 en pleno inicio del verano",
@@ -1397,20 +1427,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/21/diputada-francesca-munoz-pcc-en-contra-de-las-apuestas-ilegales-es-un-tema-que-a-mi-no-me-gusta",
-   "titulo": "Francesca Muñoz expresa su rechazo a las apuestas ilegales: «Es un tema que no me gusta»",
-   "resumen": "La diputada del Partido Cristiano de Chile, Francesca Muñoz, afirmó que apoya impedir que las casas de apuestas en línea sean legalizadas para cualquier usuario, y puso especial énfasis en proteger a los menores de edad por las consecuencias negativas que…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/diputada-francesca-munoz-pcc-en-contra-de-las-apuestas-ilegales_-_es-un-tema-que-a-mi-no-me-gusta_.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-21T09:10:26.140Z",
-   "visto": "2026-12-21T09:10:26.140Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/21/serviu-biobio-fallas-control-asistencia-funcionarios.html",
    "titulo": "Peritajes en jornada laboral y horas pendientes: detectan fallas en control de asistencia del Serviu Biobío",
    "resumen": "",
@@ -1435,20 +1451,6 @@
    "visto": "2026-12-21T08:40:25.249Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/21/incendios-impuestos-y-demanda-las-trabas-de-la-construccion-industrializada.html",
-   "titulo": "Incendios, impuestos y demanda: las trabas de la construcción industrializada",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-trabajo-forestal-foto-carolina.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T08:40:25.249Z",
-   "visto": "2026-12-21T08:40:25.249Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -2215,10 +2217,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/obra-petit-llegara-hoy-a-chiguayante-con-una-propuesta-que-mezcla-circo-y-teatro.html",
-   "titulo": "Frutillas con Crema presenta “Petit” gratis en Chiguayante",
-   "resumen": "Este 18 de diciembre a las 19:30, Frutillas con Crema presenta “Petit” en la Casa de la Cultura de Chiguayante. Entrada liberada con descarga en Welcu.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Petit-e1797555003541.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/elisa-lencina-voces-protagonistas-festivo-concierto-navijazz.html",
+   "titulo": "NaviJazz: Sinfónica UdeC y Big Band Jazz cierran el 2026",
+   "resumen": "Sinfónica y Coro UdeC junto a la Big Band Jazz presentan NaviJazz, concierto con Elisa Lencina y entrada liberada en Chillán, Los Ángeles y Concepción.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-2-detalle-Facebook-corcudec-e1797554649268.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T08:40:32.150Z",
@@ -2229,10 +2231,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/elisa-lencina-voces-protagonistas-festivo-concierto-navijazz.html",
-   "titulo": "NaviJazz: Sinfónica UdeC y Big Band Jazz cierran el 2026",
-   "resumen": "Sinfónica y Coro UdeC junto a la Big Band Jazz presentan NaviJazz, concierto con Elisa Lencina y entrada liberada en Chillán, Los Ángeles y Concepción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-2-detalle-Facebook-corcudec-e1797554649268.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/obra-petit-llegara-hoy-a-chiguayante-con-una-propuesta-que-mezcla-circo-y-teatro.html",
+   "titulo": "Frutillas con Crema presenta “Petit” gratis en Chiguayante",
+   "resumen": "Este 18 de diciembre a las 19:30, Frutillas con Crema presenta “Petit” en la Casa de la Cultura de Chiguayante. Entrada liberada con descarga en Welcu.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Petit-e1797555003541.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T08:40:32.150Z",
