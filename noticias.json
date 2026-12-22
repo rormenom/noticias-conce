@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T09:00:38.501Z",
+ "generado": "2026-12-22T09:20:26.348Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 154,
-    "leidas": 63,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 32,
-    "leidas": 7,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/22/caso-convenios-cumplira-cuatro-anos-sin-juicio-oral-y-polizzi-acusa-demoras-del-sistema-judicial",
+   "titulo": "Caso Convenios cumplirá cuatro años sin juicio oral y Polizzi acusa demoras del sistema judicial",
+   "resumen": "El caso Convenios cumplirá cuatro años de investigación sin haber llegado siquiera a la preparación del juicio oral, la etapa previa en que se definen las pruebas que se presentarán ante el tribunal. Así lo reporta Bío Bío, que recogió el cuestionamiento de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/01/caso-convenios-reprograman-preparacion-de-juicio-oral-de-camila-polizzi-tras-cambio-en-su-defensa.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-22T09:20:26.348Z",
+   "visto": "2026-12-22T09:20:26.348Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/22/alcalde-de-coronel-arriesga-destitucion-si-se-amplia-su-arresto-domiciliario-corte-revisa-cautelar",
    "titulo": "La Corte revisará la cautelar del alcalde de Coronel, quien arriesga la destitución si se amplía su arresto domiciliario",
@@ -1507,20 +1521,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/20/padre-es-apunalado-por-su-hijo-en-lota-se-habria-negado-a-darle-dinero",
-   "titulo": "Un hijo habría apuñalado a su padre en Lota tras negarse este a entregarle dinero",
-   "resumen": "Este sábado, un hombre de 60 años fue apuñalado por su hijo en el sector Fuerte Viejo de Colcura, Lota. Personal de Carabineros de la Tercera Comisaría de la comuna llegó al sitio y estableció que el incidente habría comenzado cuando el joven, de 25 años, se…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/apunalado-lota-hijo-padre.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-20T17:20:24.984Z",
-   "visto": "2026-12-20T17:20:24.984Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
