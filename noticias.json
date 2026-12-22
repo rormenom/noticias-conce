@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T19:00:36.221Z",
+ "generado": "2026-12-22T19:20:35.884Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 58,
     "leidas": 1,
     "errores": 0,
     "robots": 0
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
+    "enlaces": 155,
     "leidas": 66,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/chiguayante-100-iluminacion-led-luminarias-subdere.html",
+   "titulo": "Chiguayante alcanza el 100% de iluminación LED",
+   "resumen": "Con más de $512 millones de la Subdere, Chiguayante renovó más de 2.800 luminarias LED en barrios y cuatro vías principales para reforzar la seguridad.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Chiguayante-alcanza-el-100-de-iluminaci%C3%B3n-LED.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-22T19:20:35.884Z",
+   "visto": "2026-12-22T19:20:35.884Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/contraloria-radar-5-camaras-televigilancia-biobio.html",
    "titulo": "Contraloría alerta por 236 cámaras inoperativas en el Biobío",
@@ -1407,20 +1421,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-21T14:40:37.666Z",
    "visto": "2026-12-21T14:40:37.666Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/21/video-tromba-marina-se-registra-en-las-costas-de-tirua.shtml",
-   "titulo": "VIDEO | Tromba marina se registra en las costas de Tirúa",
-   "resumen": "Una tromba marina se registró en horas de la mañana de este lunes frente a la playa La Puntilla de...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7061022-x-1.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-21T14:23:41.000Z",
-   "visto": "2026-12-21T14:30:32.226Z",
    "cats": [
     "regional"
    ],
