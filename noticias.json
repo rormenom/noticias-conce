@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T17:40:24.217Z",
+ "generado": "2026-12-22T17:50:26.073Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
+    "enlaces": 160,
     "leidas": 67,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/22/ariel-caceres-renovacion-deportes-concepcion.html",
+   "titulo": "El “Conce” blinda a Ariel Cáceres hasta 2028",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2025/12/Ariel-C%C3%A1ceres-e1764856062108.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-22T17:50:26.073Z",
+   "visto": "2026-12-22T17:50:26.073Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/playa-blanca-temporada-estival-simulacros-rescate.html",
    "titulo": "Playa Blanca da inicio a la temporada estival con simulacros de rescate",
@@ -1717,20 +1731,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/20/corrida-en-chiguayante-cierra-la-temporada-2026-del-running-en-el-gran-concepcion.html",
-   "titulo": "Corrida en Chiguayante cierra la temporada 2026 del running en el Gran Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-zeo-sport-challenger-foto-Cedida-Zeo-Sport-Challenger.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-20T08:40:26.791Z",
-   "visto": "2026-12-20T08:40:26.791Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/20/sinfonica-coro-udec-junto-a-big-band-jazz-de-concepcion-emocionaron-a-mas-de-10-mil-asistentes-con-navijazz.html",
    "titulo": "Sinfónica y Coro UdeC junto a Big Band Jazz de Concepción emocionaron a más de 10 mil asistentes con el concierto “NaviJazz”",
    "resumen": "",
@@ -1755,6 +1755,20 @@
    "visto": "2026-12-20T08:40:26.791Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/20/corrida-en-chiguayante-cierra-la-temporada-2026-del-running-en-el-gran-concepcion.html",
+   "titulo": "Corrida en Chiguayante cierra la temporada 2026 del running en el Gran Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-zeo-sport-challenger-foto-Cedida-Zeo-Sport-Challenger.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-20T08:40:26.791Z",
+   "visto": "2026-12-20T08:40:26.791Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
