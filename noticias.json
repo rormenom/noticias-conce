@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-22T15:40:24.127Z",
+ "generado": "2026-12-22T16:00:37.407Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -61,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
+    "enlaces": 159,
     "leidas": 69,
     "errores": 0,
     "robots": 0
@@ -82,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.radioudec.cl/chile-vuelve-seguro-la-campana-de-senda-para-reforzar-la-seguridad-vial-durante-fin-de-ano/",
+   "titulo": "“Chile vuelve seguro”: La campaña de Senda para reforzar la seguridad vial durante fin de año",
+   "resumen": "El Programa Tolerancia Cero es una estrategia ejecutada por el […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2025/09/alcotest-768x432.jpg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-22T15:52:49.000Z",
+   "visto": "2026-12-22T16:00:37.407Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/22/fiscalizan-elaboracion-y-venta-de-pan-de-pascua-en-biobio-previo-a-navidad",
    "titulo": "Fiscalizan elaboración y venta de pan de Pascua en Biobío previo a Navidad",
@@ -962,6 +975,20 @@
    "local": true
   },
   {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/21/carmen-ortega-la-tomecina-que-conquisto-las-aguas-gelidas-el-2026/",
+   "titulo": "Carmen Ortega: La tomecina que conquistó las aguas gélidas el 2026",
+   "resumen": "Tras coronarse campeona mundial en Finlandia, recibir la distinción de Hija Ilustre de Tomé y ser homenajeada por la Cámara de Diputadas y Diputados, continúa demostrando que la perseverancia no tiene límites, ni siquiera bajo cero.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/carmen-ortega-nadadora.tomecina-2026-768x512.jpeg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-21T18:29:23.000Z",
+   "visto": "2026-12-21T18:30:45.715Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/21/gobierno-se-querella-por-ley-antiterrorista-tras-atentado-en-canete-y-refuerza-patrullajes-en-la-zona.shtml",
    "titulo": "Gobierno se querella por Ley Antiterrorista tras atentado en Cañete y refuerza patrullajes en la zona",
    "resumen": "El Gobierno, a través del Ministerio de Seguridad Pública, presentó una querella por Ley Antiterrorista contra todos...",
@@ -973,20 +1000,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/21/carmen-ortega-la-tomecina-que-conquisto-las-aguas-gelidas-el-2026/",
-   "titulo": "Carmen Ortega: La tomecina que conquistó las aguas gélidas el 2026",
-   "resumen": "Tras coronarse campeona mundial en Finlandia, recibir la distinción de Hija Ilustre de Tomé y ser homenajeada por la Cámara de Diputadas y Diputados, continúa demostrando que la perseverancia no tiene límites, ni siquiera bajo cero.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/carmen-ortega-nadadora.tomecina-2026-768x512.jpeg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-21T18:29:23.000Z",
-   "visto": "2026-12-21T18:30:45.715Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   },
@@ -1405,20 +1418,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-21T10:30:41.387Z",
    "visto": "2026-12-21T10:30:41.387Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/21/pdte-s-corte-de-apelaciones-de-concepcion-y-causas-de-ddhh-estan-muriendo-imputados-y-victimas.shtml",
-   "titulo": "Pdte. (s) Corte de Apelaciones de Concepción y causas de DDHH: \"Están muriendo imputados y víctimas\"",
-   "resumen": "El presidente (s) de la Corte de Apelaciones de Concepción, el ministro Hadolff Ascencio, sostuvo que, a más de 50...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7060655-contexto-agenciauno-3.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-21T10:14:14.000Z",
-   "visto": "2026-12-21T10:20:25.483Z",
    "cats": [
     "regional"
    ],
@@ -2428,20 +2427,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-17T16:10:21.251Z",
    "visto": "2026-12-17T16:10:21.251Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/17/anfa-confirma-desafiliacion-definitiva-del-real-jose-maria-club-de-dirigente-de-sindicato-allanado.shtml",
-   "titulo": "ANFA confirma \"desafiliación definitiva\" del Real José María, club de dirigente de sindicato allanado",
-   "resumen": "El Real José María F.C., de la comuna de Arauco, fue notificado de su “desafiliación definitiva” del fútbol amateur en...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7057215-anfa-bio-bio-desafiliacion-real-jose-maria-club-dirigente-de-sindicato-allanado.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-17T15:58:04.000Z",
-   "visto": "2026-12-17T15:59:34.089Z",
    "cats": [
     "deportes"
    ],
