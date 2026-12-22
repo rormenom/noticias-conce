@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T17:10:26.070Z",
+ "generado": "2026-12-22T17:29:04.927Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 160,
-    "leidas": 67,
+    "leidas": 68,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/22/abandonada-y-con-olor-a-orina-el-deplorable-estado-de-una-de-las-casas-mas-antiguas-de-concepcion.shtml",
+   "titulo": "Abandonada y con olor a orina: El deplorable estado de una de las casas más antiguas de Concepción",
+   "resumen": "Una de las casas más antiguas de Concepción, ubicada en la esquina de calles San Martín y Lincoyán, permanece abandonada...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7062870-foto-contexto-nota-bbcl-74-1.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-22T17:26:09.000Z",
+   "visto": "2026-12-22T17:29:04.927Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/22/me-fui-a-vivir-con-mi-pareja-tarjeta-adicional-o-una-tarjeta-cada-uno.html",
    "titulo": "Me fui a vivir con mi pareja: ¿tarjeta adicional o una tarjeta cada uno?",
@@ -1405,20 +1419,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-21T14:04:16.000Z",
    "visto": "2026-12-21T14:10:28.181Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/21/incendio-consume-local-comercial-en-calle-manuel-rodriguez-de-chiguayante-y-obliga-a-desviar-el-transito",
-   "titulo": "Chiguayante: incendio consume local comercial en calle Manuel Rodríguez y obliga a desviar el tránsito",
-   "resumen": "Un incendio afecta a un local comercial ubicado en calle Manuel Rodríguez, en la comuna de Chiguayante, a la altura del paradero Monseñor Emilio Rojas. El recinto, que preliminarmente habría quedado completamente destruido por la acción de las llamas, fue…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-21-at-10.52.03-e1797861505962.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-21T14:00:34.657Z",
-   "visto": "2026-12-21T14:00:34.657Z",
    "cats": [
     "regional"
    ],
