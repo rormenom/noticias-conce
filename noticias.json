@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T20:30:33.092Z",
+ "generado": "2026-12-22T20:50:26.500Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 59,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 157,
-    "leidas": 65,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/22/segundo-juicio-por-homicidio-de-jeremy-venegas-en-lota-termina-con-tres-condenados-a-penas-en-libertad.shtml",
+   "titulo": "Segundo juicio por homicidio de Jeremy Venegas en Lota termina con tres condenados a penas en libertad",
+   "resumen": "Tres jóvenes recibieron condenas de cuatro y cinco años de libertad asistida, con internación parcial, por el homicidio de Jeremy...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7063261-foto-contexto-nota-bbcl-77-1.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-22T20:42:48.000Z",
+   "visto": "2026-12-22T20:50:26.500Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/navidad-maternidad-infancia-carcel-arauco.html",
    "titulo": "La otra Navidad: maternidad e infancia en cárcel de Arauco",
@@ -1470,20 +1484,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/21/incendios-impuestos-y-demanda-las-trabas-de-la-construccion-industrializada.html",
-   "titulo": "Incendios, impuestos y demanda: las trabas de la construcción industrializada",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-trabajo-forestal-foto-carolina.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T15:00:00.000Z",
-   "visto": "2026-12-22T15:20:28.588Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/21/puntos-de-musica-concepcion-permisos.html",
    "titulo": "Puntos musicales en Concepción: reabren permisos para tocar música en la vía pública",
    "resumen": "",
@@ -2305,10 +2305,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/elisa-lencina-voces-protagonistas-festivo-concierto-navijazz.html",
-   "titulo": "NaviJazz: Sinfónica UdeC y Big Band Jazz cierran el 2026",
-   "resumen": "Sinfónica y Coro UdeC junto a la Big Band Jazz presentan NaviJazz, concierto con Elisa Lencina y entrada liberada en Chillán, Los Ángeles y Concepción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-2-detalle-Facebook-corcudec-e1797554649268.jpg",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/obra-petit-llegara-hoy-a-chiguayante-con-una-propuesta-que-mezcla-circo-y-teatro.html",
+   "titulo": "Frutillas con Crema presenta “Petit” gratis en Chiguayante",
+   "resumen": "Este 18 de diciembre a las 19:30, Frutillas con Crema presenta “Petit” en la Casa de la Cultura de Chiguayante. Entrada liberada con descarga en Welcu.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Petit-e1797555003541.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-18T08:40:32.150Z",
@@ -2333,6 +2333,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/elisa-lencina-voces-protagonistas-festivo-concierto-navijazz.html",
+   "titulo": "NaviJazz: Sinfónica UdeC y Big Band Jazz cierran el 2026",
+   "resumen": "Sinfónica y Coro UdeC junto a la Big Band Jazz presentan NaviJazz, concierto con Elisa Lencina y entrada liberada en Chillán, Los Ángeles y Concepción.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-2-detalle-Facebook-corcudec-e1797554649268.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-18T08:40:32.150Z",
+   "visto": "2026-12-18T08:40:32.150Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/18/reconstruccion-lirquen-demolicion-viviendas-vipla.html",
    "titulo": "Demolición en Vipla: plazos y pendientes en Penco-Lirquén",
    "resumen": "Comenzó la demolición de 86 edificaciones en Vipla (sobre $497 millones y hasta 120 días). La reconstrucción avanza, pero aún sin fecha de construcción.",
@@ -2343,20 +2357,6 @@
    "visto": "2026-12-18T08:40:32.150Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/obra-petit-llegara-hoy-a-chiguayante-con-una-propuesta-que-mezcla-circo-y-teatro.html",
-   "titulo": "Frutillas con Crema presenta “Petit” gratis en Chiguayante",
-   "resumen": "Este 18 de diciembre a las 19:30, Frutillas con Crema presenta “Petit” en la Casa de la Cultura de Chiguayante. Entrada liberada con descarga en Welcu.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Petit-e1797555003541.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-18T08:40:32.150Z",
-   "visto": "2026-12-18T08:40:32.150Z",
-   "cats": [
-    "cultura"
    ],
    "local": true
   },
