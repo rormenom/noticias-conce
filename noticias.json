@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T11:10:25.328Z",
+ "generado": "2026-12-22T11:20:24.785Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
+    "enlaces": 152,
     "leidas": 66,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/22/investigan-ataque-incendiario-en-mulchen-encapuchados-armados-queman-camion-cargado-con-madera.shtml",
+   "titulo": "Investigan ataque incendiario en Mulchén: encapuchados armados queman camión cargado con madera",
+   "resumen": "Un camión cargado con madera de pino resultó quemado tras un presunto ataque incendiario ocurrido durante la madrugada de este...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7062209-capturas-3.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-22T11:19:01.000Z",
+   "visto": "2026-12-22T11:20:24.785Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/22/aprueban-mas-de-890-millones-de-pesos-para-mejorar-la-urgencia-del-hospital-de-los-angeles",
    "titulo": "Aprueban más de 890 millones de pesos para mejorar la Urgencia del Hospital de Los Ángeles",
@@ -304,6 +318,20 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-22T08:40:28.191Z",
    "visto": "2026-12-22T08:40:28.191Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/22/reportan-tromba-marina-en-sectores-del-borde-costero-de-lota-y-tirua/",
+   "titulo": "Reportan tromba marina en sectores del borde costero de Lota y Tirúa",
+   "resumen": "No hubo lesionados, ni afectaciones a inmuebles. El fenómeno meteorológico fue observado frente a las costas de la provincia de Arauco, en medio de condiciones de inestabilidad atmosférica. SENAPRED llamó a la población a extremar las medidas de precaución.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/tirua-reportan-tromba-marina-frente-a-la-playa-la-puntilla-1920x1080-1-1536x864-1-768x432.jpg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-22T07:09:10.000Z",
+   "visto": "2026-12-22T11:20:24.785Z",
    "cats": [
     "regional"
    ],
@@ -1501,34 +1529,6 @@
    "titulo": "Más de 8 mil personas asistieron al encendido del árbol en el Parque Navideño de Laja",
    "resumen": "La inauguración de Vive Parque Navideño 2026 en la comuna de Laja marcó el inicio de la semana navideña en la zona. La actividad fue organizada en conjunto por la Municipalidad de Laja, el Gobierno Regional del Bío Bío y la empresa CMPC, y reunió a más de…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-20-a-las-3.52.52%E2%80%AFp.-m.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-20T19:00:35.070Z",
-   "visto": "2026-12-20T19:00:35.070Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/20/camioneros-del-centro-sur-piden-penas-mas-severas-para-bandas-que-roban-madera",
-   "titulo": "Camioneros del Centro Sur piden penas más severas para bandas que roban madera",
-   "resumen": "En Los Ángeles, la diputada del Distrito 21 (Arauco, Bío Bío y Lota), Flor Weisse, respondió en entrevista con Bío Bío al llamado de los dirigentes de la Confederación de Dueños de Camiones Centro Sur, que preside Freddy Martínez. El gremio pidió al…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2022/09/WhatsApp-Image-2022-09-07-at-9.10.02-PM.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-20T19:00:35.070Z",
-   "visto": "2026-12-20T19:00:35.070Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/20/presidente-s-corte-apelaciones-ccp-y-causas-de-dd-hh-se-estan-muriendo-los-imputados-y-las-victimas",
-   "titulo": "Presidente (s) Corte Apelaciones CCP y causas de DD.HH.: \"Se están muriendo los imputados y las víctimas\"",
-   "resumen": "El ministro Hadolff Ascencio, quien preside de forma subrogante la Corte de Apelaciones de Concepción, planteó que, pasados más de cinco décadas desde las violaciones a los derechos humanos de la dictadura, indagar esos hechos se vuelve cada día más complejo…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2025/10/Captura-de-pantalla-2025-10-16-a-las-9.01.40%E2%80%AFp.-m.png",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-20T19:00:35.070Z",
