@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T23:00:39.115Z",
+ "generado": "2026-12-22T23:10:26.261Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 62,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/22/pronostican-lluvias-y-tormentas-electricas-para-4-regiones-del-centro-sur-del-pais-para-este-miercoles",
+   "titulo": "Anuncian lluvias y tormentas eléctricas en cuatro regiones del centro-sur para este miércoles",
+   "resumen": "La Dirección Meteorológica de Chile emitió un aviso por precipitaciones normales a moderadas previstas en cuatro regiones del país para este miércoles 23 de diciembre. El reporte de Meteochile señala que las lluvias afectarían principalmente sectores…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/precipitaciones-tormentas-electricas-miercoles-23-de-diciembre.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-22T23:10:26.261Z",
+   "visto": "2026-12-22T23:10:26.261Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/municipios-aplican-medidas-reducir-zancudos-biobio.html",
    "titulo": "Aplicación de larvicida y fumigaciones: municipios aplican medidas para reducir picaduras e infecciones por zancudos",
@@ -1456,20 +1470,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/alerta-temprana-biobio-marejadas-anormales.html",
-   "titulo": "Por marejadas anormales: declaran Alerta Temprana Preventiva en Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2025/01/pag-9-marejadas-en-Talcahuano-foto-raphael-e1736905412705.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T16:00:37.372Z",
-   "visto": "2026-12-21T16:00:37.372Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/21/carmen-ortega-tome-copa-mundial-marruecos.html",
    "titulo": "Carmen Ortega gana en Copa Mundial de aguas gélidas",
    "resumen": "La nadadora de Tomé Carmen Ortega logró el primer lugar en los 500 metros de la Copa Mundial de aguas gélidas en Marruecos.",
@@ -2356,21 +2356,6 @@
    "fecha": "2026-12-18T08:40:32.150Z",
    "visto": "2026-12-18T08:40:32.150Z",
    "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/17/presidente-kast-designa-a-francisco-lagos-como-nuevo-delegado-presidencial-provincial-de-bio-bio",
-   "titulo": "Kast nombra a Francisco Lagos como delegado presidencial provincial de Bío Bío",
-   "resumen": "Este jueves, el presidente de la República, José Antonio Kast, nombró a Francisco Javier Lagos Arriagada como Delegado Presidencial Provincial de Bío Bío. La autoridad entrante es ingeniero agrónomo de la Universidad Austral de Chile, cuenta con un magíster…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/ahora-c9.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-17T23:10:19.999Z",
-   "visto": "2026-12-17T23:10:19.999Z",
-   "cats": [
-    "regional",
     "politica"
    ],
    "local": true
