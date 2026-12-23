@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T15:20:25.617Z",
+ "generado": "2026-12-23T15:30:31.486Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 66,
+    "enlaces": 156,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/pronostican-probables-nubes-convectivas-con-caracteristicas-tornadicas-para-3-regiones-este-miercoles",
+   "titulo": "Prevén tormentas con posible actividad tornádica en tres regiones para este miércoles",
+   "resumen": "Este miércoles, la Dirección Meteorológica de Chile (DMC) publicó un aviso por la posible formación de nubes convectivas con características tornádicas, las que podrían presentarse durante la tarde de hoy en 3 regiones. La alerta rige para los sectores de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/nubes-conectivas-caracteristicas-tornadicas.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T15:30:31.486Z",
+   "visto": "2026-12-23T15:30:31.486Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/deportes/futbol-internacional/notas-futbol-internacional/2026/12/23/independiente-debe-millones-por-traspasos-a-huachipato-club-chileno-es-mayor-acreedor-de-argentinos.shtml",
    "titulo": "Independiente debe millones por traspasos a Huachipato: club chileno es mayor acreedor de argentinos",
@@ -1380,20 +1394,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/22/los-angeles-vecinos-de-villa-tres-vientos-denuncian-ataques-de-perros-a-personas-y-mascotas",
-   "titulo": "Los Ángeles: vecinos de villa Tres Vientos denuncian ataques de perros a personas y mascotas",
-   "resumen": "Vecinos de la villa Tres Vientos, en Los Ángeles, denunciaron estar atemorizados por una jauría de perros callejeros que, según relatan, ha atacado a personas y mascotas del sector. La pobladora Javiera Calderón hizo la denuncia ante Carabineros de Chile y el…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/jauria-de-perros-ataco-a-dos-ninos-de-9-y-10-anos-en-coliumo-adulto-mayor-niega-ser-el-dueno.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-22T10:40:22.160Z",
-   "visto": "2026-12-22T10:40:22.160Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
