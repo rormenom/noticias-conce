@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T22:00:32.598Z",
+ "generado": "2026-12-23T22:10:24.576Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 20,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
+    "enlaces": 159,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 11,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/23/paola-basaure-mujeres-en-energia.html",
+   "titulo": "Mujeres en energía: Paola Basaure y su experiencia como ejecutiva de primera línea",
+   "resumen": "Llegar a una posición ejecutiva en una industria altamente técnica implica mucho más que acumular conocimiento especializado.",
+   "imagen": "https://assets.tvu.cl/2026/12/TVU-Mujeres-en-energ%C3%ADa_-Paola-Basaure-y-su-experiencia-como-ejecutiva-de-primera-l%C3%ADnea.docx.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-23T22:10:24.576Z",
+   "visto": "2026-12-23T22:10:24.576Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/23/abogado-y-feriantes-de-concepcion-presentan-primera-querella-de-particulares-por-crisis-en-los-bronces",
    "titulo": "Abogado y comerciantes de Concepción interponen la primera querella particular por la crisis de Los Bronces",
@@ -1460,20 +1475,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-22T16:30:29.542Z",
    "visto": "2026-12-22T16:30:29.542Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/entregaron-400-cenas-de-navidad-a-personas-vulnerables-en-concepcion/",
-   "titulo": "Entregaron 400 cenas de Navidad a personas vulnerables en Concepción",
-   "resumen": "El Ejército de Salvación, en conjunto con la Seremi de […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-15.34.20-1-768x418.jpeg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-22T16:12:37.000Z",
-   "visto": "2026-12-22T16:20:23.277Z",
    "cats": [
     "regional"
    ],
