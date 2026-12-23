@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T23:00:29.722Z",
+ "generado": "2026-12-23T23:40:35.691Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 59,
+    "enlaces": 160,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 10,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/previo-al-traspaso-educativo-director-s-destaca-avances-del-slep-los-copihues.html",
+   "titulo": "Previo al traspaso educativo: director (s) destaca avances del SLEP Los Copihues",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/IMG_5149-e1798069001677.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T23:40:35.691Z",
+   "visto": "2026-12-23T23:40:35.691Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/23/paola-basaure-mujeres-en-energia.html",
    "titulo": "Mujeres en energía: Paola Basaure y su experiencia como ejecutiva de primera línea",
@@ -1457,20 +1471,6 @@
    "titulo": "Pesca industrial del Biobío: los desafíos ambientales y productivos que marcarán 2027",
    "resumen": "Los efectos del fenómeno de El Niño sobre la disponibilidad de recursos pesqueros y las crecientes exigencias de los mercados internacionales han llevado al gremio a reforzar su estrategia de sostenibilidad, aunque todavía no se han informado metas concretas…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/barquitos-e1797956371445.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-22T16:30:29.542Z",
-   "visto": "2026-12-22T16:30:29.542Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/22/segunda-division-motorizada-del-ejercito-instala-su-cuartel-general-en-concepcion",
-   "titulo": "Segunda División Motorizada del Ejército instala su cuartel general en Concepción",
-   "resumen": "La Segunda División Motorizada del Ejército de Chile trasladó su cuartel general desde Santiago a Concepción, estableciendo sus dependencias en el Regimiento Chacabuco. La medida busca fortalecer la coordinación con las autoridades regionales y acercar el…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-22-at-12.09.17.jpeg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-22T16:30:29.542Z",
