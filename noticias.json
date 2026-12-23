@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T13:50:26.749Z",
+ "generado": "2026-12-23T14:00:45.945Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
-    "leidas": 1,
+    "enlaces": 57,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 64,
+    "enlaces": 156,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 34,
+    "enlaces": 33,
     "leidas": 4,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/biobio-incorpora-alertas-por-altas-temperaturas-en-el-cogri-y-proyecta-mayor-riesgo-de-incendios-tras-navidad",
+   "titulo": "Biobío incorpora alertas por altas temperaturas en el COGRI y proyecta mayor riesgo de incendios tras Navidad",
+   "resumen": "El Comité de Gestión del Riesgo de Desastres (COGRI) regional del Biobío aprobó un anexo que incorpora las amenazas por altas temperaturas dentro de su esquema de monitoreo, lo que habilitará la emisión de alertas específicas asociadas a este fenómeno. El…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/a_uno_952154-e1531514393871-scaled.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T14:00:45.945Z",
+   "visto": "2026-12-23T14:00:45.945Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/los-bronces-abogado-penquista-querella-anglo-american.html",
    "titulo": "Los Bronces: estudio jurídico penquista interpone querella criminal contra Anglo American Sur",
@@ -1074,12 +1088,12 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/apertura-parcial-viaducto-chacabuco-concepcion.html",
-   "titulo": "Abren de forma parcial el viaducto Chacabuco en Concepción",
+   "url": "https://www.tvu.cl/prensa/2026/12/22/tras-16-anos-de-espera-abren-de-forma-parcial-el-transito-vehicular-por-el-viaducto-chacabuco-en-concepcion.html",
+   "titulo": "Tras 16 años de espera, abren de forma parcial el tránsito vehicular por el viaducto Chacabuco en Concepción",
    "resumen": "Tras 16 años de espera, se habilitó parcialmente el viaducto Chacabuco entre Concepción y San Pedro de la Paz. Revisa el balance de su apertura.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/apertura-parcial-viaducto-chacabuco-concepcion-captura-de-pantalla-tvu-e1797947640804.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
+   "imagen": "https://assets.tvu.cl/2026/12/apertura-parcial-viaducto-chacabuco-concepcion-captura-de-pantalla-tvu-e1797947665994.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
    "fecha": "2026-12-22T14:00:34.381Z",
    "visto": "2026-12-22T14:00:34.381Z",
    "cats": [
@@ -1088,12 +1102,12 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/22/tras-16-anos-de-espera-abren-de-forma-parcial-el-transito-vehicular-por-el-viaducto-chacabuco-en-concepcion.html",
-   "titulo": "Tras 16 años de espera, abren de forma parcial el tránsito vehicular por el viaducto Chacabuco en Concepción",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/apertura-parcial-viaducto-chacabuco-concepcion.html",
+   "titulo": "Abren de forma parcial el viaducto Chacabuco en Concepción",
    "resumen": "Tras 16 años de espera, se habilitó parcialmente el viaducto Chacabuco entre Concepción y San Pedro de la Paz. Revisa el balance de su apertura.",
-   "imagen": "https://assets.tvu.cl/2026/12/apertura-parcial-viaducto-chacabuco-concepcion-captura-de-pantalla-tvu-e1797947665994.jpeg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/apertura-parcial-viaducto-chacabuco-concepcion-captura-de-pantalla-tvu-e1797947640804.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-22T14:00:34.381Z",
    "visto": "2026-12-22T14:00:34.381Z",
    "cats": [
@@ -1424,20 +1438,6 @@
    "visto": "2026-12-22T08:40:28.191Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/rio-biobio-historial-contaminacion-derrames-descargas.html",
-   "titulo": "Derrames industriales y aguas servidas: los episodios de contaminación que ha enfrentado el río Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2025/10/vertedero-en-Chiguayante-fotos-caro.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-22T08:40:28.191Z",
-   "visto": "2026-12-22T08:40:28.191Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -2269,36 +2269,6 @@
    "fuenteId": "radioudec",
    "fecha": "2026-12-18T14:36:49.000Z",
    "visto": "2026-12-18T14:40:26.679Z",
-   "cats": [
-    "regional",
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/18/calle-salas-cortada-municipio-de-concepcion-inicia-mitigacion-de-veredas-entre-rozas-y-heras",
-   "titulo": "Calle Salas cortada: municipio de Concepción inicia mitigación de veredas entre Rozas y Heras",
-   "resumen": "La Municipalidad de Concepción puso en marcha trabajos de mitigación en las veredas de calle Salas, en el tramo comprendido entre Rozas y Heras, con el objetivo de devolver transitabilidad a un sector del casco antiguo que acumulaba cerca de un año, o incluso…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-18-at-10.13.40-1-e1797602162707.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-18T14:00:36.572Z",
-   "visto": "2026-12-18T14:00:36.572Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/18/conoce-la-cartelera-navidena-y-de-verano-del-teatro-biobio",
-   "titulo": "Conoce la cartelera navideña y de verano del Teatro Biobío",
-   "resumen": "Una variada programación para cerrar el año y dar la bienvenida al verano prepara el Teatro Biobío, con espectáculos familiares como los ballets La Cenicienta y El Cascanueces, además de una nueva versión del Conce a Mil y el Congreso Futuro. La cartelera…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/CarteleraTBB-La-Cenicienta-en-Concepcion-%F0%9F%A9%B0El-Ballet-de-la-Corporacion-Cultural-Municipal-de-L.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-18T14:00:36.572Z",
-   "visto": "2026-12-18T14:00:36.572Z",
    "cats": [
     "regional",
     "cultura"
