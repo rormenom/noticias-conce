@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T21:50:22.478Z",
+ "generado": "2026-12-23T22:00:32.598Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 10,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/abogado-y-feriantes-de-concepcion-presentan-primera-querella-de-particulares-por-crisis-en-los-bronces",
+   "titulo": "Abogado y comerciantes de Concepción interponen la primera querella particular por la crisis de Los Bronces",
+   "resumen": "El abogado Remberto Valdés presentó la primera querella particular contra Anglo American, acusando a la minera de contaminar gravemente el río Mapocho y de entregar información falsa a la Superintendencia del Medio Ambiente. La acción judicial se suma a la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/abogado-demanda-particulares-emergencia-los-bronces.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T22:00:32.598Z",
+   "visto": "2026-12-23T22:00:32.598Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/punto-de-droga-cesfam-escuela-lota.html",
    "titulo": "Comercializaban en CESFAM y escuela de Lota: incautan punto de droga con más de 2.500 dosis",
@@ -1460,20 +1474,6 @@
    "fuenteId": "radioudec",
    "fecha": "2026-12-22T16:12:37.000Z",
    "visto": "2026-12-22T16:20:23.277Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/22/isla-mocha-lleva-dos-semanas-sin-conectividad-aerea-tras-fin-de-contrato-con-empresa-encargada",
-   "titulo": "Isla Mocha lleva dos semanas sin conectividad aérea tras fin de contrato con empresa encargada",
-   "resumen": "Los habitantes de Isla Mocha, en la provincia de Arauco, se encuentran sin conectividad aérea hace aproximadamente dos semanas, luego de que finalizara el contrato con la empresa encargada de operar el servicio subsidiado por el Ministerio de Transportes…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/isla-mocha-1.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-22T16:10:23.011Z",
-   "visto": "2026-12-22T16:10:23.011Z",
    "cats": [
     "regional"
    ],
