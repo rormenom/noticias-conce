@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T15:10:42.976Z",
+ "generado": "2026-12-23T15:20:25.617Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 56,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 64,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 6,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/deportes/futbol-internacional/notas-futbol-internacional/2026/12/23/independiente-debe-millones-por-traspasos-a-huachipato-club-chileno-es-mayor-acreedor-de-argentinos.shtml",
+   "titulo": "Independiente debe millones por traspasos a Huachipato: club chileno es mayor acreedor de argentinos",
+   "resumen": "El club argentino Independiente de Avellaneda publicó su auditoría de este año, en la que Huachipato figura...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7064191-maximiliano-gutierrez-en-huachipato-e-independiente.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-23T15:18:27.000Z",
+   "visto": "2026-12-23T15:20:25.617Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.radioudec.cl/penco-aprueba-eximir-del-pago-de-derechos-de-aseo-a-conjuntos-habitacionales-afectados-por-los-incendios-forestales/",
+   "titulo": "Penco aprueba eximir del pago de derechos de aseo a conjuntos habitacionales afectados por los incendios forestales",
+   "resumen": "Un importante apoyo para las familias afectadas por los incendios […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/FOTO_02-3-768x451.jpeg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-23T15:13:56.000Z",
+   "visto": "2026-12-23T15:20:25.617Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/23/detienen-en-lota-a-joven-que-apunalo-a-su-padre-por-no-darle-dinero-lo-pillaron-robando-en-su-casa",
    "titulo": "Joven es detenido en Lota tras apuñalar a su padre y ser sorprendido robando en su vivienda",
@@ -449,10 +477,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/rio-biobio-monitoreo-calidad-agua-contaminacion-mapocho.html",
-   "titulo": "Caso “Los Bronces” reabre debate por fiscalización y prevención de contaminación en el Río Biobío",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/abastecimiento-agricola-biobio.html",
+   "titulo": "Un 35% de las hortalizas consumidas en el Biobío proviene de la Región Metropolitana",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-rio-bio-bio-foto-carolina-e1797971647727.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-Feria-de-verduras-foto-carolina.jpg.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-23T08:40:28.765Z",
@@ -463,10 +491,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/abastecimiento-agricola-biobio.html",
-   "titulo": "Un 35% de las hortalizas consumidas en el Biobío proviene de la Región Metropolitana",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/rio-biobio-monitoreo-calidad-agua-contaminacion-mapocho.html",
+   "titulo": "Caso “Los Bronces” reabre debate por fiscalización y prevención de contaminación en el Río Biobío",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-Feria-de-verduras-foto-carolina.jpg.jpeg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-rio-bio-bio-foto-carolina-e1797971647727.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-23T08:40:28.765Z",
@@ -1370,20 +1398,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/22/nacimiento-vivo-advierte-que-15-modulos-mineros-destruirian-mas-de-100-emprendimientos-agricolas",
-   "titulo": "Nacimiento Vivo advierte que 15 módulos mineros destruirían más de 100 emprendimientos agrícolas",
-   "resumen": "El movimiento ciudadano Nacimiento Vivo continúa con acciones de rechazo a los proyectos mineros que impulsa el Estado en la comuna de Nacimiento. Su presidente, Daniel Poblete, aseguró que a las actividades se han sumado más dirigentes y juntas vecinales, y…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/05/sea-recomienda-aprobar-proyecto-de-tierras-raras-de-la-minera-aclara-en-penco.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-22T10:30:33.558Z",
-   "visto": "2026-12-22T10:30:33.558Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/22/vial-se-juega-todo-con-el-voto-de-los-presidentes-de-tercera-b.html",
    "titulo": "Vial se juega todo con el voto de los presidentes de Tercera B",
    "resumen": "",
@@ -2241,21 +2255,6 @@
    "cats": [
     "politica",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/18/expofosis-biobio-navidad-2026-gran-feria-del-emprendimiento-regional-estara-este-22-y-23-de-diciembre-en-concepcion",
-   "titulo": "ExpoFOSIS Biobío, Navidad 2026: Gran feria del emprendimiento regional estará este 22 y 23 de diciembre en Concepción",
-   "resumen": "El próximo 22 y 23 de diciembre se realizará la ExpoFOSIS Biobío 2026 en Plaza Tribunales de Concepción, entre las 9:00 y las 21:00 horas.",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/restore-Esta-manana-visitamos-los-estudios-de-@canal9biobiotv-para-participar-en-el-@matinalnuestracasa-.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-18T15:20:27.110Z",
-   "visto": "2026-12-18T15:20:27.110Z",
-   "cats": [
-    "regional",
-    "tecnologia"
    ],
    "local": true
   }
