@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T11:00:33.368Z",
+ "generado": "2026-12-23T11:30:32.427Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 60,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 20,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 60,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/volcamiento-deja-un-herido-en-chiguayante-un-conductor-detenido-por-presunto-estado-de-ebriedad",
+   "titulo": "Colisión provoca volcamiento y deja un herido en Chiguayante: conductor detenido por presunto estado de ebriedad",
+   "resumen": "El accidente, ocurrido cerca de las 7:00 de la mañana, mantiene restringida la pista derecha en dirección a Chiguayante y se encuentra generando una importante congestión vehicular en el sector. Un violento accidente de tránsito se registró cerca de las 7:00…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-23-at-08.13.16-e1798024709792.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T11:30:32.427Z",
+   "visto": "2026-12-23T11:30:32.427Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/conductores-de-transportes-tome-inician-paro-por-condiciones-laborales-y-efectos-por-pago-electronico.shtml",
+   "titulo": "Conductores de Transportes Tomé inician paro por condiciones laborales y efectos por pago electrónico",
+   "resumen": "El sindicato interempresa de trabajadores de Transportes Tomé inició un paro este miércoles, tras la salida de la primera máquina,...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7063819-contexto-archivo-bbcl.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-23T11:27:32.000Z",
+   "visto": "2026-12-23T11:30:32.427Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/23/ultima-jornada-para-postular-al-subsidio-electrico-y-rebajar-la-cuenta-de-luz-del-primer-semestre",
    "titulo": "Última jornada para postular al subsidio eléctrico y rebajar la cuenta de luz del primer semestre",
@@ -1423,34 +1451,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-21T22:00:40.433Z",
    "visto": "2026-12-21T22:00:40.433Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/21/bancoestado-fogape-licitacion-financiamiento-pymes.html",
-   "titulo": "FOGAPE destina cerca de $416 mil millones para apoyar el financiamiento de las mipymes",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/10/pag-11-pensionado-trabajando-comercio-negocio-de-barrio-foto-raphael.jpg-e1792156609337.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T21:10:24.951Z",
-   "visto": "2026-12-21T21:10:24.951Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/21/viaducto-chacabuco-este-martes-se-habilitara-conexion-directa-entre-el-puente-bicentenario-y-el-centro-de-concepcion",
-   "titulo": "Viaducto Chacabuco: mañana se habilitará conexión entre Puente Bicentenario y el centro de Concepción",
-   "resumen": "La infraestructura de 540 metros de extensión permitirá mejorar la conectividad entre San Pedro de la Paz y Concepción. También se habilitará el enlace hacia Avenida Costanera. Tras finalizar los trabajos de construcción del viaducto Chacabuco, este martes 22…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/BBCL-RBB-Concepcion_202612211243_f192a1-e1797886423134.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-21T21:00:30.732Z",
-   "visto": "2026-12-21T21:00:30.732Z",
    "cats": [
     "regional"
    ],
