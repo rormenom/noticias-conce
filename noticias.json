@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T19:10:25.981Z",
+ "generado": "2026-12-23T19:20:24.055Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
+    "enlaces": 57,
     "leidas": 1,
     "errores": 0,
     "robots": 0
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 160,
-    "leidas": 61,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 8,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/penco-exencion-aseo-domiciliario-incendios-2026.html",
+   "titulo": "Penco aprueba eximir del pago de derechos de aseo a conjuntos habitacionales afectados por los incendios forestales",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/FOTO_02-6.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T19:20:24.055Z",
+   "visto": "2026-12-23T19:20:24.055Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/apoderados-de-escuela-vipla-de-lirquen-exigen-respuestas-por-retraso-en-su-reconstruccion",
+   "titulo": "Apoderados de Escuela Vipla de Lirquén exigen respuestas por retraso en instalación de aulas modulares",
+   "resumen": "A casi un año del incendio que destruyó la Escuela Vipla F-584 de Lirquén, la comunidad educativa continúa enfrentando incertidumbre ante la falta de avances en la instalación de una infraestructura modular. Durante la mañana de este miércoles 23 de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-23-at-12.37.38-PM-scaled-e1798053218725.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T19:20:24.055Z",
+   "visto": "2026-12-23T19:20:24.055Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/cogrid-biobio-plan-emergencia-calor-extremo.html",
    "titulo": "COGRID Regional aprueba Plan de Emergencia por Calor Extremo para fortalecer la preparación ante altas temperaturas en el Biobío",
@@ -1406,34 +1434,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-22T15:00:00.000Z",
    "visto": "2026-12-23T17:10:24.837Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/22/tras-16-anos-de-espera-abren-de-forma-parcial-el-transito-vehicular-por-el-viaducto-chacabuco-en-concepcion.html",
-   "titulo": "Tras 16 años de espera, abren de forma parcial el tránsito vehicular por el viaducto Chacabuco en Concepción",
-   "resumen": "Tras 16 años de espera, se habilitó parcialmente el viaducto Chacabuco entre Concepción y San Pedro de la Paz. Revisa el balance de su apertura.",
-   "imagen": "https://assets.tvu.cl/2026/12/apertura-parcial-viaducto-chacabuco-concepcion-captura-de-pantalla-tvu-e1797947665994.jpeg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-22T15:00:00.000Z",
-   "visto": "2026-12-23T18:50:27.116Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/22/convenios-polizzi-cuestiona-4-anos-que-cumpliran-investigaciones-sin-que-haya-preparacion-de-juicio.shtml",
-   "titulo": "Convenios: Polizzi cuestiona 4 años que cumplirán investigaciones sin que haya preparación de juicio",
-   "resumen": "La principal imputada en el caso Convenios, Camila Polizzi, cuestionó los cuatro años que cumplirán las investigaciones de las...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7062508-camila-polizzi.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-22T14:54:25.000Z",
-   "visto": "2026-12-22T15:00:36.079Z",
    "cats": [
     "regional"
    ],
