@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T14:50:25.628Z",
+ "generado": "2026-12-23T15:00:35.529Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 66,
+    "leidas": 67,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 4,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/detienen-en-lota-a-joven-que-apunalo-a-su-padre-por-no-darle-dinero-lo-pillaron-robando-en-su-casa.shtml",
+   "titulo": "Detienen en Lota a joven que apuñaló a su padre por no darle dinero: lo pillaron robando en su casa",
+   "resumen": "Un hombre de 25 años, denunciado por apuñalar a su padre, un adulto mayor de 60 años, y dejarlo con...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7064209-detenido-contexto-1-1.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-23T14:58:00.000Z",
+   "visto": "2026-12-23T15:00:35.529Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.radioudec.cl/chiguayante-alcanza-el-100-de-iluminacion-led-en-su-alumbrado-publico/",
    "titulo": "Chiguayante alcanza el 100% de iluminación LED en su alumbrado público",
@@ -1383,20 +1397,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/22/condenan-a-libertad-asistida-a-tres-jovenes-por-el-crimen-del-estudiante-jeremy-venegas-en-lota",
-   "titulo": "Condenan a libertad asistida a tres jóvenes por el crimen del estudiante Jeremy Venegas en Lota",
-   "resumen": "El Tribunal de Juicio Oral en lo Penal de Concepción condenó a tres jóvenes a penas de cuatro y cinco años de libertad asistida por la muerte de Jeremy Venegas Ortega, estudiante de 17 años que fue apuñalado en abril de 2024 en Lota. Así lo informó Bío Bío, y…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/jeremy-venegas-juicio-nulidad.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-22T09:40:24.907Z",
-   "visto": "2026-12-22T09:40:24.907Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/22/festival-rec-tendra-nueva-productora-hasta-2029-consejeros-regionales-dudan-de-su-experiencia",
    "titulo": "Festival REC tendrá nueva productora hasta 2029: consejeros regionales dudan de su experiencia",
    "resumen": "La empresa POW Marketing quedó a cargo de producir el Festival REC durante tres ediciones, de 2027 a 2029. Fue la única compañía que se presentó a la licitación, y su oferta sacó 41,9 puntos sobre un total posible de 100, según informó Bío Bío. Esa nota…",
@@ -2255,21 +2255,6 @@
    "cats": [
     "regional",
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/18/festival-rec-ya-tiene-productora-hasta-2029-unica-empresa-que-presento-oferta-se-adjudica-el-evento",
-   "titulo": "La única oferente se adjudica la producción del Festival REC hasta 2029",
-   "resumen": "Pow Marketing obtuvo la adjudicación para producir las próximas tres versiones del festival Rock en Conce (REC), previstas para 2027, 2028 y 2029, luego de que Desarrolla Biobío aprobara su propuesta. La productora fue la única participante que presentó una…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/ahora-c9.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-18T15:00:00.000Z",
-   "visto": "2026-12-19T00:40:27.329Z",
-   "cats": [
-    "regional",
-    "cultura"
    ],
    "local": true
   }
