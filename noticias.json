@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T21:30:28.890Z",
+ "generado": "2026-12-23T21:50:22.478Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 60,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 9,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/punto-de-droga-cesfam-escuela-lota.html",
+   "titulo": "Comercializaban en CESFAM y escuela de Lota: incautan punto de droga con más de 2.500 dosis",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Captura-de-pantalla-2026-12-23-183950.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T21:50:22.478Z",
+   "visto": "2026-12-23T21:50:22.478Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/abogado-y-feriantes-de-concepcion-presentan-primera-querella-de-particulares-por-crisis-en-los-bronces.shtml",
    "titulo": "Abogado y feriantes de Concepción presentan primera querella de particulares por crisis en Los Bronces",
@@ -110,20 +124,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/23/lionel-altamirano-se-despide-con-duro-mensaje-a-sus-criticos.html",
-   "titulo": "Lionel Altamirano se despide con duro mensaje a sus críticos",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2025/10/lionel-altamirano-copa-chile.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T20:30:40.079Z",
-   "visto": "2026-12-23T20:30:40.079Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/ciclovia-plaza-peru-concepcion-desconexion-paicavi.html",
    "titulo": "Ciclovía de Plaza Perú: acusan desconexión hacia Paicaví",
    "resumen": "Ciclistas acusan falta de continuidad y cruces peligrosos en la reapertura de Plaza Perú en Concepción. Revisa qué respondió el municipio al respecto.",
@@ -148,6 +148,20 @@
    "visto": "2026-12-23T20:30:40.079Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/23/lionel-altamirano-se-despide-con-duro-mensaje-a-sus-criticos.html",
+   "titulo": "Lionel Altamirano se despide con duro mensaje a sus críticos",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2025/10/lionel-altamirano-copa-chile.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T20:30:40.079Z",
+   "visto": "2026-12-23T20:30:40.079Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -970,20 +984,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/multicancha-san-rosendo.html",
-   "titulo": "Aprueban $163 millones para construir primera multicancha en sector rural de San Rosendo",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-21-at-11.18.08-AM.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T08:40:28.765Z",
-   "visto": "2026-12-23T08:40:28.765Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/23/banda-penquista-fantompass-estrenara-en-navidad-dos-versiones-de-estudio-de-gates-of-glory.html",
    "titulo": "Banda penquista Fantompass estrenará en Navidad dos versiones de estudio de “Gates of Glory”",
    "resumen": "",
@@ -1022,6 +1022,20 @@
    "visto": "2026-12-23T08:40:28.765Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/multicancha-san-rosendo.html",
+   "titulo": "Aprueban $163 millones para construir primera multicancha en sector rural de San Rosendo",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-21-at-11.18.08-AM.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T08:40:28.765Z",
+   "visto": "2026-12-23T08:40:28.765Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1460,20 +1474,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-22T16:10:23.011Z",
    "visto": "2026-12-22T16:10:23.011Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/chile-vuelve-seguro-la-campana-de-senda-para-reforzar-la-seguridad-vial-durante-fin-de-ano/",
-   "titulo": "“Chile vuelve seguro”: La campaña de Senda para reforzar la seguridad vial durante fin de año",
-   "resumen": "El Programa Tolerancia Cero es una estrategia ejecutada por el […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2025/09/alcotest-768x432.jpg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-22T15:52:49.000Z",
-   "visto": "2026-12-22T16:00:37.407Z",
    "cats": [
     "regional"
    ],
