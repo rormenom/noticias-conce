@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T18:40:22.434Z",
+ "generado": "2026-12-23T18:50:27.116Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 157,
-    "leidas": 63,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
@@ -1370,6 +1370,20 @@
    "local": true
   },
   {
+   "url": "https://www.tvu.cl/prensa/2026/12/22/tras-16-anos-de-espera-abren-de-forma-parcial-el-transito-vehicular-por-el-viaducto-chacabuco-en-concepcion.html",
+   "titulo": "Tras 16 años de espera, abren de forma parcial el tránsito vehicular por el viaducto Chacabuco en Concepción",
+   "resumen": "Tras 16 años de espera, se habilitó parcialmente el viaducto Chacabuco entre Concepción y San Pedro de la Paz. Revisa el balance de su apertura.",
+   "imagen": "https://assets.tvu.cl/2026/12/apertura-parcial-viaducto-chacabuco-concepcion-captura-de-pantalla-tvu-e1797947665994.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-22T15:00:00.000Z",
+   "visto": "2026-12-23T18:50:27.116Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/22/convenios-polizzi-cuestiona-4-anos-que-cumpliran-investigaciones-sin-que-haya-preparacion-de-juicio.shtml",
    "titulo": "Convenios: Polizzi cuestiona 4 años que cumplirán investigaciones sin que haya preparación de juicio",
    "resumen": "La principal imputada en el caso Convenios, Camila Polizzi, cuestionó los cuatro años que cumplirán las investigaciones de las...",
@@ -1424,20 +1438,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/22/investigan-posible-contaminacion-y-proliferacion-de-algas-en-laguna-trupan-de-tucapel",
-   "titulo": "Investigan posible contaminación y proliferación de algas en Laguna Trupán de Tucapel",
-   "resumen": "La Seremi de Medio Ambiente del Biobío coordinará acciones con organismos competentes para determinar las causas de la proliferación de algas y sus eventuales efectos sobre la flora y fauna del sector. Ante la preocupación por el estado de las aguas de Laguna…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/images-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-22T14:40:26.637Z",
-   "visto": "2026-12-22T14:40:26.637Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
