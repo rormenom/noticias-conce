@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T19:00:36.795Z",
+ "generado": "2026-12-23T19:10:25.981Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
+    "enlaces": 160,
     "leidas": 61,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 9,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/cogrid-biobio-plan-emergencia-calor-extremo.html",
+   "titulo": "COGRID Regional aprueba Plan de Emergencia por Calor Extremo para fortalecer la preparación ante altas temperaturas en el Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-23-at-10.25.44-AM.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T19:10:25.981Z",
+   "visto": "2026-12-23T19:10:25.981Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/23/cedula-de-identidad-con-vigencia-de-20-anos-para-adultos-mayores-quienes-pueden-acceder-al-beneficio",
    "titulo": "Cédula de identidad con vigencia de 20 años para adultos mayores: quiénes pueden acceder al beneficio",
@@ -1420,20 +1434,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-22T14:54:25.000Z",
    "visto": "2026-12-22T15:00:36.079Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/22/navidad-2026-a-que-hora-cierran-los-malls-del-gran-concepcion-el-24-de-diciembre",
-   "titulo": "Navidad 2026: ¿A qué hora cierran los malls del Gran Concepción el 24 de diciembre?",
-   "resumen": "Mall del Centro, Mallplaza Trébol y Mallplaza Biobío tendrán horarios especiales durante la víspera de Navidad, previo al feriado obligatorio e irrenunciable del viernes 25 de diciembre. A pocos días de Navidad, los centros comerciales del Gran Concepción se…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-11-at-11.50.11-1-e1797950814749.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-22T14:50:27.399Z",
-   "visto": "2026-12-22T14:50:27.399Z",
    "cats": [
     "regional"
    ],
