@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T00:50:24.124Z",
+ "generado": "2026-12-23T02:00:34.491Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
+    "enlaces": 157,
     "leidas": 62,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/22/nina-de-4-anos-muere-tras-ser-atropellada-junto-a-su-madre-por-microbus-en-talcahuano.shtml",
+   "titulo": "Niña de 4 años muere tras ser atropellada junto a su madre por microbús en Talcahuano",
+   "resumen": "Una niña de 4 años murió tras ser atropellada este martes junto a su madre por un microbús en...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7063627-ahora-288.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-23T01:53:32.000Z",
+   "visto": "2026-12-23T02:00:34.491Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/22/fernandez-vial-seguira-esperando-por-su-futuro-consejo-de-anfa-se-aplazo-por-falta-de-quorum",
    "titulo": "Fernández Vial deberá esperar: reunión del Consejo de ANFA se postergó por falta de quórum",
@@ -1450,20 +1464,6 @@
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-21T18:20:34.740Z",
-   "visto": "2026-12-21T18:20:34.740Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/21/fiscalia-formalizara-a-tres-extranjeros-y-un-chileno-por-el-homicidio-de-interno-de-carcel-penquista.shtml",
-   "titulo": "Fiscalía formalizará a tres extranjeros y un chileno por el homicidio de interno de cárcel penquista",
-   "resumen": "Cuatro reclusos del penal Bío Bío serán formalizados por el homicidio calificado de Cristian de la Jara, interno que...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7061429-penal-bio-bio.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-21T18:14:42.000Z",
    "visto": "2026-12-21T18:20:34.740Z",
    "cats": [
     "regional"
