@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T10:00:34.235Z",
+ "generado": "2026-12-23T10:20:25.046Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 60,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/fundacion-de-victimas-del-terrorismo-acusa-que-hablar-de-hechos-aislados-en-arauco-es-grave",
+   "titulo": "Fundación de víctimas del terrorismo acusa que hablar de “hechos aislados” en Arauco es grave",
+   "resumen": "Una fundación de víctimas del terrorismo de la macrozona sur advirtió que calificar como “hechos aislados” los últimos atentados en la provincia de Arauco es grave para quienes los sufren. Lo planteó en una reunión en la delegación presidencial, que la propia…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ataque-incendiario-mulchen.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T10:20:25.046Z",
+   "visto": "2026-12-23T10:20:25.046Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/hoy-inicia-muestreo-de-zancudos-en-3-comunas-del-bio-bio-buscan-descartar-presencia-de-aedes-aegypti.shtml",
    "titulo": "Hoy inicia muestreo de zancudos en 3 comunas del Bío Bío: buscan descartar presencia de Aedes aegypti",
@@ -1454,20 +1468,6 @@
    "visto": "2026-12-21T20:00:40.766Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/biobio-y-la-araucania-refuerzan-estrategia-macrozonal-de-seguridad-y-prevencion-de-incendios-forestales/",
-   "titulo": "Biobío y La Araucanía refuerzan estrategia macrozonal de seguridad y prevención de incendios forestales",
-   "resumen": "En la Región del Biobío se desarrolló la quinta sesión […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-3.41.20-PM-768x512.jpeg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-21T19:36:36.000Z",
-   "visto": "2026-12-21T19:40:25.688Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
