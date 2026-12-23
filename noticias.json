@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T12:00:34.098Z",
+ "generado": "2026-12-23T12:50:25.116Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 60,
+    "enlaces": 59,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 153,
-    "leidas": 61,
+    "enlaces": 156,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 9,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
@@ -2288,20 +2288,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/18/limache-manda-al-frente-a-milad-y-sale-al-paso-de-anfp-por-sumarse-a-denuncia-acusan-filtracion",
-   "titulo": "Limache cuestiona a Milad y responde a la ANFP tras sumarse a la denuncia por presunta filtración",
-   "resumen": "Mediante una carta suscrita por la familia Villegas, Deportes Limache respondió a la denuncia que podría llevarlo a la desafiliación, tras las acusaciones de dobles contratos y presentación de información falsa que Unión La Calera y UdeC, y más recientemente…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/deportes-limache-foto-de-contexto.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-18T12:50:27.042Z",
-   "visto": "2026-12-18T12:50:27.042Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
