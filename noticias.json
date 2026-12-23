@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T13:40:25.455Z",
+ "generado": "2026-12-23T13:50:26.749Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 20,
-    "leidas": 0,
+    "enlaces": 21,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 67,
+    "enlaces": 159,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,55 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/los-bronces-abogado-penquista-querella-anglo-american.html",
+   "titulo": "Los Bronces: estudio jurídico penquista interpone querella criminal contra Anglo American Sur",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-1-1.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T13:50:26.749Z",
+   "visto": "2026-12-23T13:50:26.749Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/23/remberto-valdes-querella-anglo-american.html",
+   "titulo": "Los Bronces: estudio jurídico penquista presenta querella criminal contra Anglo American Sur",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/Fotos-para-web-1.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-23T13:50:26.749Z",
+   "visto": "2026-12-23T13:50:26.749Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/camion-termina-volcado-tras-intento-de-emboscada-en-la-ruta-entre-canete-y-contulmo",
+   "titulo": "Camión vuelca tras presunto intento de emboscada en la vía que une Cañete y Contulmo",
+   "resumen": "Un transportista de carga que recorría la ruta P-60-R, entre Cañete y Contulmo, en la región del Bío Bío, fue víctima de un intento de emboscada y su camión terminó volcado a un costado del camino. El episodio tuvo lugar este miércoles, alrededor de las 4:20…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/cedida-22.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T13:50:26.749Z",
+   "visto": "2026-12-23T13:50:26.749Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/camion-termina-volcado-tras-intento-de-emboscada-en-la-ruta-entre-canete-y-contulmo.shtml",
    "titulo": "Camión termina volcado tras intento de emboscada en la ruta entre Cañete y Contulmo",
@@ -322,6 +364,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/rio-biobio-monitoreo-calidad-agua-contaminacion-mapocho.html",
+   "titulo": "Caso “Los Bronces” reabre debate por fiscalización y prevención de contaminación en el Río Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-rio-bio-bio-foto-carolina-e1797971647727.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T08:40:28.765Z",
+   "visto": "2026-12-23T08:40:28.765Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/picaduras-zancudos-urgencias-concepcion-dengue-biobio.html",
    "titulo": "Picaduras de zancudos representan hasta el 40% de las atenciones de urgencia en la atención primaria de Concepción",
    "resumen": "",
@@ -354,20 +410,6 @@
    "titulo": "Aprueban $163 millones para construir primera multicancha en sector rural de San Rosendo",
    "resumen": "",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-21-at-11.18.08-AM.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T08:40:28.765Z",
-   "visto": "2026-12-23T08:40:28.765Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/rio-biobio-monitoreo-calidad-agua-contaminacion-mapocho.html",
-   "titulo": "Caso “Los Bronces” reabre debate por fiscalización y prevención de contaminación en el Río Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-rio-bio-bio-foto-carolina-e1797971647727.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-23T08:40:28.765Z",
@@ -1394,48 +1436,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-22T08:40:28.191Z",
    "visto": "2026-12-22T08:40:28.191Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/seis-comunas-biobio-planes-gestion-riesgo-desastres.html",
-   "titulo": "Seis de 33 comunas del Biobío mantienen sin ingresar sus planes comunales de gestión de desastres",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/deslizamiento-de-tierra-e1797888035718.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-22T08:40:28.191Z",
-   "visto": "2026-12-22T08:40:28.191Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/22/reportan-tromba-marina-en-sectores-del-borde-costero-de-lota-y-tirua/",
-   "titulo": "Reportan tromba marina en sectores del borde costero de Lota y Tirúa",
-   "resumen": "No hubo lesionados, ni afectaciones a inmuebles. El fenómeno meteorológico fue observado frente a las costas de la provincia de Arauco, en medio de condiciones de inestabilidad atmosférica. SENAPRED llamó a la población a extremar las medidas de precaución.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/tirua-reportan-tromba-marina-frente-a-la-playa-la-puntilla-1920x1080-1-1536x864-1-768x432.jpg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-22T07:09:10.000Z",
-   "visto": "2026-12-22T11:20:24.785Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/22/carabineros-detuvo-a-sujeto-por-abigeato-y-maltrato-animal-tras-sorprenderlo-arrastrando-un-caballo-desde-un-vehiculo/",
-   "titulo": "Carabineros detuvo a sujeto por abigeato y maltrato animal tras sorprenderlo arrastrando un caballo desde un vehículo",
-   "resumen": "En Coihueco.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/carabineros-detuvo-a-sujeto-por-abigeato-y-maltrato-animal-696x522-1-300x225.jpeg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-22T07:07:08.000Z",
-   "visto": "2026-12-22T11:10:25.328Z",
    "cats": [
     "regional"
    ],
