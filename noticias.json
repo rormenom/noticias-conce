@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T15:00:35.529Z",
+ "generado": "2026-12-23T15:10:42.976Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 67,
+    "enlaces": 155,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,42 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 3,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/detienen-en-lota-a-joven-que-apunalo-a-su-padre-por-no-darle-dinero-lo-pillaron-robando-en-su-casa",
+   "titulo": "Joven es detenido en Lota tras apuñalar a su padre y ser sorprendido robando en su vivienda",
+   "resumen": "Un hombre de 25 años, acusado de apuñalar a su padre, de 60 años, y causarle lesiones graves, fue detenido por Carabineros en Lota tras ser sorprendido sustrayendo especies de la casa de la víctima, en el sector Fuerte Viejo. Una mujer de 32 años también fue…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/detenido-contexto-1-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T15:10:42.976Z",
+   "visto": "2026-12-23T15:10:42.976Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/corte-suprema-define-hoy-recursos-de-nulidad-del-caso-grollmus-seremi-de-justicia-de-biobio-llama-a-respetar-el-fallo",
+   "titulo": "Corte Suprema define hoy recursos de nulidad del caso Grollmus: seremi de Justicia de Biobío llama a respetar el fallo",
+   "resumen": "La Corte Suprema dará a conocer durante esta jornada, entre la mañana y pasado el mediodía, su resolución respecto de los recursos de nulidad presentados por parte de los condenados en el denominado caso Grollmus, el ataque armado al Molino ocurrido en 2022…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bbcl-56-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T15:10:42.976Z",
+   "visto": "2026-12-23T15:10:42.976Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/detienen-en-lota-a-joven-que-apunalo-a-su-padre-por-no-darle-dinero-lo-pillaron-robando-en-su-casa.shtml",
    "titulo": "Detienen en Lota a joven que apuñaló a su padre por no darle dinero: lo pillaron robando en su casa",
@@ -1355,20 +1384,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/22/quedamos-de-brazos-cruzados-dueno-de-juan-pescao-relata-momento-del-incendio-que-destruyo-su-local",
-   "titulo": "Propietario de Juan Pescao cuenta cómo vivió el incendio que arrasó su local: «Quedamos de brazos cruzados»",
-   "resumen": "Un incendio arrasó ayer con el tradicional local Juan Pescao, ubicado en Chiguayante, región del Bío Bío. En conversación con Radio Bío Bío, su propietario, Juan Sánchez, contó cómo la emergencia se desencadenó en pocos minutos y expresó su pesar por las…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/cedida-18.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-22T10:20:22.620Z",
-   "visto": "2026-12-22T10:20:22.620Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/22/vial-se-juega-todo-con-el-voto-de-los-presidentes-de-tercera-b.html",
    "titulo": "Vial se juega todo con el voto de los presidentes de Tercera B",
    "resumen": "",
@@ -1379,20 +1394,6 @@
    "visto": "2026-12-22T09:56:38.252Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/22/quedamos-de-brazos-cruzados-dueno-de-juan-pescao-relata-momento-del-incendio-que-destruyo-su-local.shtml",
-   "titulo": "\"Quedamos de brazos cruzados\": dueño de Juan Pescao relata momento del incendio que destruyó su local",
-   "resumen": "Ayer, un incendio destruyó por completo el tradicional local Juan Pescao, en Chiguayante, región...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7062119-cedida-18.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-22T09:49:04.000Z",
-   "visto": "2026-12-22T09:50:27.014Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
