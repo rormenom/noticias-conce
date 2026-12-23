@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T19:20:24.055Z",
+ "generado": "2026-12-23T19:30:34.545Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 56,
     "leidas": 1,
     "errores": 0,
     "robots": 0
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
+    "enlaces": 161,
     "leidas": 60,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,42 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 9,
-    "errores": 0,
-    "robots": 0
+    "leidas": 7,
+    "errores": 1,
+    "robots": 0,
+    "ultimoError": "fetch failed (https://www.canal9.cl/episodios/2026/12/23/tribunal-golpea-arcas-de-anfp-y-la-condena-a-pagar-casi-mil-milllones-de-pesos-a-deportes-santa-cruz)"
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/23/que-no-pare-su-proceso-nano-diaz-seguiria-en-la-casa-lila.html",
+   "titulo": "Que no pare su proceso: “Nano” Díaz seguiría en la casa lila",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/09/nano-diaz-colo-colo.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T19:30:34.545Z",
+   "visto": "2026-12-23T19:30:34.545Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/pdi-investiga-que-tino-de-rojo-el-estero-perpelen-de-tome.shtml",
+   "titulo": "PDI investiga qué tiñó de rojo el estero Perpelén de Tomé",
+   "resumen": "La Brigada Investigadora de Delitos Contra el Medio Ambiente (Bidema) de la PDI desarrolla las diligencias para...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7064742-estero-tome-tenido-rojo.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-23T19:29:15.000Z",
+   "visto": "2026-12-23T19:30:34.545Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/penco-exencion-aseo-domiciliario-incendios-2026.html",
    "titulo": "Penco aprueba eximir del pago de derechos de aseo a conjuntos habitacionales afectados por los incendios forestales",
@@ -1420,20 +1449,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-22T15:00:36.079Z",
    "visto": "2026-12-22T15:00:36.079Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/22/ley-40-horas-revision-schalper-flexibilidad-biobio.html",
-   "titulo": "Tensión laboral en el Biobío: anuncio de Diego Schalper reabre el debate por las 40 horas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-trabajadores-del-comercio-foto-isidoro.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-22T15:00:00.000Z",
-   "visto": "2026-12-23T17:10:24.837Z",
    "cats": [
     "regional"
    ],
