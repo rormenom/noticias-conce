@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T14:30:31.941Z",
+ "generado": "2026-12-23T14:40:22.482Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 66,
+    "enlaces": 158,
+    "leidas": 67,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 4,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -2271,21 +2271,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/parque-museo-pedro-del-rio-zanartu-impulsa-campana-ciudadana-para-promover-la-prevencion-de-incendios-forestales/",
-   "titulo": "Parque Museo Pedro del Río Zañartu impulsa campaña ciudadana para promover la prevención de incendios forestales",
-   "resumen": "Con un llamado a la comunidad a comprometerse con el […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/PARQUEEEEE-768x433.jpg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-18T14:36:49.000Z",
-   "visto": "2026-12-18T14:40:26.679Z",
-   "cats": [
-    "regional",
-    "cultura"
    ],
    "local": true
   }
