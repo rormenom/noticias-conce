@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T19:30:34.545Z",
+ "generado": "2026-12-23T19:40:28.652Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 161,
+    "enlaces": 160,
     "leidas": 60,
     "errores": 0,
     "robots": 0
@@ -74,10 +74,9 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
-    "errores": 1,
-    "robots": 0,
-    "ultimoError": "fetch failed (https://www.canal9.cl/episodios/2026/12/23/tribunal-golpea-arcas-de-anfp-y-la-condena-a-pagar-casi-mil-milllones-de-pesos-a-deportes-santa-cruz)"
+    "leidas": 8,
+    "errores": 0,
+    "robots": 0
    }
   }
  ],
@@ -2342,20 +2341,6 @@
    "visto": "2026-12-18T20:30:31.719Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/18/gobierno-y-camioneros-fortalecen-trabajo-conjunto-y-proyectan-nuevos-desafios-para-el-transporte-de-carga-en-2027/",
-   "titulo": "Gobierno y camioneros proyectan desafíos para el transporte de carga en 2027",
-   "resumen": "Con la participación del Ministro del Interior, Claudio Alvarado, y del Biministro de Obras Públicas y Transportes, Louis de Grange, se desarrolló en Los Ángeles la sexta versión de Chile sobre Ruedas, instancia en la que se abordaron los avances de los…",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/autoridades-camioneros-losnageles--768x512.jpeg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-18T19:37:00.000Z",
-   "visto": "2026-12-18T19:40:26.567Z",
-   "cats": [
-    "politica"
    ],
    "local": true
   }
