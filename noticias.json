@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T10:20:25.046Z",
+ "generado": "2026-12-23T10:30:33.653Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 20,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
+    "enlaces": 157,
     "leidas": 59,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 8,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/plaga-de-zancudos-en-el-gran-concepcion-que-hacer-en-casa-mientras-se-analizan-las-muestras",
+   "titulo": "Plaga de zancudos en el Gran Concepción: hoy comienza muestreo en 3 comunas",
+   "resumen": "La Seremi de Salud del Bío Bío comenzará este miércoles 23 de diciembre un estudio sobre los zancudos en Talcahuano, Concepción y Hualpén. Según informó a Bío Bío la autoridad sanitaria, la medida responde a las solicitudes de varios municipios por la gran…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/zancudos.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T10:30:33.653Z",
+   "visto": "2026-12-23T10:30:33.653Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/los-angeles-suma-mas-de-70-lideres-ambientales-y-reparte-composteras-para-reducir-la-basura-organica",
+   "titulo": "Los Ángeles suma más de 70 líderes ambientales y reparte composteras para reducir la basura orgánica",
+   "resumen": "Más de 70 personas fueron certificadas como nuevos líderes ambientales por la municipalidad de Los Ángeles, luego de un programa de formación que duró tres meses. La información fue difundida por el municipio, que impulsó la iniciativa a través de su…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/COMPOST.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T10:30:33.653Z",
+   "visto": "2026-12-23T10:30:33.653Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/23/fundacion-de-victimas-del-terrorismo-acusa-que-hablar-de-hechos-aislados-en-arauco-es-grave",
    "titulo": "Fundación de víctimas del terrorismo acusa que hablar de “hechos aislados” en Arauco es grave",
@@ -1444,20 +1472,6 @@
    "local": true
   },
   {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/21/habilitan-conexion-del-puente-patricio-aylwin-con-avenida-chacabuco-tras-anos-de-espera/",
-   "titulo": "Habilitan conexión del Puente Patricio Aylwin con Avenida Chacabuco tras años de espera",
-   "resumen": "La puesta en servicio del Viaducto Chacabuco permitirá completar la conexión del Puente Bicentenario con el centro penquista, mejorando las alternativas de desplazamiento entre Concepción y San Pedro de la Paz.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/puente-bicentenario-Concepcion_-768x464.jpg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-21T20:02:35.000Z",
-   "visto": "2026-12-22T01:10:27.794Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/21/lilas-sacan-pecho-promediaron-mas-de-9-mil-hinchas-por-partido.html",
    "titulo": "Lilas sacan pecho: promediaron más de 9 mil hinchas por partido",
    "resumen": "",
@@ -2345,21 +2359,6 @@
    "visto": "2026-12-18T10:50:33.410Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/18/alcaldes-cordilleranos-de-bio-bio-celebran-el-nombramiento-de-francisco-lagos-como-delegado",
-   "titulo": "Alcaldes cordilleranos de Bío Bío celebran el nombramiento de Francisco Lagos como delegado",
-   "resumen": "Los municipios cordilleranos de la provincia de Bío Bío, agrupados en la Asociación de Municipios Cordilleranos (Amcordi), recibieron con buenos ojos el nombramiento de Francisco Lagos como delegado presidencial provincial titular. La Moneda informó mediante…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-18-a-las-7.26.29%E2%80%AFa.-m.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-18T10:30:30.357Z",
-   "visto": "2026-12-18T10:30:30.357Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
