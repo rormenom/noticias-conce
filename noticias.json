@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T14:40:22.482Z",
+ "generado": "2026-12-23T14:50:25.628Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 67,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.radioudec.cl/chiguayante-alcanza-el-100-de-iluminacion-led-en-su-alumbrado-publico/",
+   "titulo": "Chiguayante alcanza el 100% de iluminación LED en su alumbrado público",
+   "resumen": "Un importante avance en materia de seguridad y recuperación de […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/Luminarias-chgte-768x432.jpeg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-23T14:50:34.000Z",
+   "visto": "2026-12-23T14:50:25.628Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/tras-habilitacion-de-viaducto-chacabuco-prohiben-tradicional-viraje-en-costanera-con-esmeralda",
+   "titulo": "Tras habilitación de viaducto Chacabuco: prohíben tradicional viraje en Costanera con Esmeralda",
+   "resumen": "Con la habilitación del viaducto Chacabuco, obra que conecta el Puente Bicentenario con Avenida Chacabuco en Concepción, entraron en vigencia modificaciones viales en el sector, siendo el cambio principal el registrado en la intersección de Avenida Costanera…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-22-at-09.58.30-scaled-e1798037286825.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T14:50:25.628Z",
+   "visto": "2026-12-23T14:50:25.628Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/23/fiscalizan-buses-en-el-biobio-para-reforzar-la-seguridad-de-los-viajes-de-fin-de-ano",
    "titulo": "Fiscalizan buses en el Terminal Collao de Concepción en vísperas de Navidad",
@@ -832,10 +860,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/22/y-si-jesus-hubiera-nacido-en-concepcion-grupo-nehuentue-presenta-hoy-en-san-pedro-de-la-paz-el-nacimiento-campesino-de-jesus",
-   "titulo": "¿Y si Jesús hubiera nacido en Concepción?: Grupo Nehuentué presenta hoy en San Pedro de la Paz el \"Nacimiento Campesino de Jesús\"",
-   "resumen": "La jornada de ayer lunes 21 de diciembre, presentaron la obra en el frontis de la Catedral penquista.",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/FOTOS-10.jpg",
+   "url": "https://www.canal9.cl/episodios/2026/12/22/cuenta-de-luz-2027-en-chile-cuanto-subiran-o-bajaran-las-tarifas-electricas",
+   "titulo": "Cuenta de luz 2027 en el Biobío: proyectan una baja del 3,3% en Concepción",
+   "resumen": "La cuenta de luz registraría una disminución durante el primer semestre de 2027 en Concepción, tras la publicación del informe técnico definitivo de cargos por transmisión de la Comisión Nacional de Energía (CNE), dado a conocer este lunes 21 de diciembre. De…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bajara-la-luz.webp",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-22T16:50:28.855Z",
@@ -846,10 +874,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/22/cuenta-de-luz-2027-en-chile-cuanto-subiran-o-bajaran-las-tarifas-electricas",
-   "titulo": "Cuenta de luz 2027 en el Biobío: proyectan una baja del 3,3% en Concepción",
-   "resumen": "La cuenta de luz registraría una disminución durante el primer semestre de 2027 en Concepción, tras la publicación del informe técnico definitivo de cargos por transmisión de la Comisión Nacional de Energía (CNE), dado a conocer este lunes 21 de diciembre. De…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bajara-la-luz.webp",
+   "url": "https://www.canal9.cl/episodios/2026/12/22/y-si-jesus-hubiera-nacido-en-concepcion-grupo-nehuentue-presenta-hoy-en-san-pedro-de-la-paz-el-nacimiento-campesino-de-jesus",
+   "titulo": "¿Y si Jesús hubiera nacido en Concepción?: Grupo Nehuentué presenta hoy en San Pedro de la Paz el \"Nacimiento Campesino de Jesús\"",
+   "resumen": "La jornada de ayer lunes 21 de diciembre, presentaron la obra en el frontis de la Catedral penquista.",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/FOTOS-10.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-22T16:50:28.855Z",
@@ -1381,20 +1409,6 @@
     "regional",
     "cultura",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/22/caso-convenios-cumplira-cuatro-anos-sin-juicio-oral-y-polizzi-acusa-demoras-del-sistema-judicial",
-   "titulo": "Caso Convenios cumplirá cuatro años sin juicio oral y Polizzi acusa demoras del sistema judicial",
-   "resumen": "El caso Convenios cumplirá cuatro años de investigación sin haber llegado siquiera a la preparación del juicio oral, la etapa previa en que se definen las pruebas que se presentarán ante el tribunal. Así lo reporta Bío Bío, que recogió el cuestionamiento de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/01/caso-convenios-reprograman-preparacion-de-juicio-oral-de-camila-polizzi-tras-cambio-en-su-defensa.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-22T09:20:26.348Z",
-   "visto": "2026-12-22T09:20:26.348Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -2256,21 +2270,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/18/ife-para-cesantes-pdg-insta-al-gobierno-a-entregar-ayuda-economica-urgente-a-familias-sin-empleo",
-   "titulo": "IFE para cesantes: PDG insta al Gobierno a entregar ayuda económica urgente a familias sin empleo",
-   "resumen": "Desde la bancada del Partido de la Gente solicitaron al Ejecutivo presentar alternativas concretas para enfrentar el desempleo y acelerar la implementación de sus planes de generación de empleo. En medio del debate por la implementación de un Ingreso Familiar…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Diseno-sin-titulo-6.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-18T14:50:28.787Z",
-   "visto": "2026-12-18T14:50:28.787Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
