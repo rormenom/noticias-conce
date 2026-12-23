@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T11:30:32.427Z",
+ "generado": "2026-12-23T11:40:28.825Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 60,
-    "leidas": 1,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 61,
+    "enlaces": 155,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/docentes-slep-andalien-costa-manifestacion-ruta-160-dotacion.html",
+   "titulo": "Docentes del SLEP Andalién Costa protestan en la Ruta 160",
+   "resumen": "Profesores se manifiestan desde las 07:00 horas en la Ruta 160 por el ajuste de dotación en el SLEP Andalién Costa, que según el gremio afecta cerca de 350 casos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/docentes-slep-andalien-costa-manifestacion-ruta-160-dotacion-2-e1798025419595.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T11:40:28.825Z",
+   "visto": "2026-12-23T11:40:28.825Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/23/volcamiento-deja-un-herido-en-chiguayante-un-conductor-detenido-por-presunto-estado-de-ebriedad",
    "titulo": "Colisión provoca volcamiento y deja un herido en Chiguayante: conductor detenido por presunto estado de ebriedad",
@@ -266,20 +280,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/23/seminario-espacio-y-defensa-conecto-la-investigacion-universitaria-con-los-desafios-estrategicos-del-pais.html",
-   "titulo": "Seminario «Espacio y Defensa» conectó la investigación universitaria con los desafíos estratégicos del país",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Captura-de-Pantalla-2026-12-22-a-las-20.56.34.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T08:40:28.765Z",
-   "visto": "2026-12-23T08:40:28.765Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/23/banda-penquista-fantompass-estrenara-en-navidad-dos-versiones-de-estudio-de-gates-of-glory.html",
    "titulo": "Banda penquista Fantompass estrenará en Navidad dos versiones de estudio de “Gates of Glory”",
    "resumen": "",
@@ -332,6 +332,20 @@
    "visto": "2026-12-23T08:40:28.765Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/23/seminario-espacio-y-defensa-conecto-la-investigacion-universitaria-con-los-desafios-estrategicos-del-pais.html",
+   "titulo": "Seminario «Espacio y Defensa» conectó la investigación universitaria con los desafíos estratégicos del país",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Captura-de-Pantalla-2026-12-22-a-las-20.56.34.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T08:40:28.765Z",
+   "visto": "2026-12-23T08:40:28.765Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
@@ -1437,20 +1451,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-21T22:24:53.000Z",
    "visto": "2026-12-21T22:30:33.348Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/concepcion-cenas-navidad-personas-vulnerables.html",
-   "titulo": "Concepción: preparan 400 cenas navideñas para personas vulnerables",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-21-at-4.31.23-PM.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T22:00:40.433Z",
-   "visto": "2026-12-21T22:00:40.433Z",
    "cats": [
     "regional"
    ],
