@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T11:50:39.726Z",
+ "generado": "2026-12-23T12:00:34.098Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 60,
-    "leidas": 3,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 60,
+    "enlaces": 153,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/conductores-de-transportes-tome-inician-paro-por-condiciones-laborales-y-efectos-por-pago-electronico",
+   "titulo": "Conductores de Transportes Tomé paralizan labores por demandas laborales y problemas con el pago electrónico",
+   "resumen": "El sindicato interempresa de los trabajadores de Transportes Tomé comenzó una paralización este miércoles, luego de que saliera el primer bus cerca de las 5:30 horas. La línea conecta Tomé con Concepción. La movilización se debe a la falta de certeza ante la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/contexto-archivo-bbcl.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T12:00:34.098Z",
+   "visto": "2026-12-23T12:00:34.098Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/docentes-slep-andalien-costa-manifestacion-ruta-160-dotacion.html",
    "titulo": "Docentes del SLEP Andalién Costa protestan en la Ruta 160",
@@ -846,21 +860,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/22/corporacion-teatro-pencopolitano-presenta-su-plan-de-desarrollo-integral-del-teatro-regional-del-biobio-y-su-entorno",
-   "titulo": "Corporación Teatro Pencopolitano presenta su Plan de Desarrollo Integral del Teatro Regional del Biobío y su Entorno",
-   "resumen": "La Corporación Teatro Pencopolitano presentará durante esta jornada su plan de desarrollo integral del Teatro Regional del Biobío y su entorno a autoridades públicas y privadas, en la Casa Metropolitana. Su presidente, Rodrigo del Valle García, explicó en…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Plan_Desarrollo_Integral_TRBB-y-su-Entorno-Oficial.-V.Final_page-0026.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-22T15:10:29.568Z",
-   "visto": "2026-12-22T15:10:29.568Z",
-   "cats": [
-    "regional",
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/22/gobierno-anuncia-querella-por-delito-de-incendio-tras-ataque-que-destruyo-camion-en-mulchen",
    "titulo": "Gobierno presentará una querella por incendio tras el ataque que destruyó un camión en Mulchén.",
    "resumen": "El Gobierno anunció este martes que presentará una querella por incendio, bajo la Ley Antiterrorista, tras el ataque ocurrido en Mulchén, en la región del Bío Bío, donde un camión que transportaba madera resultó completamente destruido por el fuego. El hecho…",
@@ -872,6 +871,21 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/22/corporacion-teatro-pencopolitano-presenta-su-plan-de-desarrollo-integral-del-teatro-regional-del-biobio-y-su-entorno",
+   "titulo": "Corporación Teatro Pencopolitano presenta su Plan de Desarrollo Integral del Teatro Regional del Biobío y su Entorno",
+   "resumen": "La Corporación Teatro Pencopolitano presentará durante esta jornada su plan de desarrollo integral del Teatro Regional del Biobío y su entorno a autoridades públicas y privadas, en la Casa Metropolitana. Su presidente, Rodrigo del Valle García, explicó en…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Plan_Desarrollo_Integral_TRBB-y-su-Entorno-Oficial.-V.Final_page-0026.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-22T15:10:29.568Z",
+   "visto": "2026-12-22T15:10:29.568Z",
+   "cats": [
+    "regional",
+    "cultura"
    ],
    "local": true
   },
@@ -1437,20 +1451,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-21T22:40:40.810Z",
    "visto": "2026-12-21T22:40:40.810Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/21/viaducto-chacabuco-este-martes-se-habilita-conexion-entre-puente-bicentenario-y-centro-de-concepcion.shtml",
-   "titulo": "Viaducto Chacabuco: Este martes se habilita conexión entre Puente Bicentenario y centro de Concepción",
-   "resumen": "Desde este martes 22 de diciembre quedará abierto al tránsito el viaducto Chacabuco, una estructura de 540 metros de largo...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7061851-viaducto-chacabuco.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-21T22:24:53.000Z",
-   "visto": "2026-12-21T22:30:33.348Z",
    "cats": [
     "regional"
    ],
