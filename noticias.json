@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T16:30:28.754Z",
+ "generado": "2026-12-23T16:40:27.438Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
+    "enlaces": 158,
     "leidas": 64,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 5,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/caso-molino-grollmus-corte-suprema-rechaza-recursos-de-nulidad-de-14-condenados-por-ataque-en-contulmo",
+   "titulo": "Caso Molino Grollmus: Corte Suprema rechaza recursos de nulidad de 14 condenados por ataque en Contulmo",
+   "resumen": "Este miércoles 23 de diciembre, la Corte Suprema rechazó los recursos de nulidad presentados por las defensas de 14 de los 18 condenados por el ataque incendiario al molino Grollmus, ocurrido en 2022 en Contulmo, región del Biobío. Con esta resolución, el…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bbcl-56-1-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T16:40:27.438Z",
+   "visto": "2026-12-23T16:40:27.438Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/23/naval-alegro-a-ninos-y-mayores-con-su-caravana-navidena.html",
    "titulo": "Naval alegró a niños y mayores con su Caravana Navideña",
@@ -1390,20 +1404,6 @@
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-22T13:00:40.702Z",
-   "visto": "2026-12-22T13:00:40.702Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/22/videos-muestran-historica-apertura-del-puente-chacabuco-en-concepcion.shtml",
-   "titulo": "Realizan histórica apertura del Puente Chacabuco en Concepción",
-   "resumen": "A eso de las 09:00 horas de este martes se habilitó el tránsito en ambos sentidos del viaducto Chacabuco, en...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7062322-capturas-4.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-22T12:53:55.000Z",
    "visto": "2026-12-22T13:00:40.702Z",
    "cats": [
     "regional"
