@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T16:00:48.833Z",
+ "generado": "2026-12-23T16:20:24.390Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
+    "enlaces": 158,
     "leidas": 65,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.radioudec.cl/escuela-de-quilacoya-inaugura-moderna-infraestructura-para-sus-estudiantes/",
+   "titulo": "Escuela de Quilacoya inaugura moderna infraestructura para sus estudiantes",
+   "resumen": "La comunidad escolar de la Escuela Alejandro Varela Santa María […]",
+   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/967683295_1469737701998384_4715282086474155399_n-768x576.jpg",
+   "fuente": "Radio UdeC",
+   "fuenteId": "radioudec",
+   "fecha": "2026-12-23T16:12:39.000Z",
+   "visto": "2026-12-23T16:20:24.390Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/23/ahora-por-el-vidrio-chile-abre-investigacion-por-dumping-contra-china-a-casi-tres-anos-de-huachipato.shtml",
    "titulo": "Ahora por el vidrio: Chile abre investigación por dumping contra China a casi tres años de Huachipato",
@@ -1393,20 +1407,6 @@
    "visto": "2026-12-22T12:00:32.407Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/22/investigan-ataque-incendiario-en-mulchen-encapuchados-armados-queman-camion-cargado-con-madera",
-   "titulo": "Investigan quema de un camión maderero por encapuchados armados en Mulchén",
-   "resumen": "Un camión que transportaba madera de pino terminó incendiado en un presunto ataque incendiario registrado la madrugada de este martes en Mulchén. Carabineros indicó que el incidente se produjo cerca de las 02:30 horas, en el kilómetro 13 de la ruta Q-95-R. El…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/capturas-3.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-22T11:50:27.047Z",
-   "visto": "2026-12-22T11:50:27.047Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
