@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T08:50:24.743Z",
+ "generado": "2026-12-23T09:00:33.932Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 60,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,43 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 34,
-    "leidas": 7,
+    "enlaces": 33,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/nina-de-4-anos-muere-tras-ser-atropellada-junto-a-su-madre-por-microbus-en-talcahuano",
+   "titulo": "Niña de 4 años fallece atropellada por un microbús en Talcahuano; su madre permanece grave",
+   "resumen": "Una menor de 4 años falleció este martes luego de que un microbús la atropellara junto a su madre en Talcahuano, región del Bío Bío. De acuerdo con antecedentes de Radio Bío Bío, el accidente ocurrió alrededor de las 21:40 horas, en la esquina de Almirante…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/cedida-a-rbb-por-nina-de-4-anos-muere-tras-ser-atropellada-junto-a-su-madre-por-micro-en-talcahuano_-mujer-esta-grave.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T09:00:33.932Z",
+   "visto": "2026-12-23T09:00:33.932Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/alcalde-s-de-coronel-por-ausencia-de-boris-chamorro-tenemos-que-dar-continuidad-al-municipio",
+   "titulo": "Alcalde subrogante de Coronel asegura que el municipio seguirá funcionando durante la ausencia de Boris Chamorro",
+   "resumen": "El alcalde subrogante (s) de la Municipalidad de Coronel, Javier Valencia, habló sobre las consecuencias de la ausencia del jefe comunal titular, Boris Chamorro, quien permanece bajo arresto domiciliario total como imputado en el caso Embotelladora Llacolén.…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/a-1-muni-por-alcalde-s-de-coronel-por-ausencia-de-boris-chamorro_-_tenemos-que-dar-continuidad-al-municipio_.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T09:00:33.932Z",
+   "visto": "2026-12-23T09:00:33.932Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/abastecimiento-agricola-biobio.html",
    "titulo": "Un 35% de las hortalizas consumidas en el Biobío proviene de la Región Metropolitana",
@@ -1467,20 +1496,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/influenza-aviar-censo-aves-silvestres-sag-biobio-coliumo.html",
-   "titulo": "SAG Biobío realiza censo de aves silvestres en Coliumo",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/censo-1.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T18:40:25.818Z",
-   "visto": "2026-12-21T18:40:25.818Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
