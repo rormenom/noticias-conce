@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T08:40:28.765Z",
+ "generado": "2026-12-23T08:50:24.743Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 60,
-    "leidas": 8,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 20,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 57,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 5,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
@@ -96,20 +96,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/23/veto-ley-incendios-agricultores-recursos-fondo.html",
-   "titulo": "Ley de Incendios: agricultores piden asegurar recursos para el fondo creado por veto presidencial",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/incendio-forestal.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T08:40:28.765Z",
-   "visto": "2026-12-23T08:40:28.765Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/picaduras-zancudos-urgencias-concepcion-dengue-biobio.html",
    "titulo": "Picaduras de zancudos representan hasta el 40% de las atenciones de urgencia en la atención primaria de Concepción",
    "resumen": "",
@@ -120,6 +106,20 @@
    "visto": "2026-12-23T08:40:28.765Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/23/veto-ley-incendios-agricultores-recursos-fondo.html",
+   "titulo": "Ley de Incendios: agricultores piden asegurar recursos para el fondo creado por veto presidencial",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/incendio-forestal.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T08:40:28.765Z",
+   "visto": "2026-12-23T08:40:28.765Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
