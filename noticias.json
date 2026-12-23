@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T20:50:25.921Z",
+ "generado": "2026-12-23T21:10:38.195Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 60,
+    "enlaces": 159,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/enap-nueva-alza-combustibles.html",
+   "titulo": "Enap confirma nueva alza de combustibles: sólo bajará precio del diésel",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/08/bencinaalza.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T21:10:38.195Z",
+   "visto": "2026-12-23T21:10:38.195Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/23/lionel-altamirano-se-despide-con-duro-mensaje-a-sus-criticos.html",
    "titulo": "Lionel Altamirano se despide con duro mensaje a sus críticos",
@@ -1466,20 +1480,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/pago-electronico-transporte-operativo-venta-tarjetas.html",
-   "titulo": "Pago electrónico de transporte: realizarán operativos de venta y recarga de tarjetas en comunas del Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/08/WhatsApp-Image-2026-08-18-at-5.03.37-PM.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-22T15:20:28.588Z",
-   "visto": "2026-12-22T15:20:28.588Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/22/gobierno-anuncia-querella-por-delito-de-incendio-tras-ataque-que-destruyo-camion-en-mulchen",
    "titulo": "Gobierno presentará una querella por incendio tras el ataque que destruyó un camión en Mulchén.",
    "resumen": "El Gobierno anunció este martes que presentará una querella por incendio, bajo la Ley Antiterrorista, tras el ataque ocurrido en Mulchén, en la región del Bío Bío, donde un camión que transportaba madera resultó completamente destruido por el fuego. El hecho…",
@@ -2133,21 +2133,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/20/tierras-raras-mineria-biobio.html",
-   "titulo": "Subsecretario de Minería: “El Biobío tiene un muy buen piso para desarrollar la minería del futuro”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-Alvaro-Gonz%C3%A1lez-Gorro%C3%B1o-subsecretario-de-mineria-foto-ministerio-de-miner%C3%ADa.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-20T08:40:26.791Z",
-   "visto": "2026-12-20T08:40:26.791Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/20/sinfonica-coro-udec-junto-a-big-band-jazz-de-concepcion-emocionaron-a-mas-de-10-mil-asistentes-con-navijazz.html",
    "titulo": "Sinfónica y Coro UdeC junto a Big Band Jazz de Concepción emocionaron a más de 10 mil asistentes con el concierto “NaviJazz”",
    "resumen": "",
@@ -2172,6 +2157,21 @@
    "visto": "2026-12-20T08:40:26.791Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/20/tierras-raras-mineria-biobio.html",
+   "titulo": "Subsecretario de Minería: “El Biobío tiene un muy buen piso para desarrollar la minería del futuro”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-Alvaro-Gonz%C3%A1lez-Gorro%C3%B1o-subsecretario-de-mineria-foto-ministerio-de-miner%C3%ADa.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-20T08:40:26.791Z",
+   "visto": "2026-12-20T08:40:26.791Z",
+   "cats": [
+    "regional",
+    "politica"
    ],
    "local": true
   },
