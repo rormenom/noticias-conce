@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T20:10:26.507Z",
+ "generado": "2026-12-23T20:30:40.079Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 1,
+    "enlaces": 56,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -47,7 +47,7 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 21,
+    "enlaces": 20,
     "leidas": 1,
     "errores": 0,
     "robots": 0
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 58,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,69 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 10,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/ciclovia-plaza-peru-concepcion-desconexion-paicavi.html",
+   "titulo": "Ciclovía de Plaza Perú: acusan desconexión hacia Paicaví",
+   "resumen": "Ciclistas acusan falta de continuidad y cruces peligrosos en la reapertura de Plaza Perú en Concepción. Revisa qué respondió el municipio al respecto.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/JAime-Rendon-1-1.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T20:30:40.079Z",
+   "visto": "2026-12-23T20:30:40.079Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/23/intercambio-internacional-movilidad-pregrado-udec-dri.html",
+   "titulo": "Intercambio internacional y movilidad estudiantil en la UdeC",
+   "resumen": "Conoce los convenios, redes globales, becas y modalidades de intercambio y práctica internacional disponibles para estudiantes de pregrado de la UdeC.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/intercambio-internacional-movilidad-pregrado-udec-dri.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T20:30:40.079Z",
+   "visto": "2026-12-23T20:30:40.079Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/23/lionel-altamirano-se-despide-con-duro-mensaje-a-sus-criticos.html",
+   "titulo": "Lionel Altamirano se despide con duro mensaje a sus críticos",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2025/10/lionel-altamirano-copa-chile.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T20:30:40.079Z",
+   "visto": "2026-12-23T20:30:40.079Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/23/intercambio-internacional-movilidad-pregrado-udec-dri.html",
+   "titulo": "Estudiar en la UdeC con mirada global: oportunidades de movilidad e intercambio internacional para alumnos de pregrado",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/intercambio-internacional-movilidad-pregrado-udec-dri.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-23T20:30:40.079Z",
+   "visto": "2026-12-23T20:30:40.079Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/23/pdi-investiga-que-tino-de-rojo-el-estero-perpelen-de-tome",
    "titulo": "La PDI investiga el origen del color rojizo que apareció en el estero Perpelén, en Tomé",
@@ -1424,20 +1480,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/22/convenios-polizzi-cuestiona-4-anos-que-cumpliran-investigaciones-sin-que-haya-preparacion-de-juicio",
-   "titulo": "Convenios: Camila Polizzi critica que las investigaciones cumplan cuatro años sin siquiera preparar el juicio oral",
-   "resumen": "Camila Polizzi, la principal imputada en el caso Convenios, criticó que las investigaciones de sus distintas aristas estén por cumplir cuatro años, sin que hasta el momento se haya llevado a cabo siquiera la preparación del juicio oral. El Poder Judicial…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/camila-polizzi.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-22T15:20:28.588Z",
-   "visto": "2026-12-22T15:20:28.588Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/22/gobierno-anuncia-querella-por-delito-de-incendio-tras-ataque-que-destruyo-camion-en-mulchen",
    "titulo": "Gobierno presentará una querella por incendio tras el ataque que destruyó un camión en Mulchén.",
    "resumen": "El Gobierno anunció este martes que presentará una querella por incendio, bajo la Ley Antiterrorista, tras el ataque ocurrido en Mulchén, en la región del Bío Bío, donde un camión que transportaba madera resultó completamente destruido por el fuego. El hecho…",
@@ -2341,20 +2383,6 @@
    "visto": "2026-12-18T20:40:26.723Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/18/elige-tu-espacio-de-formacion-la-udec-te-invita-a-crecer-en-sus-campus-de-concepcion-chillan-y-los-angeles.html",
-   "titulo": "Elige tu espacio de formación: la UdeC te invita a crecer en sus campus de Concepción, Chillán y Los Ángeles",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/UdeC.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-18T20:30:31.719Z",
-   "visto": "2026-12-18T20:30:31.719Z",
-   "cats": [
-    "tecnologia"
    ],
    "local": true
   }
