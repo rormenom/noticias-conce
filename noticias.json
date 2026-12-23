@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T19:50:26.080Z",
+ "generado": "2026-12-23T20:10:26.507Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 162,
-    "leidas": 59,
+    "enlaces": 159,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 8,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/pdi-investiga-que-tino-de-rojo-el-estero-perpelen-de-tome",
+   "titulo": "La PDI investiga el origen del color rojizo que apareció en el estero Perpelén, en Tomé",
+   "resumen": "La Brigada Investigadora de Delitos Contra el Medio Ambiente (Bidema) de la PDI realiza diligencias para determinar qué provocó que el estero Perpelén de Tomé se tiñera de rojo. El episodio se registró el viernes 18 de diciembre, cuando el estero que cruza el…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/estero-tome-tenido-rojo.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T20:10:26.507Z",
+   "visto": "2026-12-23T20:10:26.507Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/bidema-pdi-investiga-aguas-rojas-estero-perpelen-tome.html",
    "titulo": "Investigan aguas teñidas de rojo en el Estero Perpelén de Tomé",
@@ -716,10 +730,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/plaga-de-zancudos-en-el-gran-concepcion-que-hacer-en-casa-mientras-se-analizan-las-muestras",
-   "titulo": "Plaga de zancudos en el Gran Concepción: hoy comienza muestreo en 3 comunas",
-   "resumen": "La Seremi de Salud del Bío Bío comenzará este miércoles 23 de diciembre un estudio sobre los zancudos en Talcahuano, Concepción y Hualpén. Según informó a Bío Bío la autoridad sanitaria, la medida responde a las solicitudes de varios municipios por la gran…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/zancudos.png",
+   "url": "https://www.canal9.cl/episodios/2026/12/23/los-angeles-suma-mas-de-70-lideres-ambientales-y-reparte-composteras-para-reducir-la-basura-organica",
+   "titulo": "Los Ángeles suma más de 70 líderes ambientales y reparte composteras para reducir la basura orgánica",
+   "resumen": "Más de 70 personas fueron certificadas como nuevos líderes ambientales por la municipalidad de Los Ángeles, luego de un programa de formación que duró tres meses. La información fue difundida por el municipio, que impulsó la iniciativa a través de su…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/COMPOST.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-23T10:30:33.653Z",
@@ -730,10 +744,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/los-angeles-suma-mas-de-70-lideres-ambientales-y-reparte-composteras-para-reducir-la-basura-organica",
-   "titulo": "Los Ángeles suma más de 70 líderes ambientales y reparte composteras para reducir la basura orgánica",
-   "resumen": "Más de 70 personas fueron certificadas como nuevos líderes ambientales por la municipalidad de Los Ángeles, luego de un programa de formación que duró tres meses. La información fue difundida por el municipio, que impulsó la iniciativa a través de su…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/COMPOST.jpg",
+   "url": "https://www.canal9.cl/episodios/2026/12/23/plaga-de-zancudos-en-el-gran-concepcion-que-hacer-en-casa-mientras-se-analizan-las-muestras",
+   "titulo": "Plaga de zancudos en el Gran Concepción: hoy comienza muestreo en 3 comunas",
+   "resumen": "La Seremi de Salud del Bío Bío comenzará este miércoles 23 de diciembre un estudio sobre los zancudos en Talcahuano, Concepción y Hualpén. Según informó a Bío Bío la autoridad sanitaria, la medida responde a las solicitudes de varios municipios por la gran…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/zancudos.png",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-23T10:30:33.653Z",
