@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T06:40:36.900Z",
+ "generado": "2026-12-23T08:40:28.765Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
-    "leidas": 1,
+    "enlaces": 60,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 20,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 61,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,125 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/abastecimiento-agricola-biobio.html",
+   "titulo": "Un 35% de las hortalizas consumidas en el Biobío proviene de la Región Metropolitana",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-Feria-de-verduras-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T08:40:28.765Z",
+   "visto": "2026-12-23T08:40:28.765Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/23/veto-ley-incendios-agricultores-recursos-fondo.html",
+   "titulo": "Ley de Incendios: agricultores piden asegurar recursos para el fondo creado por veto presidencial",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/incendio-forestal.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T08:40:28.765Z",
+   "visto": "2026-12-23T08:40:28.765Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/picaduras-zancudos-urgencias-concepcion-dengue-biobio.html",
+   "titulo": "Picaduras de zancudos representan hasta el 40% de las atenciones de urgencia en la atención primaria de Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-Zancudo-picazon-foto-freepik.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T08:40:28.765Z",
+   "visto": "2026-12-23T08:40:28.765Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/23/seminario-espacio-y-defensa-conecto-la-investigacion-universitaria-con-los-desafios-estrategicos-del-pais.html",
+   "titulo": "Seminario «Espacio y Defensa» conectó la investigación universitaria con los desafíos estratégicos del país",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Captura-de-Pantalla-2026-12-22-a-las-20.56.34.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T08:40:28.765Z",
+   "visto": "2026-12-23T08:40:28.765Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/23/banda-penquista-fantompass-estrenara-en-navidad-dos-versiones-de-estudio-de-gates-of-glory.html",
+   "titulo": "Banda penquista Fantompass estrenará en Navidad dos versiones de estudio de “Gates of Glory”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Fantompass.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T08:40:28.765Z",
+   "visto": "2026-12-23T08:40:28.765Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/multicancha-san-rosendo.html",
+   "titulo": "Aprueban $163 millones para construir primera multicancha en sector rural de San Rosendo",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-21-at-11.18.08-AM.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T08:40:28.765Z",
+   "visto": "2026-12-23T08:40:28.765Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/rio-biobio-monitoreo-calidad-agua-contaminacion-mapocho.html",
+   "titulo": "Caso “Los Bronces” reabre debate por fiscalización y prevención de contaminación en el Río Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-rio-bio-bio-foto-carolina-e1797971647727.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T08:40:28.765Z",
+   "visto": "2026-12-23T08:40:28.765Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/23/libro-rescata-el-aporte-de-100-mujeres-a-la-historia-de-la-radio-chilena-y-destaca-participacion-penquista.html",
+   "titulo": "Libro rescata el aporte de 100 mujeres a la historia de la radio chilena y destaca participación penquista",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cr%C3%A9dito-@culturaucsc.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T08:40:28.765Z",
+   "visto": "2026-12-23T08:40:28.765Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/alcalde-s-de-coronel-por-ausencia-de-boris-chamorro-tenemos-que-dar-continuidad-al-municipio.shtml",
    "titulo": "Alcalde (s) de Coronel por ausencia de Boris Chamorro: \"Tenemos que dar continuidad al municipio\"",
@@ -1020,20 +1132,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/rio-biobio-historial-contaminacion-derrames-descargas.html",
-   "titulo": "Derrames industriales y aguas servidas: los episodios de contaminación que ha enfrentado el río Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2025/10/vertedero-en-Chiguayante-fotos-caro.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-22T08:40:28.191Z",
-   "visto": "2026-12-22T08:40:28.191Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/22/concepcion-mariano-campos-legado-trayectoria.html",
    "titulo": "Concepción despide a Mariano Campos: cercanos destacan su legado y trayectoria",
    "resumen": "",
@@ -1048,20 +1146,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/seis-comunas-biobio-planes-gestion-riesgo-desastres.html",
-   "titulo": "Seis de 33 comunas del Biobío mantienen sin ingresar sus planes comunales de gestión de desastres",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/deslizamiento-de-tierra-e1797888035718.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-22T08:40:28.191Z",
-   "visto": "2026-12-22T08:40:28.191Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/22/caso-grollmus-despliegue-macrozona-sur.html",
    "titulo": "Nuevas tensiones por el caso Grollmus: más de 900 efectivos desplegados en la Macrozona Sur",
    "resumen": "",
@@ -1072,6 +1156,34 @@
    "visto": "2026-12-22T08:40:28.191Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/rio-biobio-historial-contaminacion-derrames-descargas.html",
+   "titulo": "Derrames industriales y aguas servidas: los episodios de contaminación que ha enfrentado el río Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2025/10/vertedero-en-Chiguayante-fotos-caro.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-22T08:40:28.191Z",
+   "visto": "2026-12-22T08:40:28.191Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/seis-comunas-biobio-planes-gestion-riesgo-desastres.html",
+   "titulo": "Seis de 33 comunas del Biobío mantienen sin ingresar sus planes comunales de gestión de desastres",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/deslizamiento-de-tierra-e1797888035718.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-22T08:40:28.191Z",
+   "visto": "2026-12-22T08:40:28.191Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1373,48 +1485,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/21/subsidio-electrico-postulacion-biobio-diciembre.html",
-   "titulo": "Este miércoles 23 de diciembre vence el plazo para postular al Subsidio Eléctrico en Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/3-2.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T18:30:45.715Z",
-   "visto": "2026-12-21T18:30:45.715Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/21/navidad-lejos-de-la-costa-emiten-aviso-de-marejadas-anormales-para-11-regiones-desde-el-miercoles",
-   "titulo": "Marejadas anormales afectarán a 11 regiones desde el miércoles, en plena Navidad lejos de la costa",
-   "resumen": "Este lunes, el Centro Zonal de Meteorología Marina de Valparaíso emitió un aviso por marejadas anormales que afectarían desde Arica hasta el Golfo de Arauco. Según lo reportado, el fenómeno se produciría por el avance de un sistema frontal en el hemisferio…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/marejadas-23-a-27-de-diciembre.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-21T18:30:45.715Z",
-   "visto": "2026-12-21T18:30:45.715Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/21/preven-probables-nubes-convectivas-factibles-de-generar-trombas-marinas-en-6-regiones-desde-este-lunes",
-   "titulo": "Pronostican nubosidad con posibilidad de trombas marinas en siete regiones a partir del lunes",
-   "resumen": "Este lunes, el Servicio Meteorológico de la Armada de Chile publicó dos avisos ante la posibilidad de que se formen nubes convectivas capaces de producir trombas marinas, las que podrían afectar a varios sectores entre las regiones del Maule y Aysén. El…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/nubes-convectivas-trombas-marinas.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-21T18:30:45.715Z",
-   "visto": "2026-12-21T18:30:45.715Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.elconquistadorconcepcion.cl/2026/12/21/carmen-ortega-la-tomecina-que-conquisto-las-aguas-gelidas-el-2026/",
    "titulo": "Carmen Ortega: La tomecina que conquistó las aguas gélidas el 2026",
    "resumen": "Tras coronarse campeona mundial en Finlandia, recibir la distinción de Hija Ilustre de Tomé y ser homenajeada por la Cámara de Diputadas y Diputados, continúa demostrando que la perseverancia no tiene límites, ni siquiera bajo cero.",
@@ -1601,10 +1671,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/dos-planetas-gigantes-de-densidad-excepcionalmente-baja-sorprenden-en-el-disco-grueso-de-la-via-lactea.html",
-   "titulo": "Dos planetas gigantes de densidad excepcionalmente baja sorprenden en el disco grueso de la Vía Láctea",
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/greenidea-aplicacion-digital-permite-evaluar-la-sustentabilidad-de-procesos-quimicos.html",
+   "titulo": "GreenIdea: aplicación digital permite evaluar la sustentabilidad de procesos químicos",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-John-Yana-acad%C3%A9mico-Astronom%C3%ADa-UdeC-identifica-inuales-planetas-foto-Robert-Lea.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-APP-GreenIdea-foto-Esteban-Paredes-Drake-DirCom-UdeC.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-21T08:40:25.249Z",
@@ -1615,10 +1685,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/greenidea-aplicacion-digital-permite-evaluar-la-sustentabilidad-de-procesos-quimicos.html",
-   "titulo": "GreenIdea: aplicación digital permite evaluar la sustentabilidad de procesos químicos",
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/dos-planetas-gigantes-de-densidad-excepcionalmente-baja-sorprenden-en-el-disco-grueso-de-la-via-lactea.html",
+   "titulo": "Dos planetas gigantes de densidad excepcionalmente baja sorprenden en el disco grueso de la Vía Láctea",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-APP-GreenIdea-foto-Esteban-Paredes-Drake-DirCom-UdeC.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-John-Yana-acad%C3%A9mico-Astronom%C3%ADa-UdeC-identifica-inuales-planetas-foto-Robert-Lea.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-21T08:40:25.249Z",
@@ -2331,62 +2401,6 @@
    "visto": "2026-12-18T09:10:25.874Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/18/reconstruccion-lirquen-demolicion-viviendas-vipla.html",
-   "titulo": "Demolición en Vipla: plazos y pendientes en Penco-Lirquén",
-   "resumen": "Comenzó la demolición de 86 edificaciones en Vipla (sobre $497 millones y hasta 120 días). La reconstrucción avanza, pero aún sin fecha de construcción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/demolicion-de-vipla-e1797554521483.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-18T08:40:32.150Z",
-   "visto": "2026-12-18T08:40:32.150Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/elisa-lencina-voces-protagonistas-festivo-concierto-navijazz.html",
-   "titulo": "NaviJazz: Sinfónica UdeC y Big Band Jazz cierran el 2026",
-   "resumen": "Sinfónica y Coro UdeC junto a la Big Band Jazz presentan NaviJazz, concierto con Elisa Lencina y entrada liberada en Chillán, Los Ángeles y Concepción.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-2-detalle-Facebook-corcudec-e1797554649268.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-18T08:40:32.150Z",
-   "visto": "2026-12-18T08:40:32.150Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/18/un-millon-de-satelites-en-orbita-la-amenaza-que-podria-opacar-los-privilegiados-cielos-de-chile.html",
-   "titulo": "SpaceX y Starmind: astrónomos UdeC alertan riesgo en Chile",
-   "resumen": "Astrónomos UdeC alertan por la autorización a SpaceX para desplegar hasta un millón de satélites Starmind y su amenaza para la astronomía en Chile.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-spacex-satelites-foto-cc-e1797554881811.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-18T08:40:32.150Z",
-   "visto": "2026-12-18T08:40:32.150Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/18/obra-petit-llegara-hoy-a-chiguayante-con-una-propuesta-que-mezcla-circo-y-teatro.html",
-   "titulo": "Frutillas con Crema presenta “Petit” gratis en Chiguayante",
-   "resumen": "Este 18 de diciembre a las 19:30, Frutillas con Crema presenta “Petit” en la Casa de la Cultura de Chiguayante. Entrada liberada con descarga en Welcu.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Petit-e1797555003541.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-18T08:40:32.150Z",
-   "visto": "2026-12-18T08:40:32.150Z",
-   "cats": [
-    "cultura"
    ],
    "local": true
   }
