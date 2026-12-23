@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T21:10:38.195Z",
+ "generado": "2026-12-23T21:30:28.890Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 59,
+    "enlaces": 158,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/abogado-y-feriantes-de-concepcion-presentan-primera-querella-de-particulares-por-crisis-en-los-bronces.shtml",
+   "titulo": "Abogado y feriantes de Concepción presentan primera querella de particulares por crisis en Los Bronces",
+   "resumen": "La primera querella de particulares contra Anglo American fue presentada por el abogado Remberto Valdés, denunciando la grave contaminación del...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7064810-abogado-demanda-particulares-emergencia-los-bronces.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-23T21:20:43.000Z",
+   "visto": "2026-12-23T21:30:28.890Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/enap-nueva-alza-combustibles.html",
    "titulo": "Enap confirma nueva alza de combustibles: sólo bajará precio del diésel",
@@ -1460,20 +1474,6 @@
    "fuenteId": "radioudec",
    "fecha": "2026-12-22T15:52:49.000Z",
    "visto": "2026-12-22T16:00:37.407Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/22/fiscalizan-elaboracion-y-venta-de-pan-de-pascua-en-biobio-previo-a-navidad",
-   "titulo": "Fiscalizan elaboración y venta de pan de Pascua en Biobío previo a Navidad",
-   "resumen": "En lo que va de 2026, la autoridad sanitaria ha realizado 3.052 fiscalizaciones en materia de alimentos en la región del Biobío, las que han derivado en 955 sumarios sanitarios. A pocos días de Navidad y ante el aumento en la demanda de productos típicos de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-22-at-10.39.52-AM-e1797952840380.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-22T15:30:44.673Z",
-   "visto": "2026-12-22T15:30:44.673Z",
    "cats": [
     "regional"
    ],
