@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T10:30:33.653Z",
+ "generado": "2026-12-23T10:50:28.048Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 20,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
+    "enlaces": 156,
     "leidas": 59,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 9,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/ultima-jornada-para-postular-al-subsidio-electrico-y-rebajar-la-cuenta-de-luz-del-primer-semestre",
+   "titulo": "Última jornada para postular al subsidio eléctrico y rebajar la cuenta de luz del primer semestre",
+   "resumen": "Este miércoles 23 de diciembre, a las 18:00, vence el plazo para postular a la sexta convocatoria del Subsidio Eléctrico en la región del Bío Bío. Así lo informó la Seremi de Energía del Bío Bío, la repartición regional del Ministerio de Energía. Quienes…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/congreso-aprueba-alza-al-subsidio-electrico-para-tres-regiones-del-sur-del-pais-en-2027.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T10:50:28.048Z",
+   "visto": "2026-12-23T10:50:28.048Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/23/plaga-de-zancudos-en-el-gran-concepcion-que-hacer-en-casa-mientras-se-analizan-las-muestras",
    "titulo": "Plaga de zancudos en el Gran Concepción: hoy comienza muestreo en 3 comunas",
@@ -1443,20 +1457,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/recoleccion-basura-25-diciembre-1-enero.html",
-   "titulo": "Recolección de basura 25 de diciembre y 1 de enero Gran Concepción",
-   "resumen": "Revisa cómo funcionará la recolección de basura el 25 de diciembre y 1 de enero de 2027 en Concepción, Talcahuano, Chiguayante, Coronel, Penco, Hualqui, San Pedro de la Paz y Lota.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/recoleccion-basura-25-diciembre-1-enero.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T20:40:37.747Z",
-   "visto": "2026-12-21T20:40:37.747Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/21/zancudos-en-talcahuano-seremi-de-salud-realizara-muestreo-para-determinar-posibles-riesgos-sanitarios",
    "titulo": "Zancudos en Talcahuano: Seremi de Salud realizará muestreo para determinar posibles riesgos sanitarios",
    "resumen": "La Autoridad Sanitaria coordinará acciones con el municipio para recolectar muestras en humedales, lagunas y sectores con aguas estancadas, las que serán analizadas por el Instituto de Salud Pública (ISP). Ante la presencia de zancudos en Talcahuano, la…",
@@ -2328,35 +2328,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-18T11:00:34.621Z",
    "visto": "2026-12-18T11:00:34.621Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/18/el-emprendimiento-de-una-fiscal-de-los-angeles-que-abrio-una-pugna-judicial-con-el-sii.shtml",
-   "titulo": "El emprendimiento de una fiscal de Los Ángeles que abrió una pugna judicial con el SII",
-   "resumen": "Una pugna judicial enfrenta a una fiscal de Los Ángeles, región del Bío Bío, con el Servicio de Impuestos...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7058265-servicio-impuestos-internos.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-18T10:49:09.000Z",
-   "visto": "2026-12-18T10:50:33.410Z",
-   "cats": [
-    "regional",
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/18/esto-es-mas-grave-timonel-de-udec-insiste-en-desafiliacion-de-cobresal-y-aclara-lio-de-sueldos.shtml",
-   "titulo": "\"Esto es más grave\": timonel de UdeC insiste en desafiliación de Cobresal y aclara lío de sueldos",
-   "resumen": "El presidente de Universidad de Concepción (UdeC), Agustín Lorenzetti, sacó la voz en Bio Bío Deportes para referirse a la...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7058274-udec-vs-cobresal.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-18T10:46:00.000Z",
-   "visto": "2026-12-18T10:50:33.410Z",
    "cats": [
     "deportes"
    ],
