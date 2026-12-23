@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T13:00:34.637Z",
+ "generado": "2026-12-23T13:10:23.321Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 59,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/region-del-biobio-suma-dos-ataques-incendiarios-en-tres-dias-en-la-previa-del-fallo-del-caso-grollmus",
+   "titulo": "Biobío suma dos ataques incendiarios en tres días en la previa del fallo del caso Grollmus",
+   "resumen": "Un camión cargado con madera fue destruido por el fuego durante la madrugada en un sector rural de Mulchén, en la región del Biobío, luego de que desconocidos armados y con el rostro cubierto intimidaran al conductor mientras realizaba labores de ajuste de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-23-at-10.03.36-e1798031061980.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T13:10:23.321Z",
+   "visto": "2026-12-23T13:10:23.321Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/sag-inspeccion-fruta-fresca-eeuu-cabrero.html",
    "titulo": "Comenzó nueva temporada de inspección de fruta fresca con destino a EE.UU",
@@ -1437,20 +1451,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-21T23:30:25.976Z",
    "visto": "2026-12-21T23:30:25.976Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/21/viaducto-chacabuco-este-martes-se-habilita-conexion-entre-puente-bicentenario-y-centro-de-concepcion",
-   "titulo": "Viaducto Chacabuco: este martes abrirá conexión entre Puente Bicentenario y centro de Concepción",
-   "resumen": "A partir de este martes 22 de diciembre, los vehículos podrán circular por el viaducto Chacabuco. La estructura, de 540 metros, conecta el puente Bicentenario con la avenida Chacabuco de Concepción, en la región del Bío Bío, y permitirá un trayecto más…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/viaducto-chacabuco.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-21T22:50:25.017Z",
-   "visto": "2026-12-21T22:50:25.017Z",
    "cats": [
     "regional"
    ],
