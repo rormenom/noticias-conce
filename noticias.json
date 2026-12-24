@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T19:30:30.865Z",
+ "generado": "2026-12-24T19:40:39.152Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
+    "enlaces": 156,
     "leidas": 63,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,22 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/barberia-de-fachada-y-droga-en-bolsas-navidenas-banda-tenia-laboratorio-de-extasis-en-concepcion.shtml",
+   "titulo": "Barbería de fachada y droga en bolsas navideñas: banda tenía laboratorio de éxtasis en Concepción",
+   "resumen": "Una barbería era usada como fachada por una banda dedicada al tráfico de drogas en Concepción, en la región...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066041-banda-laboratorio-extasis-concepcion-droga-bolsas-navidenas.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-24T19:36:39.000Z",
+   "visto": "2026-12-24T19:40:39.152Z",
+   "cats": [
+    "regional",
+    "cultura",
+    "tecnologia"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/fiscalizan-descansos-de-conductores-de-buses-interurbanos-y-llaman-a-respetar-feriados-irrenunciables.html",
    "titulo": "Fiscalizan descansos de conductores de buses interurbanos y llaman a respetar feriados irrenunciables",
@@ -720,20 +736,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/ciclovia-plaza-peru-concepcion-desconexion-paicavi.html",
-   "titulo": "Ciclovía de Plaza Perú: acusan desconexión hacia Paicaví",
-   "resumen": "Ciclistas acusan falta de continuidad y cruces peligrosos en la reapertura de Plaza Perú en Concepción. Revisa qué respondió el municipio al respecto.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/JAime-Rendon-1-1.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T20:30:40.079Z",
-   "visto": "2026-12-23T20:30:40.079Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/23/lionel-altamirano-se-despide-con-duro-mensaje-a-sus-criticos.html",
    "titulo": "Lionel Altamirano se despide con duro mensaje a sus críticos",
    "resumen": "",
@@ -744,6 +746,20 @@
    "visto": "2026-12-23T20:30:40.079Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/ciclovia-plaza-peru-concepcion-desconexion-paicavi.html",
+   "titulo": "Ciclovía de Plaza Perú: acusan desconexión hacia Paicaví",
+   "resumen": "Ciclistas acusan falta de continuidad y cruces peligrosos en la reapertura de Plaza Perú en Concepción. Revisa qué respondió el municipio al respecto.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/JAime-Rendon-1-1.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T20:30:40.079Z",
+   "visto": "2026-12-23T20:30:40.079Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1418,20 +1434,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-23T11:40:28.825Z",
    "visto": "2026-12-23T11:40:28.825Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/volcamiento-deja-un-herido-en-chiguayante-un-conductor-detenido-por-presunto-estado-de-ebriedad",
-   "titulo": "Colisión provoca volcamiento y deja un herido en Chiguayante: conductor detenido por presunto estado de ebriedad",
-   "resumen": "El accidente, ocurrido cerca de las 7:00 de la mañana, mantiene restringida la pista derecha en dirección a Chiguayante y se encuentra generando una importante congestión vehicular en el sector. Un violento accidente de tránsito se registró cerca de las 7:00…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-23-at-08.13.16-e1798024709792.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T11:30:32.427Z",
-   "visto": "2026-12-23T11:30:32.427Z",
    "cats": [
     "regional"
    ],
