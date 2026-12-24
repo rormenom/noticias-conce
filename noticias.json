@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T17:30:29.686Z",
+ "generado": "2026-12-24T17:40:25.116Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 58,
     "leidas": 1,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/penco-diseno-escuela-vipla-reconstruir.html",
+   "titulo": "Municipalidad de Penco asume diseño de proyecto para reconstruir Escuela Vipla e impulsará campaña de financiamiento",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-sitio-escuela-de-vipla-foto-isidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T17:40:25.116Z",
+   "visto": "2026-12-24T17:40:25.116Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/bandera-amarilla-en-playa-blanca-de-coronel-advierten-presencia-de-fragata-portuguesa-y-piden-no-ingresar-al-mar.html",
    "titulo": "Presencia de fragata portuguesa en Playa Blanca en Coronel",
@@ -1434,20 +1448,6 @@
    "visto": "2026-12-24T03:30:26.266Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/ultima-jornada-para-postular-al-subsidio-electrico-y-rebajar-la-cuenta-de-luz-del-primer-semestre",
-   "titulo": "Última jornada para postular al subsidio eléctrico y rebajar la cuenta de luz del primer semestre",
-   "resumen": "Este miércoles 23 de diciembre, a las 18:00, vence el plazo para postular a la sexta convocatoria del Subsidio Eléctrico en la región del Bío Bío. Así lo informó la Seremi de Energía del Bío Bío, la repartición regional del Ministerio de Energía. Quienes…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/congreso-aprueba-alza-al-subsidio-electrico-para-tres-regiones-del-sur-del-pais-en-2027.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T10:50:28.048Z",
-   "visto": "2026-12-23T10:50:28.048Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
