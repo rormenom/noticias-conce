@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T10:40:28.011Z",
+ "generado": "2026-12-24T10:50:28.305Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 161,
-    "leidas": 56,
+    "enlaces": 160,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,29 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 35,
-    "leidas": 13,
+    "enlaces": 36,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/24/alcaldes-cordilleranos-exigen-aclarar-atentado-en-mulchen-y-ataque-a-camiones-en-rucalhue",
+   "titulo": "Alcaldes cordilleranos exigen aclarar atentado en Mulchén y ataque a camiones en Rucalhue",
+   "resumen": "Los alcaldes de los municipios cordilleranos de la provincia de Biobío exigieron aclarar lo antes posible el atentado incendiario ocurrido en Mulchén. También expresaron su preocupación por el ataque a la central Rucalhue, ocurrido hace un año y ocho meses,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ataque-incendiario-mulchen.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-24T10:50:28.305Z",
+   "visto": "2026-12-24T10:50:28.305Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/24/carabineros-rinde-homenaje-en-el-reten-canteras-al-sargento-jaime-urrea-asesinado-en-quilleco",
    "titulo": "Carabineros rinde homenaje en el Retén Canteras al sargento Jaime Urrea, asesinado en Quilleco",
@@ -1473,20 +1488,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-22T20:30:33.092Z",
    "visto": "2026-12-22T20:30:33.092Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/fiscalizan-pan-de-pascua-gran-concepcion.html",
-   "titulo": "Previo a Navidad: fiscalizan elaboración y etiquetado de pan de pascua en el Gran Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotograf%C3%ADa_22-5.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-22T20:20:26.480Z",
-   "visto": "2026-12-22T20:20:26.480Z",
    "cats": [
     "regional"
    ],
