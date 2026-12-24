@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T01:00:34.626Z",
+ "generado": "2026-12-24T02:30:26.901Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
+    "enlaces": 160,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -400,6 +400,20 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-23T17:50:24.133Z",
    "visto": "2026-12-23T17:50:24.133Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/23/mas-de-260-mil-ninos-ninas-y-adolescentes-del-biobio-recibiran-el-bono-extraordinario-de-apoyo-a-la-ninez/",
+   "titulo": "Más de 260 mil niños del Biobío recibirán el Bono Extraordinario de Apoyo a la Niñez",
+   "resumen": "El Congreso Nacional despachó a ley este martes 22 de diciembre el proyecto que crea el Bono Extraordinario de Apoyo a la Niñez, beneficio que en la Región del Biobío llegará a más de 260 mil niños, niñas y adolescentes.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/PHOTO-2026-12-23-12-58-39-768x513.jpg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-23T17:23:08.000Z",
+   "visto": "2026-12-24T02:30:26.901Z",
    "cats": [
     "regional"
    ],
@@ -1461,20 +1475,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-22T16:50:28.855Z",
    "visto": "2026-12-22T16:50:28.855Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/refuerzan-llamado-a-no-utilizar-fuegos-artificiales-durante-las-proximas-celebraciones/",
-   "titulo": "Refuerzan llamado a no utilizar fuegos artificiales durante las próximas celebraciones",
-   "resumen": "Con el objetivo de prevenir quemaduras y accidentes durante las […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/FOTO-COANIQUEM-768x576.png",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-22T16:33:54.000Z",
-   "visto": "2026-12-22T16:40:38.699Z",
    "cats": [
     "regional"
    ],
