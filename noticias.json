@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T11:10:28.326Z",
+ "generado": "2026-12-24T11:50:23.043Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
+    "enlaces": 157,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/tromba-marina-se-registra-en-el-sector-maule-de-coronel.shtml",
+   "titulo": "Tromba marina se registra en el sector Maule de Coronel",
+   "resumen": "Una tromba marina se registró la mañana de este jueves en las costas de Coronel, región del Bío Bío.\nDe...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7065366-tromba-marina-coronel.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-24T11:44:11.000Z",
+   "visto": "2026-12-24T11:50:23.043Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/sin-giro-a-la-izquierda-en-calle-esmeralda-los-cambios-de-transito-tras-apertura-de-puente-chacabuco.shtml",
    "titulo": "Sin giro a la izquierda a calle Esmeralda: los cambios de tránsito tras apertura de Puente Chacabuco",
@@ -1474,20 +1488,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-22T21:20:23.739Z",
    "visto": "2026-12-22T21:20:23.739Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/22/segundo-juicio-por-homicidio-de-jeremy-venegas-en-lota-termina-con-tres-condenados-a-penas-en-libertad.shtml",
-   "titulo": "Segundo juicio por homicidio de Jeremy Venegas en Lota termina con tres condenados a penas en libertad",
-   "resumen": "Tres jóvenes recibieron condenas de cuatro y cinco años de libertad asistida, con internación parcial, por el homicidio de Jeremy...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7063261-foto-contexto-nota-bbcl-77-1.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-22T20:42:48.000Z",
-   "visto": "2026-12-22T20:50:26.500Z",
    "cats": [
     "regional"
    ],
