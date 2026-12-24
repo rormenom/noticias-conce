@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T13:50:25.643Z",
+ "generado": "2026-12-24T14:00:30.921Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 0,
+    "enlaces": 58,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,57 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 35,
-    "leidas": 11,
+    "enlaces": 34,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/bono-apoyo-a-la-ninez-beneficio-biobio.html",
+   "titulo": "Bono Extraordinario de Apoyo a la Niñez beneficiará a más de 260 mil niños, niñas y adolescentes del Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2025/06/juego-ni%C3%B1os-ni%C3%B1ez-beneficios-e1748755309671.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T14:00:30.921Z",
+   "visto": "2026-12-24T14:00:30.921Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/24/hay-optimismo-en-vial-con-esta-votacion-pospuesta-para-el-martes-29.html",
+   "titulo": "¿Hay optimismo en Vial con esta votación pospuesta para el martes 29?",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fernandez-Vial.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T14:00:30.921Z",
+   "visto": "2026-12-24T14:00:30.921Z",
+   "cats": [
+    "deportes",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/24/karate-del-biobio-cierra-ano-dorado-anotando-8-seleccionados-nacionales.html",
+   "titulo": "Karate del Biobío cierra año dorado anotando 8 seleccionados nacionales",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/karate-Team-Dodero.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T14:00:30.921Z",
+   "visto": "2026-12-24T14:00:30.921Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/24/droga-en-bolsas-de-regalo-pdi-desarticula-banda-que-usaba-barberia-como-fachada-en-el-centro-de-concepcion",
    "titulo": "Droga en bolsas de regalo: PDI desarticula banda que usaba barbería como fachada en el centro de Concepción",
