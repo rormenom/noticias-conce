@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T08:38:40.227Z",
+ "generado": "2026-12-24T08:40:32.802Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 6,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 161,
-    "leidas": 54,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 10,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
@@ -108,6 +108,20 @@
    "cats": [
     "regional",
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/24/explora-biobio-cerro-su-ciclo-2025-2026-con-el-impacto-a-mas-de-4-mil-escolares-en-las-33-comunas.html",
+   "titulo": "Explora Biobío cerró su ciclo 2025-2026 con el impacto a más de 4 mil escolares en las 33 comunas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-explora-biobio-cerro-su-ciclo-2025-2026-foto-cedida-Explora-Biobi%CC%81o.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T08:38:40.227Z",
+   "visto": "2026-12-24T08:38:40.227Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
@@ -150,20 +164,6 @@
    "visto": "2026-12-24T08:38:40.227Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/24/explora-biobio-cerro-su-ciclo-2025-2026-con-el-impacto-a-mas-de-4-mil-escolares-en-las-33-comunas.html",
-   "titulo": "Explora Biobío cerró su ciclo 2025-2026 con el impacto a más de 4 mil escolares en las 33 comunas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-explora-biobio-cerro-su-ciclo-2025-2026-foto-cedida-Explora-Biobi%CC%81o.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-24T08:38:40.227Z",
-   "visto": "2026-12-24T08:38:40.227Z",
-   "cats": [
-    "tecnologia"
    ],
    "local": true
   },
@@ -2316,76 +2316,6 @@
    "visto": "2026-12-19T15:00:47.055Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/19/biobio-reacciones-cuarto-cambio-gabinete.html",
-   "titulo": "Gusto a poco y respaldos al giro político: las reacciones del Biobío al cuarto cambio de gabinete",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/presidente-kast-cambio-gabinete-e1797640215866.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-19T08:40:24.698Z",
-   "visto": "2026-12-19T08:40:24.698Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/19/futuro-mujer-lanzan-programa-para-capacitar-y-fomentar-la-empleabilidad-en-areas-tecnologicas.html",
-   "titulo": "Futuro Mujer: lanzan programa para capacitar y fomentar la empleabilidad en áreas tecnológicas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-futuro-mujer-aprender-tecnologia-abre-oportunidades-foto-carolina-e1797640481726.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-19T08:40:24.698Z",
-   "visto": "2026-12-19T08:40:24.698Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/19/lolein-profundiza-propuesta-musical-con-el-oscuro-universo-conceptual-de-magdalenas.html",
-   "titulo": "Lolein profundiza su propuesta musical con el oscuro universo conceptual de “Magdalenas”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-cedida-Lolein-e1797640358583.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-19T08:40:24.698Z",
-   "visto": "2026-12-19T08:40:24.698Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/19/ramiro-pavez-despues-de-la-bengala-creo-que-la-sancion-a-vial-es-muy-dura.html",
-   "titulo": "Ramiro Pavez después de la bengala: “Creo que la sanción a Vial es muy dura”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Ramiro-Pavez-e1797640287136.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-19T08:40:24.698Z",
-   "visto": "2026-12-19T08:40:24.698Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/19/los-cuatro-mejores-del-basquet-definen-campeon-en-concepcion.html",
-   "titulo": "Los cuatro mejores del Básquet definen campeón en Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/basket-UdeC-vs-CD-Aleman-e1797640427733.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-19T08:40:24.698Z",
-   "visto": "2026-12-19T08:40:24.698Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
