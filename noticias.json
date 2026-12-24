@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T20:30:32.088Z",
+ "generado": "2026-12-24T20:40:24.691Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
+    "enlaces": 57,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/toman-muestras-y-recaban-antecedentes-las-diligencias-para-esclarecer-que-tino-de-rojo-estero-en-tome.shtml",
+   "titulo": "Toman muestras y recaban antecedentes: las diligencias para esclarecer qué tiñó de rojo estero en Tomé",
+   "resumen": "La Brigada Investigadora de Delitos Contra el Medio Ambiente de la PDI realiza diligencias para esclarecer qué...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066251-estero-rojo-tome.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-24T20:37:44.000Z",
+   "visto": "2026-12-24T20:40:24.691Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/barberia-de-fachada-y-droga-en-bolsas-navidenas-banda-tenia-laboratorio-de-extasis-en-concepcion.shtml",
    "titulo": "Barbería de fachada y droga en bolsas navideñas: banda tenía laboratorio de éxtasis en Concepción",
@@ -1420,20 +1434,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-23T12:00:34.098Z",
    "visto": "2026-12-23T12:00:34.098Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/docentes-slep-andalien-costa-manifestacion-ruta-160-dotacion.html",
-   "titulo": "Docentes del SLEP Andalién Costa protestan en la Ruta 160",
-   "resumen": "Profesores se manifiestan desde las 07:00 horas en la Ruta 160 por el ajuste de dotación en el SLEP Andalién Costa, que según el gremio afecta cerca de 350 casos.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/docentes-slep-andalien-costa-manifestacion-ruta-160-dotacion-2-e1798025419595.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T11:40:28.825Z",
-   "visto": "2026-12-23T11:40:28.825Z",
    "cats": [
     "regional"
    ],
