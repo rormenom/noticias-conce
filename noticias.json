@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T14:10:27.207Z",
+ "generado": "2026-12-24T14:30:49.756Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 20,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 59,
+    "enlaces": 156,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/la-segunda-del-en-la-region-nueva-tromba-marina-sorprende-a-vecinos-de-lebu.shtml",
+   "titulo": "La segunda del día en la región: nueva tromba marina sorprende a vecinos de Lebu",
+   "resumen": "Una nueva tromba marina fue avistada durante la mañana de este jueves en Lebu, región del Bío Bío, donde vecinos...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7065605-foto-contexto-nota-bbcl-87-1.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-24T14:26:43.000Z",
+   "visto": "2026-12-24T14:30:49.756Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/24/villa-miramar-lirquen-50-viviendas-industrializadas-navidad.html",
    "titulo": "“Una Pascua en casa nueva”: avanzan entregas de viviendas industrializadas en Villa Miramar tras incendios de enero",
@@ -1470,20 +1484,6 @@
    "titulo": "Aprueban $163 millones para construir primera multicancha en sector rural de San Rosendo",
    "resumen": "",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-21-at-11.18.08-AM.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T08:40:28.765Z",
-   "visto": "2026-12-23T08:40:28.765Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/rio-biobio-monitoreo-calidad-agua-contaminacion-mapocho.html",
-   "titulo": "Caso “Los Bronces” reabre debate por fiscalización y prevención de contaminación en el Río Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-rio-bio-bio-foto-carolina-e1797971647727.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-23T08:40:28.765Z",
