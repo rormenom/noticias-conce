@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-24T08:20:26.570Z",
+ "generado": "2026-12-24T08:30:30.973Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
