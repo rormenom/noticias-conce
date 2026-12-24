@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T14:30:49.756Z",
+ "generado": "2026-12-24T14:40:22.607Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,10 +34,11 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
+    "enlaces": 57,
     "leidas": 0,
-    "errores": 0,
-    "robots": 0
+    "errores": 1,
+    "robots": 0,
+    "ultimoError": "HTTP 404 (https://www.diarioconcepcion.cl/ciudad/2026/12/24/grinch-boleto-micro-nueva-llacolen.html)"
    }
   },
   {
@@ -47,8 +48,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 20,
-    "leidas": 0,
+    "enlaces": 19,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 60,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +75,55 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 10,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/grinch-boleto-micro-nueva-llacolen.html",
+   "titulo": "El \"Grinch\" en el transporte público: circula llamativo boleto navideño en micros Nueva Llacolén",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/970806661_18392046172300866_4837348208718687326_n-560x330.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T14:40:22.607Z",
+   "visto": "2026-12-24T14:40:22.607Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/24/senda-seremi-gobierno-operativo-tolerancia-cero-hualpen-fin-de-ano.html",
+   "titulo": "Biobío suma 15.482 controles y 137 conductores retirados en 2026: refuerzan fiscalizaciones por Navidad y Año Nuevo",
+   "resumen": "Según cifras actualizadas al 17 de diciembre, el programa Tolerancia Cero acumula 15.075 alcotest y 407 narcotest en la región durante el año.",
+   "imagen": "https://assets.tvu.cl/2026/12/senda-seremi-gobierno-operativo-tolerancia-cero-hualpen-fin-de-ano.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-24T14:40:22.607Z",
+   "visto": "2026-12-24T14:40:22.607Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/24/la-segunda-del-en-la-region-nueva-tromba-marina-sorprende-a-vecinos-de-lebu",
+   "titulo": "Una nueva tromba marina sorprende a residentes de Lebu, la segunda registrada en la región durante el día",
+   "resumen": "Una nueva tromba marina fue observada este jueves por la mañana en Lebu, región del Bío Bío. Habitantes informaron haber visto el fenómeno desde distintos lugares de la comuna, entre ellos el borde costero y las zonas elevadas de la ciudad. El suceso…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-87-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-24T14:40:22.607Z",
+   "visto": "2026-12-24T14:40:22.607Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/la-segunda-del-en-la-region-nueva-tromba-marina-sorprende-a-vecinos-de-lebu.shtml",
    "titulo": "La segunda del día en la región: nueva tromba marina sorprende a vecinos de Lebu",
@@ -1424,20 +1467,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/abastecimiento-agricola-biobio.html",
-   "titulo": "Un 35% de las hortalizas consumidas en el Biobío proviene de la Región Metropolitana",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-Feria-de-verduras-foto-carolina.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T08:40:28.765Z",
-   "visto": "2026-12-23T08:40:28.765Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/23/libro-rescata-el-aporte-de-100-mujeres-a-la-historia-de-la-radio-chilena-y-destaca-participacion-penquista.html",
    "titulo": "Libro rescata el aporte de 100 mujeres a la historia de la radio chilena y destaca participación penquista",
    "resumen": "",
@@ -1476,20 +1505,6 @@
    "visto": "2026-12-23T08:40:28.765Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/multicancha-san-rosendo.html",
-   "titulo": "Aprueban $163 millones para construir primera multicancha en sector rural de San Rosendo",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-21-at-11.18.08-AM.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T08:40:28.765Z",
-   "visto": "2026-12-23T08:40:28.765Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
