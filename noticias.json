@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T15:30:34.717Z",
+ "generado": "2026-12-24T15:50:28.755Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 61,
+    "enlaces": 157,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 8,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/reparten-droga-bolsas-navidenas-concepcion.html",
+   "titulo": "Repartían droga en bolsas navideñas: desarticulan banda criminal en Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pdi-.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T15:50:28.755Z",
+   "visto": "2026-12-24T15:50:28.755Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/24/ganadores-biobio-historias-de-nuestra-tierra-2026-fucoa.html",
    "titulo": "Biobío suma dos podios en Historias de Nuestra Tierra 2026",
@@ -1431,20 +1446,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-23T10:30:33.653Z",
    "visto": "2026-12-23T10:30:33.653Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/fundacion-de-victimas-del-terrorismo-acusa-que-hablar-de-hechos-aislados-en-arauco-es-grave",
-   "titulo": "Fundación de víctimas del terrorismo acusa que hablar de “hechos aislados” en Arauco es grave",
-   "resumen": "Una fundación de víctimas del terrorismo de la macrozona sur advirtió que calificar como “hechos aislados” los últimos atentados en la provincia de Arauco es grave para quienes los sufren. Lo planteó en una reunión en la delegación presidencial, que la propia…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ataque-incendiario-mulchen.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T10:20:25.046Z",
-   "visto": "2026-12-23T10:20:25.046Z",
    "cats": [
     "regional"
    ],
