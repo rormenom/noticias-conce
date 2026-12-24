@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T08:30:30.973Z",
+ "generado": "2026-12-24T08:38:40.227Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
-    "leidas": 1,
+    "enlaces": 56,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 161,
-    "leidas": 58,
+    "leidas": 54,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,99 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 11,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/24/festival-rec-licitacion-evaluacion-produccion.html",
+   "titulo": "Festival REC: baja evaluación en licitación instala debate por la producción del evento",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/aerea-rec.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T08:38:40.227Z",
+   "visto": "2026-12-24T08:38:40.227Z",
+   "cats": [
+    "politica",
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/24/antidistorsiones-dumping-vidrios-lirquen-penco.html",
+   "titulo": "El fantasma de Huachipato vuelve al Biobío: investigan eventual dumping que afecta a Vidrios Lirquén",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-Vidrios-Lirquen-foto-carolina.JPG.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T08:38:40.227Z",
+   "visto": "2026-12-24T08:38:40.227Z",
+   "cats": [
+    "regional",
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/24/teatro-la-obra-celebrara-25-anos-amplia-programacion-tras-adjudicarse-fondo-nacional.html",
+   "titulo": "Teatro La Obra celebrará 25 años con amplia programación tras adjudicarse fondo nacional",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-cultura-cedida-Teatro-La-Obra-e1798072718608.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T08:38:40.227Z",
+   "visto": "2026-12-24T08:38:40.227Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/24/natalia-montenegro-llegara-por-partida-doble-a-concepcion-en-el-marco-de-su-gira-ciudad-nocturna-2027.html",
+   "titulo": "Natalia Montenegro llegará por partida doble a Concepción en el marco de su gira “Ciudad Nocturna 2027”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/foto-secundaria-cedida-Natalia-Montenegro-e1798071404141.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T08:38:40.227Z",
+   "visto": "2026-12-24T08:38:40.227Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/24/proyecto-tejiendo-historias-cerro-ejecucion-con-muestra-en-biblioteca-publica-sampedrina.html",
+   "titulo": "Proyecto “Tejiendo Historias” cerró ejecución con muestra en biblioteca pública sampedrina",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T08:38:40.227Z",
+   "visto": "2026-12-24T08:38:40.227Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/24/explora-biobio-cerro-su-ciclo-2025-2026-con-el-impacto-a-mas-de-4-mil-escolares-en-las-33-comunas.html",
+   "titulo": "Explora Biobío cerró su ciclo 2025-2026 con el impacto a más de 4 mil escolares en las 33 comunas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-explora-biobio-cerro-su-ciclo-2025-2026-foto-cedida-Explora-Biobi%CC%81o.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T08:38:40.227Z",
+   "visto": "2026-12-24T08:38:40.227Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/sargento-de-la-armada-murio-tras-ingerir-desengrasante-por-error-familia-demandara-a-hospital-naval.shtml",
    "titulo": "Sargento de la Armada murió tras ingerir desengrasante por error: familia demandará a Hospital Naval",
@@ -1027,48 +1113,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/abastecimiento-agricola-biobio.html",
-   "titulo": "Un 35% de las hortalizas consumidas en el Biobío proviene de la Región Metropolitana",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-Feria-de-verduras-foto-carolina.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T08:40:28.765Z",
-   "visto": "2026-12-23T08:40:28.765Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/rio-biobio-monitoreo-calidad-agua-contaminacion-mapocho.html",
-   "titulo": "Caso “Los Bronces” reabre debate por fiscalización y prevención de contaminación en el Río Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-rio-bio-bio-foto-carolina-e1797971647727.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T08:40:28.765Z",
-   "visto": "2026-12-23T08:40:28.765Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/picaduras-zancudos-urgencias-concepcion-dengue-biobio.html",
-   "titulo": "Picaduras de zancudos representan hasta el 40% de las atenciones de urgencia en la atención primaria de Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-Zancudo-picazon-foto-freepik.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T08:40:28.765Z",
-   "visto": "2026-12-23T08:40:28.765Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/23/veto-ley-incendios-agricultores-recursos-fondo.html",
    "titulo": "Ley de Incendios: agricultores piden asegurar recursos para el fondo creado por veto presidencial",
    "resumen": "",
@@ -1097,10 +1141,24 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/23/banda-penquista-fantompass-estrenara-en-navidad-dos-versiones-de-estudio-de-gates-of-glory.html",
-   "titulo": "Banda penquista Fantompass estrenará en Navidad dos versiones de estudio de “Gates of Glory”",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/abastecimiento-agricola-biobio.html",
+   "titulo": "Un 35% de las hortalizas consumidas en el Biobío proviene de la Región Metropolitana",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Fantompass.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-Feria-de-verduras-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T08:40:28.765Z",
+   "visto": "2026-12-23T08:40:28.765Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/23/libro-rescata-el-aporte-de-100-mujeres-a-la-historia-de-la-radio-chilena-y-destaca-participacion-penquista.html",
+   "titulo": "Libro rescata el aporte de 100 mujeres a la historia de la radio chilena y destaca participación penquista",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cr%C3%A9dito-@culturaucsc.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-23T08:40:28.765Z",
@@ -1111,10 +1169,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/23/libro-rescata-el-aporte-de-100-mujeres-a-la-historia-de-la-radio-chilena-y-destaca-participacion-penquista.html",
-   "titulo": "Libro rescata el aporte de 100 mujeres a la historia de la radio chilena y destaca participación penquista",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/23/banda-penquista-fantompass-estrenara-en-navidad-dos-versiones-de-estudio-de-gates-of-glory.html",
+   "titulo": "Banda penquista Fantompass estrenará en Navidad dos versiones de estudio de “Gates of Glory”",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cr%C3%A9dito-@culturaucsc.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Fantompass.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-23T08:40:28.765Z",
@@ -1135,6 +1193,34 @@
    "visto": "2026-12-23T08:40:28.765Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/rio-biobio-monitoreo-calidad-agua-contaminacion-mapocho.html",
+   "titulo": "Caso “Los Bronces” reabre debate por fiscalización y prevención de contaminación en el Río Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-rio-bio-bio-foto-carolina-e1797971647727.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T08:40:28.765Z",
+   "visto": "2026-12-23T08:40:28.765Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/picaduras-zancudos-urgencias-concepcion-dengue-biobio.html",
+   "titulo": "Picaduras de zancudos representan hasta el 40% de las atenciones de urgencia en la atención primaria de Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-Zancudo-picazon-foto-freepik.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T08:40:28.765Z",
+   "visto": "2026-12-23T08:40:28.765Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1477,20 +1563,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/22/cuenta-de-luz-2027-en-chile-cuanto-subiran-o-bajaran-las-tarifas-electricas",
-   "titulo": "Cuenta de luz 2027 en el Biobío: proyectan una baja del 3,3% en Concepción",
-   "resumen": "La cuenta de luz registraría una disminución durante el primer semestre de 2027 en Concepción, tras la publicación del informe técnico definitivo de cargos por transmisión de la Comisión Nacional de Energía (CNE), dado a conocer este lunes 21 de diciembre. De…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bajara-la-luz.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-22T16:50:28.855Z",
-   "visto": "2026-12-22T16:50:28.855Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -1916,10 +1988,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/dos-planetas-gigantes-de-densidad-excepcionalmente-baja-sorprenden-en-el-disco-grueso-de-la-via-lactea.html",
-   "titulo": "Dos planetas gigantes de densidad excepcionalmente baja sorprenden en el disco grueso de la Vía Láctea",
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/greenidea-aplicacion-digital-permite-evaluar-la-sustentabilidad-de-procesos-quimicos.html",
+   "titulo": "GreenIdea: aplicación digital permite evaluar la sustentabilidad de procesos químicos",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-John-Yana-acad%C3%A9mico-Astronom%C3%ADa-UdeC-identifica-inuales-planetas-foto-Robert-Lea.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-APP-GreenIdea-foto-Esteban-Paredes-Drake-DirCom-UdeC.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-21T08:40:25.249Z",
@@ -1930,10 +2002,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/greenidea-aplicacion-digital-permite-evaluar-la-sustentabilidad-de-procesos-quimicos.html",
-   "titulo": "GreenIdea: aplicación digital permite evaluar la sustentabilidad de procesos químicos",
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/dos-planetas-gigantes-de-densidad-excepcionalmente-baja-sorprenden-en-el-disco-grueso-de-la-via-lactea.html",
+   "titulo": "Dos planetas gigantes de densidad excepcionalmente baja sorprenden en el disco grueso de la Vía Láctea",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-APP-GreenIdea-foto-Esteban-Paredes-Drake-DirCom-UdeC.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-John-Yana-acad%C3%A9mico-Astronom%C3%ADa-UdeC-identifica-inuales-planetas-foto-Robert-Lea.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-21T08:40:25.249Z",
@@ -2262,20 +2334,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/19/lolein-profundiza-propuesta-musical-con-el-oscuro-universo-conceptual-de-magdalenas.html",
-   "titulo": "Lolein profundiza su propuesta musical con el oscuro universo conceptual de “Magdalenas”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-cedida-Lolein-e1797640358583.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-19T08:40:24.698Z",
-   "visto": "2026-12-19T08:40:24.698Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/19/futuro-mujer-lanzan-programa-para-capacitar-y-fomentar-la-empleabilidad-en-areas-tecnologicas.html",
    "titulo": "Futuro Mujer: lanzan programa para capacitar y fomentar la empleabilidad en áreas tecnológicas",
    "resumen": "",
@@ -2286,6 +2344,20 @@
    "visto": "2026-12-19T08:40:24.698Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/19/lolein-profundiza-propuesta-musical-con-el-oscuro-universo-conceptual-de-magdalenas.html",
+   "titulo": "Lolein profundiza su propuesta musical con el oscuro universo conceptual de “Magdalenas”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-cedida-Lolein-e1797640358583.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-19T08:40:24.698Z",
+   "visto": "2026-12-19T08:40:24.698Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
