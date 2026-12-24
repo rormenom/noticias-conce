@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T12:50:31.543Z",
+ "generado": "2026-12-24T13:40:24.133Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 56,
+    "enlaces": 157,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 12,
+    "leidas": 13,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/24/pago-electronico-en-micros-del-gran-concepcion-alcanza-55-mil-validaciones-diarias-evaluan-extender-marcha-blanca",
+   "titulo": "Pago electrónico en micros del Gran Concepción alcanza 55 mil validaciones diarias: evalúan extender marcha blanca",
+   "resumen": "A tres semanas de la implementación del nuevo sistema de pago, la Seremi de Transportes reportó una disminución de los inconvenientes, aunque persisten casos de conductores que obstaculizan el uso de los validadores. Aumenta progresivamente el uso del pago…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Hand-Holding-Cards-by-a-Bus-e1798119273183.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-24T13:40:24.133Z",
+   "visto": "2026-12-24T13:40:24.133Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/tromba-marina-coronel-maule-schwager-arauco-senapred.html",
    "titulo": "Reportan tromba marina en Coronel y avistamiento en Arauco",
