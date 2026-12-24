@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T15:20:24.399Z",
+ "generado": "2026-12-24T15:30:34.717Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 60,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 10,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/24/ganadores-biobio-historias-de-nuestra-tierra-2026-fucoa.html",
+   "titulo": "Biobío suma dos podios en Historias de Nuestra Tierra 2026",
+   "resumen": "Katherine Rivera (Poesía) y Pedro Rubilar (Cuento Menor) obtuvieron el 1° y 2° lugar nacional en el concurso Historias de Nuestra Tierra 2026 de FUCOA.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ganadores-biobio-historias-de-nuestra-tierra-2026-fucoa-1-e1798125502336.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T15:30:34.717Z",
+   "visto": "2026-12-24T15:30:34.717Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/24/delincuentes-roban-mas-de-1-millon-en-carne-desde-supermercado-en-concepcion",
    "titulo": "Delincuentes roban más de $1 millón en carne desde supermercado en Concepción",
@@ -2364,20 +2378,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/20/sinfonica-coro-udec-junto-a-big-band-jazz-de-concepcion-emocionaron-a-mas-de-10-mil-asistentes-con-navijazz.html",
-   "titulo": "Sinfónica y Coro UdeC junto a Big Band Jazz de Concepción emocionaron a más de 10 mil asistentes con el concierto “NaviJazz”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Principal-Caro-Echag%C3%BCe-Mauriera.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-20T08:40:26.791Z",
-   "visto": "2026-12-20T08:40:26.791Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/20/drogas-de-sumision-quimica-sustancias-legales-bajo-la-amenaza-del-uso-indebido-y-criminal.html",
    "titulo": "Drogas de sumisión química: sustancias legales bajo la amenaza del uso indebido y criminal",
    "resumen": "",
@@ -2388,6 +2388,20 @@
    "visto": "2026-12-20T08:40:26.791Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/20/sinfonica-coro-udec-junto-a-big-band-jazz-de-concepcion-emocionaron-a-mas-de-10-mil-asistentes-con-navijazz.html",
+   "titulo": "Sinfónica y Coro UdeC junto a Big Band Jazz de Concepción emocionaron a más de 10 mil asistentes con el concierto “NaviJazz”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Principal-Caro-Echag%C3%BCe-Mauriera.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-20T08:40:26.791Z",
+   "visto": "2026-12-20T08:40:26.791Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
