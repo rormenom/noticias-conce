@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T17:20:31.963Z",
+ "generado": "2026-12-24T17:30:29.686Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 0,
+    "enlaces": 57,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 66,
+    "enlaces": 158,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/bandera-amarilla-en-playa-blanca-de-coronel-advierten-presencia-de-fragata-portuguesa-y-piden-no-ingresar-al-mar.html",
+   "titulo": "Presencia de fragata portuguesa en Playa Blanca en Coronel",
+   "resumen": "La Municipalidad de Coronel alertó sobre la presencia de fragata portuguesa en Playa Blanca, trabaja en su retiro y pide no ingresar al mar.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/fragata-portuguesa-playa-blanca-coronel-precaucion.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T17:30:29.686Z",
+   "visto": "2026-12-24T17:30:29.686Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/condenan-excarabinero-luis-mansilla-femicidio-frustrado-los-angeles.html",
    "titulo": "Los Ángeles: condenan a excarabinero por femicidio frustrado",
@@ -1432,20 +1446,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-23T10:50:28.048Z",
    "visto": "2026-12-23T10:50:28.048Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/los-angeles-suma-mas-de-70-lideres-ambientales-y-reparte-composteras-para-reducir-la-basura-organica",
-   "titulo": "Los Ángeles suma más de 70 líderes ambientales y reparte composteras para reducir la basura orgánica",
-   "resumen": "Más de 70 personas fueron certificadas como nuevos líderes ambientales por la municipalidad de Los Ángeles, luego de un programa de formación que duró tres meses. La información fue difundida por el municipio, que impulsó la iniciativa a través de su…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/COMPOST.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T10:30:33.653Z",
-   "visto": "2026-12-23T10:30:33.653Z",
    "cats": [
     "regional"
    ],
