@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T00:40:23.551Z",
+ "generado": "2026-12-24T00:50:24.540Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
+    "enlaces": 58,
     "leidas": 1,
     "errores": 0,
     "robots": 0
@@ -1027,6 +1027,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/multicancha-san-rosendo.html",
+   "titulo": "Aprueban $163 millones para construir primera multicancha en sector rural de San Rosendo",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-21-at-11.18.08-AM.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T08:40:28.765Z",
+   "visto": "2026-12-23T08:40:28.765Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/23/banda-penquista-fantompass-estrenara-en-navidad-dos-versiones-de-estudio-de-gates-of-glory.html",
    "titulo": "Banda penquista Fantompass estrenará en Navidad dos versiones de estudio de “Gates of Glory”",
    "resumen": "",
@@ -1065,20 +1079,6 @@
    "visto": "2026-12-23T08:40:28.765Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/multicancha-san-rosendo.html",
-   "titulo": "Aprueban $163 millones para construir primera multicancha en sector rural de San Rosendo",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-21-at-11.18.08-AM.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T08:40:28.765Z",
-   "visto": "2026-12-23T08:40:28.765Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -1629,10 +1629,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/22/concepcion-mariano-campos-legado-trayectoria.html",
-   "titulo": "Concepción despide a Mariano Campos: cercanos destacan su legado y trayectoria",
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/22/caso-grollmus-despliegue-macrozona-sur.html",
+   "titulo": "Nuevas tensiones por el caso Grollmus: más de 900 efectivos desplegados en la Macrozona Sur",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/velatorio-mariano-campos.jpeg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/militares-macrozona-sur.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-22T08:40:28.191Z",
@@ -1643,10 +1643,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/22/caso-grollmus-despliegue-macrozona-sur.html",
-   "titulo": "Nuevas tensiones por el caso Grollmus: más de 900 efectivos desplegados en la Macrozona Sur",
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/22/concepcion-mariano-campos-legado-trayectoria.html",
+   "titulo": "Concepción despide a Mariano Campos: cercanos destacan su legado y trayectoria",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/militares-macrozona-sur.jpeg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/velatorio-mariano-campos.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-22T08:40:28.191Z",
