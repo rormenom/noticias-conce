@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T19:00:33.373Z",
+ "generado": "2026-12-24T19:30:30.865Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 62,
+    "enlaces": 157,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -720,20 +720,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/23/lionel-altamirano-se-despide-con-duro-mensaje-a-sus-criticos.html",
-   "titulo": "Lionel Altamirano se despide con duro mensaje a sus críticos",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2025/10/lionel-altamirano-copa-chile.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T20:30:40.079Z",
-   "visto": "2026-12-23T20:30:40.079Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/ciclovia-plaza-peru-concepcion-desconexion-paicavi.html",
    "titulo": "Ciclovía de Plaza Perú: acusan desconexión hacia Paicaví",
    "resumen": "Ciclistas acusan falta de continuidad y cruces peligrosos en la reapertura de Plaza Perú en Concepción. Revisa qué respondió el municipio al respecto.",
@@ -744,6 +730,20 @@
    "visto": "2026-12-23T20:30:40.079Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/23/lionel-altamirano-se-despide-con-duro-mensaje-a-sus-criticos.html",
+   "titulo": "Lionel Altamirano se despide con duro mensaje a sus críticos",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2025/10/lionel-altamirano-copa-chile.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T20:30:40.079Z",
+   "visto": "2026-12-23T20:30:40.079Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
