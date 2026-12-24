@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T15:10:25.324Z",
+ "generado": "2026-12-24T15:20:24.399Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 61,
+    "enlaces": 156,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 9,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/24/delincuentes-roban-mas-de-1-millon-en-carne-desde-supermercado-en-concepcion",
+   "titulo": "Delincuentes roban más de $1 millón en carne desde supermercado en Concepción",
+   "resumen": "El hecho ocurrió durante la mañana en el local Unimarc ubicado en calle Cosme Churruca, sector San Andrés. Los sujetos actuaron a rostro descubierto, generando temor entre clientes y trabajadores. Un grupo de delincuentes ingresó a rostro descubierto a un…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-24-at-11.48.44-e1798125313717.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-24T15:20:24.399Z",
+   "visto": "2026-12-24T15:20:24.399Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/gobierno-reporta-que-cerca-del-70-de-los-pagos-en-la-micro-se-realizan-con-tarjeta-en-gran-concepcion.shtml",
    "titulo": "Gobierno reporta que cerca del 70% de los pagos en la micro se realizan con tarjeta en Gran Concepción",
@@ -1417,20 +1431,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-23T10:20:25.046Z",
    "visto": "2026-12-23T10:20:25.046Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/hoy-inicia-muestreo-de-zancudos-en-3-comunas-del-bio-bio-buscan-descartar-presencia-de-aedes-aegypti.shtml",
-   "titulo": "Hoy inicia muestreo de zancudos en 3 comunas del Bío Bío: buscan descartar presencia de Aedes aegypti",
-   "resumen": "La seremi de Salud del Bío Bío, Isabel Rojas, informó que se realizará un muestreo aleatorio en distintos sectores de...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7063742-cedida-19.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-23T09:57:39.000Z",
-   "visto": "2026-12-23T10:00:34.235Z",
    "cats": [
     "regional"
    ],
