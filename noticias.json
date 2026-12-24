@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T21:00:32.477Z",
+ "generado": "2026-12-24T22:50:23.476Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 56,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
+    "enlaces": 159,
     "leidas": 63,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/encuentran-muerta-una-ballena-jorobada-en-tirua-sera-sepultada.shtml",
+   "titulo": "Encuentran muerta una ballena jorobada en Tirúa: será sepultada",
+   "resumen": "Una ballena fue encontrada muerta este jueves en un sector de difícil acceso de Tirúa.\nSegún confirmó Sernapesca en la zona,...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066427-ballena-jorobada-tirua-muerta.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-24T22:49:57.000Z",
+   "visto": "2026-12-24T22:50:23.476Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/mecheros-roban-mas-de-13-millones-en-carne-desde-supermercado-unimarc-de-concepcion.shtml",
    "titulo": "\"Mecheros\" roban más de $1,3 millones en carne desde supermercado Unimarc de Concepción",
@@ -1420,20 +1434,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-23T13:10:23.321Z",
    "visto": "2026-12-23T13:10:23.321Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/sag-inspeccion-fruta-fresca-eeuu-cabrero.html",
-   "titulo": "Comenzó nueva temporada de inspección de fruta fresca con destino a EE.UU",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/foto-8.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T13:00:34.637Z",
-   "visto": "2026-12-23T13:00:34.637Z",
    "cats": [
     "regional"
    ],
