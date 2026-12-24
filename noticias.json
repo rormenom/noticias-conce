@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T09:40:25.378Z",
+ "generado": "2026-12-24T10:30:39.945Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 161,
+    "enlaces": 160,
     "leidas": 57,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/24/los-angeles-condenan-nuevamente-a-exsargento-de-carabineros-por-femicidio-y-parricidios-frustrados",
+   "titulo": "Los Ángeles: condenan nuevamente a exsargento de Carabineros por femicidio y parricidios frustrados",
+   "resumen": "El Tribunal Oral en lo Penal de Los Ángeles volvió a condenar al ex sargento de Carabineros Luis Mansilla Garrido por femicidio frustrado, dos parricidios frustrados y un homicidio frustrado. Así lo informó Bío Bío, luego de que este miércoles terminaran los…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/robo-arma-carabinero-franco-coronel.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-24T10:30:39.945Z",
+   "visto": "2026-12-24T10:30:39.945Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/24/municipios-del-bio-bio-alertan-por-menores-recursos-del-fondo-comun-municipal-para-2027",
    "titulo": "Municipios del Bío Bío alertan por menores recursos del Fondo Común Municipal para 2027",
@@ -1532,20 +1546,6 @@
    "visto": "2026-12-22T19:30:29.615Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/22/chiguayante-100-iluminacion-led-luminarias-subdere.html",
-   "titulo": "Chiguayante alcanza el 100% de iluminación LED",
-   "resumen": "Con más de $512 millones de la Subdere, Chiguayante renovó más de 2.800 luminarias LED en barrios y cuatro vías principales para reforzar la seguridad.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Chiguayante-alcanza-el-100-de-iluminaci%C3%B3n-LED.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-22T19:20:35.884Z",
-   "visto": "2026-12-22T19:20:35.884Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
