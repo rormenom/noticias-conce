@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T13:40:24.133Z",
+ "generado": "2026-12-24T13:50:25.643Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 57,
+    "enlaces": 158,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,29 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 36,
-    "leidas": 13,
+    "enlaces": 35,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/24/droga-en-bolsas-de-regalo-pdi-desarticula-banda-que-usaba-barberia-como-fachada-en-el-centro-de-concepcion",
+   "titulo": "Droga en bolsas de regalo: PDI desarticula banda que usaba barbería como fachada en el centro de Concepción",
+   "resumen": "Detectives de la Brigada Antinarcóticos y contra el Crimen Organizado (BRIANT) incautaron más de ocho kilos de sustancias ilícitas en distintos allanamientos realizados en la Región del Biobío. La droga era entregada en bolsas de regalo. Detectives de la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/1200x633-36-1.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-24T13:50:25.643Z",
+   "visto": "2026-12-24T13:50:25.643Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/24/pago-electronico-en-micros-del-gran-concepcion-alcanza-55-mil-validaciones-diarias-evaluan-extender-marcha-blanca",
    "titulo": "Pago electrónico en micros del Gran Concepción alcanza 55 mil validaciones diarias: evalúan extender marcha blanca",
@@ -943,20 +958,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/detienen-en-lota-a-joven-que-apunalo-a-su-padre-por-no-darle-dinero-lo-pillaron-robando-en-su-casa",
-   "titulo": "Joven es detenido en Lota tras apuñalar a su padre y ser sorprendido robando en su vivienda",
-   "resumen": "Un hombre de 25 años, acusado de apuñalar a su padre, de 60 años, y causarle lesiones graves, fue detenido por Carabineros en Lota tras ser sorprendido sustrayendo especies de la casa de la víctima, en el sector Fuerte Viejo. Una mujer de 32 años también fue…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/detenido-contexto-1-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T15:10:42.976Z",
-   "visto": "2026-12-23T15:10:42.976Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/23/corte-suprema-define-hoy-recursos-de-nulidad-del-caso-grollmus-seremi-de-justicia-de-biobio-llama-a-respetar-el-fallo",
    "titulo": "Corte Suprema define hoy recursos de nulidad del caso Grollmus: seremi de Justicia de Biobío llama a respetar el fallo",
    "resumen": "La Corte Suprema dará a conocer durante esta jornada, entre la mañana y pasado el mediodía, su resolución respecto de los recursos de nulidad presentados por parte de los condenados en el denominado caso Grollmus, el ataque armado al Molino ocurrido en 2022…",
@@ -968,6 +969,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/detienen-en-lota-a-joven-que-apunalo-a-su-padre-por-no-darle-dinero-lo-pillaron-robando-en-su-casa",
+   "titulo": "Joven es detenido en Lota tras apuñalar a su padre y ser sorprendido robando en su vivienda",
+   "resumen": "Un hombre de 25 años, acusado de apuñalar a su padre, de 60 años, y causarle lesiones graves, fue detenido por Carabineros en Lota tras ser sorprendido sustrayendo especies de la casa de la víctima, en el sector Fuerte Viejo. Una mujer de 32 años también fue…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/detenido-contexto-1-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T15:10:42.976Z",
+   "visto": "2026-12-23T15:10:42.976Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1447,20 +1462,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/22/nina-de-4-anos-muere-tras-ser-atropellada-junto-a-su-madre-por-microbus-en-talcahuano.shtml",
-   "titulo": "Niña de 4 años muere tras ser atropellada junto a su madre por microbús en Talcahuano",
-   "resumen": "Una niña de 4 años murió tras ser atropellada este martes junto a su madre por un microbús en...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7063627-ahora-288.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-23T01:53:32.000Z",
-   "visto": "2026-12-23T02:00:34.491Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
