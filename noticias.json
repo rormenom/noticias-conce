@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T12:10:24.735Z",
+ "generado": "2026-12-24T12:50:31.543Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,28 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 35,
-    "leidas": 13,
+    "enlaces": 36,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/tromba-marina-coronel-maule-schwager-arauco-senapred.html",
+   "titulo": "Reportan tromba marina en Coronel y avistamiento en Arauco",
+   "resumen": "La Municipalidad de Coronel detectó una tromba marina en Maule y Schwager y Senapred Biobío confirmó reportes también en Arauco bajo Alerta Temprana Preventiva.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/tromba-marina-coronel-maule-schwager-arauco-senapred.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T12:50:31.543Z",
+   "visto": "2026-12-24T12:50:31.543Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/24/conductores-de-micros-concepcion-tome-cumplen-segunda-jornada-de-paralizacion-sin-acuerdo-con-la-empresa",
    "titulo": "Conductores de micros Concepción-Tomé cumplen segunda jornada de paralización sin acuerdo con la empresa",
@@ -464,20 +478,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/23/intercambio-internacional-movilidad-pregrado-udec-dri.html",
-   "titulo": "Intercambio internacional y movilidad estudiantil en la UdeC",
-   "resumen": "Conoce los convenios, redes globales, becas y modalidades de intercambio y práctica internacional disponibles para estudiantes de pregrado de la UdeC.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/intercambio-internacional-movilidad-pregrado-udec-dri.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T20:30:40.079Z",
-   "visto": "2026-12-23T20:30:40.079Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/23/lionel-altamirano-se-despide-con-duro-mensaje-a-sus-criticos.html",
    "titulo": "Lionel Altamirano se despide con duro mensaje a sus críticos",
    "resumen": "",
@@ -488,6 +488,20 @@
    "visto": "2026-12-23T20:30:40.079Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/23/intercambio-internacional-movilidad-pregrado-udec-dri.html",
+   "titulo": "Intercambio internacional y movilidad estudiantil en la UdeC",
+   "resumen": "Conoce los convenios, redes globales, becas y modalidades de intercambio y práctica internacional disponibles para estudiantes de pregrado de la UdeC.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/intercambio-internacional-movilidad-pregrado-udec-dri.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T20:30:40.079Z",
+   "visto": "2026-12-23T20:30:40.079Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
@@ -1310,20 +1324,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/multicancha-san-rosendo.html",
-   "titulo": "Aprueban $163 millones para construir primera multicancha en sector rural de San Rosendo",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-21-at-11.18.08-AM.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T08:40:28.765Z",
-   "visto": "2026-12-23T08:40:28.765Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/abastecimiento-agricola-biobio.html",
    "titulo": "Un 35% de las hortalizas consumidas en el Biobío proviene de la Región Metropolitana",
    "resumen": "",
@@ -1376,6 +1376,20 @@
    "visto": "2026-12-23T08:40:28.765Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/multicancha-san-rosendo.html",
+   "titulo": "Aprueban $163 millones para construir primera multicancha en sector rural de San Rosendo",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-21-at-11.18.08-AM.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T08:40:28.765Z",
+   "visto": "2026-12-23T08:40:28.765Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1476,20 +1490,6 @@
    "visto": "2026-12-22T23:20:23.344Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/22/pronostican-lluvias-y-tormentas-electricas-para-4-regiones-del-centro-sur-del-pais-para-este-miercoles",
-   "titulo": "Anuncian lluvias y tormentas eléctricas en cuatro regiones del centro-sur para este miércoles",
-   "resumen": "La Dirección Meteorológica de Chile emitió un aviso por precipitaciones normales a moderadas previstas en cuatro regiones del país para este miércoles 23 de diciembre. El reporte de Meteochile señala que las lluvias afectarían principalmente sectores…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/precipitaciones-tormentas-electricas-miercoles-23-de-diciembre.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-22T23:10:26.261Z",
-   "visto": "2026-12-22T23:10:26.261Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
