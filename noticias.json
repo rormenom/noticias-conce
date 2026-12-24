@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T15:50:28.755Z",
+ "generado": "2026-12-24T17:00:33.716Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 157,
-    "leidas": 63,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,28 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 34,
-    "leidas": 6,
+    "enlaces": 33,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/condenan-excarabinero-luis-mansilla-femicidio-frustrado-los-angeles.html",
+   "titulo": "Los Ángeles: condenan a excarabinero por femicidio frustrado",
+   "resumen": "Tribunal de Los Ángeles condenó en un segundo juicio al excarabinero Luis Mansilla por femicidio frustrado. La lectura de sentencia será el 5 de enero",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-juzgado-de-garantia-de-Los-Angeles-foto-poder-judicial.jpg-850x500.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T17:00:33.716Z",
+   "visto": "2026-12-24T17:00:33.716Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/reparten-droga-bolsas-navidenas-concepcion.html",
    "titulo": "Repartían droga en bolsas navideñas: desarticulan banda criminal en Concepción",
@@ -210,21 +224,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/24/hay-optimismo-en-vial-con-esta-votacion-pospuesta-para-el-martes-29.html",
-   "titulo": "¿Hay optimismo en Vial con esta votación pospuesta para el martes 29?",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fernandez-Vial.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-24T14:00:30.921Z",
-   "visto": "2026-12-24T14:00:30.921Z",
-   "cats": [
-    "deportes",
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/bono-apoyo-a-la-ninez-beneficio-biobio.html",
    "titulo": "Bono Extraordinario de Apoyo a la Niñez beneficiará a más de 260 mil niños, niñas y adolescentes del Biobío",
    "resumen": "",
@@ -249,6 +248,21 @@
    "visto": "2026-12-24T14:00:30.921Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/24/hay-optimismo-en-vial-con-esta-votacion-pospuesta-para-el-martes-29.html",
+   "titulo": "¿Hay optimismo en Vial con esta votación pospuesta para el martes 29?",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fernandez-Vial.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T14:00:30.921Z",
+   "visto": "2026-12-24T14:00:30.921Z",
+   "cats": [
+    "deportes",
+    "politica"
    ],
    "local": true
   },
@@ -1428,20 +1442,6 @@
    "titulo": "Los Ángeles suma más de 70 líderes ambientales y reparte composteras para reducir la basura orgánica",
    "resumen": "Más de 70 personas fueron certificadas como nuevos líderes ambientales por la municipalidad de Los Ángeles, luego de un programa de formación que duró tres meses. La información fue difundida por el municipio, que impulsó la iniciativa a través de su…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/COMPOST.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T10:30:33.653Z",
-   "visto": "2026-12-23T10:30:33.653Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/plaga-de-zancudos-en-el-gran-concepcion-que-hacer-en-casa-mientras-se-analizan-las-muestras",
-   "titulo": "Plaga de zancudos en el Gran Concepción: hoy comienza muestreo en 3 comunas",
-   "resumen": "La Seremi de Salud del Bío Bío comenzará este miércoles 23 de diciembre un estudio sobre los zancudos en Talcahuano, Concepción y Hualpén. Según informó a Bío Bío la autoridad sanitaria, la medida responde a las solicitudes de varios municipios por la gran…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/zancudos.png",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-23T10:30:33.653Z",
