@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T15:00:32.061Z",
+ "generado": "2026-12-24T15:10:25.324Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 157,
-    "leidas": 60,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 10,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/gobierno-reporta-que-cerca-del-70-de-los-pagos-en-la-micro-se-realizan-con-tarjeta-en-gran-concepcion.shtml",
+   "titulo": "Gobierno reporta que cerca del 70% de los pagos en la micro se realizan con tarjeta en Gran Concepción",
+   "resumen": "Las autoridades confirmaron un aumento del uso de la tarjeta para pagar el pasaje de las micros en el Gran...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7065608-validadores-transporte-publico-pago-tarjetas.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-24T15:10:00.000Z",
+   "visto": "2026-12-24T15:10:25.324Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/grinch-boleto-micro-nueva-llacolen.html",
    "titulo": "El \"Grinch\" en el transporte público: circula llamativo boleto navideño en micros Nueva Llacolén",
