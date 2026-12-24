@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T04:20:33.069Z",
+ "generado": "2026-12-24T04:30:28.408Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -59,8 +59,8 @@
    "url": "https://www.biobiochile.cl/",
    "ok": true,
    "diag": {
-    "paginas": 3,
-    "enlaces": 140,
+    "paginas": 4,
+    "enlaces": 161,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -72,8 +72,8 @@
    "url": "https://www.canal9.cl/",
    "ok": true,
    "diag": {
-    "paginas": 2,
-    "enlaces": 23,
+    "paginas": 3,
+    "enlaces": 34,
     "leidas": 11,
     "errores": 0,
     "robots": 0
@@ -646,6 +646,20 @@
    "local": true
   },
   {
+   "url": "https://www.canal9.cl/episodios/2026/12/23/detienen-en-lota-a-joven-que-apunalo-a-su-padre-por-no-darle-dinero-lo-pillaron-robando-en-su-casa",
+   "titulo": "Joven es detenido en Lota tras apuñalar a su padre y ser sorprendido robando en su vivienda",
+   "resumen": "Un hombre de 25 años, acusado de apuñalar a su padre, de 60 años, y causarle lesiones graves, fue detenido por Carabineros en Lota tras ser sorprendido sustrayendo especies de la casa de la víctima, en el sector Fuerte Viejo. Una mujer de 32 años también fue…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/detenido-contexto-1-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-23T15:10:42.976Z",
+   "visto": "2026-12-23T15:10:42.976Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.canal9.cl/episodios/2026/12/23/corte-suprema-define-hoy-recursos-de-nulidad-del-caso-grollmus-seremi-de-justicia-de-biobio-llama-a-respetar-el-fallo",
    "titulo": "Corte Suprema define hoy recursos de nulidad del caso Grollmus: seremi de Justicia de Biobío llama a respetar el fallo",
    "resumen": "La Corte Suprema dará a conocer durante esta jornada, entre la mañana y pasado el mediodía, su resolución respecto de los recursos de nulidad presentados por parte de los condenados en el denominado caso Grollmus, el ataque armado al Molino ocurrido en 2022…",
@@ -657,20 +671,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/detienen-en-lota-a-joven-que-apunalo-a-su-padre-por-no-darle-dinero-lo-pillaron-robando-en-su-casa",
-   "titulo": "Joven es detenido en Lota tras apuñalar a su padre y ser sorprendido robando en su vivienda",
-   "resumen": "Un hombre de 25 años, acusado de apuñalar a su padre, de 60 años, y causarle lesiones graves, fue detenido por Carabineros en Lota tras ser sorprendido sustrayendo especies de la casa de la víctima, en el sector Fuerte Viejo. Una mujer de 32 años también fue…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/detenido-contexto-1-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T15:10:42.976Z",
-   "visto": "2026-12-23T15:10:42.976Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
