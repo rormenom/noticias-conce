@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T20:40:24.691Z",
+ "generado": "2026-12-24T21:00:32.477Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
+    "enlaces": 154,
     "leidas": 63,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/mecheros-roban-mas-de-13-millones-en-carne-desde-supermercado-unimarc-de-concepcion.shtml",
+   "titulo": "\"Mecheros\" roban más de $1,3 millones en carne desde supermercado Unimarc de Concepción",
+   "resumen": "Un robo de más de $1,3 millones en productos cárnicos afectó a un supermercado Unimarc ubicado en calle Cosme Churruca,...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066313-foto-contexto-nota-bbcl-93-1.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-24T20:50:26.000Z",
+   "visto": "2026-12-24T21:00:32.477Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/toman-muestras-y-recaban-antecedentes-las-diligencias-para-esclarecer-que-tino-de-rojo-estero-en-tome.shtml",
    "titulo": "Toman muestras y recaban antecedentes: las diligencias para esclarecer qué tiñó de rojo estero en Tomé",
@@ -1420,20 +1434,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-23T13:00:34.637Z",
    "visto": "2026-12-23T13:00:34.637Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/conductores-de-transportes-tome-inician-paro-por-condiciones-laborales-y-efectos-por-pago-electronico",
-   "titulo": "Conductores de Transportes Tomé paralizan labores por demandas laborales y problemas con el pago electrónico",
-   "resumen": "El sindicato interempresa de los trabajadores de Transportes Tomé comenzó una paralización este miércoles, luego de que saliera el primer bus cerca de las 5:30 horas. La línea conecta Tomé con Concepción. La movilización se debe a la falta de certeza ante la…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/contexto-archivo-bbcl.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T12:00:34.098Z",
-   "visto": "2026-12-23T12:00:34.098Z",
    "cats": [
     "regional"
    ],
