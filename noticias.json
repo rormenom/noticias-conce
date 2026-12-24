@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T14:00:30.921Z",
+ "generado": "2026-12-24T14:10:27.207Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
-    "leidas": 3,
+    "enlaces": 56,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 19,
-    "leidas": 0,
+    "enlaces": 20,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 8,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
@@ -82,14 +82,14 @@
  ],
  "items": [
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/bono-apoyo-a-la-ninez-beneficio-biobio.html",
-   "titulo": "Bono Extraordinario de Apoyo a la Niñez beneficiará a más de 260 mil niños, niñas y adolescentes del Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2025/06/juego-ni%C3%B1os-ni%C3%B1ez-beneficios-e1748755309671.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-24T14:00:30.921Z",
-   "visto": "2026-12-24T14:00:30.921Z",
+   "url": "https://www.tvu.cl/prensa/2026/12/24/villa-miramar-lirquen-50-viviendas-industrializadas-navidad.html",
+   "titulo": "“Una Pascua en casa nueva”: avanzan entregas de viviendas industrializadas en Villa Miramar tras incendios de enero",
+   "resumen": "Durante la mañana de este jueves 24 de diciembre se concretó una nueva entrega de llaves a familias damnificadas en el sector alto de Lirquén, comuna de Penco.",
+   "imagen": "https://assets.tvu.cl/2026/12/villa-miramar-lirquen-50-viviendas-industrializadas-navidad.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-24T14:10:27.207Z",
+   "visto": "2026-12-24T14:10:27.207Z",
    "cats": [
     "regional"
    ],
@@ -107,6 +107,20 @@
    "cats": [
     "deportes",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/bono-apoyo-a-la-ninez-beneficio-biobio.html",
+   "titulo": "Bono Extraordinario de Apoyo a la Niñez beneficiará a más de 260 mil niños, niñas y adolescentes del Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2025/06/juego-ni%C3%B1os-ni%C3%B1ez-beneficios-e1748755309671.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T14:00:30.921Z",
+   "visto": "2026-12-24T14:00:30.921Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1470,20 +1484,6 @@
    "titulo": "Caso “Los Bronces” reabre debate por fiscalización y prevención de contaminación en el Río Biobío",
    "resumen": "",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-rio-bio-bio-foto-carolina-e1797971647727.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T08:40:28.765Z",
-   "visto": "2026-12-23T08:40:28.765Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/picaduras-zancudos-urgencias-concepcion-dengue-biobio.html",
-   "titulo": "Picaduras de zancudos representan hasta el 40% de las atenciones de urgencia en la atención primaria de Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-Zancudo-picazon-foto-freepik.jpg.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-23T08:40:28.765Z",
