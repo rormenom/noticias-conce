@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T17:40:25.116Z",
+ "generado": "2026-12-24T19:00:33.373Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 65,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 4,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/fiscalizan-descansos-de-conductores-de-buses-interurbanos-y-llaman-a-respetar-feriados-irrenunciables.html",
+   "titulo": "Fiscalizan descansos de conductores de buses interurbanos y llaman a respetar feriados irrenunciables",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/fiscalizacio%CC%81n-transporte-.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T19:00:33.373Z",
+   "visto": "2026-12-24T19:00:33.373Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/penco-diseno-escuela-vipla-reconstruir.html",
    "titulo": "Municipalidad de Penco asume diseño de proyecto para reconstruir Escuela Vipla e impulsará campaña de financiamiento",
@@ -706,20 +720,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/ciclovia-plaza-peru-concepcion-desconexion-paicavi.html",
-   "titulo": "Ciclovía de Plaza Perú: acusan desconexión hacia Paicaví",
-   "resumen": "Ciclistas acusan falta de continuidad y cruces peligrosos en la reapertura de Plaza Perú en Concepción. Revisa qué respondió el municipio al respecto.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/JAime-Rendon-1-1.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T20:30:40.079Z",
-   "visto": "2026-12-23T20:30:40.079Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/23/lionel-altamirano-se-despide-con-duro-mensaje-a-sus-criticos.html",
    "titulo": "Lionel Altamirano se despide con duro mensaje a sus críticos",
    "resumen": "",
@@ -730,6 +730,20 @@
    "visto": "2026-12-23T20:30:40.079Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/ciclovia-plaza-peru-concepcion-desconexion-paicavi.html",
+   "titulo": "Ciclovía de Plaza Perú: acusan desconexión hacia Paicaví",
+   "resumen": "Ciclistas acusan falta de continuidad y cruces peligrosos en la reapertura de Plaza Perú en Concepción. Revisa qué respondió el municipio al respecto.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/JAime-Rendon-1-1.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T20:30:40.079Z",
+   "visto": "2026-12-23T20:30:40.079Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1417,20 +1431,6 @@
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-23T11:30:32.427Z",
-   "visto": "2026-12-23T11:30:32.427Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/conductores-de-transportes-tome-inician-paro-por-condiciones-laborales-y-efectos-por-pago-electronico.shtml",
-   "titulo": "Conductores de Transportes Tomé inician paro por condiciones laborales y efectos por pago electrónico",
-   "resumen": "El sindicato interempresa de trabajadores de Transportes Tomé inició un paro este miércoles, tras la salida de la primera máquina,...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7063819-contexto-archivo-bbcl.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-23T11:27:32.000Z",
    "visto": "2026-12-23T11:30:32.427Z",
    "cats": [
     "regional"
