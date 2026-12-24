@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T14:40:22.607Z",
+ "generado": "2026-12-24T14:50:27.513Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,11 +34,10 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 0,
-    "errores": 1,
-    "robots": 0,
-    "ultimoError": "HTTP 404 (https://www.diarioconcepcion.cl/ciudad/2026/12/24/grinch-boleto-micro-nueva-llacolen.html)"
+    "enlaces": 56,
+    "leidas": 1,
+    "errores": 0,
+    "robots": 0
    }
   },
   {
@@ -49,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 19,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 59,
+    "enlaces": 157,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -1101,6 +1100,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/abastecimiento-agricola-biobio.html",
+   "titulo": "Un 35% de las hortalizas consumidas en el Biobío proviene de la Región Metropolitana",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-Feria-de-verduras-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T15:00:00.000Z",
+   "visto": "2026-12-24T14:50:27.513Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/detienen-en-lota-a-joven-que-apunalo-a-su-padre-por-no-darle-dinero-lo-pillaron-robando-en-su-casa.shtml",
    "titulo": "Detienen en Lota a joven que apuñaló a su padre por no darle dinero: lo pillaron robando en su casa",
    "resumen": "Un hombre de 25 años, denunciado por apuñalar a su padre, un adulto mayor de 60 años, y dejarlo con...",
@@ -1420,20 +1433,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/nina-de-4-anos-muere-tras-ser-atropellada-junto-a-su-madre-por-microbus-en-talcahuano",
-   "titulo": "Niña de 4 años fallece atropellada por un microbús en Talcahuano; su madre permanece grave",
-   "resumen": "Una menor de 4 años falleció este martes luego de que un microbús la atropellara junto a su madre en Talcahuano, región del Bío Bío. De acuerdo con antecedentes de Radio Bío Bío, el accidente ocurrió alrededor de las 21:40 horas, en la esquina de Almirante…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/cedida-a-rbb-por-nina-de-4-anos-muere-tras-ser-atropellada-junto-a-su-madre-por-micro-en-talcahuano_-mujer-esta-grave.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T09:00:33.932Z",
-   "visto": "2026-12-23T09:00:33.932Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
