@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T21:20:23.861Z",
+ "generado": "2026-12-25T22:20:24.945Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 56,
+    "enlaces": 157,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/25/problema-con-zancudos-mas-de-200-consultas-se-han-presentado-servicios-de-salud",
+   "titulo": "Problema con zancudos: más de 200 consultas se han presentado servicios de salud",
+   "resumen": "Sólo en poco más de un mes los centros de salud como el SAR Los Cerros, SAR San Vicente, servicio de urgencias Sapu Leocan Portus y Medio Camino en Talcahuano han recibido cerca de 260 consultas de niños y adultos. Estos datos fueron confirmados por Hernán…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/zancudos-concepcion-talcahuano-plaga-1.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-25T22:20:24.945Z",
+   "visto": "2026-12-25T22:20:24.945Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/25/fuegos-artificiales-cuatro-sujetos-fueron-detenidos-en-concepcion-y-talcahuano",
    "titulo": "Fuegos artificiales: cuatro sujetos fueron detenidos en Concepción y Talcahuano",
@@ -419,20 +433,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/25/congreso-biobio-activo-reunio-a-actores-educativos-para-preparar-aplicacion-de-la-ley-de-60-minutos.html",
-   "titulo": "Congreso Biobío Activo reunió a actores educativos para preparar aplicación de la Ley de 60 minutos",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-preparar-aplicacio%CC%81n-de-la-Ley-de-60-minutos-foto-rafael-zapata.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-25T08:40:26.013Z",
-   "visto": "2026-12-25T08:40:26.013Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/juguetes-pantallas-navidad-regalos.html",
    "titulo": "De los juguetes a las pantallas: cómo se han transformado los deseos de consumo de los niños",
    "resumen": "",
@@ -465,6 +465,20 @@
    "titulo": "Lanzan la primera guía pedagógica para fortalecer la cultura oceánica en la educación parvularia",
    "resumen": "",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/PRIMERA-P%C3%81GINA-e1798143677749.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T08:40:26.013Z",
+   "visto": "2026-12-25T08:40:26.013Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/25/congreso-biobio-activo-reunio-a-actores-educativos-para-preparar-aplicacion-de-la-ley-de-60-minutos.html",
+   "titulo": "Congreso Biobío Activo reunió a actores educativos para preparar aplicación de la Ley de 60 minutos",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-preparar-aplicacio%CC%81n-de-la-Ley-de-60-minutos-foto-rafael-zapata.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-25T08:40:26.013Z",
