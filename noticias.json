@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T15:20:23.201Z",
+ "generado": "2026-12-25T15:50:25.405Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -61,10 +61,9 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 59,
-    "errores": 1,
-    "robots": 0,
-    "ultimoError": "HTTP 404 (https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/25/el-otro-rio-de-anglo-american-los-4-millones-de-m%c2%b3-de-agua-que-la-sma-le-cobra-en-el-aconcagua.shtml)"
+    "leidas": 58,
+    "errores": 0,
+    "robots": 0
    }
   },
   {
@@ -75,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 8,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/tres-trombas-marinas-pingueral-puda-tome.html",
+   "titulo": "Tres trombas marinas entre Pingueral y Pudá en Tomé",
+   "resumen": "RedGeoChile reportó tres trombas marinas consecutivas durante la madrugada del 25 de diciembre entre Pingueral y Pudá, en zona deshabitada de Tomé.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/tres-trombas-marinas-pingueral-puda-tome.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T15:50:25.405Z",
+   "visto": "2026-12-25T15:50:25.405Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/25/precipitaciones-causan-inundaciones-y-cierre-de-rotonda-paicavi-en-el-gran-concepcion",
    "titulo": "Las lluvias provocan inundaciones y obligan a cerrar un acceso de la rotonda Paicaví en el Gran Concepción",
@@ -1536,20 +1549,6 @@
    "visto": "2026-12-23T15:20:25.617Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/penco-aprueba-eximir-del-pago-de-derechos-de-aseo-a-conjuntos-habitacionales-afectados-por-los-incendios-forestales/",
-   "titulo": "Penco eximirá del pago de derechos de aseo a conjuntos habitacionales afectados por los incendios forestales",
-   "resumen": "Un importante apoyo para las familias afectadas por los incendios […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/FOTO_02-3-768x451.jpeg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-23T15:13:56.000Z",
-   "visto": "2026-12-23T15:20:25.617Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
