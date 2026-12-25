@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T20:50:23.579Z",
+ "generado": "2026-12-25T20:53:19.256Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -62,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 57,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +75,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 11,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/25/fragata-portuguesa-playa-blanca-en-coronel-permanecera-cerrada",
+   "titulo": "Fragata portuguesa: Playa Blanca en Coronel permanecerá cerrada",
+   "resumen": "Playa Blanca, el balneario que se emplaza en plena mitad de Chile continental y que une a las comunas de Coronel y Lota, nuevamente enfrenta un cierre por fragata portuguesa. Lo anterior, tras detectarse esta semana la varazón de un centenar de ejemplares y a…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/PLAYA-BLANCA-3.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-25T20:53:19.256Z",
+   "visto": "2026-12-25T20:53:19.256Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/25/armada-confirma-tres-trombas-marinas-en-apenas-cinco-minutos-en-tome-una-de-ellas-toco-tierra",
    "titulo": "La Armada reporta tres trombas marinas en cinco minutos en Tomé",
@@ -1492,20 +1506,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-23T16:50:26.681Z",
    "visto": "2026-12-23T16:50:26.681Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/caso-molino-grollmus-corte-suprema-rechaza-recursos-de-nulidad-de-14-condenados-por-ataque-en-contulmo",
-   "titulo": "Caso Molino Grollmus: Corte Suprema rechaza recursos de nulidad de 14 condenados por ataque en Contulmo",
-   "resumen": "Este miércoles 23 de diciembre, la Corte Suprema rechazó los recursos de nulidad presentados por las defensas de 14 de los 18 condenados por el ataque incendiario al molino Grollmus, ocurrido en 2022 en Contulmo, región del Biobío. Con esta resolución, el…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bbcl-56-1-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T16:40:27.438Z",
-   "visto": "2026-12-23T16:40:27.438Z",
    "cats": [
     "regional"
    ],
