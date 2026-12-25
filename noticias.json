@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T01:00:30.980Z",
+ "generado": "2026-12-25T01:40:28.381Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 61,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 9,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/cuatro-detenidos-deja-violenta-rina-en-lota-un-arma-de-fuego-fue-decomisada.shtml",
+   "titulo": "Cuatro detenidos deja violenta riña en Lota: un arma de fuego fue decomisada",
+   "resumen": "Cuatro detenidos dejó una violenta riña ocurrida cerca de las 17:30 horas en el centro de Lota, en calle Pedro...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066474-rina-lota-detenidos-arma.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-25T01:36:06.000Z",
+   "visto": "2026-12-25T01:40:28.381Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/encuentran-muerta-una-ballena-jorobada-en-tirua-sera-sepultada.shtml",
    "titulo": "Encuentran muerta una ballena jorobada en Tirúa: será sepultada",
@@ -1420,20 +1434,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-23T13:50:26.749Z",
    "visto": "2026-12-23T13:50:26.749Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/camion-termina-volcado-tras-intento-de-emboscada-en-la-ruta-entre-canete-y-contulmo.shtml",
-   "titulo": "Camión termina volcado tras intento de emboscada en la ruta entre Cañete y Contulmo",
-   "resumen": "Un conductor de carga que circulaba por la ruta P-60-R, que conecta Cañete con Contulmo, en la ...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7064032-cedida-22.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-23T13:33:02.000Z",
-   "visto": "2026-12-23T13:40:25.455Z",
    "cats": [
     "regional"
    ],
