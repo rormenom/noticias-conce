@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T08:40:26.013Z",
+ "generado": "2026-12-25T08:50:23.401Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 7,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 55,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +82,20 @@
  ],
  "items": [
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/25/riesgos-contaminacion-minera-biobio.html",
+   "titulo": "Tras emergencia en Santiago, analizan los riesgos ambientales del carbón y las tierras raras en el Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-rio-biobio-foto-archivo-jos%C3%A9-leniz-g.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T08:40:26.013Z",
+   "visto": "2026-12-25T08:40:26.013Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/juguetes-pantallas-navidad-regalos.html",
    "titulo": "De los juguetes a las pantallas: cómo se han transformado los deseos de consumo de los niños",
    "resumen": "",
@@ -96,10 +110,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/25/riesgos-contaminacion-minera-biobio.html",
-   "titulo": "Tras emergencia en Santiago, analizan los riesgos ambientales del carbón y las tierras raras en el Biobío",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/aguas-rojas-tome-sector-turistico-teme-perdidas.html",
+   "titulo": "Aguas rojas en Tomé: sector turístico teme repercusiones económicas producto de la posible contaminación",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-rio-biobio-foto-archivo-jos%C3%A9-leniz-g.jpg.jpeg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-estero-perpel%C3%A9n-tom%C3%A9-foto-enrique-zamora.jpg.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-25T08:40:26.013Z",
@@ -134,20 +148,6 @@
    "visto": "2026-12-25T08:40:26.013Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/aguas-rojas-tome-sector-turistico-teme-perdidas.html",
-   "titulo": "Aguas rojas en Tomé: sector turístico teme repercusiones económicas producto de la posible contaminación",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-estero-perpel%C3%A9n-tom%C3%A9-foto-enrique-zamora.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-25T08:40:26.013Z",
-   "visto": "2026-12-25T08:40:26.013Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
