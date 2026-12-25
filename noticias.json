@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-25T21:00:32.079Z",
+ "generado": "2026-12-25T21:10:28.026Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -61,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 57,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +75,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 11,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/25/hijo-apunalo-a-su-padre-al-interior-de-su-domicilio-en-lota",
+   "titulo": "Hijo apuñaló a su padre al interior de su domicilio en Lota",
+   "resumen": "La víctima que corresponde a un hombre de 60 años, se encontraba al interior de su domicilio del sector Fuerte Viejo de Lota, compartiendo bebidas alcohólicas en compañía de su nuera. Fue en ese momento en que llegó el agresor, su hijo de 25 años. Según la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/apunalado-lota-hijo-padre.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-25T21:10:28.026Z",
+   "visto": "2026-12-25T21:10:28.026Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/25/fragata-portuguesa-playa-blanca-en-coronel-permanecera-cerrada",
    "titulo": "Fragata portuguesa: Playa Blanca en Coronel permanecerá cerrada",
@@ -1493,20 +1508,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/quieres-ser-bombero-la-quinta-compania-de-concepcion-busca-voluntarios",
-   "titulo": "¿Quieres ser bombero? La quinta compañía de concepción busca voluntarios",
-   "resumen": "Ser bombero no es sólo apagar incendios: también es un compromiso de tiempo con la comunidad. Y en Concepción hay una puerta abierta para quienes quieran asumirlo. La Quinta Compañía del Cuerpo de Bomberos de Concepción invita a sumarse a todas las personas…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bombero.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T16:50:26.681Z",
-   "visto": "2026-12-23T16:50:26.681Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
