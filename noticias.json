@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T14:20:23.377Z",
+ "generado": "2026-12-25T14:30:28.885Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
+    "enlaces": 159,
     "leidas": 60,
     "errores": 1,
     "robots": 0,
@@ -82,6 +82,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/25/precipitaciones-causan-inundaciones-y-cierre-de-rotonda-paicavi-en-el-gran-concepcion.shtml",
+   "titulo": "Precipitaciones causan inundaciones y cierre de una calzada de rotonda Paicaví en el Gran Concepción",
+   "resumen": "La información es de John Vallejos.",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066613-inundaciones-paicavi-lluvias-.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-25T14:22:25.000Z",
+   "visto": "2026-12-25T14:30:28.885Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/inundaciones-parque-central-hualpen-rotonda-paicavi-lluvias.html",
    "titulo": "Inundaciones en Hualpén y Rotonda Paicaví por lluvias en Biobío",
@@ -168,10 +182,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/aguas-rojas-tome-sector-turistico-teme-perdidas.html",
-   "titulo": "Aguas rojas en Tomé: sector turístico teme repercusiones económicas producto de la posible contaminación",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/25/riesgos-contaminacion-minera-biobio.html",
+   "titulo": "Tras emergencia en Santiago, analizan los riesgos ambientales del carbón y las tierras raras en el Biobío",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-estero-perpel%C3%A9n-tom%C3%A9-foto-enrique-zamora.jpg.jpeg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-rio-biobio-foto-archivo-jos%C3%A9-leniz-g.jpg.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-25T08:40:26.013Z",
@@ -182,10 +196,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/25/riesgos-contaminacion-minera-biobio.html",
-   "titulo": "Tras emergencia en Santiago, analizan los riesgos ambientales del carbón y las tierras raras en el Biobío",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/aguas-rojas-tome-sector-turistico-teme-perdidas.html",
+   "titulo": "Aguas rojas en Tomé: sector turístico teme repercusiones económicas producto de la posible contaminación",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-rio-biobio-foto-archivo-jos%C3%A9-leniz-g.jpg.jpeg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-estero-perpel%C3%A9n-tom%C3%A9-foto-enrique-zamora.jpg.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-25T08:40:26.013Z",
@@ -1521,20 +1535,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-23T15:10:42.976Z",
    "visto": "2026-12-23T15:10:42.976Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/sag-inspeccion-fruta-fresca-eeuu-cabrero.html",
-   "titulo": "Comenzó nueva temporada de inspección de fruta fresca con destino a EE.UU",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/foto-8.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T15:00:00.000Z",
-   "visto": "2026-12-24T23:00:29.880Z",
    "cats": [
     "regional"
    ],
