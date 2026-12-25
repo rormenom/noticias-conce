@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T18:40:22.670Z",
+ "generado": "2026-12-25T18:50:26.533Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
+    "enlaces": 158,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/25/detienen-a-hombre-acusado-de-atacar-con-hacha-a-su-hermano-en-cabrero-victima-tiene-lesiones-graves.shtml",
+   "titulo": "Detienen a hombre acusado de atacar con hacha a su hermano en Cabrero: víctima tiene lesiones graves",
+   "resumen": "Un hombre de 39 años fue detenido tras ser acusado de agredir con un hacha a su hermano de 52...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066704-detienen-a-hombre-acusado-de-atacar-con-un-hacha-a-su-hermano-en-cabrero_-victima-con-lesiones-graves.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-25T18:48:59.000Z",
+   "visto": "2026-12-25T18:50:26.533Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/clima-fin-de-semana-concepcion-biobio-dmc-senapred.html",
    "titulo": "Clima fin de semana en Concepción y Biobío: pronóstico DMC",
@@ -1525,20 +1539,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/superluna-en-visperas-de-navidad-a-que-hora-se-podra-ver-hoy-en-concepcion",
-   "titulo": "Superluna en vísperas de Navidad: a qué hora se podrá ver hoy en Concepción",
-   "resumen": "El último fenómeno lunar de este tipo del año coincidirá con la víspera de Nochebuena. Sin embargo, las condiciones meteorológicas podrían dificultar su observación en Concepción, región del Biobío. Este miércoles 23 de diciembre se producirá la última…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/moon_full_1_d8377c18_261221151731_1280x720-e1798040854708.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T15:50:28.256Z",
-   "visto": "2026-12-23T15:50:28.256Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/deportes/futbol-internacional/notas-futbol-internacional/2026/12/23/independiente-debe-millones-por-traspasos-a-huachipato-club-chileno-es-mayor-acreedor-de-argentinos.shtml",
    "titulo": "Independiente debe millones por traspasos a Huachipato: club chileno es mayor acreedor de argentinos",
    "resumen": "El club argentino Independiente de Avellaneda publicó su auditoría de este año, en la que Huachipato figura...",
@@ -2431,21 +2431,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/20/municipio-de-talcahuano-pide-al-gobierno-declarar-plaga-sanitaria-por-zancudos-en-el-gran-concepcion.shtml",
-   "titulo": "Municipio de Talcahuano pide al Gobierno declarar \"plaga sanitaria\" por zancudos en el Gran Concepción",
-   "resumen": "El municipio de Talcahuano solicitó a la Seremi de Salud definir medidas y evaluar la declaración de plaga sanitaria ante...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7060384-zancudos-concepcion-talcahuano-plaga.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-20T18:42:39.000Z",
-   "visto": "2026-12-20T18:50:37.243Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
