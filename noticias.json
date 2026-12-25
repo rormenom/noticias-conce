@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T08:30:28.879Z",
+ "generado": "2026-12-25T08:40:26.013Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 2,
+    "enlaces": 57,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 60,
+    "leidas": 55,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,104 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/juguetes-pantallas-navidad-regalos.html",
+   "titulo": "De los juguetes a las pantallas: cómo se han transformado los deseos de consumo de los niños",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-nin%CC%83os-con-sus-regalos-de-navidad-foto-carolina.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T08:40:26.013Z",
+   "visto": "2026-12-25T08:40:26.013Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/25/riesgos-contaminacion-minera-biobio.html",
+   "titulo": "Tras emergencia en Santiago, analizan los riesgos ambientales del carbón y las tierras raras en el Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-rio-biobio-foto-archivo-jos%C3%A9-leniz-g.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T08:40:26.013Z",
+   "visto": "2026-12-25T08:40:26.013Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/25/congreso-biobio-activo-reunio-a-actores-educativos-para-preparar-aplicacion-de-la-ley-de-60-minutos.html",
+   "titulo": "Congreso Biobío Activo reunió a actores educativos para preparar aplicación de la Ley de 60 minutos",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-preparar-aplicacio%CC%81n-de-la-Ley-de-60-minutos-foto-rafael-zapata.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T08:40:26.013Z",
+   "visto": "2026-12-25T08:40:26.013Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/25/reforma-mk4-brechas-ley-empleo-biobio.html",
+   "titulo": "Reforma MK4: gremios advierten brechas para que la ley se traduzca en inversión y empleo en Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-4-pymes-foto-carolina.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T08:40:26.013Z",
+   "visto": "2026-12-25T08:40:26.013Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/aguas-rojas-tome-sector-turistico-teme-perdidas.html",
+   "titulo": "Aguas rojas en Tomé: sector turístico teme repercusiones económicas producto de la posible contaminación",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-estero-perpel%C3%A9n-tom%C3%A9-foto-enrique-zamora.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T08:40:26.013Z",
+   "visto": "2026-12-25T08:40:26.013Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/25/voleibolista-camila-corrales-deportista-mas-destacada-entre-los-mejores-del-cd-aleman.html",
+   "titulo": "Voleibolista Camila Corrales: deportista más destacada entre los Mejores del CD Alemán",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-17-mejores-deportistas-del-an%CC%83o-foto-CD-Alema%CC%81n.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T08:40:26.013Z",
+   "visto": "2026-12-25T08:40:26.013Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/25/lanzan-la-primera-guia-pedagogica-para-fortalecer-la-cultura-oceanica-en-la-educacion-parvularia.html",
+   "titulo": "Lanzan la primera guía pedagógica para fortalecer la cultura oceánica en la educación parvularia",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/PRIMERA-P%C3%81GINA-e1798143677749.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T08:40:26.013Z",
+   "visto": "2026-12-25T08:40:26.013Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/25/magdalena-munoz-y-otro-ano-de-medallas-y-suenos.html",
    "titulo": "Magdalena Muñoz y otro año de medallas y sueños",
@@ -1343,20 +1441,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/abastecimiento-agricola-biobio.html",
-   "titulo": "Un 35% de las hortalizas consumidas en el Biobío proviene de la Región Metropolitana",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-Feria-de-verduras-foto-carolina.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T15:00:00.000Z",
-   "visto": "2026-12-24T14:50:27.513Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/sag-inspeccion-fruta-fresca-eeuu-cabrero.html",
    "titulo": "Comenzó nueva temporada de inspección de fruta fresca con destino a EE.UU",
    "resumen": "",
@@ -1365,6 +1449,20 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-23T15:00:00.000Z",
    "visto": "2026-12-24T23:00:29.880Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/abastecimiento-agricola-biobio.html",
+   "titulo": "Un 35% de las hortalizas consumidas en el Biobío proviene de la Región Metropolitana",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-Feria-de-verduras-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-23T15:00:00.000Z",
+   "visto": "2026-12-24T14:50:27.513Z",
    "cats": [
     "regional"
    ],
@@ -1421,48 +1519,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-23T14:30:31.941Z",
    "visto": "2026-12-23T14:30:31.941Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/biobio-incorpora-alertas-por-altas-temperaturas-en-el-cogri-y-proyecta-mayor-riesgo-de-incendios-tras-navidad",
-   "titulo": "Biobío incorpora alertas por altas temperaturas en el COGRI y proyecta mayor riesgo de incendios tras Navidad",
-   "resumen": "El Comité de Gestión del Riesgo de Desastres (COGRI) regional del Biobío aprobó un anexo que incorpora las amenazas por altas temperaturas dentro de su esquema de monitoreo, lo que habilitará la emisión de alertas específicas asociadas a este fenómeno. El…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/a_uno_952154-e1531514393871-scaled.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T14:00:45.945Z",
-   "visto": "2026-12-23T14:00:45.945Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/los-bronces-abogado-penquista-querella-anglo-american.html",
-   "titulo": "Los Bronces: estudio jurídico penquista interpone querella criminal contra Anglo American Sur",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-1-1.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T13:50:26.749Z",
-   "visto": "2026-12-23T13:50:26.749Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/23/remberto-valdes-querella-anglo-american.html",
-   "titulo": "Los Bronces: estudio jurídico penquista presenta querella criminal contra Anglo American Sur",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/Fotos-para-web-1.png",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-23T13:50:26.749Z",
-   "visto": "2026-12-23T13:50:26.749Z",
    "cats": [
     "regional"
    ],
@@ -1670,20 +1726,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/22/arnaldo-castillo-refuerzo-colo-colo-biobio.html",
-   "titulo": "Flamante refuerzo de Colo-Colo: la larga vuelta de Arnaldo Castillo por el Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-1.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-22T19:30:29.615Z",
-   "visto": "2026-12-22T19:30:29.615Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/22/correoschile-rinde-homenaje-a-teatro-biobio-con-emision-postal-conmemorativa.html",
    "titulo": "CorreosChile rinde homenaje a Teatro Biobío con emisión postal conmemorativa",
    "resumen": "",
@@ -1694,6 +1736,20 @@
    "visto": "2026-12-22T19:30:29.615Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/22/arnaldo-castillo-refuerzo-colo-colo-biobio.html",
+   "titulo": "Flamante refuerzo de Colo-Colo: la larga vuelta de Arnaldo Castillo por el Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-1.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-22T19:30:29.615Z",
+   "visto": "2026-12-22T19:30:29.615Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -2178,10 +2234,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/dos-planetas-gigantes-de-densidad-excepcionalmente-baja-sorprenden-en-el-disco-grueso-de-la-via-lactea.html",
-   "titulo": "Dos planetas gigantes de densidad excepcionalmente baja sorprenden en el disco grueso de la Vía Láctea",
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/greenidea-aplicacion-digital-permite-evaluar-la-sustentabilidad-de-procesos-quimicos.html",
+   "titulo": "GreenIdea: aplicación digital permite evaluar la sustentabilidad de procesos químicos",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-John-Yana-acad%C3%A9mico-Astronom%C3%ADa-UdeC-identifica-inuales-planetas-foto-Robert-Lea.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-APP-GreenIdea-foto-Esteban-Paredes-Drake-DirCom-UdeC.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-21T08:40:25.249Z",
@@ -2192,10 +2248,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/greenidea-aplicacion-digital-permite-evaluar-la-sustentabilidad-de-procesos-quimicos.html",
-   "titulo": "GreenIdea: aplicación digital permite evaluar la sustentabilidad de procesos químicos",
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/dos-planetas-gigantes-de-densidad-excepcionalmente-baja-sorprenden-en-el-disco-grueso-de-la-via-lactea.html",
+   "titulo": "Dos planetas gigantes de densidad excepcionalmente baja sorprenden en el disco grueso de la Vía Láctea",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-APP-GreenIdea-foto-Esteban-Paredes-Drake-DirCom-UdeC.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-John-Yana-acad%C3%A9mico-Astronom%C3%ADa-UdeC-identifica-inuales-planetas-foto-Robert-Lea.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-21T08:40:25.249Z",
@@ -2392,77 +2448,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/20/odontologia-udec-acreditacion.html",
-   "titulo": "Decano de Odontología UdeC: “Hemos mantenido en el tiempo esta excelencia”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-4-Ra%C3%BAl-Alcantara-decano-de-odontologia-UdeC-foto-cedida.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-20T08:40:26.791Z",
-   "visto": "2026-12-20T08:40:26.791Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/20/drogas-de-sumision-quimica-sustancias-legales-bajo-la-amenaza-del-uso-indebido-y-criminal.html",
-   "titulo": "Drogas de sumisión química: sustancias legales bajo la amenaza del uso indebido y criminal",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-tratamiento-de-benzodiacepinas-foto-cc.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-20T08:40:26.791Z",
-   "visto": "2026-12-20T08:40:26.791Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/20/sinfonica-coro-udec-junto-a-big-band-jazz-de-concepcion-emocionaron-a-mas-de-10-mil-asistentes-con-navijazz.html",
-   "titulo": "Sinfónica y Coro UdeC junto a Big Band Jazz de Concepción emocionaron a más de 10 mil asistentes con el concierto “NaviJazz”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Principal-Caro-Echag%C3%BCe-Mauriera.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-20T08:40:26.791Z",
-   "visto": "2026-12-20T08:40:26.791Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/20/tierras-raras-mineria-biobio.html",
-   "titulo": "Subsecretario de Minería: “El Biobío tiene un muy buen piso para desarrollar la minería del futuro”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-Alvaro-Gonz%C3%A1lez-Gorro%C3%B1o-subsecretario-de-mineria-foto-ministerio-de-miner%C3%ADa.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-20T08:40:26.791Z",
-   "visto": "2026-12-20T08:40:26.791Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/20/corrida-en-chiguayante-cierra-la-temporada-2026-del-running-en-el-gran-concepcion.html",
-   "titulo": "Corrida en Chiguayante cierra la temporada 2026 del running en el Gran Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-zeo-sport-challenger-foto-Cedida-Zeo-Sport-Challenger.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-20T08:40:26.791Z",
-   "visto": "2026-12-20T08:40:26.791Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
