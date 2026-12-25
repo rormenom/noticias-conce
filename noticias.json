@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T12:00:45.694Z",
+ "generado": "2026-12-25T12:20:24.655Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 60,
+    "leidas": 61,
     "errores": 1,
     "robots": 0,
     "ultimoError": "HTTP 404 (https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/25/el-otro-rio-de-anglo-american-los-4-millones-de-m%c2%b3-de-agua-que-la-sma-le-cobra-en-el-aconcagua.shtml)"
@@ -75,13 +75,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 9,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/25/autoridades-piden-transparencia-y-celeridad-en-investigacion-por-dumping-en-importaciones-de-vidrio.shtml",
+   "titulo": "Autoridades piden transparencia y celeridad en investigación por dumping en importaciones de vidrio",
+   "resumen": "Distintas visiones expresaron autoridades y dirigentes laborales sobre la denuncia que llevó a la Comisión Antidistorsiones a abrir una investigación...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066554-vidrios-lirquen-dumping.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-25T12:11:32.000Z",
+   "visto": "2026-12-25T12:20:24.655Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/25/republicanos-sufren-dos-bajas-en-mesa-del-bio-bio-vicepresidenta-renuncio-y-tesorera-fue-destituida",
    "titulo": "Partido Republicano pierde a su vicepresidenta y destituye a la tesorera en el Bío Bío",
@@ -1505,20 +1519,6 @@
    "fuente": "Radio UdeC",
    "fuenteId": "radioudec",
    "fecha": "2026-12-23T14:50:34.000Z",
-   "visto": "2026-12-23T14:50:25.628Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/tras-habilitacion-de-viaducto-chacabuco-prohiben-tradicional-viraje-en-costanera-con-esmeralda",
-   "titulo": "Tras habilitación de viaducto Chacabuco: prohíben tradicional viraje en Costanera con Esmeralda",
-   "resumen": "Con la habilitación del viaducto Chacabuco, obra que conecta el Puente Bicentenario con Avenida Chacabuco en Concepción, entraron en vigencia modificaciones viales en el sector, siendo el cambio principal el registrado en la intersección de Avenida Costanera…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-22-at-09.58.30-scaled-e1798037286825.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T14:50:25.628Z",
    "visto": "2026-12-23T14:50:25.628Z",
    "cats": [
     "regional"
