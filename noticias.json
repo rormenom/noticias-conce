@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-25T21:10:28.026Z",
+ "generado": "2026-12-25T21:20:23.861Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -82,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/25/fuegos-artificiales-cuatro-sujetos-fueron-detenidos-en-concepcion-y-talcahuano",
+   "titulo": "Fuegos artificiales: cuatro sujetos fueron detenidos en Concepción y Talcahuano",
+   "resumen": "Multas superiores al millón de pesos podría arriesgar una persona sorprendida portando o comercializando pirotecnia. Ya se han registrado detenciones durante los últimos días. El Capitán Sergio Salas de la primera comisaría de Concepción se refirió al…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-25-at-12.54.58-PM.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-25T21:20:23.861Z",
+   "visto": "2026-12-25T21:20:23.861Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/25/hijo-apunalo-a-su-padre-al-interior-de-su-domicilio-en-lota",
    "titulo": "Hijo apuñaló a su padre al interior de su domicilio en Lota",
