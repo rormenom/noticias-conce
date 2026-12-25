@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T09:40:24.131Z",
+ "generado": "2026-12-25T12:00:45.694Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 61,
+    "leidas": 60,
     "errores": 1,
     "robots": 0,
     "ultimoError": "HTTP 404 (https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/25/el-otro-rio-de-anglo-american-los-4-millones-de-m%c2%b3-de-agua-que-la-sma-le-cobra-en-el-aconcagua.shtml)"
@@ -75,13 +75,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 8,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/25/republicanos-sufren-dos-bajas-en-mesa-del-bio-bio-vicepresidenta-renuncio-y-tesorera-fue-destituida",
+   "titulo": "Partido Republicano pierde a su vicepresidenta y destituye a la tesorera en el Bío Bío",
+   "resumen": "La mesa del Partido Republicano en la región del Bío Bío registró dos salidas. Tanto el presidente de la colectividad como el delegado presidencial negaron que esto refleje una ruptura interna. Lee también… Republicanos piden congelar militancia a alcalde de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/partido-republicano-bio-bio.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-25T12:00:45.694Z",
+   "visto": "2026-12-25T12:00:45.694Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/25/riesgos-contaminacion-minera-biobio.html",
    "titulo": "Tras emergencia en Santiago, analizan los riesgos ambientales del carbón y las tierras raras en el Biobío",
@@ -1506,20 +1520,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-23T14:50:25.628Z",
    "visto": "2026-12-23T14:50:25.628Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/fiscalizan-buses-en-el-biobio-para-reforzar-la-seguridad-de-los-viajes-de-fin-de-ano",
-   "titulo": "Fiscalizan buses en el Terminal Collao de Concepción en vísperas de Navidad",
-   "resumen": "El operativo se centró en las condiciones técnicas y mecánicas de los vehículos, además del cumplimiento de las jornadas de descanso de los conductores, ante el aumento de los desplazamientos por Navidad y Año Nuevo. En vísperas de las celebraciones de fin de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-23-at-10.23.59-AM-e1798035884162.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T14:30:31.941Z",
-   "visto": "2026-12-23T14:30:31.941Z",
    "cats": [
     "regional"
    ],
