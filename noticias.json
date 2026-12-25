@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T16:40:25.893Z",
+ "generado": "2026-12-25T17:20:28.215Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 56,
+    "enlaces": 160,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 11,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/clima-fin-de-semana-concepcion-biobio-dmc-senapred.html",
+   "titulo": "Clima fin de semana en Concepción y Biobío: pronóstico DMC",
+   "resumen": "Revisa el pronóstico del tiempo para este fin de semana en Concepción y el Biobío: despejado sábado y domingo, viento hasta 40 km/h y marejadas anormales.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-4-vista-aerea-de-concepcion-foto-isidoro-e1798218761262.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T17:20:28.215Z",
+   "visto": "2026-12-25T17:20:28.215Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/seremi-salud-cierre-playas-seis-comunas-biobio-fragata-portuguesa.html",
    "titulo": "Cierre preventivo de playas en seis comunas del Biobío",
@@ -1518,20 +1532,6 @@
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-23T15:50:28.256Z",
-   "visto": "2026-12-23T15:50:28.256Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/biobio-aprueba-anexo-regional-de-calor-extremo-y-refuerza-coordinacion-preventiva-frente-a-incendios-forestales/",
-   "titulo": "Biobío aprueba Anexo Regional de Calor Extremo y refuerza coordinación preventiva frente a incendios forestales",
-   "resumen": "Con la presencia de autoridades de Gobierno, organismos técnicos de […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-11.54.53-AM-768x512.jpeg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-23T15:42:02.000Z",
    "visto": "2026-12-23T15:50:28.256Z",
    "cats": [
     "regional"
