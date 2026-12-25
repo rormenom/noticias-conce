@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T15:00:28.533Z",
+ "generado": "2026-12-25T15:20:23.201Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
-    "leidas": 56,
+    "enlaces": 159,
+    "leidas": 59,
     "errores": 1,
     "robots": 0,
     "ultimoError": "HTTP 404 (https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/25/el-otro-rio-de-anglo-american-los-4-millones-de-m%c2%b3-de-agua-que-la-sma-le-cobra-en-el-aconcagua.shtml)"
@@ -75,7 +75,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 11,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
@@ -2474,21 +2474,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-20T18:00:31.774Z",
    "visto": "2026-12-20T18:00:31.774Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/20/exjefe-pdi-dueno-de-cabanas-incendiadas-en-canete-acusa-abandono-del-estado-y-el-gobierno.shtml",
-   "titulo": "Exjefe PDI dueño de cabañas incendiadas en Cañete acusa \"abandono del Estado y del Gobierno\"",
-   "resumen": "Un nuevo ataque incendiario ocurrió durante la madrugada en un predio ubicado 10 kilómetros al sur de Cañete, que pertenece...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7060275-ataque-incendiario-canete-pdi.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-20T15:17:01.000Z",
-   "visto": "2026-12-20T15:20:24.578Z",
    "cats": [
     "regional",
     "politica"
