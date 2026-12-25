@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T19:40:25.274Z",
+ "generado": "2026-12-25T20:10:26.600Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
+    "enlaces": 158,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/25/armada-confirma-tres-trombas-marinas-en-apenas-cinco-minutos-en-tome-una-de-ellas-toco-tierra.shtml",
+   "titulo": "Armada confirma tres trombas marinas en apenas cinco minutos en Tomé: una de ellas tocó tierra",
+   "resumen": "La Armada confirmó el avistamiento de tres trombas marinas en un lapso de aproximadamente cinco minutos durante la mañana de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066709-armada-confirma-tres-trombas-marinas-en-apenas-cinco-minutos-en-tome-una-de-ellas-toco-tierra.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-25T20:03:11.000Z",
+   "visto": "2026-12-25T20:10:26.600Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/25/detienen-a-hombre-acusado-de-atacar-con-hacha-a-su-hermano-en-cabrero-victima-tiene-lesiones-graves.shtml",
    "titulo": "Detienen a hombre acusado de atacar con hacha a su hermano en Cabrero: víctima tiene lesiones graves",
@@ -1505,20 +1519,6 @@
    "fuenteId": "conquistador",
    "fecha": "2026-12-23T16:19:01.000Z",
    "visto": "2026-12-24T03:00:29.453Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/escuela-de-quilacoya-inaugura-moderna-infraestructura-para-sus-estudiantes/",
-   "titulo": "Escuela de Quilacoya inaugura moderna infraestructura para sus estudiantes",
-   "resumen": "La comunidad escolar de la Escuela Alejandro Varela Santa María […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/967683295_1469737701998384_4715282086474155399_n-768x576.jpg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-23T16:12:39.000Z",
-   "visto": "2026-12-23T16:20:24.390Z",
    "cats": [
     "regional"
    ],
