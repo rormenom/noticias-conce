@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T13:50:36.960Z",
+ "generado": "2026-12-25T14:10:24.349Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 19,
-    "leidas": 0,
+    "enlaces": 20,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +82,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/25/feriado-por-navidad-como-funcionara-el-comercio-este-viernes.html",
+   "titulo": "Feriado por Navidad: ¿cómo funcionará el comercio este viernes?",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2024/11/mall-cerrados-abiertos-segunda-vuelta-feriado-domingo-e1734644733574.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-25T14:10:24.349Z",
+   "visto": "2026-12-25T14:10:24.349Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/reportan-aguas-negras-estero-perpelen-tome.html",
    "titulo": "Reportan aguas negras en el estero Perpelén de Tomé",
@@ -1506,20 +1521,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-23T15:00:00.000Z",
    "visto": "2026-12-24T14:50:27.513Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/detienen-en-lota-a-joven-que-apunalo-a-su-padre-por-no-darle-dinero-lo-pillaron-robando-en-su-casa.shtml",
-   "titulo": "Detienen en Lota a joven que apuñaló a su padre por no darle dinero: lo pillaron robando en su casa",
-   "resumen": "Un hombre de 25 años, denunciado por apuñalar a su padre, un adulto mayor de 60 años, y dejarlo con...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7064209-detenido-contexto-1-1.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-23T14:58:00.000Z",
-   "visto": "2026-12-23T15:00:35.529Z",
    "cats": [
     "regional"
    ],
