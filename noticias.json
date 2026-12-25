@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T13:40:24.132Z",
+ "generado": "2026-12-25T13:50:36.960Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 61,
+    "enlaces": 159,
+    "leidas": 60,
     "errores": 1,
     "robots": 0,
     "ultimoError": "HTTP 404 (https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/25/el-otro-rio-de-anglo-american-los-4-millones-de-m%c2%b3-de-agua-que-la-sma-le-cobra-en-el-aconcagua.shtml)"
@@ -82,6 +82,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/reportan-aguas-negras-estero-perpelen-tome.html",
+   "titulo": "Reportan aguas negras en el estero Perpelén de Tomé",
+   "resumen": "Locatarios del Sindicato Gastronómico de Food Truck Tomé reportaron aguas negras y olor putrefacto en el estero Perpelén en medio de indagatoria de la Bidema.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/reportan-aguas-negras-estero-perpelen-tome-bidema.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T13:50:36.960Z",
+   "visto": "2026-12-25T13:50:36.960Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/25/autoridades-piden-transparencia-y-celeridad-en-investigacion-por-dumping-en-importaciones-de-vidrio.shtml",
    "titulo": "Autoridades piden transparencia y celeridad en investigación por dumping en importaciones de vidrio",
@@ -537,20 +551,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/bono-apoyo-a-la-ninez-beneficio-biobio.html",
-   "titulo": "Bono Extraordinario de Apoyo a la Niñez beneficiará a más de 260 mil niños, niñas y adolescentes del Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2025/06/juego-ni%C3%B1os-ni%C3%B1ez-beneficios-e1748755309671.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-24T14:00:30.921Z",
-   "visto": "2026-12-24T14:00:30.921Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/24/karate-del-biobio-cierra-ano-dorado-anotando-8-seleccionados-nacionales.html",
    "titulo": "Karate del Biobío cierra año dorado anotando 8 seleccionados nacionales",
    "resumen": "",
@@ -561,6 +561,20 @@
    "visto": "2026-12-24T14:00:30.921Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/bono-apoyo-a-la-ninez-beneficio-biobio.html",
+   "titulo": "Bono Extraordinario de Apoyo a la Niñez beneficiará a más de 260 mil niños, niñas y adolescentes del Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2025/06/juego-ni%C3%B1os-ni%C3%B1ez-beneficios-e1748755309671.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T14:00:30.921Z",
+   "visto": "2026-12-24T14:00:30.921Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1506,20 +1520,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-23T14:58:00.000Z",
    "visto": "2026-12-23T15:00:35.529Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/chiguayante-alcanza-el-100-de-iluminacion-led-en-su-alumbrado-publico/",
-   "titulo": "Chiguayante alcanza el 100% de iluminación LED en su alumbrado público",
-   "resumen": "Un importante avance en materia de seguridad y recuperación de […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/Luminarias-chgte-768x432.jpeg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-23T14:50:34.000Z",
-   "visto": "2026-12-23T14:50:25.628Z",
    "cats": [
     "regional"
    ],
