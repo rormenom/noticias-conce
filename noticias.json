@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T18:50:26.533Z",
+ "generado": "2026-12-25T19:40:25.274Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
+    "enlaces": 159,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -321,20 +321,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/25/congreso-biobio-activo-reunio-a-actores-educativos-para-preparar-aplicacion-de-la-ley-de-60-minutos.html",
-   "titulo": "Congreso Biobío Activo reunió a actores educativos para preparar aplicación de la Ley de 60 minutos",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-preparar-aplicacio%CC%81n-de-la-Ley-de-60-minutos-foto-rafael-zapata.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-25T08:40:26.013Z",
-   "visto": "2026-12-25T08:40:26.013Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/25/reforma-mk4-brechas-ley-empleo-biobio.html",
    "titulo": "Reforma MK4: gremios advierten brechas para que la ley se traduzca en inversión y empleo en Biobío",
    "resumen": "",
@@ -345,6 +331,20 @@
    "visto": "2026-12-25T08:40:26.013Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/25/congreso-biobio-activo-reunio-a-actores-educativos-para-preparar-aplicacion-de-la-ley-de-60-minutos.html",
+   "titulo": "Congreso Biobío Activo reunió a actores educativos para preparar aplicación de la Ley de 60 minutos",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-preparar-aplicacio%CC%81n-de-la-Ley-de-60-minutos-foto-rafael-zapata.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T08:40:26.013Z",
+   "visto": "2026-12-25T08:40:26.013Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
