@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T14:30:28.885Z",
+ "generado": "2026-12-25T14:50:24.240Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 1,
+    "enlaces": 56,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 60,
+    "leidas": 59,
     "errores": 1,
     "robots": 0,
     "ultimoError": "HTTP 404 (https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/25/el-otro-rio-de-anglo-american-los-4-millones-de-m%c2%b3-de-agua-que-la-sma-le-cobra-en-el-aconcagua.shtml)"
@@ -523,20 +523,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/grinch-boleto-micro-nueva-llacolen.html",
-   "titulo": "El \"Grinch\" en el transporte público: circula llamativo boleto navideño en micros Nueva Llacolén",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/970806661_18392046172300866_4837348208718687326_n-560x330.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-24T14:40:22.607Z",
-   "visto": "2026-12-24T14:40:22.607Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.tvu.cl/prensa/2026/12/24/senda-seremi-gobierno-operativo-tolerancia-cero-hualpen-fin-de-ano.html",
    "titulo": "Biobío suma 15.482 controles y 137 conductores retirados en 2026: refuerzan fiscalizaciones por Navidad y Año Nuevo",
    "resumen": "Según cifras actualizadas al 17 de diciembre, el programa Tolerancia Cero acumula 15.075 alcotest y 407 narcotest en la región durante el año.",
@@ -557,6 +543,20 @@
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-87-1.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
+   "fecha": "2026-12-24T14:40:22.607Z",
+   "visto": "2026-12-24T14:40:22.607Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/grinch-boleto-micro-nueva-llacolen.html",
+   "titulo": "El \"Grinch\" en el transporte público: circula llamativo boleto navideño en micros Nueva Llacolén",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/970806661_18392046172300866_4837348208718687326_n-560x330.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-24T14:40:22.607Z",
    "visto": "2026-12-24T14:40:22.607Z",
    "cats": [
