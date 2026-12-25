@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T15:50:25.405Z",
+ "generado": "2026-12-25T16:40:25.893Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 58,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 9,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/seremi-salud-cierre-playas-seis-comunas-biobio-fragata-portuguesa.html",
+   "titulo": "Cierre preventivo de playas en seis comunas del Biobío",
+   "resumen": "La Seremi de Salud del Biobío prohibió el baño en seis comunas por fragata portuguesa: Tomé, Hualpén, Arauco, Lebu, Tirúa y Coronel. Revisa qué playas están afectadas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/prohiben-bano-playa-maule-coronel-fragata-portuguesa-e1798216302633.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T16:40:25.893Z",
+   "visto": "2026-12-25T16:40:25.893Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/25/insisten-que-frutas-y-verduras-que-se-consumen-en-zona-estan-libres-de-contingencia-sanitaria",
+   "titulo": "Insisten que frutas y verduras que se consumen en zona están libres de contingencia sanitaria",
+   "resumen": "Autoridades de Agricultura en Biobío indicaron e insistieron en Navidad que frutas y verduras que se consumen en la zona están libres de contingencia sanitaria respecto a su procedencia.",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2018/09/frutas-y-verduras-recomendadas.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-25T16:40:25.893Z",
+   "visto": "2026-12-25T16:40:25.893Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/tres-trombas-marinas-pingueral-puda-tome.html",
    "titulo": "Tres trombas marinas entre Pingueral y Pudá en Tomé",
@@ -1505,34 +1533,6 @@
    "fuenteId": "radioudec",
    "fecha": "2026-12-23T15:42:02.000Z",
    "visto": "2026-12-23T15:50:28.256Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/robot-humanoide-2-0-con-manos-articuladas-sorprende-en-la-plaza-independencia-de-concepcion",
-   "titulo": "Robot humanoide 2.0 con manos articuladas sorprende en la Plaza Independencia de Concepción",
-   "resumen": "Una demostración de robótica e inteligencia artificial captó la atención de transeúntes en la Plaza Independencia de Concepción, donde la Universidad Católica de la Santísima Concepción (UCSC) presentó en sociedad su segundo robot humanoide, una versión 2.0…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-23-at-10.36.38-e1798040182320.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T15:40:27.199Z",
-   "visto": "2026-12-23T15:40:27.199Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/pronostican-probables-nubes-convectivas-con-caracteristicas-tornadicas-para-3-regiones-este-miercoles",
-   "titulo": "Prevén tormentas con posible actividad tornádica en tres regiones para este miércoles",
-   "resumen": "Este miércoles, la Dirección Meteorológica de Chile (DMC) publicó un aviso por la posible formación de nubes convectivas con características tornádicas, las que podrían presentarse durante la tarde de hoy en 3 regiones. La alerta rige para los sectores de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/nubes-conectivas-caracteristicas-tornadicas.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T15:30:31.486Z",
-   "visto": "2026-12-23T15:30:31.486Z",
    "cats": [
     "regional"
    ],
