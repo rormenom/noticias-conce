@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T14:50:24.240Z",
+ "generado": "2026-12-25T15:00:28.533Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 59,
+    "enlaces": 160,
+    "leidas": 56,
     "errores": 1,
     "robots": 0,
     "ultimoError": "HTTP 404 (https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/25/el-otro-rio-de-anglo-american-los-4-millones-de-m%c2%b3-de-agua-que-la-sma-le-cobra-en-el-aconcagua.shtml)"
@@ -75,13 +75,55 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 8,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/25/precipitaciones-causan-inundaciones-y-cierre-de-rotonda-paicavi-en-el-gran-concepcion",
+   "titulo": "Las lluvias provocan inundaciones y obligan a cerrar un acceso de la rotonda Paicaví en el Gran Concepción",
+   "resumen": "En las últimas horas, intensas lluvias afectaron al Gran Concepción, causando daños en viviendas y anegamientos en varias calles. La región del Bío Bío continúa bajo alerta temprana preventiva. Entre los sectores más afectados está la rotonda Paicaví, rumbo a…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/inundaciones-paicavi-lluvias-.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-25T15:00:28.533Z",
+   "visto": "2026-12-25T15:00:28.533Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/25/autoridades-piden-transparencia-y-celeridad-en-investigacion-por-dumping-en-importaciones-de-vidrio",
+   "titulo": "Autoridades exigen transparencia y rapidez en la pesquisa por presunto dumping en las importaciones de vidrio",
+   "resumen": "Autoridades y representantes de trabajadores plantearon posturas diversas ante la denuncia que motivó a la Comisión Antidistorsiones a iniciar una investigación por dumping en las importaciones de vidrio. La alerta fue presentada por Vidrios Lirquén, empresa…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/vidrios-lirquen-dumping.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-25T15:00:28.533Z",
+   "visto": "2026-12-25T15:00:28.533Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/25/nano-diaz-sigue-en-deportes-concepcion-club-confirmo-acuerdo-con-dt-que-los-hizo-renacer-en-liga",
+   "titulo": "Nano Díaz continuará al mando de Deportes Concepción tras llegar a un acuerdo con el club que lo llevó a renacer en la Liga.",
+   "resumen": "En la víspera de Navidad, Deportes Concepción entregó una buena noticia a sus hinchas al confirmar que Fernando ‘Nano’ Díaz continuará como entrenador del primer equipo durante toda la temporada 2027, tras extender su contrato por un año. “¡Seguimos juntos,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/nano-diaz-en-deportes-concepcion.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-25T15:00:28.533Z",
+   "visto": "2026-12-25T15:00:28.533Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/25/precipitaciones-causan-inundaciones-y-cierre-de-rotonda-paicavi-en-el-gran-concepcion.shtml",
    "titulo": "Precipitaciones causan inundaciones y cierre de una calzada de rotonda Paicaví en el Gran Concepción",
@@ -1523,20 +1565,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/detienen-en-lota-a-joven-que-apunalo-a-su-padre-por-no-darle-dinero-lo-pillaron-robando-en-su-casa",
-   "titulo": "Joven es detenido en Lota tras apuñalar a su padre y ser sorprendido robando en su vivienda",
-   "resumen": "Un hombre de 25 años, acusado de apuñalar a su padre, de 60 años, y causarle lesiones graves, fue detenido por Carabineros en Lota tras ser sorprendido sustrayendo especies de la casa de la víctima, en el sector Fuerte Viejo. Una mujer de 32 años también fue…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/detenido-contexto-1-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T15:10:42.976Z",
-   "visto": "2026-12-23T15:10:42.976Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
