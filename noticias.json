@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-25T08:20:23.242Z",
+ "generado": "2026-12-25T08:30:28.879Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -62,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 62,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +81,35 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/25/magdalena-munoz-y-otro-ano-de-medallas-y-suenos.html",
+   "titulo": "Magdalena Muñoz y otro año de medallas y sueños",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Magdalena-Mun%CC%83oz-y-otro-an%CC%83o-de-medallas-y-suen%CC%83os.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T08:30:28.879Z",
+   "visto": "2026-12-25T08:30:28.879Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/25/clasico-trasciende-generaciones-el-cascanueces-llegara-teatro-biobio-talentos-locales.html",
+   "titulo": "Un clásico que trasciende generaciones: “El Cascanueces” llegará al Teatro Biobío con talentos locales",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T08:30:28.879Z",
+   "visto": "2026-12-25T08:30:28.879Z",
+   "cats": [
+    "cultura",
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/25/republicanos-sufren-dos-bajas-en-mesa-del-bio-bio-vicepresidenta-renuncio-y-tesorera-fue-destituida.shtml",
    "titulo": "Republicanos sufren dos bajas en mesa del Bío Bío: vicepresidenta renunció y tesorera fue destituida",
@@ -666,20 +694,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/24/explora-biobio-cerro-su-ciclo-2025-2026-con-el-impacto-a-mas-de-4-mil-escolares-en-las-33-comunas.html",
-   "titulo": "Explora Biobío cerró su ciclo 2025-2026 con el impacto a más de 4 mil escolares en las 33 comunas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-explora-biobio-cerro-su-ciclo-2025-2026-foto-cedida-Explora-Biobi%CC%81o.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-24T08:38:40.227Z",
-   "visto": "2026-12-24T08:38:40.227Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/24/teatro-la-obra-celebrara-25-anos-amplia-programacion-tras-adjudicarse-fondo-nacional.html",
    "titulo": "Teatro La Obra celebrará 25 años con amplia programación tras adjudicarse fondo nacional",
    "resumen": "",
@@ -718,6 +732,20 @@
    "visto": "2026-12-24T08:38:40.227Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/24/explora-biobio-cerro-su-ciclo-2025-2026-con-el-impacto-a-mas-de-4-mil-escolares-en-las-33-comunas.html",
+   "titulo": "Explora Biobío cerró su ciclo 2025-2026 con el impacto a más de 4 mil escolares en las 33 comunas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-explora-biobio-cerro-su-ciclo-2025-2026-foto-cedida-Explora-Biobi%CC%81o.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T08:38:40.227Z",
+   "visto": "2026-12-24T08:38:40.227Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
@@ -1499,10 +1527,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/23/banda-penquista-fantompass-estrenara-en-navidad-dos-versiones-de-estudio-de-gates-of-glory.html",
-   "titulo": "Banda penquista Fantompass estrenará en Navidad dos versiones de estudio de “Gates of Glory”",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/23/libro-rescata-el-aporte-de-100-mujeres-a-la-historia-de-la-radio-chilena-y-destaca-participacion-penquista.html",
+   "titulo": "Libro rescata el aporte de 100 mujeres a la historia de la radio chilena y destaca participación penquista",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Fantompass.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cr%C3%A9dito-@culturaucsc.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-23T08:40:28.765Z",
@@ -1513,10 +1541,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/23/libro-rescata-el-aporte-de-100-mujeres-a-la-historia-de-la-radio-chilena-y-destaca-participacion-penquista.html",
-   "titulo": "Libro rescata el aporte de 100 mujeres a la historia de la radio chilena y destaca participación penquista",
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/23/banda-penquista-fantompass-estrenara-en-navidad-dos-versiones-de-estudio-de-gates-of-glory.html",
+   "titulo": "Banda penquista Fantompass estrenará en Navidad dos versiones de estudio de “Gates of Glory”",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cr%C3%A9dito-@culturaucsc.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Fantompass.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-23T08:40:28.765Z",
@@ -2435,21 +2463,6 @@
    "visto": "2026-12-20T08:40:26.791Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/20/municipalidad-de-talcahuano-solicita-a-seremi-de-salud-definir-medidas-y-evaluar-declaratoria-de-plaga-sanitaria-ante-proliferacion-de-zancudos.html",
-   "titulo": "Municipalidad de Talcahuano solicita a Seremi de Salud definir medidas y evaluar declaratoria de plaga sanitaria ante proliferación de zancudos",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/LARVICIDA-ZANCUDOS-SAN-MARCOS-MEDIO-AMBIENTE.-IMG_2905.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-20T08:30:29.464Z",
-   "visto": "2026-12-20T08:30:29.464Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
