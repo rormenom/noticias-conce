@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-25T08:50:23.401Z",
+ "generado": "2026-12-25T09:30:30.427Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -61,9 +62,10 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 62,
-    "errores": 0,
-    "robots": 0
+    "leidas": 61,
+    "errores": 1,
+    "robots": 0,
+    "ultimoError": "HTTP 404 (https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/25/el-otro-rio-de-anglo-american-los-4-millones-de-m%c2%b3-de-agua-que-la-sma-le-cobra-en-el-aconcagua.shtml)"
    }
   },
   {
