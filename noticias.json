@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T20:20:27.600Z",
+ "generado": "2026-12-25T20:30:29.530Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 58,
+    "leidas": 55,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 33,
-    "leidas": 10,
+    "leidas": 13,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/25/armada-confirma-tres-trombas-marinas-en-apenas-cinco-minutos-en-tome-una-de-ellas-toco-tierra",
+   "titulo": "La Armada reporta tres trombas marinas en cinco minutos en Tomé",
+   "resumen": "La Armada informó que este viernes por la mañana se avistaron tres trombas marinas en cerca de cinco minutos en la comuna de Tomé, región del Bío Bío. La confirmación se produjo después de que varios registros audiovisuales de estos fenómenos meteorológicos…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/armada-confirma-tres-trombas-marinas-en-apenas-cinco-minutos-en-tome-una-de-ellas-toco-tierra.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-25T20:30:29.530Z",
+   "visto": "2026-12-25T20:30:29.530Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/25/detienen-a-hombre-acusado-de-atacar-con-hacha-a-su-hermano-en-cabrero-victima-tiene-lesiones-graves",
+   "titulo": "Hombre es detenido en Cabrero tras presuntamente herir gravemente a su hermano con un hacha",
+   "resumen": "Un hombre de 39 años fue arrestado luego de ser acusado de atacar con un hacha a su hermano, de 52, en Monte Águila, comuna de Cabrero, región del Bío Bío. El afectado sufrió lesiones graves en el hombro, el brazo y los dedos de su extremidad superior…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/detienen-a-hombre-acusado-de-atacar-con-un-hacha-a-su-hermano-en-cabrero_-victima-con-lesiones-graves.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-25T20:30:29.530Z",
+   "visto": "2026-12-25T20:30:29.530Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/25/armada-confirma-tres-trombas-marinas-en-apenas-cinco-minutos-en-tome-una-de-ellas-toco-tierra.shtml",
    "titulo": "Armada confirma tres trombas marinas en apenas cinco minutos en Tomé: una de ellas tocó tierra",
@@ -1493,34 +1521,6 @@
    "visto": "2026-12-23T16:30:28.754Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/corte-suprema-rechaza-recursos-y-confirma-penas-contra-condenados-por-ataque-al-molino-grollmus.shtml",
-   "titulo": "Corte Suprema rechaza recursos y confirma penas contra condenados por ataque al molino Grollmus",
-   "resumen": "En un fallo unánime, la Segunda Sala de la Corte Suprema rechazó todos los recursos de nulidad presentados por...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7064450-ahora-288.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-23T16:21:58.000Z",
-   "visto": "2026-12-23T16:30:28.754Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/23/cogrid-regional-refuerza-preparacion-de-nuble-para-enfrentar-la-temporada-de-incendios-forestales/",
-   "titulo": "Cogrid refuerza preparación de Ñuble para enfrentar la temporada de incendios forestales",
-   "resumen": "La instancia reunió a seremis, policías, Ejército y servicios públicos para coordinar medidas de prevención, mitigación y respuesta ante incendios forestales, con el objetivo de proteger a las personas, sus viviendas y la infraestructura crítica. En la…",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/PHOTO-2026-12-23-13-17-33-768x512.jpg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-23T16:19:01.000Z",
-   "visto": "2026-12-24T03:00:29.453Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
