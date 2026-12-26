@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-26T20:40:25.687Z",
+ "generado": "2026-12-26T20:50:22.813Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
-    "leidas": 64,
+    "enlaces": 161,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/26/autoridad-sanitaria-decreta-cierre-preventivo-de-playas-en-ocho-comunas-del-biobio-por-presencia-de-fragata-portuguesa.html",
+   "titulo": "Autoridad Sanitaria decreta cierre preventivo de playas en ocho comunas del Biobío por presencia de Fragata Portuguesa",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/marina.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-26T20:50:22.813Z",
+   "visto": "2026-12-26T20:50:22.813Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/26/marineros-abrira-el-2027-en-concepcion-con-un-recorrido-por-su-historia-musical-y-nuevas-canciones.html",
    "titulo": "Marineros abrirá el 2027 en Concepción con un recorrido por su historia musical y nuevas canciones",
@@ -1464,20 +1477,6 @@
    "visto": "2026-12-24T08:38:40.227Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/sargento-de-la-armada-murio-tras-ingerir-desengrasante-por-error-familia-demandara-a-hospital-naval.shtml",
-   "titulo": "Sargento de la Armada murió tras ingerir desengrasante por error: familia demandará a Hospital Naval",
-   "resumen": "Un sargento de la Armada murió tras ingerir por error un desengrasante industrial. El uniformado fue trasladado al Hospital...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7065152-cntxt-a-1-por-sargento-de-la-armada-murio-tras-ingerir-desengrasante-por-error-familia-demandara-a-hospital-naval.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-24T00:53:06.000Z",
-   "visto": "2026-12-24T01:00:34.626Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
