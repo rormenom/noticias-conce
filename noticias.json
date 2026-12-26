@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-26T21:50:25.557Z",
+ "generado": "2026-12-26T22:00:33.746Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -62,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 63,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/26/415426",
+   "titulo": "Miles de automovilistas han ingresado a la región del Biobío en el marco de las festividades de fin de año. Por esta razón, desde SENDA y Carabineros han reforzado los controles en las principales rutas de la región. El director regional de SENDA Biobío, Bayron Martínez, detalló que, en el primer balance de este fin de semana, se han realizado 517 controles de alcotest y narcotest, que permitieron detectar a una persona que conducía presuntamente bajo los efectos de cocaína y alcohol. En paralelo al plan Tolerancia Cero, desde el Gobierno también entregaron un balance inicial que contempla los reportes […]",
+   "resumen": "",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2025/12/OPERATIVO-SENDA.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-26T22:00:33.746Z",
+   "visto": "2026-12-26T22:00:33.746Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/26/incautan-111-mil-dosis-de-cocaina-base-en-el-bio-bio-esta-avaluada-en-mas-de-500-millones.shtml",
    "titulo": "Incautan 111 mil dosis de cocaína base en el Bío Bío: droga está avaluada en más de $500 millones",
@@ -1387,20 +1401,6 @@
    "titulo": "Queda en libertad el conductor de micro que atropelló a una madre y su hija de 2 años en Talcahuano",
    "resumen": "El chofer de la micro que atropelló a una madre y a su hija de 2 años en Talcahuano fue dejado en libertad mientras espera una citación de la Fiscalía. La niña murió a causa del accidente. Su madre sigue hospitalizada en el Hospital Las Higueras, con…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/cedida-a-rbb-por-nina-de-4-anos-muere-tras-ser-atropellada-junto-a-su-madre-por-micro-en-talcahuano_-mujer-esta-grave.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-24T09:30:37.382Z",
-   "visto": "2026-12-24T09:30:37.382Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/24/detienen-a-joven-venezolano-de-18-anos-por-el-homicidio-ocurrido-en-halloween-en-san-pedro-de-la-paz",
-   "titulo": "Detienen a joven venezolano de 18 años por el homicidio ocurrido en Halloween en San Pedro de la Paz",
-   "resumen": "Un joven venezolano de 18 años fue detenido como presunto autor del homicidio de un hombre de 21 años, baleado la noche de Halloween en una sede vecinal de San Pedro de la Paz. Según informa Bío Bío, el imputado será procesado por homicidio consumado, es…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/hombre-detenido.webp",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-24T09:30:37.382Z",
