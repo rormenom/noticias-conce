@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-26T20:30:30.208Z",
+ "generado": "2026-12-26T20:40:25.687Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -60,7 +61,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
+    "enlaces": 160,
     "leidas": 64,
     "errores": 0,
     "robots": 0
@@ -125,10 +126,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/26/aplicacion-de-larvicida-y-fumigaciones-municipios-aplican-medidas-para-reducir-picaduras-e-infecciones-por-zancudos.html",
-   "titulo": "Aplicación de larvicida y fumigaciones: municipios aplican medidas para reducir picaduras e infecciones por zancudos",
+   "url": "https://www.tvu.cl/prensa/2026/12/26/estres-cansancio-o-algo-mas-la-niebla-mental-una-sensacion-que-llama-a-escuchar-al-cuerpo.html",
+   "titulo": "¿Estrés, cansancio o algo más? La niebla mental, una sensación que llama a escuchar al cuerpo",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-5-Zancudo-picazon-foto-freepik.jpg",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-9-ciencia-estres-mental-foto-cc.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-26T19:50:23.138Z",
@@ -139,10 +140,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/26/estres-cansancio-o-algo-mas-la-niebla-mental-una-sensacion-que-llama-a-escuchar-al-cuerpo.html",
-   "titulo": "¿Estrés, cansancio o algo más? La niebla mental, una sensación que llama a escuchar al cuerpo",
+   "url": "https://www.tvu.cl/prensa/2026/12/26/aplicacion-de-larvicida-y-fumigaciones-municipios-aplican-medidas-para-reducir-picaduras-e-infecciones-por-zancudos.html",
+   "titulo": "Aplicación de larvicida y fumigaciones: municipios aplican medidas para reducir picaduras e infecciones por zancudos",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-9-ciencia-estres-mental-foto-cc.jpg",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-5-Zancudo-picazon-foto-freepik.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-26T19:50:23.138Z",
