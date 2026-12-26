@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-26T16:50:25.486Z",
+ "generado": "2026-12-26T17:10:24.151Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -81,6 +82,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/26/fragata-portuguesa-ocho-comunas-del-biobio-con-prohibicion-de-bano",
+   "titulo": "Fragata portuguesa: ocho comunas del Biobío con prohibición de baño",
+   "resumen": "La presencia de frataga portuguesa se sigue extendiendo por las comunas del sector costero de la región. De acuerdo a la última información entregada por la Gobernación Marítima de Talcahuano y en coordinación con los reportes del Ministerio de Salud, son…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/fragata-portuguesa.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-26T17:10:24.151Z",
+   "visto": "2026-12-26T17:10:24.151Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/26/celebraciones-de-fin-de-ano-gobierno-llamo-a-la-prevencion-en-el-biobio",
    "titulo": "Celebraciones de fin de año: Gobierno llamó a la prevención en el Biobío",
@@ -1473,20 +1488,6 @@
    "imagen": "https://assets.tvu.cl/2026/12/intercambio-internacional-movilidad-pregrado-udec-dri.png",
    "fuente": "TVU",
    "fuenteId": "tvu",
-   "fecha": "2026-12-23T20:30:40.079Z",
-   "visto": "2026-12-23T20:30:40.079Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/ciclovia-plaza-peru-concepcion-desconexion-paicavi.html",
-   "titulo": "Ciclovía de Plaza Perú: acusan desconexión hacia Paicaví",
-   "resumen": "Ciclistas acusan falta de continuidad y cruces peligrosos en la reapertura de Plaza Perú en Concepción. Revisa qué respondió el municipio al respecto.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/JAime-Rendon-1-1.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-23T20:30:40.079Z",
    "visto": "2026-12-23T20:30:40.079Z",
    "cats": [
