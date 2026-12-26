@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T20:50:22.813Z",
+ "generado": "2026-12-26T21:10:25.664Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 6,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/26/celebraciones-de-fin-de-ano-seremi-de-energia-llama-a-prevenir-accidentes-electricos",
+   "titulo": "Celebraciones de fin de año: Seremi de Energía llama a prevenir accidentes eléctricos",
+   "resumen": "Un llamado a reforzar las medidas de seguridad eléctrica durante las celebraciones de fin de año realizó la Seremi de Energía del Biobío, especialmente por el uso de luces decorativas, alargadores y electrodomésticos. Además, se recomendó verificar que las…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2022/12/ARBOL-DE-PASCUA.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-26T21:10:25.664Z",
+   "visto": "2026-12-26T21:10:25.664Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/26/autoridad-sanitaria-decreta-cierre-preventivo-de-playas-en-ocho-comunas-del-biobio-por-presencia-de-fragata-portuguesa.html",
    "titulo": "Autoridad Sanitaria decreta cierre preventivo de playas en ocho comunas del Biobío por presencia de Fragata Portuguesa",
@@ -139,10 +154,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/26/estres-cansancio-o-algo-mas-la-niebla-mental-una-sensacion-que-llama-a-escuchar-al-cuerpo.html",
-   "titulo": "¿Estrés, cansancio o algo más? La niebla mental, una sensación que llama a escuchar al cuerpo",
+   "url": "https://www.tvu.cl/prensa/2026/12/26/aplicacion-de-larvicida-y-fumigaciones-municipios-aplican-medidas-para-reducir-picaduras-e-infecciones-por-zancudos.html",
+   "titulo": "Aplicación de larvicida y fumigaciones: municipios aplican medidas para reducir picaduras e infecciones por zancudos",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-9-ciencia-estres-mental-foto-cc.jpg",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-5-Zancudo-picazon-foto-freepik.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-26T19:50:23.138Z",
@@ -153,10 +168,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/26/aplicacion-de-larvicida-y-fumigaciones-municipios-aplican-medidas-para-reducir-picaduras-e-infecciones-por-zancudos.html",
-   "titulo": "Aplicación de larvicida y fumigaciones: municipios aplican medidas para reducir picaduras e infecciones por zancudos",
+   "url": "https://www.tvu.cl/prensa/2026/12/26/estres-cansancio-o-algo-mas-la-niebla-mental-una-sensacion-que-llama-a-escuchar-al-cuerpo.html",
+   "titulo": "¿Estrés, cansancio o algo más? La niebla mental, una sensación que llama a escuchar al cuerpo",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-5-Zancudo-picazon-foto-freepik.jpg",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-9-ciencia-estres-mental-foto-cc.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-26T19:50:23.138Z",
