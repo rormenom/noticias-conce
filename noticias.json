@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-26T12:10:25.062Z",
+ "generado": "2026-12-26T13:50:22.923Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -60,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 63,
+    "enlaces": 161,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +75,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/26/asesinan-a-balazos-a-mujer-de-36-anos-en-la-puerta-de-su-casa-en-coronel-homicidio-82-en-el-bio-bio.shtml",
+   "titulo": "Asesinan a balazos a mujer de 36 años en la puerta de su casa en Coronel: homicidio 82 en el Bío Bío",
+   "resumen": "Un nuevo asesinato sacudió a la comuna de Coronel durante las últimas horas, en la región del Bío Bío. Una...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066968-ahora-288.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-26T13:40:57.000Z",
+   "visto": "2026-12-26T13:50:22.923Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/26/bebia-con-nuera-celos-y-un-cuchillo-hijo-apunalo-a-su-padre-y-volvio-a-la-casa-para-robarle-en-lota.shtml",
    "titulo": "Bebía con nuera, celos y un cuchillo: hijo apuñaló a su padre y volvió a la casa para robarle en Lota",
@@ -1488,20 +1503,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-23T19:29:15.000Z",
    "visto": "2026-12-23T19:30:34.545Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/penco-exencion-aseo-domiciliario-incendios-2026.html",
-   "titulo": "Penco aprueba eximir del pago de derechos de aseo a conjuntos habitacionales afectados por los incendios forestales",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/FOTO_02-6.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T19:20:24.055Z",
-   "visto": "2026-12-23T19:20:24.055Z",
    "cats": [
     "regional"
    ],
