@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T19:30:41.696Z",
+ "generado": "2026-12-26T19:40:25.211Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -62,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 160,
-    "leidas": 65,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +75,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 5,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/26/detienen-a-dos-menores-de-edad-tras-ser-sorprendidos-con-arma-de-fuego-en-los-angeles",
+   "titulo": "Arrestan a dos adolescentes por portar un arma de fuego en Los Ángeles",
+   "resumen": "Dos adolescentes, de 15 y 17 años, fueron arrestados durante la madrugada de este viernes en la población “2 de Septiembre” de Los Ángeles, región del Bío Bío. Carabineros los sorprendió con un arma de fuego y objetos que, presuntamente, serían empleados para…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/detienen-a-dos-menores-de-edad-tras-ser-sorprendidos-con-arma-de-fuego-en-los-angeles.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-26T19:40:25.211Z",
+   "visto": "2026-12-26T19:40:25.211Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/26/detienen-a-dos-menores-de-edad-tras-ser-sorprendidos-con-arma-de-fuego-en-los-angeles.shtml",
    "titulo": "Detienen a dos menores de edad tras ser sorprendidos con arma de fuego en Los Ángeles",
@@ -210,20 +224,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/26/niebla-mental-causas-autocuidado-cuando-consultar.html",
-   "titulo": "Niebla mental: causas, autocuidado y cuándo consultar",
-   "resumen": "Especialistas de la UdeC y Clínica Biobío explican qué es la niebla mental, sus causas físicas y psicológicas, cómo prevenirla y cuándo pedir ayuda.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-ciencia-estres-mental-foto-cc-e1798240917484.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-26T08:40:29.582Z",
-   "visto": "2026-12-26T08:40:29.582Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/26/marineros-casa-de-salud-concepcion-enero-2027.html",
    "titulo": "Marineros en Casa de Salud: show en Concepción 2027",
    "resumen": "Marineros abrirá su 2027 el jueves 7 de enero en Casa de Salud, Concepción, con un concierto de larga duración. Entradas disponibles a través de Portaltickets.",
@@ -234,6 +234,20 @@
    "visto": "2026-12-26T08:40:29.582Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/26/niebla-mental-causas-autocuidado-cuando-consultar.html",
+   "titulo": "Niebla mental: causas, autocuidado y cuándo consultar",
+   "resumen": "Especialistas de la UdeC y Clínica Biobío explican qué es la niebla mental, sus causas físicas y psicológicas, cómo prevenirla y cuándo pedir ayuda.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-ciencia-estres-mental-foto-cc-e1798240917484.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-26T08:40:29.582Z",
+   "visto": "2026-12-26T08:40:29.582Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
@@ -1448,20 +1462,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-23T21:20:43.000Z",
    "visto": "2026-12-23T21:30:28.890Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/enap-nueva-alza-combustibles.html",
-   "titulo": "Enap confirma nueva alza de combustibles: sólo bajará precio del diésel",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/08/bencinaalza.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T21:10:38.195Z",
-   "visto": "2026-12-23T21:10:38.195Z",
    "cats": [
     "regional"
    ],
