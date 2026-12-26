@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-26T15:50:26.116Z",
+ "generado": "2026-12-26T16:00:33.338Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -35,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 55,
-    "leidas": 0,
+    "enlaces": 56,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -62,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 65,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/26/pdi-detiene-a-tres-personas-e-incauta-mas-de-111-mil-dosis-de-cocaina-base-en-el-gran-concepcion.html",
+   "titulo": "PDI detiene a tres personas e incauta más de 111 mil dosis de cocaína base en el Gran Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/PDI.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-26T16:00:33.338Z",
+   "visto": "2026-12-26T16:00:33.338Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/26/asesinan-a-balazos-a-mujer-de-36-anos-en-la-puerta-de-su-casa-en-coronel-homicidio-82-en-el-bio-bio",
    "titulo": "Mujer de 36 años es asesinada a tiros frente a su casa en Coronel; suman 82 homicidios en el Biobío",
@@ -1475,20 +1488,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-23T20:10:26.507Z",
    "visto": "2026-12-23T20:10:26.507Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/bidema-pdi-investiga-aguas-rojas-estero-perpelen-tome.html",
-   "titulo": "Investigan aguas teñidas de rojo en el Estero Perpelén de Tomé",
-   "resumen": "La Bidema de la PDI investiga la aparición de aguas teñidas de rojo en el Estero Perpelén, en Tomé. Conoce los detalles de la fiscalización municipal",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/JAime-Rendon-3.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T19:50:26.080Z",
-   "visto": "2026-12-23T19:50:26.080Z",
    "cats": [
     "regional"
    ],
