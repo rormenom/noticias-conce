@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-26T21:20:27.289Z",
+ "generado": "2026-12-26T21:30:31.596Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
    "ok": false,
-   "error": "HTTP 507",
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -62,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 161,
-    "leidas": 63,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +75,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/26/region-del-biobio-en-alerta-temprana-preventiva-por-pronostico-de-altas-temperaturas",
+   "titulo": "Región del Biobío en alerta temprana preventiva por pronóstico de altas temperaturas",
+   "resumen": "Ante las precipitaciones registradas durante la jornada de ayer y el pronóstico de altas temperaturas para los próximos días, que podrían alcanzar los 25 grados, se mantiene la Alerta Temprana Preventiva en la región del Biobío. El seremi de Gobierno del…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/calor.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-26T21:30:31.596Z",
+   "visto": "2026-12-26T21:30:31.596Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/26/celebraciones-de-fin-de-ano-seremi-de-energia-llama-a-prevenir-accidentes-electricos",
    "titulo": "Celebraciones de fin de año: Seremi de Energía llama a prevenir accidentes eléctricos",
@@ -1391,20 +1405,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-24T09:30:37.382Z",
    "visto": "2026-12-24T09:30:37.382Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/24/sargento-de-la-armada-murio-tras-ingerir-desengrasante-por-error-familia-demandara-a-hospital-naval",
-   "titulo": "Un sargento de la Armada murió tras ingerir desengrasante por equivocación: familia demandará al Hospital Naval",
-   "resumen": "Un sargento de la Armada falleció luego de beber accidentalmente un desengrasante industrial. El funcionario fue llevado al Hospital Naval de Talcahuano –región del Bío Bío-, donde le practicaron un lavado gástrico, procedimiento que no habría sido apropiado…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/cntxt-a-1-por-sargento-de-la-armada-murio-tras-ingerir-desengrasante-por-error-familia-demandara-a-hospital-naval.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-24T09:00:33.429Z",
-   "visto": "2026-12-24T09:00:33.429Z",
    "cats": [
     "regional"
    ],
