@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T08:40:29.582Z",
+ "generado": "2026-12-26T08:50:24.905Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 5,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 6,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/26/denuncian-tala-arboles-humedal-desembocadura-rio-biobio-san-pedro.html",
+   "titulo": "Denuncian tala en humedal Desembocadura del Biobío",
+   "resumen": "Organización y vecinos denuncian tala de árboles en el Santuario Humedal Desembocadura del Río Biobío; el municipio de San Pedro de la Paz anuncia inspección.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-tala-de-arboles-foto-cedida-1-e1798240411661.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-26T08:40:29.582Z",
+   "visto": "2026-12-26T08:40:29.582Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/26/zancudos-talcahuano-concepcion-penco-medidas.html",
    "titulo": "Zancudos en el Gran Concepción: medidas y reclamos vecinales",
@@ -106,20 +120,6 @@
    "visto": "2026-12-26T08:40:29.582Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/26/denuncian-tala-arboles-humedal-desembocadura-rio-biobio-san-pedro.html",
-   "titulo": "Denuncian tala en humedal Desembocadura del Biobío",
-   "resumen": "Organización y vecinos denuncian tala de árboles en el Santuario Humedal Desembocadura del Río Biobío; el municipio de San Pedro de la Paz anuncia inspección.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-tala-de-arboles-foto-cedida-1-e1798240411661.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-26T08:40:29.582Z",
-   "visto": "2026-12-26T08:40:29.582Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
