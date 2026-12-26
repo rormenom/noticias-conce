@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T08:30:30.004Z",
+ "generado": "2026-12-26T08:40:29.582Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,83 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 11,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/26/zancudos-talcahuano-concepcion-penco-medidas.html",
+   "titulo": "Zancudos en el Gran Concepción: medidas y reclamos vecinales",
+   "resumen": "Vecinos de Talcahuano, Concepción y Penco reportan picaduras y encierro por zancudos. Revisa las medidas municipales y el llamado a una acción intercomunal.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-Zancudo-picazon-foto-freepik-e1798240560145.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-26T08:40:29.582Z",
+   "visto": "2026-12-26T08:40:29.582Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/26/niebla-mental-causas-autocuidado-cuando-consultar.html",
+   "titulo": "Niebla mental: causas, autocuidado y cuándo consultar",
+   "resumen": "Especialistas de la UdeC y Clínica Biobío explican qué es la niebla mental, sus causas físicas y psicológicas, cómo prevenirla y cuándo pedir ayuda.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-ciencia-estres-mental-foto-cc-e1798240917484.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-26T08:40:29.582Z",
+   "visto": "2026-12-26T08:40:29.582Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/26/denuncian-tala-arboles-humedal-desembocadura-rio-biobio-san-pedro.html",
+   "titulo": "Denuncian tala en humedal Desembocadura del Biobío",
+   "resumen": "Organización y vecinos denuncian tala de árboles en el Santuario Humedal Desembocadura del Río Biobío; el municipio de San Pedro de la Paz anuncia inspección.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-tala-de-arboles-foto-cedida-1-e1798240411661.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-26T08:40:29.582Z",
+   "visto": "2026-12-26T08:40:29.582Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/26/nuevo-ife-desempleo-biobio.html",
+   "titulo": "Nuevo IFE en debate y desempleo de 10,6% en el Biobío",
+   "resumen": "La opción de un nuevo IFE sigue en el Congreso mientras el Biobío marca 10,6% de desempleo. Revisa las propuestas, datos laborales y reacciones regionales.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-Feria-laboral-capacitaci%C3%B3n-empleo-foto-isidoro.jpg-e1798241112961.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-26T08:40:29.582Z",
+   "visto": "2026-12-26T08:40:29.582Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/26/marineros-casa-de-salud-concepcion-enero-2027.html",
+   "titulo": "Marineros en Casa de Salud: show en Concepción 2027",
+   "resumen": "Marineros abrirá su 2027 el jueves 7 de enero en Casa de Salud, Concepción, con un concierto de larga duración. Entradas disponibles a través de Portaltickets.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-cultura-@omarineros-e1798241280876.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-26T08:40:29.582Z",
+   "visto": "2026-12-26T08:40:29.582Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/26/arresto-domiciliario-de-boris-chamorro-abre-debate-por-su-eventual-reemplazante-en-coronel",
    "titulo": "El arresto domiciliario de Boris Chamorro reaviva la discusión sobre quién podría sucederlo en Coronel",
@@ -433,34 +503,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/25/riesgos-contaminacion-minera-biobio.html",
-   "titulo": "Tras emergencia en Santiago, analizan los riesgos ambientales del carbón y las tierras raras en el Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-rio-biobio-foto-archivo-jos%C3%A9-leniz-g.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-25T08:40:26.013Z",
-   "visto": "2026-12-25T08:40:26.013Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/aguas-rojas-tome-sector-turistico-teme-perdidas.html",
-   "titulo": "Aguas rojas en Tomé: sector turístico teme repercusiones económicas producto de la posible contaminación",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-estero-perpel%C3%A9n-tom%C3%A9-foto-enrique-zamora.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-25T08:40:26.013Z",
-   "visto": "2026-12-25T08:40:26.013Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/25/reforma-mk4-brechas-ley-empleo-biobio.html",
    "titulo": "Reforma MK4: gremios advierten brechas para que la ley se traduzca en inversión y empleo en Biobío",
    "resumen": "",
@@ -475,10 +517,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/juguetes-pantallas-navidad-regalos.html",
-   "titulo": "De los juguetes a las pantallas: cómo se han transformado los deseos de consumo de los niños",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/25/riesgos-contaminacion-minera-biobio.html",
+   "titulo": "Tras emergencia en Santiago, analizan los riesgos ambientales del carbón y las tierras raras en el Biobío",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-nin%CC%83os-con-sus-regalos-de-navidad-foto-carolina.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-rio-biobio-foto-archivo-jos%C3%A9-leniz-g.jpg.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-25T08:40:26.013Z",
@@ -499,6 +541,20 @@
    "visto": "2026-12-25T08:40:26.013Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/aguas-rojas-tome-sector-turistico-teme-perdidas.html",
+   "titulo": "Aguas rojas en Tomé: sector turístico teme repercusiones económicas producto de la posible contaminación",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-estero-perpel%C3%A9n-tom%C3%A9-foto-enrique-zamora.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T08:40:26.013Z",
+   "visto": "2026-12-25T08:40:26.013Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -527,6 +583,20 @@
    "visto": "2026-12-25T08:40:26.013Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/juguetes-pantallas-navidad-regalos.html",
+   "titulo": "De los juguetes a las pantallas: cómo se han transformado los deseos de consumo de los niños",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-nin%CC%83os-con-sus-regalos-de-navidad-foto-carolina.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T08:40:26.013Z",
+   "visto": "2026-12-25T08:40:26.013Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1438,48 +1508,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/23/cogrid-biobio-plan-emergencia-calor-extremo.html",
-   "titulo": "COGRID Regional aprueba Plan de Emergencia por Calor Extremo para fortalecer la preparación ante altas temperaturas en el Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-23-at-10.25.44-AM.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T19:10:25.981Z",
-   "visto": "2026-12-23T19:10:25.981Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/cedula-de-identidad-con-vigencia-de-20-anos-para-adultos-mayores-quienes-pueden-acceder-al-beneficio",
-   "titulo": "Cédula de identidad con vigencia de 20 años para adultos mayores: quiénes pueden acceder al beneficio",
-   "resumen": "La directora regional del Registro Civil e Identificación del Biobío, Carla Couchot, entregó detalles sobre la medida que permite extender a 20 años la vigencia de la cédula de identidad de determinados grupos de adultos mayores. La iniciativa, establecida en…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-04-at-12.30.18-PM-2-1024x682-1.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T19:00:36.795Z",
-   "visto": "2026-12-23T19:00:36.795Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/llaman-a-prevenir-accidentes-y-cuidar-el-consumo-de-energia-durante-las-fiestas/",
-   "titulo": "Llaman a prevenir accidentes y cuidar el consumo de energía durante las fiestas",
-   "resumen": "En el marco de las celebraciones de fin de año, […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/8-768x576.jpeg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-23T18:52:37.000Z",
-   "visto": "2026-12-23T19:00:36.795Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/23/ahora-por-el-vidrio-chile-abre-investigacion-por-dumping-contra-china-a-casi-tres-anos-de-huachipato",
    "titulo": "Chile investiga posible dumping en importaciones de vidrio chino, casi tres años después del caso Huachipato",
    "resumen": "Cuando están por cumplirse tres años desde que se anunció por primera vez el cierre de Siderúrgica Huachipato debido a la competencia del acero chino, una nueva acusación de posible dumping afecta a la región del Bío Bío. En esta ocasión, Vidrios Lirquén…",
@@ -2301,91 +2329,6 @@
     "regional",
     "deportes",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/21/serviu-biobio-fallas-control-asistencia-funcionarios.html",
-   "titulo": "Peritajes en jornada laboral y horas pendientes: detectan fallas en control de asistencia del Serviu Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-4-edificio-serviu-foto-carolina.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T08:40:25.249Z",
-   "visto": "2026-12-21T08:40:25.249Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/greenidea-aplicacion-digital-permite-evaluar-la-sustentabilidad-de-procesos-quimicos.html",
-   "titulo": "GreenIdea: aplicación digital permite evaluar la sustentabilidad de procesos químicos",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-APP-GreenIdea-foto-Esteban-Paredes-Drake-DirCom-UdeC.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T08:40:25.249Z",
-   "visto": "2026-12-21T08:40:25.249Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/21/dos-planetas-gigantes-de-densidad-excepcionalmente-baja-sorprenden-en-el-disco-grueso-de-la-via-lactea.html",
-   "titulo": "Dos planetas gigantes de densidad excepcionalmente baja sorprenden en el disco grueso de la Vía Láctea",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-John-Yana-acad%C3%A9mico-Astronom%C3%ADa-UdeC-identifica-inuales-planetas-foto-Robert-Lea.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T08:40:25.249Z",
-   "visto": "2026-12-21T08:40:25.249Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/21/morados-auricielos-y-rojos-todos-esperando-que-pasara-con-limache.html",
-   "titulo": "Morados, auricielos y rojos: todos esperando qué pasará con LImache",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-UdeC-vs-Deportes-Limache-foto-Ricardo-Tapia-Comunicaciones-F%C3%BAtbol-UdeC.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T08:40:25.249Z",
-   "visto": "2026-12-21T08:40:25.249Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/21/uribe-y-calfilaf-los-mas-rapidos-de-otra-zeo-sport.html",
-   "titulo": "Uribe y Calfilaf: los más rápidos de otra Zeo Sport",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-corrida-zeo-sport-challenger-foto-@inforunning.arg_.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T08:40:25.249Z",
-   "visto": "2026-12-21T08:40:25.249Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/21/javi-banda-su-sonrisa-y-suenos-al-mover-cada-pieza.html",
-   "titulo": "“Javi” Banda: su sonrisa y sueños al mover cada pieza",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-Javiera-Banda-foto-cedida.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-21T08:40:25.249Z",
-   "visto": "2026-12-21T08:40:25.249Z",
-   "cats": [
-    "deportes",
-    "cultura"
    ],
    "local": true
   }
