@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-26T21:40:24.596Z",
+ "generado": "2026-12-26T21:50:25.557Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -60,7 +61,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
+    "enlaces": 159,
     "leidas": 63,
     "errores": 0,
     "robots": 0
@@ -81,6 +82,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/26/incautan-111-mil-dosis-de-cocaina-base-en-el-bio-bio-esta-avaluada-en-mas-de-500-millones.shtml",
+   "titulo": "Incautan 111 mil dosis de cocaína base en el Bío Bío: droga está avaluada en más de $500 millones",
+   "resumen": "Tres personas fueron detenidas por la Policía de Investigaciones (PDI) en un procedimiento desarrollado en las comunas...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7067163-incautan-111-mil-dosis-de-cocaina-base-en-el-bio-bio_-esta-avaluada-en-mas-de-500-millones-1200x633.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-26T21:40:55.000Z",
+   "visto": "2026-12-26T21:50:25.557Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/26/region-del-biobio-en-alerta-temprana-preventiva-por-pronostico-de-altas-temperaturas",
    "titulo": "Región del Biobío en alerta temprana preventiva por pronóstico de altas temperaturas",
@@ -1386,20 +1401,6 @@
    "titulo": "Detienen a joven venezolano de 18 años por el homicidio ocurrido en Halloween en San Pedro de la Paz",
    "resumen": "Un joven venezolano de 18 años fue detenido como presunto autor del homicidio de un hombre de 21 años, baleado la noche de Halloween en una sede vecinal de San Pedro de la Paz. Según informa Bío Bío, el imputado será procesado por homicidio consumado, es…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/hombre-detenido.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-24T09:30:37.382Z",
-   "visto": "2026-12-24T09:30:37.382Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/24/fiscalizan-buses-interurbanos-en-concepcion-por-el-aumento-de-viajes-en-navidad-y-ano-nuevo",
-   "titulo": "Fiscalizan buses interurbanos en Concepción por el aumento de viajes en Navidad y Año Nuevo",
-   "resumen": "Las autoridades del Biobío reforzaron los controles a los buses interurbanos ante el aumento de viajes por Navidad y Año Nuevo. El operativo se desarrolló en el Terminal de Buses Collao, en Concepción, y miró dos frentes a la vez: cómo trabajan los…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-24-a-las-6.16.24%E2%80%AFa.-m.png",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-24T09:30:37.382Z",
