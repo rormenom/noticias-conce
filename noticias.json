@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T23:00:34.328Z",
+ "generado": "2026-12-26T00:20:23.984Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 58,
+    "enlaces": 158,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/25/arresto-domiciliario-de-boris-chamorro-abre-debate-por-su-eventual-reemplazante-en-coronel.shtml",
+   "titulo": "Arresto domiciliario de Boris Chamorro abre debate por su eventual reemplazante en Coronel",
+   "resumen": "Los concejales de Coronel se refirieron al proceso para elegir a un alcalde suplente en caso de que Boris Chamorro...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066810-arresto-domiciliario-de-boris-chamorro-abre-debate-por-eventual-reemplazante-en-coronel-1200x633.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-26T00:10:47.000Z",
+   "visto": "2026-12-26T00:20:23.984Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/25/problema-con-zancudos-mas-de-200-consultas-se-han-presentado-servicios-de-salud",
    "titulo": "Problema con zancudos: más de 200 consultas se han presentado servicios de salud",
@@ -1481,20 +1495,6 @@
    "local": true
   },
   {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/23/mas-de-260-mil-ninos-ninas-y-adolescentes-del-biobio-recibiran-el-bono-extraordinario-de-apoyo-a-la-ninez/",
-   "titulo": "Más de 260 mil niños del Biobío recibirán el Bono Extraordinario de Apoyo a la Niñez",
-   "resumen": "El Congreso Nacional despachó a ley este martes 22 de diciembre el proyecto que crea el Bono Extraordinario de Apoyo a la Niñez, beneficio que en la Región del Biobío llegará a más de 260 mil niños, niñas y adolescentes.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/PHOTO-2026-12-23-12-58-39-768x513.jpg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-23T17:23:08.000Z",
-   "visto": "2026-12-24T02:30:26.901Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/23/rock-and-roll-running-en-concepcion-corriendo-para-ver-a-queen.html",
    "titulo": "“Rock and Roll Running” en Concepción: corriendo para ver a Queen",
    "resumen": "",
@@ -2416,20 +2416,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/deportes/mas-deportes/2026/12/20/nadadora-chilena-brillo-en-marruecos-carmen-ortega-conquisto-el-oro-en-copa-mundial-de-aguas-gelidas.shtml",
-   "titulo": "Nadadora chilena brilló en Marruecos: Carmen Ortega conquistó el oro en Copa Mundial de aguas gélidas",
-   "resumen": "La nadadora de agua gélida Carmen Ortega, oriunda de Tomé, subió al podio en la Copa Mundial disputada en Marruecos....",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7060551-nadadora-aguas-gelidas-chilena-carmen-ortega.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-21T00:17:35.000Z",
-   "visto": "2026-12-21T00:20:31.423Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
