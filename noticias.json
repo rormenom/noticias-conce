@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-26T19:40:25.211Z",
+ "generado": "2026-12-26T19:50:23.138Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -48,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 20,
-    "leidas": 0,
+    "enlaces": 21,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -62,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 160,
-    "leidas": 64,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +74,84 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 6,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/26/puerto-coronel-vivio-vispera-navidena-al-ritmo-de-clasicos-villancicos-en-clave-sincopada.html",
+   "titulo": "Puerto Coronel vivió víspera navideña al ritmo de clásicos villancicos en clave sincopada",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/2.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-26T19:50:23.138Z",
+   "visto": "2026-12-26T19:50:23.138Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/26/aplicacion-de-larvicida-y-fumigaciones-municipios-aplican-medidas-para-reducir-picaduras-e-infecciones-por-zancudos.html",
+   "titulo": "Aplicación de larvicida y fumigaciones: municipios aplican medidas para reducir picaduras e infecciones por zancudos",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-5-Zancudo-picazon-foto-freepik.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-26T19:50:23.138Z",
+   "visto": "2026-12-26T19:50:23.138Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/26/denuncian-tala-ilegal-de-arboles-en-humedal-de-san-pedro-de-la-paz-municipio-hara-despliegue-en-terreno.html",
+   "titulo": "Denuncian tala ilegal de árboles en humedal de San Pedro de la Paz: municipio hará despliegue en terreno",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-6-tala-de-arboles-foto-cedida-1.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-26T19:50:23.138Z",
+   "visto": "2026-12-26T19:50:23.138Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/26/ife-o-reactivacion-el-debate-en-el-congreso-frente-a-los-mas-de-83-mil-desempleados-de-la-region.html",
+   "titulo": "¿IFE o reactivación?: El debate en el Congreso frente a los más de 83 mil desempleados de la Región",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-1-foto-portada-principal-Feria-laboral-capacitaci%C3%B3n-empleo-foto-isidoro.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-26T19:50:23.138Z",
+   "visto": "2026-12-26T19:50:23.138Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/26/estres-cansancio-o-algo-mas-la-niebla-mental-una-sensacion-que-llama-a-escuchar-al-cuerpo.html",
+   "titulo": "¿Estrés, cansancio o algo más? La niebla mental, una sensación que llama a escuchar al cuerpo",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-9-ciencia-estres-mental-foto-cc.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-26T19:50:23.138Z",
+   "visto": "2026-12-26T19:50:23.138Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/26/detienen-a-dos-menores-de-edad-tras-ser-sorprendidos-con-arma-de-fuego-en-los-angeles",
    "titulo": "Arrestan a dos adolescentes por portar un arma de fuego en Los Ángeles",
@@ -958,12 +1028,12 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/24/senda-seremi-gobierno-operativo-tolerancia-cero-hualpen-fin-de-ano.html",
-   "titulo": "Biobío suma 15.482 controles y 137 conductores retirados en 2026: refuerzan fiscalizaciones por Navidad y Año Nuevo",
-   "resumen": "Según cifras actualizadas al 17 de diciembre, el programa Tolerancia Cero acumula 15.075 alcotest y 407 narcotest en la región durante el año.",
-   "imagen": "https://assets.tvu.cl/2026/12/senda-seremi-gobierno-operativo-tolerancia-cero-hualpen-fin-de-ano.png",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
+   "url": "https://www.canal9.cl/episodios/2026/12/24/la-segunda-del-en-la-region-nueva-tromba-marina-sorprende-a-vecinos-de-lebu",
+   "titulo": "Una nueva tromba marina sorprende a residentes de Lebu, la segunda registrada en la región durante el día",
+   "resumen": "Una nueva tromba marina fue observada este jueves por la mañana en Lebu, región del Bío Bío. Habitantes informaron haber visto el fenómeno desde distintos lugares de la comuna, entre ellos el borde costero y las zonas elevadas de la ciudad. El suceso…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-87-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
    "fecha": "2026-12-24T14:40:22.607Z",
    "visto": "2026-12-24T14:40:22.607Z",
    "cats": [
@@ -972,12 +1042,12 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/24/la-segunda-del-en-la-region-nueva-tromba-marina-sorprende-a-vecinos-de-lebu",
-   "titulo": "Una nueva tromba marina sorprende a residentes de Lebu, la segunda registrada en la región durante el día",
-   "resumen": "Una nueva tromba marina fue observada este jueves por la mañana en Lebu, región del Bío Bío. Habitantes informaron haber visto el fenómeno desde distintos lugares de la comuna, entre ellos el borde costero y las zonas elevadas de la ciudad. El suceso…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-87-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
+   "url": "https://www.tvu.cl/prensa/2026/12/24/senda-seremi-gobierno-operativo-tolerancia-cero-hualpen-fin-de-ano.html",
+   "titulo": "Biobío suma 15.482 controles y 137 conductores retirados en 2026: refuerzan fiscalizaciones por Navidad y Año Nuevo",
+   "resumen": "Según cifras actualizadas al 17 de diciembre, el programa Tolerancia Cero acumula 15.075 alcotest y 407 narcotest en la región durante el año.",
+   "imagen": "https://assets.tvu.cl/2026/12/senda-seremi-gobierno-operativo-tolerancia-cero-hualpen-fin-de-ano.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
    "fecha": "2026-12-24T14:40:22.607Z",
    "visto": "2026-12-24T14:40:22.607Z",
    "cats": [
@@ -1422,48 +1492,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/abogado-y-feriantes-de-concepcion-presentan-primera-querella-de-particulares-por-crisis-en-los-bronces",
-   "titulo": "Abogado y comerciantes de Concepción interponen la primera querella particular por la crisis de Los Bronces",
-   "resumen": "El abogado Remberto Valdés presentó la primera querella particular contra Anglo American, acusando a la minera de contaminar gravemente el río Mapocho y de entregar información falsa a la Superintendencia del Medio Ambiente. La acción judicial se suma a la…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/abogado-demanda-particulares-emergencia-los-bronces.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T22:00:32.598Z",
-   "visto": "2026-12-23T22:00:32.598Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/punto-de-droga-cesfam-escuela-lota.html",
-   "titulo": "Comercializaban en CESFAM y escuela de Lota: incautan punto de droga con más de 2.500 dosis",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Captura-de-pantalla-2026-12-23-183950.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T21:50:22.478Z",
-   "visto": "2026-12-23T21:50:22.478Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/abogado-y-feriantes-de-concepcion-presentan-primera-querella-de-particulares-por-crisis-en-los-bronces.shtml",
-   "titulo": "Abogado y feriantes de Concepción presentan primera querella de particulares por crisis en Los Bronces",
-   "resumen": "La primera querella de particulares contra Anglo American fue presentada por el abogado Remberto Valdés, denunciando la grave contaminación del...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7064810-abogado-demanda-particulares-emergencia-los-bronces.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-23T21:20:43.000Z",
-   "visto": "2026-12-23T21:30:28.890Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
