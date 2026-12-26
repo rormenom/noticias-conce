@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-26T23:20:24.698Z",
+ "generado": "2026-12-26T23:30:44.125Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
    "ok": false,
-   "error": "fetch failed",
+   "error": "HTTP 507",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -61,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 63,
+    "enlaces": 158,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +75,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 7,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/26/manuel-no-dejara-europa-fantasma-figueroa-sepulta-opcion-de-pellegrini-en-la-roja-y-dispara-a-anfp",
+   "titulo": "Fantasma Figueroa descarta a Pellegrini para La Roja y asegura que seguirá en Europa",
+   "resumen": "El entrenador chileno Marco Antonio Figueroa, actualmente al mando del Real Estelí de Nicaragua, analizó los obstáculos que podrían impedir que Manuel Pellegrini llegue a dirigir a La Roja. En diálogo con Bío Bío Deportes, el ‘Fantasma’ se refirió al título…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/manuel-no-dejara-europa__-fantasma-figueroa-sepulta-opcion-de-pellegrini-en-la-roja-y-dispara-a-anfp.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-26T23:30:44.125Z",
+   "visto": "2026-12-26T23:30:44.125Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/26/mujer-de-36-anos-muere-baleada-en-la-entrada-de-su-vivienda-en-coronel-es-el-homicidio-82-del-ano-en-el-biobio.html",
    "titulo": "Mujer de 36 años muere baleada en la entrada de su vivienda en Coronel: es el homicidio 82 del año en el Biobío",
