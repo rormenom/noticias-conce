@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T00:20:23.984Z",
+ "generado": "2026-12-26T00:30:30.203Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 59,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -302,6 +302,20 @@
    "visto": "2026-12-25T15:00:28.533Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/virgen-santisima-huepil-historia-peregrinos-navidad.html",
+   "titulo": "Virgen Santísima de Huépil: historia y fe en Navidad",
+   "resumen": "Conoce la historia de la Virgen Santísima de Huépil, medalla de 1857 en Tucapel que convoca a miles de peregrinos y jinetes cada 25 de diciembre.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Virgen-Sant%C3%ADsima-de-Hu%C3%A9pil-historia-y-fe-en-Navidad.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T15:00:00.000Z",
+   "visto": "2026-12-26T00:30:30.203Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1477,20 +1491,6 @@
    "visto": "2026-12-23T18:00:40.766Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/23/piden-renuncia-a-presidente-de-enap-porque-forma-parte-de-la-defensa-del-ceo-de-anglo-american.html",
-   "titulo": "Piden renuncia a presidente de ENAP porque forma parte de la defensa del CEO de Anglo American",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Piden-renuncia-a-presidente-de-ENAP-porque-forma-parte-de-la-defensa-del-CEO-de-Anglo-American.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T17:50:24.133Z",
-   "visto": "2026-12-23T17:50:24.133Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
