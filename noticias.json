@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-26T13:50:22.923Z",
+ "generado": "2026-12-26T14:00:41.620Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 161,
-    "leidas": 66,
+    "enlaces": 160,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 4,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/26/asesinan-a-balazos-a-mujer-de-36-anos-en-la-puerta-de-su-casa-en-coronel-homicidio-82-en-el-bio-bio",
+   "titulo": "Mujer de 36 años es asesinada a tiros frente a su casa en Coronel; suman 82 homicidios en el Biobío",
+   "resumen": "Un nuevo homicidio conmocionó durante las últimas horas a la comuna de Coronel, en la región del Bío Bío. Una mujer de 36 años murió luego de recibir varios disparos en la entrada de su casa. El hecho ocurrió en calle Cipriano Morales, en el sector La Obra.…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/homicidio-mujer-coronel.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-26T14:00:41.620Z",
+   "visto": "2026-12-26T14:00:41.620Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/26/asesinan-a-balazos-a-mujer-de-36-anos-en-la-puerta-de-su-casa-en-coronel-homicidio-82-en-el-bio-bio.shtml",
    "titulo": "Asesinan a balazos a mujer de 36 años en la puerta de su casa en Coronel: homicidio 82 en el Bío Bío",
@@ -1491,20 +1504,6 @@
    "visto": "2026-12-23T19:30:34.545Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/pdi-investiga-que-tino-de-rojo-el-estero-perpelen-de-tome.shtml",
-   "titulo": "PDI investiga qué tiñó de rojo el estero Perpelén de Tomé",
-   "resumen": "La Brigada Investigadora de Delitos Contra el Medio Ambiente (Bidema) de la PDI desarrolla las diligencias para...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7064742-estero-tome-tenido-rojo.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-23T19:29:15.000Z",
-   "visto": "2026-12-23T19:30:34.545Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
