@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T15:10:25.402Z",
+ "generado": "2026-12-27T15:20:22.516Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 22,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 57,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -73,8 +73,8 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 35,
-    "leidas": 13,
+    "enlaces": 36,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
@@ -82,10 +82,10 @@
  ],
  "items": [
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/27/carabineros-llama-a-no-beber-si-se-conduce-tras-accidente-con-cuatro-lesionados-en-los-angeles",
-   "titulo": "Carabineros llama a no beber si se conduce tras accidente con cuatro lesionados en Los Ángeles",
-   "resumen": "Un accidente de tránsito de alta energía ocurrido en Los Ángeles dejó cuatro personas lesionadas y se investiga la ingesta de alcohol como factor principal. Tras ese siniestro y otros en que se detectó a conductores bajo la influencia del alcohol o de drogas,…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2024/07/Captura-de-Pantalla-2024-07-08-a-las-13.55.58.png",
+   "url": "https://www.canal9.cl/episodios/2026/12/27/nino-de-9-anos-en-riesgo-vital-tras-sumergirse-en-laguna-chica-de-san-pedro-de-la-paz",
+   "titulo": "Niño de 9 años permanece en riesgo vital tras accidente en la Laguna Chica de San Pedro de la Paz",
+   "resumen": "Un niño de 9 años sufrió un accidente por inmersión este domingo en la Laguna Chica de San Pedro de la Paz, región del Bío Bío, y se encuentra en estado grave. La Radio pudo confirmar que el menor está internado en el Hospital Regional de Concepción y…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/nino-de-9-anos-en-riesgo-vital-tras-sumergirse-en-laguna-chica-de-san-pedro-de-la-paz.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-27T15:10:25.402Z",
@@ -96,10 +96,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/27/nino-de-9-anos-en-riesgo-vital-tras-sumergirse-en-laguna-chica-de-san-pedro-de-la-paz",
-   "titulo": "Niño de 9 años permanece en riesgo vital tras accidente en la Laguna Chica de San Pedro de la Paz",
-   "resumen": "Un niño de 9 años sufrió un accidente por inmersión este domingo en la Laguna Chica de San Pedro de la Paz, región del Bío Bío, y se encuentra en estado grave. La Radio pudo confirmar que el menor está internado en el Hospital Regional de Concepción y…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/nino-de-9-anos-en-riesgo-vital-tras-sumergirse-en-laguna-chica-de-san-pedro-de-la-paz.jpg",
+   "url": "https://www.canal9.cl/episodios/2026/12/27/carabineros-llama-a-no-beber-si-se-conduce-tras-accidente-con-cuatro-lesionados-en-los-angeles",
+   "titulo": "Carabineros llama a no beber si se conduce tras accidente con cuatro lesionados en Los Ángeles",
+   "resumen": "Un accidente de tránsito de alta energía ocurrido en Los Ángeles dejó cuatro personas lesionadas y se investiga la ingesta de alcohol como factor principal. Tras ese siniestro y otros en que se detectó a conductores bajo la influencia del alcohol o de drogas,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2024/07/Captura-de-Pantalla-2024-07-08-a-las-13.55.58.png",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-27T15:10:25.402Z",
@@ -1409,6 +1409,20 @@
    "local": true
   },
   {
+   "url": "https://www.tvu.cl/prensa/2026/12/24/villa-miramar-lirquen-50-viviendas-industrializadas-navidad.html",
+   "titulo": "“Una Pascua en casa nueva”: avanzan entregas de viviendas industrializadas en Villa Miramar tras incendios de enero",
+   "resumen": "Durante la mañana de este jueves 24 de diciembre se concretó una nueva entrega de llaves a familias damnificadas en el sector alto de Lirquén, comuna de Penco.",
+   "imagen": "https://assets.tvu.cl/2026/12/villa-miramar-lirquen-50-viviendas-industrializadas-navidad.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-24T15:00:00.000Z",
+   "visto": "2026-12-27T15:20:22.516Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.canal9.cl/episodios/2026/12/24/la-segunda-del-en-la-region-nueva-tromba-marina-sorprende-a-vecinos-de-lebu",
    "titulo": "Una nueva tromba marina sorprende a residentes de Lebu, la segunda registrada en la región durante el día",
    "resumen": "Una nueva tromba marina fue observada este jueves por la mañana en Lebu, región del Bío Bío. Habitantes informaron haber visto el fenómeno desde distintos lugares de la comuna, entre ellos el borde costero y las zonas elevadas de la ciudad. El suceso…",
@@ -1445,20 +1459,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-24T14:40:22.607Z",
    "visto": "2026-12-24T14:40:22.607Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/la-segunda-del-en-la-region-nueva-tromba-marina-sorprende-a-vecinos-de-lebu.shtml",
-   "titulo": "La segunda del día en la región: nueva tromba marina sorprende a vecinos de Lebu",
-   "resumen": "Una nueva tromba marina fue avistada durante la mañana de este jueves en Lebu, región del Bío Bío, donde vecinos...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7065605-foto-contexto-nota-bbcl-87-1.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-24T14:26:43.000Z",
-   "visto": "2026-12-24T14:30:49.756Z",
    "cats": [
     "regional"
    ],
