@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T14:40:21.470Z",
+ "generado": "2026-12-27T14:50:24.948Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 157,
-    "leidas": 58,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/27/nino-de-9-anos-en-riesgo-vital-tras-sumergirse-en-laguna-chica-de-san-pedro-de-la-paz.shtml",
+   "titulo": "Niño de 9 años en riesgo vital tras sumergirse en Laguna Chica de San Pedro de la Paz",
+   "resumen": "Un niño de 9 años sufrió un accidente por inmersión este domingo en la Laguna Chica de San Pedro de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7067431-nino-de-9-anos-en-riesgo-vital-tras-sumergirse-en-laguna-chica-de-san-pedro-de-la-paz.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-27T14:47:16.000Z",
+   "visto": "2026-12-27T14:50:24.948Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/27/el-ano-del-nano-los-hitos-de-un-tecnico-que-va-por-mas-2.html",
    "titulo": "El año del “Nano”: los hitos de un técnico que va por más",
@@ -515,6 +529,20 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-26T16:00:33.338Z",
    "visto": "2026-12-26T16:00:33.338Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/26/lluvias-inundan-casas-y-calles-en-el-gran-concepcion-y-se-avistan-tres-trombas-marinas-en-tome",
+   "titulo": "Lluvias inundan casas y calles en el Gran Concepción y se avistan tres trombas marinas en Tomé",
+   "resumen": "Las intensas lluvias dejaron viviendas inundadas y calles anegadas en el Gran Concepción, según informó Bío Bío. La zona sigue bajo Alerta Temprana Preventiva, por la posibilidad de tormentas eléctricas y de nubes tornádicas, que son nubes capaces de originar…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-27-a-las-11.35.11%E2%80%AFa.-m.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-26T15:00:00.000Z",
+   "visto": "2026-12-27T14:50:24.948Z",
    "cats": [
     "regional"
    ],
@@ -1467,34 +1495,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/tromba-marina-coronel-maule-schwager-arauco-senapred.html",
-   "titulo": "Reportan tromba marina en Coronel y avistamiento en Arauco",
-   "resumen": "La Municipalidad de Coronel detectó una tromba marina en Maule y Schwager y Senapred Biobío confirmó reportes también en Arauco bajo Alerta Temprana Preventiva.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/tromba-marina-coronel-maule-schwager-arauco-senapred.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-24T12:50:31.543Z",
-   "visto": "2026-12-24T12:50:31.543Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/24/conductores-de-micros-concepcion-tome-cumplen-segunda-jornada-de-paralizacion-sin-acuerdo-con-la-empresa",
-   "titulo": "Conductores de micros Concepción-Tomé cumplen segunda jornada de paralización sin acuerdo con la empresa",
-   "resumen": "Los trabajadores exigen mejoras laborales y certezas sobre el pago de sus sueldos ante la próxima implementación del pago electrónico. Desde la Seremi de Transportes reportan 11 buses operativos en Tomé. Los conductores del transporte público que realizan el…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-24-at-08.54.04-e1798113878460.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-24T12:10:24.735Z",
-   "visto": "2026-12-24T12:10:24.735Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/24/alcaldes-cordilleranos-exigen-aclarar-atentado-en-mulchen-y-ataque-a-camiones-en-rucalhue",
    "titulo": "Alcaldes cordilleranos exigen aclarar atentado en Mulchén y ataque a camiones en Rucalhue",
    "resumen": "Los alcaldes de los municipios cordilleranos de la provincia de Biobío exigieron aclarar lo antes posible el atentado incendiario ocurrido en Mulchén. También expresaron su preocupación por el ataque a la central Rucalhue, ocurrido hace un año y ocho meses,…",
@@ -2097,36 +2097,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/mas-de-10-mil-personas-asistieron-al-foro-udec-en-navijazz-el-tradicional-concierto-de-navidad/",
-   "titulo": "Más de 10 mil personas asistieron al Foro UdeC en NaviJazz, el tradicional concierto de Navidad",
-   "resumen": "Más de 10 mil personas repletaron el Foro de la […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/IMG_1555-768x431.jpg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-22T14:42:45.000Z",
-   "visto": "2026-12-22T14:50:27.399Z",
-   "cats": [
-    "cultura",
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/22/gobierno-anuncia-querella-por-delito-de-incendio-tras-ataque-que-destruyo-camion-en-mulchen.shtml",
-   "titulo": "Gobierno anuncia querella por delito de incendio tras ataque que destruyó camión en Mulchén",
-   "resumen": "Una querella por el delito de incendio, enmarcada en la Ley Antiterrorista, anunció este martes el gobierno por el atentado...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7062494-ataque-incendiario-mulchen.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-22T14:41:36.000Z",
-   "visto": "2026-12-22T14:50:27.399Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
