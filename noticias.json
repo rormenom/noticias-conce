@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T23:20:25.154Z",
+ "generado": "2026-12-27T23:30:27.391Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 163,
-    "leidas": 59,
+    "enlaces": 164,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 11,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/27/notificado-como-ocupante-ilegal-armada-prohibe-el-acceso-a-piscinas-de-los-campos-deportivos-llacolen",
+   "titulo": "Notificado como ocupante ilegal: Armada prohíbe el acceso a piscinas de los Campos Deportivos Llacolén",
+   "resumen": "La Autoridad Marítima ordenó cerrar el acceso a las piscinas de Campos Deportivos Llacolén, ubicadas en la Laguna Chica de San Pedro de la Paz. La medida se tomó luego de que un niño de nueve años sufriera un accidente que lo mantiene en riesgo vital. Según…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/notificado-como-ocupante-ilegal-armada-prohibe-el-acceso-a-piscinas-de-los-campos-deportivos-llacolen.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-27T23:30:27.391Z",
+   "visto": "2026-12-27T23:30:27.391Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/27/notificado-como-ocupante-ilegal-armada-prohibe-el-acceso-a-piscinas-de-los-campos-deportivos-llacolen.shtml",
    "titulo": "Notificado como ocupante ilegal: Armada prohíbe el acceso a piscinas de los Campos Deportivos Llacolén",
@@ -90,20 +104,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-27T23:09:33.000Z",
    "visto": "2026-12-27T23:10:29.090Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/27/udec-lidera-proyecto-que-busca-desarrollar-electromovilidad-industrial-sin-depender-de-tierras-raras.html",
-   "titulo": "UdeC lidera proyecto que busca desarrollar electromovilidad industrial sin depender de tierras raras",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-1-foto-portada-chica-ARRIBA-terras-raras-foto-cc.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-27T22:50:24.165Z",
-   "visto": "2026-12-27T22:50:24.165Z",
    "cats": [
     "regional"
    ],
@@ -142,6 +142,20 @@
    "titulo": "Menor de edad permanece grave tras accidente en Llacolén",
    "resumen": "",
    "imagen": "https://assets.tvu.cl/2026/12/Imagen-referencial-Cr%C3%A9ditos-Campos-Deportivos-Llacol%C3%A9n.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-27T22:50:24.165Z",
+   "visto": "2026-12-27T22:50:24.165Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/27/udec-lidera-proyecto-que-busca-desarrollar-electromovilidad-industrial-sin-depender-de-tierras-raras.html",
+   "titulo": "UdeC lidera proyecto que busca desarrollar electromovilidad industrial sin depender de tierras raras",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-1-foto-portada-chica-ARRIBA-terras-raras-foto-cc.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-27T22:50:24.165Z",
