@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T16:50:25.795Z",
+ "generado": "2026-12-27T17:10:25.048Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
+    "enlaces": 159,
     "leidas": 59,
     "errores": 0,
     "robots": 0
@@ -506,20 +506,6 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/26/aplicacion-de-larvicida-y-fumigaciones-municipios-aplican-medidas-para-reducir-picaduras-e-infecciones-por-zancudos.html",
-   "titulo": "Aplicación de larvicida y fumigaciones: municipios aplican medidas para reducir picaduras e infecciones por zancudos",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-5-Zancudo-picazon-foto-freepik.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-26T19:50:23.138Z",
-   "visto": "2026-12-26T19:50:23.138Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.tvu.cl/prensa/2026/12/26/denuncian-tala-ilegal-de-arboles-en-humedal-de-san-pedro-de-la-paz-municipio-hara-despliegue-en-terreno.html",
    "titulo": "Denuncian tala ilegal de árboles en humedal de San Pedro de la Paz: municipio hará despliegue en terreno",
    "resumen": "",
@@ -531,6 +517,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/26/aplicacion-de-larvicida-y-fumigaciones-municipios-aplican-medidas-para-reducir-picaduras-e-infecciones-por-zancudos.html",
+   "titulo": "Aplicación de larvicida y fumigaciones: municipios aplican medidas para reducir picaduras e infecciones por zancudos",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-5-Zancudo-picazon-foto-freepik.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-26T19:50:23.138Z",
+   "visto": "2026-12-26T19:50:23.138Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -2067,21 +2067,6 @@
    "visto": "2026-12-22T17:50:26.073Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/22/me-fui-a-vivir-con-mi-pareja-tarjeta-adicional-o-una-tarjeta-cada-uno.html",
-   "titulo": "Me fui a vivir con mi pareja: ¿tarjeta adicional o una tarjeta cada uno?",
-   "resumen": "Elegir una tarjeta de crédito en pareja parte por conversar. Revisa tres preguntas clave y los beneficios que rinden más cuando son dos.",
-   "imagen": "https://assets.tvu.cl/2026/12/me-fui-a-vivir-con-mi-pareja-tarjeta-adicional-o-una-tarjeta-cada-uno-147185.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-22T17:10:26.070Z",
-   "visto": "2026-12-22T17:10:26.070Z",
-   "cats": [
-    "regional",
-    "cultura"
    ],
    "local": true
   }
