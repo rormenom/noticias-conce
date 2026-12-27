@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-27T02:20:26.183Z",
+ "generado": "2026-12-27T02:30:30.451Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -423,20 +422,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/26/niebla-mental-causas-autocuidado-cuando-consultar.html",
-   "titulo": "Niebla mental: causas, autocuidado y cuándo consultar",
-   "resumen": "Especialistas de la UdeC y Clínica Biobío explican qué es la niebla mental, sus causas físicas y psicológicas, cómo prevenirla y cuándo pedir ayuda.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-ciencia-estres-mental-foto-cc-e1798240917484.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-26T08:40:29.582Z",
-   "visto": "2026-12-26T08:40:29.582Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/26/marineros-casa-de-salud-concepcion-enero-2027.html",
    "titulo": "Marineros en Casa de Salud: show en Concepción 2027",
    "resumen": "Marineros abrirá su 2027 el jueves 7 de enero en Casa de Salud, Concepción, con un concierto de larga duración. Entradas disponibles a través de Portaltickets.",
@@ -447,6 +432,20 @@
    "visto": "2026-12-26T08:40:29.582Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/26/niebla-mental-causas-autocuidado-cuando-consultar.html",
+   "titulo": "Niebla mental: causas, autocuidado y cuándo consultar",
+   "resumen": "Especialistas de la UdeC y Clínica Biobío explican qué es la niebla mental, sus causas físicas y psicológicas, cómo prevenirla y cuándo pedir ayuda.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-ciencia-estres-mental-foto-cc-e1798240917484.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-26T08:40:29.582Z",
+   "visto": "2026-12-26T08:40:29.582Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
