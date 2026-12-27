@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T12:10:22.902Z",
+ "generado": "2026-12-27T13:00:37.406Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
+    "enlaces": 157,
     "leidas": 61,
     "errores": 0,
     "robots": 0
@@ -110,6 +110,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/a-pocos-dias-de-ano-nuevo-delegacion-de-biobio-no-registra-peticiones-de-permisos-para-eventos-masivos.html",
+   "titulo": "A pocos días de Año Nuevo: Delegación de Biobío no registra peticiones de permisos para eventos masivos",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-tem%C3%A1tica-fiestas-clandestinas-cc.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-27T08:40:22.943Z",
+   "visto": "2026-12-27T08:40:22.943Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/27/de-una-noche-de-replicas-en-lota-a-la-ciencia-ficcion-escritor-local-publica-su-primera-novela.html",
    "titulo": "De una noche de réplicas en Lota a la ciencia ficción: escritor local publica su primera novela",
    "resumen": "",
@@ -121,20 +135,6 @@
    "cats": [
     "cultura",
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/a-pocos-dias-de-ano-nuevo-delegacion-de-biobio-no-registra-peticiones-de-permisos-para-eventos-masivos.html",
-   "titulo": "A pocos días de Año Nuevo: Delegación de Biobío no registra peticiones de permisos para eventos masivos",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-tem%C3%A1tica-fiestas-clandestinas-cc.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-27T08:40:22.943Z",
-   "visto": "2026-12-27T08:40:22.943Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
