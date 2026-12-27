@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T23:30:27.391Z",
+ "generado": "2026-12-27T23:40:22.717Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 164,
-    "leidas": 58,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 12,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
@@ -110,6 +110,20 @@
    "local": true
   },
   {
+   "url": "https://www.tvu.cl/prensa/2026/12/27/menor-de-edad-permanece-grave-tras-accidente-en-llacolen.html",
+   "titulo": "Menor de edad permanece grave tras accidente en Llacolén",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/Imagen-referencial-Cr%C3%A9ditos-Campos-Deportivos-Llacol%C3%A9n.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-27T22:50:24.165Z",
+   "visto": "2026-12-27T22:50:24.165Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.tvu.cl/prensa/2026/12/27/cuidado-de-animales-especialistas-advierten-sobre-parasitos-y-golpes-de-calor-en-temporada-estival.html",
    "titulo": "Cuidado de animales: especialistas advierten sobre parásitos y golpes de calor en temporada estival",
    "resumen": "",
@@ -128,20 +142,6 @@
    "titulo": "Un siglo abriendo puertas al conocimiento: Bibliotecas UdeC como pilar del desarrollo universitario",
    "resumen": "",
    "imagen": "https://assets.tvu.cl/2026/12/pag-11-foto-breve-biblioteca-udec-foto-isidoro.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-27T22:50:24.165Z",
-   "visto": "2026-12-27T22:50:24.165Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/27/menor-de-edad-permanece-grave-tras-accidente-en-llacolen.html",
-   "titulo": "Menor de edad permanece grave tras accidente en Llacolén",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/Imagen-referencial-Cr%C3%A9ditos-Campos-Deportivos-Llacol%C3%A9n.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-27T22:50:24.165Z",
@@ -1951,21 +1951,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/22/fernandez-vial-seguira-esperando-por-su-futuro-consejo-de-anfa-se-aplazo-por-falta-de-quorum",
-   "titulo": "Fernández Vial deberá esperar: reunión del Consejo de ANFA se postergó por falta de quórum",
-   "resumen": "Este martes se perfilaba como una jornada decisiva para Fernández Vial, pues el Consejo de Presidentes de ANFA tenía previsto votar la posibilidad de conceder un ‘perdonazo’ al equipo aurinegro. El club penquista recibió del Tribunal de Disciplina de la…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/fernandez-vial-falta-quorum-consejo-presidentes-anfa.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-22T23:40:24.521Z",
-   "visto": "2026-12-22T23:40:24.521Z",
-   "cats": [
-    "regional",
-    "deportes"
    ],
    "local": true
   }
