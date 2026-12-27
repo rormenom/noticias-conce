@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T21:50:24.772Z",
+ "generado": "2026-12-27T22:40:23.543Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 22,
-    "leidas": 0,
+    "enlaces": 23,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 162,
+    "enlaces": 164,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/27/a-pocos-dias-de-ano-nuevo-delegacion-regional-no-registra-peticiones-de-permisos-para-eventos-masivos.html",
+   "titulo": "A pocos días de Año Nuevo: Delegación Regional no registra peticiones de permisos para eventos masivos",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-6-fiesta-tematica.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-27T22:40:23.543Z",
+   "visto": "2026-12-27T22:40:23.543Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/en-mas-de-3-millones-avaluan-robo-a-casa-pencopolitana.html",
    "titulo": "En más de $3 millones avalúan robo a Casa Pencopolitana",
@@ -548,21 +562,6 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/26/denuncian-tala-ilegal-de-arboles-en-humedal-de-san-pedro-de-la-paz-municipio-hara-despliegue-en-terreno.html",
-   "titulo": "Denuncian tala ilegal de árboles en humedal de San Pedro de la Paz: municipio hará despliegue en terreno",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-6-tala-de-arboles-foto-cedida-1.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-26T19:50:23.138Z",
-   "visto": "2026-12-26T19:50:23.138Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.tvu.cl/prensa/2026/12/26/aplicacion-de-larvicida-y-fumigaciones-municipios-aplican-medidas-para-reducir-picaduras-e-infecciones-por-zancudos.html",
    "titulo": "Aplicación de larvicida y fumigaciones: municipios aplican medidas para reducir picaduras e infecciones por zancudos",
    "resumen": "",
@@ -601,6 +600,21 @@
    "visto": "2026-12-26T19:50:23.138Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/26/denuncian-tala-ilegal-de-arboles-en-humedal-de-san-pedro-de-la-paz-municipio-hara-despliegue-en-terreno.html",
+   "titulo": "Denuncian tala ilegal de árboles en humedal de San Pedro de la Paz: municipio hará despliegue en terreno",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-6-tala-de-arboles-foto-cedida-1.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-26T19:50:23.138Z",
+   "visto": "2026-12-26T19:50:23.138Z",
+   "cats": [
+    "regional",
+    "politica"
    ],
    "local": true
   },
@@ -1447,20 +1461,6 @@
    "visto": "2026-12-24T15:30:34.717Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/24/delincuentes-roban-mas-de-1-millon-en-carne-desde-supermercado-en-concepcion",
-   "titulo": "Delincuentes roban más de $1 millón en carne desde supermercado en Concepción",
-   "resumen": "El hecho ocurrió durante la mañana en el local Unimarc ubicado en calle Cosme Churruca, sector San Andrés. Los sujetos actuaron a rostro descubierto, generando temor entre clientes y trabajadores. Un grupo de delincuentes ingresó a rostro descubierto a un…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-24-at-11.48.44-e1798125313717.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-24T15:20:24.399Z",
-   "visto": "2026-12-24T15:20:24.399Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
