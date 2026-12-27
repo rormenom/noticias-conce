@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T21:20:25.952Z",
+ "generado": "2026-12-27T21:50:24.772Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 162,
-    "leidas": 59,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 10,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/en-mas-de-3-millones-avaluan-robo-a-casa-pencopolitana.html",
+   "titulo": "En más de $3 millones avalúan robo a Casa Pencopolitana",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2022/12/Casa-Pencopolitana-inauguraci%C3%B3n.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-27T21:50:24.772Z",
+   "visto": "2026-12-27T21:50:24.772Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/menor-de-edad-permanece-grave-tras-accidente-en-llacolen.html",
    "titulo": "Menor de edad permanece grave tras accidente en Llacolén",
@@ -732,20 +746,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/26/zancudos-talcahuano-concepcion-penco-medidas.html",
-   "titulo": "Zancudos en el Gran Concepción: medidas y reclamos vecinales",
-   "resumen": "Vecinos de Talcahuano, Concepción y Penco reportan picaduras y encierro por zancudos. Revisa las medidas municipales y el llamado a una acción intercomunal.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-Zancudo-picazon-foto-freepik-e1798240560145.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-26T08:40:29.582Z",
-   "visto": "2026-12-26T08:40:29.582Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/26/nuevo-ife-desempleo-biobio.html",
    "titulo": "Nuevo IFE en debate y desempleo de 10,6% en el Biobío",
    "resumen": "La opción de un nuevo IFE sigue en el Congreso mientras el Biobío marca 10,6% de desempleo. Revisa las propuestas, datos laborales y reacciones regionales.",
@@ -784,6 +784,20 @@
    "visto": "2026-12-26T08:40:29.582Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/26/zancudos-talcahuano-concepcion-penco-medidas.html",
+   "titulo": "Zancudos en el Gran Concepción: medidas y reclamos vecinales",
+   "resumen": "Vecinos de Talcahuano, Concepción y Penco reportan picaduras y encierro por zancudos. Revisa las medidas municipales y el llamado a una acción intercomunal.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-Zancudo-picazon-foto-freepik-e1798240560145.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-26T08:40:29.582Z",
+   "visto": "2026-12-26T08:40:29.582Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
