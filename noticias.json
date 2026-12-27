@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T15:30:30.034Z",
+ "generado": "2026-12-27T16:00:43.615Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 59,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,35 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/viviendas-reconstruccion-lirquen-villa-miramar-incendios.html",
+   "titulo": "Villa Miramar alcanza un 95% de avance en su reconstrucción con la entrega de 32 nuevas viviendas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/FOTO_08.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-27T16:00:43.615Z",
+   "visto": "2026-12-27T16:00:43.615Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/27/fosis-biobio-emprendimientos-incendios-forestales.html",
+   "titulo": "Cien emprendimientos FOSIS afectados por incendios forestales se levantan con apoyo del Gobierno Regional",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/FOTO-7-1.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-27T16:00:43.615Z",
+   "visto": "2026-12-27T16:00:43.615Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/27/nino-de-9-anos-en-riesgo-vital-tras-sumergirse-en-laguna-chica-de-san-pedro-de-la-paz",
    "titulo": "Niño de 9 años permanece en riesgo vital tras accidente en la Laguna Chica de San Pedro de la Paz",
@@ -1429,34 +1458,6 @@
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-87-1.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
-   "fecha": "2026-12-24T14:40:22.607Z",
-   "visto": "2026-12-24T14:40:22.607Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/24/senda-seremi-gobierno-operativo-tolerancia-cero-hualpen-fin-de-ano.html",
-   "titulo": "Biobío suma 15.482 controles y 137 conductores retirados en 2026: refuerzan fiscalizaciones por Navidad y Año Nuevo",
-   "resumen": "Según cifras actualizadas al 17 de diciembre, el programa Tolerancia Cero acumula 15.075 alcotest y 407 narcotest en la región durante el año.",
-   "imagen": "https://assets.tvu.cl/2026/12/senda-seremi-gobierno-operativo-tolerancia-cero-hualpen-fin-de-ano.png",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-24T14:40:22.607Z",
-   "visto": "2026-12-24T14:40:22.607Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/grinch-boleto-micro-nueva-llacolen.html",
-   "titulo": "El \"Grinch\" en el transporte público: circula llamativo boleto navideño en micros Nueva Llacolén",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/970806661_18392046172300866_4837348208718687326_n-560x330.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-24T14:40:22.607Z",
    "visto": "2026-12-24T14:40:22.607Z",
    "cats": [
