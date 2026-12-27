@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T10:00:32.836Z",
+ "generado": "2026-12-27T10:20:26.941Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 62,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/27/el-ano-del-nano-los-hitos-de-un-tecnico-que-va-por-mas.html",
+   "titulo": "El año del “Nano”: los hitos de un técnico que va por más",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Fernando-D%C3%ADaz-e1796057468328.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-27T10:20:26.941Z",
+   "visto": "2026-12-27T10:20:26.941Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/27/de-una-noche-de-replicas-en-lota-a-la-ciencia-ficcion-escritor-local-publica-su-primera-novela.html",
    "titulo": "De una noche de réplicas en Lota a la ciencia ficción: escritor local publica su primera novela",
