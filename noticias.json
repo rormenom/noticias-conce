@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T22:50:24.165Z",
+ "generado": "2026-12-27T23:00:29.645Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 23,
-    "leidas": 4,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 164,
-    "leidas": 55,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -82,20 +82,6 @@
  ],
  "items": [
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/27/menor-de-edad-permanece-grave-tras-accidente-en-llacolen.html",
-   "titulo": "Menor de edad permanece grave tras accidente en Llacolén",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/Imagen-referencial-Cr%C3%A9ditos-Campos-Deportivos-Llacol%C3%A9n.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-27T22:50:24.165Z",
-   "visto": "2026-12-27T22:50:24.165Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.tvu.cl/prensa/2026/12/27/udec-lidera-proyecto-que-busca-desarrollar-electromovilidad-industrial-sin-depender-de-tierras-raras.html",
    "titulo": "UdeC lidera proyecto que busca desarrollar electromovilidad industrial sin depender de tierras raras",
    "resumen": "",
@@ -110,10 +96,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/27/un-siglo-abriendo-puertas-al-conocimiento-bibliotecas-udec-como-pilar-del-desarrollo-universitario.html",
-   "titulo": "Un siglo abriendo puertas al conocimiento: Bibliotecas UdeC como pilar del desarrollo universitario",
+   "url": "https://www.tvu.cl/prensa/2026/12/27/menor-de-edad-permanece-grave-tras-accidente-en-llacolen.html",
+   "titulo": "Menor de edad permanece grave tras accidente en Llacolén",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-11-foto-breve-biblioteca-udec-foto-isidoro.jpg",
+   "imagen": "https://assets.tvu.cl/2026/12/Imagen-referencial-Cr%C3%A9ditos-Campos-Deportivos-Llacol%C3%A9n.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-27T22:50:24.165Z",
@@ -128,6 +114,20 @@
    "titulo": "Cuidado de animales: especialistas advierten sobre parásitos y golpes de calor en temporada estival",
    "resumen": "",
    "imagen": "https://assets.tvu.cl/2026/12/pag-8-perro-toma-mucha-agua-foto-cc.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-27T22:50:24.165Z",
+   "visto": "2026-12-27T22:50:24.165Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/27/un-siglo-abriendo-puertas-al-conocimiento-bibliotecas-udec-como-pilar-del-desarrollo-universitario.html",
+   "titulo": "Un siglo abriendo puertas al conocimiento: Bibliotecas UdeC como pilar del desarrollo universitario",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-11-foto-breve-biblioteca-udec-foto-isidoro.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-27T22:50:24.165Z",
