@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T13:00:37.406Z",
+ "generado": "2026-12-27T13:10:21.001Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
+    "enlaces": 156,
     "leidas": 61,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/27/pese-a-lluvias-bio-bio-mantiene-alerta-temprana-preventiva-por-pronostico-de-altas-temperaturas.shtml",
+   "titulo": "Pese a lluvias: Bío Bío mantiene Alerta Temprana Preventiva por pronóstico de altas temperaturas",
+   "resumen": "La región del Bío Bío se mantiene en Alerta Temprana Preventiva ante el pronóstico de temperaturas...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7067376-pese-a-lluvias_-bio-bio-mantiene-alerta-temprana-preventiva-por-pronostico-de-altas-temperaturas.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-27T13:06:16.000Z",
+   "visto": "2026-12-27T13:10:21.001Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/27/casa-pencopolitana-denuncia-nuevo-robo-en-concepcion-acusan-danos-y-sustraccion-de-cinco-obras.shtml",
    "titulo": "Casa Pencopolitana denuncia nuevo robo en Concepción: acusan daños y sustracción de cinco obras",
@@ -1461,20 +1475,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-24T11:44:11.000Z",
    "visto": "2026-12-24T11:50:23.043Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/sin-giro-a-la-izquierda-en-calle-esmeralda-los-cambios-de-transito-tras-apertura-de-puente-chacabuco.shtml",
-   "titulo": "Sin giro a la izquierda a calle Esmeralda: los cambios de tránsito tras apertura de Puente Chacabuco",
-   "resumen": "El flujo vehicular por el Puente Bicentenario aumentó tras la apertura del viaducto Chacabuco, que conecta esta estructura con la...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7065331-agenciauno-59.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-24T11:02:34.000Z",
-   "visto": "2026-12-24T11:10:28.326Z",
    "cats": [
     "regional"
    ],
