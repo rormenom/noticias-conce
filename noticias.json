@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T16:00:43.615Z",
+ "generado": "2026-12-27T16:10:24.783Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 57,
+    "enlaces": 157,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -82,14 +82,14 @@
  ],
  "items": [
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/viviendas-reconstruccion-lirquen-villa-miramar-incendios.html",
-   "titulo": "Villa Miramar alcanza un 95% de avance en su reconstrucción con la entrega de 32 nuevas viviendas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/FOTO_08.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-27T16:00:43.615Z",
-   "visto": "2026-12-27T16:00:43.615Z",
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/27/peaton-muere-atropellado-en-camino-rural-entre-los-angeles-y-quilleco-siat-investiga.shtml",
+   "titulo": "Peatón muere atropellado en camino rural entre Los Ángeles y Quilleco: SIAT investiga",
+   "resumen": "Un peatón murió atropellado en un camino rural de la provincia de Bío Bío. Ante lo ocurrido, Carabineros reiteró...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7067434-peaton-muere-atropellado-peaton-muere-atropellado-en-camino-rural-entre-los-angeles-y-quilleco_-siat-investigaen-camino-rural-entre-los-angeles-y-quilleco_-siat-investig-1.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-27T16:05:48.000Z",
+   "visto": "2026-12-27T16:10:24.783Z",
    "cats": [
     "regional"
    ],
@@ -107,6 +107,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/viviendas-reconstruccion-lirquen-villa-miramar-incendios.html",
+   "titulo": "Villa Miramar alcanza un 95% de avance en su reconstrucción con la entrega de 32 nuevas viviendas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/FOTO_08.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-27T16:00:43.615Z",
+   "visto": "2026-12-27T16:00:43.615Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1446,20 +1460,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-24T15:00:00.000Z",
    "visto": "2026-12-25T01:00:30.980Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/24/la-segunda-del-en-la-region-nueva-tromba-marina-sorprende-a-vecinos-de-lebu",
-   "titulo": "Una nueva tromba marina sorprende a residentes de Lebu, la segunda registrada en la región durante el día",
-   "resumen": "Una nueva tromba marina fue observada este jueves por la mañana en Lebu, región del Bío Bío. Habitantes informaron haber visto el fenómeno desde distintos lugares de la comuna, entre ellos el borde costero y las zonas elevadas de la ciudad. El suceso…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-87-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-24T14:40:22.607Z",
-   "visto": "2026-12-24T14:40:22.607Z",
    "cats": [
     "regional"
    ],
