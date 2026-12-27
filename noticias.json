@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T22:40:23.543Z",
+ "generado": "2026-12-27T22:50:24.165Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 23,
-    "leidas": 1,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 164,
-    "leidas": 58,
+    "leidas": 55,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,62 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/27/menor-de-edad-permanece-grave-tras-accidente-en-llacolen.html",
+   "titulo": "Menor de edad permanece grave tras accidente en Llacolén",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/Imagen-referencial-Cr%C3%A9ditos-Campos-Deportivos-Llacol%C3%A9n.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-27T22:50:24.165Z",
+   "visto": "2026-12-27T22:50:24.165Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/27/udec-lidera-proyecto-que-busca-desarrollar-electromovilidad-industrial-sin-depender-de-tierras-raras.html",
+   "titulo": "UdeC lidera proyecto que busca desarrollar electromovilidad industrial sin depender de tierras raras",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-1-foto-portada-chica-ARRIBA-terras-raras-foto-cc.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-27T22:50:24.165Z",
+   "visto": "2026-12-27T22:50:24.165Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/27/un-siglo-abriendo-puertas-al-conocimiento-bibliotecas-udec-como-pilar-del-desarrollo-universitario.html",
+   "titulo": "Un siglo abriendo puertas al conocimiento: Bibliotecas UdeC como pilar del desarrollo universitario",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-11-foto-breve-biblioteca-udec-foto-isidoro.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-27T22:50:24.165Z",
+   "visto": "2026-12-27T22:50:24.165Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/27/cuidado-de-animales-especialistas-advierten-sobre-parasitos-y-golpes-de-calor-en-temporada-estival.html",
+   "titulo": "Cuidado de animales: especialistas advierten sobre parásitos y golpes de calor en temporada estival",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-8-perro-toma-mucha-agua-foto-cc.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-27T22:50:24.165Z",
+   "visto": "2026-12-27T22:50:24.165Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/27/a-pocos-dias-de-ano-nuevo-delegacion-regional-no-registra-peticiones-de-permisos-para-eventos-masivos.html",
    "titulo": "A pocos días de Año Nuevo: Delegación Regional no registra peticiones de permisos para eventos masivos",
@@ -1388,48 +1444,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-24T19:00:33.373Z",
    "visto": "2026-12-24T19:00:33.373Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/penco-diseno-escuela-vipla-reconstruir.html",
-   "titulo": "Municipalidad de Penco asume diseño de proyecto para reconstruir Escuela Vipla e impulsará campaña de financiamiento",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-sitio-escuela-de-vipla-foto-isidoro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-24T17:40:25.116Z",
-   "visto": "2026-12-24T17:40:25.116Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/bandera-amarilla-en-playa-blanca-de-coronel-advierten-presencia-de-fragata-portuguesa-y-piden-no-ingresar-al-mar.html",
-   "titulo": "Presencia de fragata portuguesa en Playa Blanca en Coronel",
-   "resumen": "La Municipalidad de Coronel alertó sobre la presencia de fragata portuguesa en Playa Blanca, trabaja en su retiro y pide no ingresar al mar.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/fragata-portuguesa-playa-blanca-coronel-precaucion.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-24T17:30:29.686Z",
-   "visto": "2026-12-24T17:30:29.686Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/condenan-excarabinero-luis-mansilla-femicidio-frustrado-los-angeles.html",
-   "titulo": "Los Ángeles: condenan a excarabinero por femicidio frustrado",
-   "resumen": "Tribunal de Los Ángeles condenó en un segundo juicio al excarabinero Luis Mansilla por femicidio frustrado. La lectura de sentencia será el 5 de enero",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-juzgado-de-garantia-de-Los-Angeles-foto-poder-judicial.jpg-850x500.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-24T17:00:33.716Z",
-   "visto": "2026-12-24T17:00:33.716Z",
    "cats": [
     "regional"
    ],
