@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T19:30:31.224Z",
+ "generado": "2026-12-27T19:40:25.988Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 163,
-    "leidas": 59,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 11,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
@@ -520,6 +520,20 @@
    "local": true
   },
   {
+   "url": "https://www.tvu.cl/prensa/2026/12/26/aplicacion-de-larvicida-y-fumigaciones-municipios-aplican-medidas-para-reducir-picaduras-e-infecciones-por-zancudos.html",
+   "titulo": "Aplicación de larvicida y fumigaciones: municipios aplican medidas para reducir picaduras e infecciones por zancudos",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-5-Zancudo-picazon-foto-freepik.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-26T19:50:23.138Z",
+   "visto": "2026-12-26T19:50:23.138Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.tvu.cl/prensa/2026/12/26/denuncian-tala-ilegal-de-arboles-en-humedal-de-san-pedro-de-la-paz-municipio-hara-despliegue-en-terreno.html",
    "titulo": "Denuncian tala ilegal de árboles en humedal de San Pedro de la Paz: municipio hará despliegue en terreno",
    "resumen": "",
@@ -531,20 +545,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/26/aplicacion-de-larvicida-y-fumigaciones-municipios-aplican-medidas-para-reducir-picaduras-e-infecciones-por-zancudos.html",
-   "titulo": "Aplicación de larvicida y fumigaciones: municipios aplican medidas para reducir picaduras e infecciones por zancudos",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-5-Zancudo-picazon-foto-freepik.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-26T19:50:23.138Z",
-   "visto": "2026-12-26T19:50:23.138Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -1981,20 +1981,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.radioudec.cl/una-programacion-record-con-poesia-literatura-musica-y-nuevos-publicos-marcaron-la-25-edicion-de-la-furia-del-libro/",
-   "titulo": "Una programación récord con poesía, literatura, música y nuevos públicos marcaron la 25 edición de La Furia del Libro",
-   "resumen": "Con una programación que reunió literatura, poesía, música, dramaturgia y […]",
-   "imagen": "https://www.radioudec.cl/wp-content/uploads/2026/12/furia-01-768x512.jpg",
-   "fuente": "Radio UdeC",
-   "fuenteId": "radioudec",
-   "fecha": "2026-12-22T19:36:41.000Z",
-   "visto": "2026-12-22T19:40:32.532Z",
-   "cats": [
-    "cultura"
    ],
    "local": true
   }
