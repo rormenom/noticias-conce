@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T13:10:21.001Z",
+ "generado": "2026-12-27T13:50:24.518Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 61,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 9,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/27/casa-pencopolitana-denuncia-nuevo-robo-en-concepcion-acusan-danos-y-sustraccion-de-cinco-obras",
+   "titulo": "Casa Pencopolitana reporta otro robo en Concepción: denuncian daños y la desaparición de cinco obras",
+   "resumen": "La Casa Pencopolitana de Concepción, espacio cultural que acoge distintas disciplinas artísticas, informó que fue víctima de un robo este sábado, durante el cual se llevaron al menos cinco obras de arte. En un comunicado, el centro señaló: “Este 26 de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/casa-pencopolitana-denuncia-nuevo-robo-en-concepcion_-acusan-danos-y-sustraccion-de-cinco-obras.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-27T13:50:24.518Z",
+   "visto": "2026-12-27T13:50:24.518Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/27/pese-a-lluvias-bio-bio-mantiene-alerta-temprana-preventiva-por-pronostico-de-altas-temperaturas.shtml",
    "titulo": "Pese a lluvias: Bío Bío mantiene Alerta Temprana Preventiva por pronóstico de altas temperaturas",
@@ -1461,20 +1475,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-24T12:10:24.735Z",
    "visto": "2026-12-24T12:10:24.735Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/tromba-marina-se-registra-en-el-sector-maule-de-coronel.shtml",
-   "titulo": "Tromba marina se registra en el sector Maule de Coronel",
-   "resumen": "Una tromba marina se registró la mañana de este jueves en las costas de Coronel, región del Bío Bío.\nDe...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7065366-tromba-marina-coronel.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-24T11:44:11.000Z",
-   "visto": "2026-12-24T11:50:23.043Z",
    "cats": [
     "regional"
    ],
