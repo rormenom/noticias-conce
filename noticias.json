@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T15:20:22.516Z",
+ "generado": "2026-12-27T15:30:30.034Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 22,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 58,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -1395,20 +1395,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/24/encuentran-muerta-una-ballena-jorobada-en-tirua-sera-sepultada",
-   "titulo": "Hallan sin vida a una ballena jorobada en Tirúa y preparan su entierro",
-   "resumen": "Este jueves fue hallada sin vida una ballena en un punto de difícil acceso de Tirúa. Sernapesca confirmó en la zona que corresponde a un ejemplar de Ballena Jorobada, cuya presencia habría sido alertada durante las primeras horas de esta tarde. Lee también……",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ballena-jorobada-tirua-muerta.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-24T15:00:00.000Z",
-   "visto": "2026-12-25T01:00:30.980Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.tvu.cl/prensa/2026/12/24/villa-miramar-lirquen-50-viviendas-industrializadas-navidad.html",
    "titulo": "“Una Pascua en casa nueva”: avanzan entregas de viviendas industrializadas en Villa Miramar tras incendios de enero",
    "resumen": "Durante la mañana de este jueves 24 de diciembre se concretó una nueva entrega de llaves a familias damnificadas en el sector alto de Lirquén, comuna de Penco.",
@@ -1417,6 +1403,20 @@
    "fuenteId": "tvu",
    "fecha": "2026-12-24T15:00:00.000Z",
    "visto": "2026-12-27T15:20:22.516Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/24/encuentran-muerta-una-ballena-jorobada-en-tirua-sera-sepultada",
+   "titulo": "Hallan sin vida a una ballena jorobada en Tirúa y preparan su entierro",
+   "resumen": "Este jueves fue hallada sin vida una ballena en un punto de difícil acceso de Tirúa. Sernapesca confirmó en la zona que corresponde a un ejemplar de Ballena Jorobada, cuya presencia habría sido alertada durante las primeras horas de esta tarde. Lee también……",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ballena-jorobada-tirua-muerta.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-24T15:00:00.000Z",
+   "visto": "2026-12-25T01:00:30.980Z",
    "cats": [
     "regional"
    ],
