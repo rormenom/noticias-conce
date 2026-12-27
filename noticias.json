@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T20:00:32.243Z",
+ "generado": "2026-12-27T21:20:25.952Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 163,
-    "leidas": 60,
+    "enlaces": 162,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/menor-de-edad-permanece-grave-tras-accidente-en-llacolen.html",
+   "titulo": "Menor de edad permanece grave tras accidente en Llacolén",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2018/02/Deporte-Llacolen-Sociales-12-02-2018-.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-27T21:20:25.952Z",
+   "visto": "2026-12-27T21:20:25.952Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/27/peaton-muere-atropellado-en-camino-rural-entre-los-angeles-y-quilleco-siat-investiga",
    "titulo": "SIAT indaga la muerte de un peatón atropellado en la ruta rural entre Los Ángeles y Quilleco",
@@ -1448,20 +1462,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/24/villa-miramar-lirquen-50-viviendas-industrializadas-navidad.html",
-   "titulo": "“Una Pascua en casa nueva”: avanzan entregas de viviendas industrializadas en Villa Miramar tras incendios de enero",
-   "resumen": "Durante la mañana de este jueves 24 de diciembre se concretó una nueva entrega de llaves a familias damnificadas en el sector alto de Lirquén, comuna de Penco.",
-   "imagen": "https://assets.tvu.cl/2026/12/villa-miramar-lirquen-50-viviendas-industrializadas-navidad.png",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-24T15:00:00.000Z",
-   "visto": "2026-12-27T15:20:22.516Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
