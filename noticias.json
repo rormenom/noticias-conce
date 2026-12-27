@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T06:20:24.690Z",
+ "generado": "2026-12-27T08:30:25.253Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 62,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/27/udec-lidera-proyecto-que-busca-desarrollar-electromovilidad-industrial-sin-depender-de-tierras-raras.html",
+   "titulo": "UdeC lidera proyecto que busca desarrollar electromovilidad industrial sin depender de tierras raras",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-terras-raras-foto-cc.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-27T08:30:25.253Z",
+   "visto": "2026-12-27T08:30:25.253Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/26/manuel-no-dejara-europa-fantasma-figueroa-sepulta-opcion-de-pellegrini-en-la-roja-y-dispara-a-anfp",
    "titulo": "Fantasma Figueroa descarta a Pellegrini para La Roja y asegura que seguirá en Europa",
@@ -1405,20 +1419,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-24T10:40:28.011Z",
    "visto": "2026-12-24T10:40:28.011Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/24/los-angeles-condenan-nuevamente-a-exsargento-de-carabineros-por-femicidio-y-parricidios-frustrados",
-   "titulo": "Los Ángeles: condenan nuevamente a exsargento de Carabineros por femicidio y parricidios frustrados",
-   "resumen": "El Tribunal Oral en lo Penal de Los Ángeles volvió a condenar al ex sargento de Carabineros Luis Mansilla Garrido por femicidio frustrado, dos parricidios frustrados y un homicidio frustrado. Así lo informó Bío Bío, luego de que este miércoles terminaran los…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/robo-arma-carabinero-franco-coronel.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-24T10:30:39.945Z",
-   "visto": "2026-12-24T10:30:39.945Z",
    "cats": [
     "regional"
    ],
