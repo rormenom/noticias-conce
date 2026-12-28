@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-28T14:10:28.684Z",
+ "generado": "2026-12-28T14:30:41.189Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -35,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
-    "leidas": 58,
+    "enlaces": 159,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +82,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/28/el-nino-golpea-a-la-pesca-del-biobio-200-mil-toneladas-de-jurel-quedaron-sin-capturar-en-2026",
+   "titulo": "El Niño golpea a la pesca del Biobío: 200 mil toneladas de jurel quedaron sin capturar en 2026",
+   "resumen": "Un complejo cierre de 2026 enfrenta el sector pesquero industrial de la Región del Biobío, debido a las alteraciones oceanográficas provocadas por el fenómeno de El Niño, cuyos efectos han incidido en la disponibilidad de recursos pesqueros, los ingresos y el…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Pesca-Industrial-Foto-e1798467846629.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-28T14:30:41.189Z",
+   "visto": "2026-12-28T14:30:41.189Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/28/roban-3-millones-de-la-casa-pencopolitana-en-concepcion-delincuentes-dejaron-televisores-y-se-llevaron-5-cuadros",
    "titulo": "Roban $3 millones de la Casa Pencopolitana en Concepción: delincuentes dejaron televisores y se llevaron 5 cuadros",
@@ -1384,20 +1399,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-25T15:50:25.405Z",
    "visto": "2026-12-25T15:50:25.405Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/25/precipitaciones-causan-inundaciones-y-cierre-de-rotonda-paicavi-en-el-gran-concepcion",
-   "titulo": "Las lluvias provocan inundaciones y obligan a cerrar un acceso de la rotonda Paicaví en el Gran Concepción",
-   "resumen": "En las últimas horas, intensas lluvias afectaron al Gran Concepción, causando daños en viviendas y anegamientos en varias calles. La región del Bío Bío continúa bajo alerta temprana preventiva. Entre los sectores más afectados está la rotonda Paicaví, rumbo a…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/inundaciones-paicavi-lluvias-.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-25T15:00:28.533Z",
-   "visto": "2026-12-25T15:00:28.533Z",
    "cats": [
     "regional"
    ],
