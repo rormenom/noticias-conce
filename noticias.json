@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-28T08:50:25.038Z",
+ "generado": "2026-12-28T09:00:34.436Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -1933,21 +1932,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-23T09:30:30.909Z",
    "visto": "2026-12-23T09:30:30.909Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/alcalde-s-de-coronel-por-ausencia-de-boris-chamorro-tenemos-que-dar-continuidad-al-municipio",
-   "titulo": "Alcalde subrogante de Coronel asegura que el municipio seguirá funcionando durante la ausencia de Boris Chamorro",
-   "resumen": "El alcalde subrogante (s) de la Municipalidad de Coronel, Javier Valencia, habló sobre las consecuencias de la ausencia del jefe comunal titular, Boris Chamorro, quien permanece bajo arresto domiciliario total como imputado en el caso Embotelladora Llacolén.…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/a-1-muni-por-alcalde-s-de-coronel-por-ausencia-de-boris-chamorro_-_tenemos-que-dar-continuidad-al-municipio_.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T09:00:33.932Z",
-   "visto": "2026-12-23T09:00:33.932Z",
    "cats": [
     "regional",
     "politica"
