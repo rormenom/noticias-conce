@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-28T11:30:30.797Z",
+ "generado": "2026-12-28T11:40:25.276Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -61,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 162,
-    "leidas": 59,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +75,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 11,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/28/indagan-homicidio-en-coronel-tras-hallazgo-de-hombre-muerto-con-heridas-de-bala-en-sector-patagual",
+   "titulo": "Investigan asesinato en Patagual, Coronel, tras encontrar a un hombre con impactos de bala",
+   "resumen": "Un nuevo asesinato es materia de investigación en Coronel, región del Bío Bío, luego de que fuera encontrado el cadáver de un hombre con varios impactos de bala. Según antecedentes preliminares de Radio Bío Bío, el cuerpo fue hallado en el sector de Patagual.…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/balacera.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-28T11:40:25.276Z",
+   "visto": "2026-12-28T11:40:25.276Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/28/indagan-homicidio-en-coronel-tras-hallazgo-de-hombre-muerto-con-heridas-de-bala-en-sector-patagual.shtml",
    "titulo": "Indagan homicidio en Coronel tras hallazgo de hombre muerto con heridas de bala en sector Patagual",
@@ -152,20 +167,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/28/malos-olores-industriales-diputados-del-biobio-respaldan-proyecto-que-busca-endurecer-su-regulacion.html",
-   "titulo": "Malos olores industriales: diputados del Biobío respaldan proyecto que busca endurecer su regulación",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-vista-aerea-de-enap-foto-archivo-diario-concepci%C3%B3n.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T08:40:25.115Z",
-   "visto": "2026-12-28T08:40:25.115Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/28/panaderias-concepcion-masa-madre-bolleria-artesanal.html",
    "titulo": "El mapa dulce de Concepción: las historias y sabores detrás del auge bollero en la ciudad",
    "resumen": "",
@@ -176,6 +177,20 @@
    "visto": "2026-12-28T08:40:25.115Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/28/malos-olores-industriales-diputados-del-biobio-respaldan-proyecto-que-busca-endurecer-su-regulacion.html",
+   "titulo": "Malos olores industriales: diputados del Biobío respaldan proyecto que busca endurecer su regulación",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-vista-aerea-de-enap-foto-archivo-diario-concepci%C3%B3n.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T08:40:25.115Z",
+   "visto": "2026-12-28T08:40:25.115Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
@@ -1401,20 +1416,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/reportan-aguas-negras-estero-perpelen-tome.html",
-   "titulo": "Reportan aguas negras en el estero Perpelén de Tomé",
-   "resumen": "Locatarios del Sindicato Gastronómico de Food Truck Tomé reportaron aguas negras y olor putrefacto en el estero Perpelén en medio de indagatoria de la Bidema.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/reportan-aguas-negras-estero-perpelen-tome-bidema.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-25T13:50:36.960Z",
-   "visto": "2026-12-25T13:50:36.960Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
