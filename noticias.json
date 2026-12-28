@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T10:40:27.394Z",
+ "generado": "2026-12-28T10:50:26.070Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 163,
-    "leidas": 58,
+    "enlaces": 162,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 12,
+    "leidas": 13,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/28/concepcion-inaugura-este-martes-el-cesfam-ohiggins-tras-mas-de-15-anos-de-espera",
+   "titulo": "Concepción inaugura este martes el CESFAM O’Higgins tras más de 15 años de espera",
+   "resumen": "Este martes 29 de diciembre se inaugurará el nuevo CESFAM O’Higgins, en Concepción, luego de meses de construcción. El recinto, que comenzará a funcionar ese mismo día, quedó en la esquina de las calles Salas con Heras. Según informó Bío Bío, el nuevo centro…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/08/foto-contexto-nota-bbcl-2026-08-19t160022-019.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-28T10:50:26.070Z",
+   "visto": "2026-12-28T10:50:26.070Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/28/alertan-por-calor-sobre-30c-en-biobio-comunas-con-historial-de-incendios-refuerzan-prevencion",
+   "titulo": "Alertan por calor sobre 30°C en Biobío: comunas con historial de incendios refuerzan prevención",
+   "resumen": "Las autoridades de la región del Biobío advierten por el riesgo de propagación de incendios forestales, ante un pronóstico de temperaturas que superarían los 30°C. A ese escenario se suman las lluvias de días anteriores. Frente a ello, municipios que ya han…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2025/02/altas-temperaturas-calor-hot-img-stock.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-28T10:50:26.070Z",
+   "visto": "2026-12-28T10:50:26.070Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/28/asaltaron-una-farmacia-en-lota-con-un-cuchillo-y-terminaron-presos-uno-habia-salido-hace-semanas",
    "titulo": "Asaltaron una farmacia en Lota con un cuchillo y terminaron presos; uno había salido hace semanas",
@@ -1433,20 +1461,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/25/riesgos-contaminacion-minera-biobio.html",
-   "titulo": "Tras emergencia en Santiago, analizan los riesgos ambientales del carbón y las tierras raras en el Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-rio-biobio-foto-archivo-jos%C3%A9-leniz-g.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-25T08:40:26.013Z",
-   "visto": "2026-12-25T08:40:26.013Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/25/lanzan-la-primera-guia-pedagogica-para-fortalecer-la-cultura-oceanica-en-la-educacion-parvularia.html",
    "titulo": "Lanzan la primera guía pedagógica para fortalecer la cultura oceánica en la educación parvularia",
    "resumen": "",
@@ -1471,20 +1485,6 @@
    "visto": "2026-12-25T08:40:26.013Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/aguas-rojas-tome-sector-turistico-teme-perdidas.html",
-   "titulo": "Aguas rojas en Tomé: sector turístico teme repercusiones económicas producto de la posible contaminación",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-7-estero-perpel%C3%A9n-tom%C3%A9-foto-enrique-zamora.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-25T08:40:26.013Z",
-   "visto": "2026-12-25T08:40:26.013Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
