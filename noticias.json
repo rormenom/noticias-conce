@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T19:10:25.557Z",
+ "generado": "2026-12-28T19:20:45.573Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 55,
-    "leidas": 0,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
-    "leidas": 59,
+    "enlaces": 161,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/robo-seremi-economia-biobio.html",
+   "titulo": "Concepción: investigan robo en oficinas de la seremi de Economía Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/seremi-economia-biobio.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T19:20:45.573Z",
+   "visto": "2026-12-28T19:20:45.573Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.elconquistadorconcepcion.cl/2026/12/28/colbun-capacita-y-premia-con-hasta-1-millon-a-17-emprendedores-de-isla-santa-maria/",
    "titulo": "Colbún capacita y premia con hasta $1 millón a 17 emprendedores de Isla Santa María",
@@ -797,20 +812,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/viviendas-reconstruccion-lirquen-villa-miramar-incendios.html",
-   "titulo": "Villa Miramar alcanza un 95% de avance en su reconstrucción con la entrega de 32 nuevas viviendas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/FOTO_08.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-27T16:00:43.615Z",
-   "visto": "2026-12-27T16:00:43.615Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/27/fosis-biobio-emprendimientos-incendios-forestales.html",
    "titulo": "Cien emprendimientos FOSIS afectados por incendios forestales se levantan con apoyo del Gobierno Regional",
    "resumen": "",
@@ -822,6 +823,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/viviendas-reconstruccion-lirquen-villa-miramar-incendios.html",
+   "titulo": "Villa Miramar alcanza un 95% de avance en su reconstrucción con la entrega de 32 nuevas viviendas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/FOTO_08.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-27T16:00:43.615Z",
+   "visto": "2026-12-27T16:00:43.615Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1335,6 +1350,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/26/nuevo-ife-desempleo-biobio.html",
+   "titulo": "Nuevo IFE en debate y desempleo de 10,6% en el Biobío",
+   "resumen": "La opción de un nuevo IFE sigue en el Congreso mientras el Biobío marca 10,6% de desempleo. Revisa las propuestas, datos laborales y reacciones regionales.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-Feria-laboral-capacitaci%C3%B3n-empleo-foto-isidoro.jpg-e1798241112961.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-26T15:00:00.000Z",
+   "visto": "2026-12-28T19:20:45.573Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.canal9.cl/episodios/2026/12/26/lluvias-inundan-casas-y-calles-en-el-gran-concepcion-y-se-avistan-tres-trombas-marinas-en-tome",
    "titulo": "Lluvias inundan casas y calles en el Gran Concepción y se avistan tres trombas marinas en Tomé",
    "resumen": "Las intensas lluvias dejaron viviendas inundadas y calles anegadas en el Gran Concepción, según informó Bío Bío. La zona sigue bajo Alerta Temprana Preventiva, por la posibilidad de tormentas eléctricas y de nubes tornádicas, que son nubes capaces de originar…",
@@ -1357,34 +1386,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-26T14:00:41.620Z",
    "visto": "2026-12-26T14:00:41.620Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/26/asesinan-a-balazos-a-mujer-de-36-anos-en-la-puerta-de-su-casa-en-coronel-homicidio-82-en-el-bio-bio.shtml",
-   "titulo": "Asesinan a balazos a mujer de 36 años en la puerta de su casa en Coronel: homicidio 82 en el Bío Bío",
-   "resumen": "Un nuevo asesinato sacudió a la comuna de Coronel durante las últimas horas, en la región del Bío Bío. Una...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066968-ahora-288.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-26T13:40:57.000Z",
-   "visto": "2026-12-26T13:50:22.923Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/26/bebia-con-nuera-celos-y-un-cuchillo-hijo-apunalo-a-su-padre-y-volvio-a-la-casa-para-robarle-en-lota.shtml",
-   "titulo": "Bebía con nuera, celos y un cuchillo: hijo apuñaló a su padre y volvió a la casa para robarle en Lota",
-   "resumen": "Un joven de 25 años fue detenido en Lota tras apuñalar a su padre por celos y luego regresar a la vivienda para robar especies junto a una mujer.",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066940-bebia-con-nuera-celos-y-un-cuchillo_-hijo-apunalo-a-su-padre-y-volvio-a-la-casa-para-robarle-en-lota.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-26T12:04:33.000Z",
-   "visto": "2026-12-26T12:10:25.062Z",
    "cats": [
     "regional"
    ],
