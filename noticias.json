@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T19:40:25.335Z",
+ "generado": "2026-12-28T20:00:44.873Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 55,
-    "leidas": 0,
+    "enlaces": 56,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 162,
-    "leidas": 57,
+    "enlaces": 161,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,48 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/levantan-prohibicion-fragata-portuguesa-ocho-playas-biobio.html",
+   "titulo": "Fragata Portuguesa en Biobío: alzan prohibición en 8 playas",
+   "resumen": "La Seremi de Salud del Biobío levantó la prohibición de baño en ocho playas de Penco, Coronel y Tomé, pero la mantiene en 19 sectores costeros de la región.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/levantan-prohibicion-fragata-portuguesa-ocho-playas-biobio.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T20:00:44.873Z",
+   "visto": "2026-12-28T20:00:44.873Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/28/manifestacion-en-concepcion-en-apoyo-a-cuba-tras-ataque-militar-de-estados-unidos",
+   "titulo": "Manifestación en Concepción en apoyo a Cuba tras ataque militar de Estados Unidos",
+   "resumen": "Este lunes 28 de diciembre, diversas organizaciones sociales, políticas y culturales se congregaron en la Plaza de Tribunales de Concepción para manifestar su apoyo al pueblo cubano y rechazar el ataque militar de Estados Unidos contra La Habana. La…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-28-at-4.13.47-PM-scaled.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-28T20:00:44.873Z",
+   "visto": "2026-12-28T20:00:44.873Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/28/caso-molino-grollmus-condenados-deponen-huelga-de-hambre-tras-fallo-de-la-corte-suprema",
+   "titulo": "Caso Molino Grollmus: condenados deponen huelga de hambre tras fallo de la Corte Suprema",
+   "resumen": "Este lunes 28 de diciembre, comuneros condenados por el ataque al Molino Grollmus, ocurrido en 2022 en la comuna de Contulmo, anunciaron el término de la huelga de hambre líquida que mantenían desde el pasado 23 de noviembre. La decisión fue comunicada…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/images-2-1-e1798487436620.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-28T20:00:44.873Z",
+   "visto": "2026-12-28T20:00:44.873Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/28/preston-school-debera-pagar-55-millones-a-una-profesora-luego-que-duena-le-dijera-eres-el-demonio",
    "titulo": "Preston School indemnizará con 55 millones de dólares a una profesora tras insultos de su propietaria",
@@ -1360,34 +1402,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/26/pdi-detiene-a-tres-personas-e-incauta-mas-de-111-mil-dosis-de-cocaina-base-en-el-gran-concepcion.html",
-   "titulo": "PDI detiene a tres personas e incauta más de 111 mil dosis de cocaína base en el Gran Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/PDI.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-26T16:00:33.338Z",
-   "visto": "2026-12-26T16:00:33.338Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/26/nuevo-ife-desempleo-biobio.html",
-   "titulo": "Nuevo IFE en debate y desempleo de 10,6% en el Biobío",
-   "resumen": "La opción de un nuevo IFE sigue en el Congreso mientras el Biobío marca 10,6% de desempleo. Revisa las propuestas, datos laborales y reacciones regionales.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-Feria-laboral-capacitaci%C3%B3n-empleo-foto-isidoro.jpg-e1798241112961.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-26T15:00:00.000Z",
-   "visto": "2026-12-28T19:20:45.573Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
