@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T12:10:24.342Z",
+ "generado": "2026-12-28T12:20:26.654Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,11 +61,10 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 162,
-    "leidas": 58,
-    "errores": 1,
-    "robots": 0,
-    "ultimoError": "HTTP 404 (https://www.biobiochile.cl/noticias/deportes/futbol-internacional/notas-futbol-internacional/2026/12/28/bombazo-en-espana-vinicius-se-ofreceria-al-barcelona-y-ronaldinho-habria-sido-clave-en-su-decision.shtml)"
+    "enlaces": 161,
+    "leidas": 59,
+    "errores": 0,
+    "robots": 0
    }
   },
   {
@@ -168,20 +167,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/28/panaderias-concepcion-masa-madre-bolleria-artesanal.html",
-   "titulo": "El mapa dulce de Concepción: las historias y sabores detrás del auge bollero en la ciudad",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-foto-principal-pamederia-la-demetra-foto-isidoro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T08:40:25.115Z",
-   "visto": "2026-12-28T08:40:25.115Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/28/malos-olores-industriales-diputados-del-biobio-respaldan-proyecto-que-busca-endurecer-su-regulacion.html",
    "titulo": "Malos olores industriales: diputados del Biobío respaldan proyecto que busca endurecer su regulación",
    "resumen": "",
@@ -192,6 +177,20 @@
    "visto": "2026-12-28T08:40:25.115Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/28/panaderias-concepcion-masa-madre-bolleria-artesanal.html",
+   "titulo": "El mapa dulce de Concepción: las historias y sabores detrás del auge bollero en la ciudad",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-foto-principal-pamederia-la-demetra-foto-isidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T08:40:25.115Z",
+   "visto": "2026-12-28T08:40:25.115Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -448,6 +447,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/viviendas-reconstruccion-lirquen-villa-miramar-incendios.html",
+   "titulo": "Villa Miramar alcanza un 95% de avance en su reconstrucción con la entrega de 32 nuevas viviendas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/FOTO_08.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-27T16:00:43.615Z",
+   "visto": "2026-12-27T16:00:43.615Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/27/fosis-biobio-emprendimientos-incendios-forestales.html",
    "titulo": "Cien emprendimientos FOSIS afectados por incendios forestales se levantan con apoyo del Gobierno Regional",
    "resumen": "",
@@ -459,20 +472,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/viviendas-reconstruccion-lirquen-villa-miramar-incendios.html",
-   "titulo": "Villa Miramar alcanza un 95% de avance en su reconstrucción con la entrega de 32 nuevas viviendas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/FOTO_08.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-27T16:00:43.615Z",
-   "visto": "2026-12-27T16:00:43.615Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
