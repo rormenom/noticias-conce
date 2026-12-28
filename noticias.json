@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T10:50:26.070Z",
+ "generado": "2026-12-28T11:00:34.043Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 162,
-    "leidas": 57,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 13,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
@@ -418,6 +418,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/viviendas-reconstruccion-lirquen-villa-miramar-incendios.html",
+   "titulo": "Villa Miramar alcanza un 95% de avance en su reconstrucción con la entrega de 32 nuevas viviendas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/FOTO_08.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-27T16:00:43.615Z",
+   "visto": "2026-12-27T16:00:43.615Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/27/fosis-biobio-emprendimientos-incendios-forestales.html",
    "titulo": "Cien emprendimientos FOSIS afectados por incendios forestales se levantan con apoyo del Gobierno Regional",
    "resumen": "",
@@ -429,20 +443,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/viviendas-reconstruccion-lirquen-villa-miramar-incendios.html",
-   "titulo": "Villa Miramar alcanza un 95% de avance en su reconstrucción con la entrega de 32 nuevas viviendas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/FOTO_08.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-27T16:00:43.615Z",
-   "visto": "2026-12-27T16:00:43.615Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
@@ -1320,6 +1320,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/25/riesgos-contaminacion-minera-biobio.html",
+   "titulo": "Tras emergencia en Santiago, analizan los riesgos ambientales del carbón y las tierras raras en el Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-rio-biobio-foto-archivo-jos%C3%A9-leniz-g.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T15:00:00.000Z",
+   "visto": "2026-12-28T11:00:34.043Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/virgen-santisima-huepil-historia-peregrinos-navidad.html",
    "titulo": "Virgen Santísima de Huépil: historia y fe en Navidad",
    "resumen": "Conoce la historia de la Virgen Santísima de Huépil, medalla de 1857 en Tucapel que convoca a miles de peregrinos y jinetes cada 25 de diciembre.",
@@ -1413,20 +1427,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-25T12:11:32.000Z",
    "visto": "2026-12-25T12:20:24.655Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/25/republicanos-sufren-dos-bajas-en-mesa-del-bio-bio-vicepresidenta-renuncio-y-tesorera-fue-destituida",
-   "titulo": "Partido Republicano pierde a su vicepresidenta y destituye a la tesorera en el Bío Bío",
-   "resumen": "La mesa del Partido Republicano en la región del Bío Bío registró dos salidas. Tanto el presidente de la colectividad como el delegado presidencial negaron que esto refleje una ruptura interna. Lee también… Republicanos piden congelar militancia a alcalde de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/partido-republicano-bio-bio.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-25T12:00:45.694Z",
-   "visto": "2026-12-25T12:00:45.694Z",
    "cats": [
     "regional"
    ],
