@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T13:40:42.070Z",
+ "generado": "2026-12-28T13:50:26.337Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 161,
+    "enlaces": 160,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 11,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/28/comienzan-obras-en-puente-melon-de-penco-tramo-estara-cortado-por-60-dias",
+   "titulo": "Comienzan obras en puente Melón de Penco: tramo estará cortado por 60 días",
+   "resumen": "En el sector de Cerro Verde Bajo, en la comuna de Penco, se iniciaron formalmente los trabajos de demolición y posterior reposición del puente Melón. La estructura resultó con serios daños estructurales luego de las marejadas que afectaron a la zona costera…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-28-at-10.49.05-e1798465806158.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-28T13:50:26.337Z",
+   "visto": "2026-12-28T13:50:26.337Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/28/nino-de-9-anos-permanece-grave-tras-accidente-en-llacolen-recinto-fue-clausurado/",
+   "titulo": "Niño de 9 años permanece grave tras accidente en Llacolén: recinto fue clausurado",
+   "resumen": "El menor permanece en estado grave en el Hospital Regional de Concepción luego de una emergencia registrada en la laguna del recinto. A través de un comunicado, el club aseguró haber activado los protocolos de RCP y uso de DEA, además de mantener comunicación…",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/Imagen-referencial-Créditos-Campos-Deportivos-Llacolén-850x400-1-768x361.jpg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-28T13:40:52.000Z",
+   "visto": "2026-12-28T13:50:26.337Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/chofer-bus-ebrio-terminal-collao.html",
    "titulo": "Chofer de bus detenido con 1,01 g/L en Terminal Collao",
@@ -1384,34 +1412,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-25T15:00:00.000Z",
    "visto": "2026-12-28T11:00:34.043Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/virgen-santisima-huepil-historia-peregrinos-navidad.html",
-   "titulo": "Virgen Santísima de Huépil: historia y fe en Navidad",
-   "resumen": "Conoce la historia de la Virgen Santísima de Huépil, medalla de 1857 en Tucapel que convoca a miles de peregrinos y jinetes cada 25 de diciembre.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Virgen-Sant%C3%ADsima-de-Hu%C3%A9pil-historia-y-fe-en-Navidad.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-25T15:00:00.000Z",
-   "visto": "2026-12-26T00:30:30.203Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/25/precipitaciones-causan-inundaciones-y-cierre-de-rotonda-paicavi-en-el-gran-concepcion.shtml",
-   "titulo": "Precipitaciones causan inundaciones y cierre de una calzada de rotonda Paicaví en el Gran Concepción",
-   "resumen": "La información es de John Vallejos.",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066613-inundaciones-paicavi-lluvias-.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-25T14:22:25.000Z",
-   "visto": "2026-12-25T14:30:28.885Z",
    "cats": [
     "regional"
    ],
