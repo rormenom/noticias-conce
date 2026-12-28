@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T16:40:28.351Z",
+ "generado": "2026-12-28T16:50:25.917Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 162,
-    "leidas": 58,
+    "enlaces": 161,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -1845,21 +1845,6 @@
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-23T17:00:38.344Z",
-   "visto": "2026-12-23T17:00:38.344Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/corte-de-concepcion-confirma-arresto-domiciliario-total-para-alcalde-de-coronel-por-caso-embotelladora.shtml",
-   "titulo": "Corte de Concepción confirma arresto domiciliario total para alcalde de Coronel por caso embotelladora",
-   "resumen": "La Corte de Apelaciones de Concepción confirmó el arresto domiciliario total para el alcalde de Coronel, Boris Chamorro, y el...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7064483-foto-contexto-nota-bbcl-82-1.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-23T16:50:50.000Z",
    "visto": "2026-12-23T17:00:38.344Z",
    "cats": [
     "regional",
