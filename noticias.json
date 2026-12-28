@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T15:20:28.212Z",
+ "generado": "2026-12-28T15:40:28.093Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 163,
-    "leidas": 60,
+    "enlaces": 161,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 10,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/28/comercio-de-concepcion-y-ventas-de-navidad-fuertes-bajas-en-algunos-rubros",
+   "titulo": "Comercio de Concepción y ventas de Navidad: fuertes bajas en algunos rubros",
+   "resumen": "Aunque a nivel general el volumen de ventas se mantuvo en niveles similares a los del año pasado, distintos rubros, especialmente vestuario y bisutería, registraron caídas importantes. Así lo dio a conocer la presidenta de la Cámara de Comercio de Concepción,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/mg-rbb-por-comerciantes-concepcion-ante-alza-de-combustibles-bencinazo.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-28T15:40:28.093Z",
+   "visto": "2026-12-28T15:40:28.093Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/28/parque-natural-las-canteras-de-saltos-del-laja-reabrira-este-1-de-enero-tras-problemas-de-seguridad",
+   "titulo": "Parque Natural Las Canteras de Saltos del Laja reabrirá este 1 de enero tras problemas de seguridad",
+   "resumen": "El Parque Natural Las Canteras de Saltos del Laja, administrado por la Municipalidad de Los Ángeles y la Cámara de Turismo de Saltos del Laja, reabrirá sus puertas este viernes 1 de enero de 2027, tras permanecer con restricciones de acceso debido a problemas…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/aehENj0fkXgNPtAI2gbw-7Kf64AqJh58ilvugOfBAEX67vLY7DNrXlL2Op_BFKqz4dISWzNk680fzaclQG4HwFOXIz58IHHC-5vE3JDRXGhzOI7upuuR7ebQq_ZfL-2rRqMRJWpr_RlwBipSfi6ZVrisY61acSZHSN5ZpM48f8TFhBG1hFh1ysqUBHYq6qW.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-28T15:40:28.093Z",
+   "visto": "2026-12-28T15:40:28.093Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/28/el-nino-pesca-biobio-cuota-jurel-ayudas-artesanales.html",
    "titulo": "Pesca en Biobío: impacto de El Niño y 73% de cuota de jurel",
@@ -1371,34 +1399,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-25T20:30:29.530Z",
    "visto": "2026-12-25T20:30:29.530Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/25/armada-confirma-tres-trombas-marinas-en-apenas-cinco-minutos-en-tome-una-de-ellas-toco-tierra.shtml",
-   "titulo": "Armada confirma tres trombas marinas en apenas cinco minutos en Tomé: una de ellas tocó tierra",
-   "resumen": "La Armada confirmó el avistamiento de tres trombas marinas en un lapso de aproximadamente cinco minutos durante la mañana de...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066709-armada-confirma-tres-trombas-marinas-en-apenas-cinco-minutos-en-tome-una-de-ellas-toco-tierra.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-25T20:03:11.000Z",
-   "visto": "2026-12-25T20:10:26.600Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/25/detienen-a-hombre-acusado-de-atacar-con-hacha-a-su-hermano-en-cabrero-victima-tiene-lesiones-graves.shtml",
-   "titulo": "Detienen a hombre acusado de atacar con hacha a su hermano en Cabrero: víctima tiene lesiones graves",
-   "resumen": "Un hombre de 39 años fue detenido tras ser acusado de agredir con un hacha a su hermano de 52...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066704-detienen-a-hombre-acusado-de-atacar-con-un-hacha-a-su-hermano-en-cabrero_-victima-con-lesiones-graves.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-25T18:48:59.000Z",
-   "visto": "2026-12-25T18:50:26.533Z",
    "cats": [
     "regional"
    ],
