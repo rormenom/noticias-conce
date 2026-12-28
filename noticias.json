@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T17:00:37.985Z",
+ "generado": "2026-12-28T17:20:26.293Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 0,
+    "enlaces": 55,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 161,
-    "leidas": 60,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/28/constanza-mella-basquetbol-udec-2026-all-star.html",
+   "titulo": "Constanza Mella UdeC: oro en Panamá y rumbo al All Star 2027",
+   "resumen": "Con 17 años, la jugadora de Huépil Constanza Mella vivió un gran 2026 en básquetbol UdeC: oro en Panamá, Senegal, Singapur y citación al All Star 2027.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-Constanza-Mella-basquetbolista-foto-instagram-basquetudec-e1798477942754.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T17:20:26.293Z",
+   "visto": "2026-12-28T17:20:26.293Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/juegos-agua-parque-ecuador-quinto-dia-cerrado.html",
    "titulo": "Juegos de agua del Parque Ecuador llegan a quinto día consecutivo cerrados por trabajos de mantención",
