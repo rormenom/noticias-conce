@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T12:50:22.105Z",
+ "generado": "2026-12-28T13:00:48.383Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 163,
+    "enlaces": 162,
     "leidas": 59,
     "errores": 0,
     "robots": 0
@@ -194,20 +194,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/mas-de-643-mil-toneladas-anualesbiobio-genera-el-8-de-los-residuos-solidos-domiciliarios-del-pais.html",
-   "titulo": "Más de 643 mil toneladas anuales:Biobío genera el 8% de los residuos sólidos domiciliarios del país",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-cobros-de-derecho-a-basura-foto-isidoro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T08:40:25.115Z",
-   "visto": "2026-12-28T08:40:25.115Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/28/este-martes-se-confirma-si-vial-jugara-o-no-el-2027.html",
    "titulo": "Este martes se confirma si Vial jugará o no el 2027",
    "resumen": "",
@@ -218,6 +204,20 @@
    "visto": "2026-12-28T08:40:25.115Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/mas-de-643-mil-toneladas-anualesbiobio-genera-el-8-de-los-residuos-solidos-domiciliarios-del-pais.html",
+   "titulo": "Más de 643 mil toneladas anuales:Biobío genera el 8% de los residuos sólidos domiciliarios del país",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-cobros-de-derecho-a-basura-foto-isidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T08:40:25.115Z",
+   "visto": "2026-12-28T08:40:25.115Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
