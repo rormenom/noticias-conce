@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T19:30:36.163Z",
+ "generado": "2026-12-28T19:40:25.335Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -47,7 +47,7 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 23,
+    "enlaces": 22,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 161,
-    "leidas": 59,
+    "enlaces": 162,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 11,
+    "leidas": 13,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/28/preston-school-debera-pagar-55-millones-a-una-profesora-luego-que-duena-le-dijera-eres-el-demonio",
+   "titulo": "Preston School indemnizará con 55 millones de dólares a una profesora tras insultos de su propietaria",
+   "resumen": "Preston School fue sancionado por discriminar por razones de género a una funcionaria. El Juzgado del Trabajo de Concepción, ordenó pagarle 55 millones de pesos como indemnización. Entre los antecedentes que el tribunal consideró estuvo una grabación en la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/preston-school.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-28T19:40:25.335Z",
+   "visto": "2026-12-28T19:40:25.335Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/28/isla-mocha-cumple-casi-tres-semanas-sin-conectividad-aerea-vuelos-se-reanudarian-este-martes",
+   "titulo": "Isla Mocha cumple casi tres semanas sin conectividad aérea: vuelos se reanudarían este martes",
+   "resumen": "Casi tres semanas sin servicio regular de transporte aéreo llevan los habitantes de Isla Mocha, en la región del Biobío, situación que ha generado molestia e incertidumbre entre los vecinos. Los vuelos podrían reanudarse este martes 29 de diciembre. La…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/images-1-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-28T19:40:25.335Z",
+   "visto": "2026-12-28T19:40:25.335Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/robo-seremi-economia-biobio.html",
    "titulo": "Concepción: investigan robo en oficinas de la seremi de Economía Biobío",
@@ -1358,34 +1386,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-26T15:00:00.000Z",
    "visto": "2026-12-28T19:20:45.573Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/26/lluvias-inundan-casas-y-calles-en-el-gran-concepcion-y-se-avistan-tres-trombas-marinas-en-tome",
-   "titulo": "Lluvias inundan casas y calles en el Gran Concepción y se avistan tres trombas marinas en Tomé",
-   "resumen": "Las intensas lluvias dejaron viviendas inundadas y calles anegadas en el Gran Concepción, según informó Bío Bío. La zona sigue bajo Alerta Temprana Preventiva, por la posibilidad de tormentas eléctricas y de nubes tornádicas, que son nubes capaces de originar…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-27-a-las-11.35.11%E2%80%AFa.-m.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-26T15:00:00.000Z",
-   "visto": "2026-12-27T14:50:24.948Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/26/asesinan-a-balazos-a-mujer-de-36-anos-en-la-puerta-de-su-casa-en-coronel-homicidio-82-en-el-bio-bio",
-   "titulo": "Mujer de 36 años es asesinada a tiros frente a su casa en Coronel; suman 82 homicidios en el Biobío",
-   "resumen": "Un nuevo homicidio conmocionó durante las últimas horas a la comuna de Coronel, en la región del Bío Bío. Una mujer de 36 años murió luego de recibir varios disparos en la entrada de su casa. El hecho ocurrió en calle Cipriano Morales, en el sector La Obra.…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/homicidio-mujer-coronel.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-26T14:00:41.620Z",
-   "visto": "2026-12-26T14:00:41.620Z",
    "cats": [
     "regional"
    ],
