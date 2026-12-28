@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T20:00:44.873Z",
+ "generado": "2026-12-28T20:10:27.248Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 161,
-    "leidas": 56,
+    "enlaces": 160,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 13,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/28/roban-computadores-y-otros-articulos-desde-seremi-de-economia-en-bio-bio.shtml",
+   "titulo": "Roban computadores y otros artículos desde Seremi de Economía en Bío Bío",
+   "resumen": "Un robo quedó al descubierto este lunes en la Seremi de Economía del Bío Bío. Delincuentes sustrajeron computadores y otros...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7068598-seremi-economia-biobio.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-28T20:06:47.000Z",
+   "visto": "2026-12-28T20:10:27.248Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/levantan-prohibicion-fragata-portuguesa-ocho-playas-biobio.html",
    "titulo": "Fragata Portuguesa en Biobío: alzan prohibición en 8 playas",
@@ -602,20 +617,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/28/malos-olores-industriales-diputados-del-biobio-respaldan-proyecto-que-busca-endurecer-su-regulacion.html",
-   "titulo": "Malos olores industriales: diputados del Biobío respaldan proyecto que busca endurecer su regulación",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-vista-aerea-de-enap-foto-archivo-diario-concepci%C3%B3n.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T08:40:25.115Z",
-   "visto": "2026-12-28T08:40:25.115Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/28/panaderias-concepcion-masa-madre-bolleria-artesanal.html",
    "titulo": "El mapa dulce de Concepción: las historias y sabores detrás del auge bollero en la ciudad",
    "resumen": "",
@@ -626,6 +627,20 @@
    "visto": "2026-12-28T08:40:25.115Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/28/malos-olores-industriales-diputados-del-biobio-respaldan-proyecto-que-busca-endurecer-su-regulacion.html",
+   "titulo": "Malos olores industriales: diputados del Biobío respaldan proyecto que busca endurecer su regulación",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-vista-aerea-de-enap-foto-archivo-diario-concepci%C3%B3n.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T08:40:25.115Z",
+   "visto": "2026-12-28T08:40:25.115Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
@@ -1371,20 +1386,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-26T18:30:09.000Z",
    "visto": "2026-12-26T18:30:26.690Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/26/fragata-portuguesa-ocho-comunas-del-biobio-con-prohibicion-de-bano",
-   "titulo": "Fragata portuguesa: ocho comunas del Biobío con prohibición de baño",
-   "resumen": "La presencia de frataga portuguesa se sigue extendiendo por las comunas del sector costero de la región. De acuerdo a la última información entregada por la Gobernación Marítima de Talcahuano y en coordinación con los reportes del Ministerio de Salud, son…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/fragata-portuguesa.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-26T17:10:24.151Z",
-   "visto": "2026-12-26T17:10:24.151Z",
    "cats": [
     "regional"
    ],
