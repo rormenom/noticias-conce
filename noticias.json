@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T23:20:34.729Z",
+ "generado": "2026-12-28T23:30:27.658Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 6,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/28/operacion-piloto-de-carga-bimodal-busca-reactivar-conexion-de-puertos-del-bio-bio-con-neuquen",
+   "titulo": "Prueba de transporte bimodal apunta a recuperar conexión entre puertos del Bío Bío y Neuquén",
+   "resumen": "En la estación ferroviaria de Victoria se llevó a cabo una prueba piloto de transporte bimodal, que integra trenes y camiones, en la región de La Araucanía. El proyecto pretende restablecer el vínculo logístico entre los puertos de la región del Bío Bío, en…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/conexion-puertos-biobio-neuquen.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-28T23:30:27.658Z",
+   "visto": "2026-12-28T23:30:27.658Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/brisas-del-sol-anulan-megaproyecto-inmobiliario.html",
    "titulo": "Talcahuano: anulan aprobación ambiental para megaproyecto inmobiliario en Brisas del Sol",
@@ -1358,20 +1372,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-26T20:50:22.813Z",
    "visto": "2026-12-26T20:50:22.813Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/26/marineros-abrira-el-2027-en-concepcion-con-un-recorrido-por-su-historia-musical-y-nuevas-canciones.html",
-   "titulo": "Marineros abrirá el 2027 en Concepción con un recorrido por su historia musical y nuevas canciones",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-14-cultura-foto-@omarineros.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-26T20:00:38.261Z",
-   "visto": "2026-12-26T20:00:38.261Z",
    "cats": [
     "regional"
    ],
