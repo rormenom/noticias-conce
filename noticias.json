@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-28T08:40:25.115Z",
+ "generado": "2026-12-28T08:50:25.038Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -35,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 7,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 163,
-    "leidas": 52,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -110,6 +111,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/28/panaderias-concepcion-masa-madre-bolleria-artesanal.html",
+   "titulo": "El mapa dulce de Concepción: las historias y sabores detrás del auge bollero en la ciudad",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-foto-principal-pamederia-la-demetra-foto-isidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T08:40:25.115Z",
+   "visto": "2026-12-28T08:40:25.115Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/28/centros-de-investigacion-udec-avanzan-hacia-una-red-de-colaboracion-interdisciplinaria.html",
    "titulo": "Centros de investigación UdeC avanzan hacia una red de colaboración interdisciplinaria",
    "resumen": "",
@@ -134,20 +149,6 @@
    "visto": "2026-12-28T08:40:25.115Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/28/panaderias-concepcion-masa-madre-bolleria-artesanal.html",
-   "titulo": "El mapa dulce de Concepción: las historias y sabores detrás del auge bollero en la ciudad",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-foto-principal-pamederia-la-demetra-foto-isidoro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T08:40:25.115Z",
-   "visto": "2026-12-28T08:40:25.115Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
