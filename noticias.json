@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T22:50:27.038Z",
+ "generado": "2026-12-28T23:20:34.729Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 0,
+    "enlaces": 58,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/brisas-del-sol-anulan-megaproyecto-inmobiliario.html",
+   "titulo": "Talcahuano: anulan aprobación ambiental para megaproyecto inmobiliario en Brisas del Sol",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-vista-de-brisas-del-sol-foto-isidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T23:20:34.729Z",
+   "visto": "2026-12-28T23:20:34.729Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/reportaje-pobreza-energetica-finalista.html",
    "titulo": "Bruno Rozas, finalista en Pobre el que no Cambia de Mirada",
@@ -1374,20 +1388,6 @@
    "visto": "2026-12-26T19:50:23.138Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/26/aplicacion-de-larvicida-y-fumigaciones-municipios-aplican-medidas-para-reducir-picaduras-e-infecciones-por-zancudos.html",
-   "titulo": "Aplicación de larvicida y fumigaciones: municipios aplican medidas para reducir picaduras e infecciones por zancudos",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-5-Zancudo-picazon-foto-freepik.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-26T19:50:23.138Z",
-   "visto": "2026-12-26T19:50:23.138Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
