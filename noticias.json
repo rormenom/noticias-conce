@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-28T14:30:41.189Z",
+ "generado": "2026-12-28T14:40:24.478Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -62,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 57,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -75,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 12,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
@@ -307,10 +306,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/28/centros-de-investigacion-udec-avanzan-hacia-una-red-de-colaboracion-interdisciplinaria.html",
-   "titulo": "Centros de investigación UdeC avanzan hacia una red de colaboración interdisciplinaria",
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/28/udec-escuela-persona-mayor-balance-proyecciones-2027.html",
+   "titulo": "Finaliza ciclo 2026 con un centenar de alumnos y proyecciones de crecimiento",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/vrid-UdeC.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-tercera-edad-foto-udec.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-28T08:40:25.115Z",
@@ -321,10 +320,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/28/udec-escuela-persona-mayor-balance-proyecciones-2027.html",
-   "titulo": "Finaliza ciclo 2026 con un centenar de alumnos y proyecciones de crecimiento",
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/28/centros-de-investigacion-udec-avanzan-hacia-una-red-de-colaboracion-interdisciplinaria.html",
+   "titulo": "Centros de investigación UdeC avanzan hacia una red de colaboración interdisciplinaria",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-tercera-edad-foto-udec.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/vrid-UdeC.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-28T08:40:25.115Z",
