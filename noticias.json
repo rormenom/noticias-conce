@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T07:40:25.210Z",
+ "generado": "2026-12-28T08:40:25.115Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 163,
-    "leidas": 58,
+    "leidas": 52,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,111 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 12,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/28/malos-olores-industriales-diputados-del-biobio-respaldan-proyecto-que-busca-endurecer-su-regulacion.html",
+   "titulo": "Malos olores industriales: diputados del Biobío respaldan proyecto que busca endurecer su regulación",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-vista-aerea-de-enap-foto-archivo-diario-concepci%C3%B3n.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T08:40:25.115Z",
+   "visto": "2026-12-28T08:40:25.115Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/mas-de-643-mil-toneladas-anualesbiobio-genera-el-8-de-los-residuos-solidos-domiciliarios-del-pais.html",
+   "titulo": "Más de 643 mil toneladas anuales:Biobío genera el 8% de los residuos sólidos domiciliarios del país",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-cobros-de-derecho-a-basura-foto-isidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T08:40:25.115Z",
+   "visto": "2026-12-28T08:40:25.115Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/28/centros-de-investigacion-udec-avanzan-hacia-una-red-de-colaboracion-interdisciplinaria.html",
+   "titulo": "Centros de investigación UdeC avanzan hacia una red de colaboración interdisciplinaria",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/vrid-UdeC.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T08:40:25.115Z",
+   "visto": "2026-12-28T08:40:25.115Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/28/este-martes-se-confirma-si-vial-jugara-o-no-el-2027.html",
+   "titulo": "Este martes se confirma si Vial jugará o no el 2027",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-barra-fernandez-vial-foto-isidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T08:40:25.115Z",
+   "visto": "2026-12-28T08:40:25.115Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/28/panaderias-concepcion-masa-madre-bolleria-artesanal.html",
+   "titulo": "El mapa dulce de Concepción: las historias y sabores detrás del auge bollero en la ciudad",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-foto-principal-pamederia-la-demetra-foto-isidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T08:40:25.115Z",
+   "visto": "2026-12-28T08:40:25.115Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/28/udec-escuela-persona-mayor-balance-proyecciones-2027.html",
+   "titulo": "Finaliza ciclo 2026 con un centenar de alumnos y proyecciones de crecimiento",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-tercera-edad-foto-udec.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T08:40:25.115Z",
+   "visto": "2026-12-28T08:40:25.115Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/28/cedeus-y-asociacion-chilena-de-municipalidades-compartieron-propuestas-sobre-resiliencia-y-densificacion-urbana.html",
+   "titulo": "CEDEUS y Asociación Chilena de Municipalidades compartieron propuestas sobre resiliencia y densificación urbana",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/CEDEUS.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T08:40:25.115Z",
+   "visto": "2026-12-28T08:40:25.115Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/28/lactante-de-un-mes-fallece-en-lota-fue-encontrado-sin-signos-vitales-por-sus-padres",
    "titulo": "Lactante de un mes fallece en Lota: fue encontrado sin signos vitales por sus padres",
@@ -447,6 +545,34 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/cuidado-de-animales-especialistas-advierten-sobre-parasitos-y-golpes-de-calor-en-temporada-estival.html",
+   "titulo": "Cuidado de animales: especialistas advierten sobre parásitos y golpes de calor en temporada estival",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-perro-toma-mucha-agua-foto-cc.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-27T08:40:22.943Z",
+   "visto": "2026-12-27T08:40:22.943Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/27/venta-ilegal-de-medicamentos-parlamentarios-del-biobio-piden-reforzar-fiscalizacion.html",
+   "titulo": "Venta ilegal de medicamentos: parlamentarios del Biobío piden reforzar fiscalización",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-foto-portada-princiapl-feria-medicamentos-foto-archivo-diario-concepcion.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-27T08:40:22.943Z",
+   "visto": "2026-12-27T08:40:22.943Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/a-pocos-dias-de-ano-nuevo-delegacion-de-biobio-no-registra-peticiones-de-permisos-para-eventos-masivos.html",
    "titulo": "A pocos días de Año Nuevo: Delegación de Biobío no registra peticiones de permisos para eventos masivos",
    "resumen": "",
@@ -486,34 +612,6 @@
    "visto": "2026-12-27T08:40:22.943Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/cuidado-de-animales-especialistas-advierten-sobre-parasitos-y-golpes-de-calor-en-temporada-estival.html",
-   "titulo": "Cuidado de animales: especialistas advierten sobre parásitos y golpes de calor en temporada estival",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-perro-toma-mucha-agua-foto-cc.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-27T08:40:22.943Z",
-   "visto": "2026-12-27T08:40:22.943Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/27/venta-ilegal-de-medicamentos-parlamentarios-del-biobio-piden-reforzar-fiscalizacion.html",
-   "titulo": "Venta ilegal de medicamentos: parlamentarios del Biobío piden reforzar fiscalización",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-foto-portada-princiapl-feria-medicamentos-foto-archivo-diario-concepcion.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-27T08:40:22.943Z",
-   "visto": "2026-12-27T08:40:22.943Z",
-   "cats": [
-    "politica"
    ],
    "local": true
   },
@@ -858,20 +956,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/26/denuncian-tala-arboles-humedal-desembocadura-rio-biobio-san-pedro.html",
-   "titulo": "Denuncian tala en humedal Desembocadura del Biobío",
-   "resumen": "Organización y vecinos denuncian tala de árboles en el Santuario Humedal Desembocadura del Río Biobío; el municipio de San Pedro de la Paz anuncia inspección.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-tala-de-arboles-foto-cedida-1-e1798240411661.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-26T08:40:29.582Z",
-   "visto": "2026-12-26T08:40:29.582Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/26/nuevo-ife-desempleo-biobio.html",
    "titulo": "Nuevo IFE en debate y desempleo de 10,6% en el Biobío",
    "resumen": "La opción de un nuevo IFE sigue en el Congreso mientras el Biobío marca 10,6% de desempleo. Revisa las propuestas, datos laborales y reacciones regionales.",
@@ -910,6 +994,20 @@
    "visto": "2026-12-26T08:40:29.582Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/26/denuncian-tala-arboles-humedal-desembocadura-rio-biobio-san-pedro.html",
+   "titulo": "Denuncian tala en humedal Desembocadura del Biobío",
+   "resumen": "Organización y vecinos denuncian tala de árboles en el Santuario Humedal Desembocadura del Río Biobío; el municipio de San Pedro de la Paz anuncia inspección.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-tala-de-arboles-foto-cedida-1-e1798240411661.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-26T08:40:29.582Z",
+   "visto": "2026-12-26T08:40:29.582Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1293,20 +1391,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/25/riesgos-contaminacion-minera-biobio.html",
-   "titulo": "Tras emergencia en Santiago, analizan los riesgos ambientales del carbón y las tierras raras en el Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-rio-biobio-foto-archivo-jos%C3%A9-leniz-g.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-25T08:40:26.013Z",
-   "visto": "2026-12-25T08:40:26.013Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/25/voleibolista-camila-corrales-deportista-mas-destacada-entre-los-mejores-del-cd-aleman.html",
    "titulo": "Voleibolista Camila Corrales: deportista más destacada entre los Mejores del CD Alemán",
    "resumen": "",
@@ -1317,6 +1401,20 @@
    "visto": "2026-12-25T08:40:26.013Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/25/riesgos-contaminacion-minera-biobio.html",
+   "titulo": "Tras emergencia en Santiago, analizan los riesgos ambientales del carbón y las tierras raras en el Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-rio-biobio-foto-archivo-jos%C3%A9-leniz-g.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-25T08:40:26.013Z",
+   "visto": "2026-12-25T08:40:26.013Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1420,34 +1518,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/cuatro-detenidos-deja-violenta-rina-en-lota-un-arma-de-fuego-fue-decomisada.shtml",
-   "titulo": "Cuatro detenidos deja violenta riña en Lota: un arma de fuego fue decomisada",
-   "resumen": "Cuatro detenidos dejó una violenta riña ocurrida cerca de las 17:30 horas en el centro de Lota, en calle Pedro...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066474-rina-lota-detenidos-arma.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-25T01:36:06.000Z",
-   "visto": "2026-12-25T01:40:28.381Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/encuentran-muerta-una-ballena-jorobada-en-tirua-sera-sepultada.shtml",
-   "titulo": "Encuentran muerta una ballena jorobada en Tirúa: será sepultada",
-   "resumen": "Una ballena fue encontrada muerta este jueves en un sector de difícil acceso de Tirúa.\nSegún confirmó Sernapesca en la zona,...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066427-ballena-jorobada-tirua-muerta.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-24T22:49:57.000Z",
-   "visto": "2026-12-24T22:50:23.476Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/barberia-de-fachada-y-droga-en-bolsas-navidenas-banda-tenia-laboratorio-de-extasis-en-concepcion.shtml",
    "titulo": "Barbería de fachada y droga en bolsas navideñas: banda tenía laboratorio de éxtasis en Concepción",
    "resumen": "Una barbería era usada como fachada por una banda dedicada al tráfico de drogas en Concepción, en la región...",
@@ -1508,20 +1578,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/24/karate-del-biobio-cierra-ano-dorado-anotando-8-seleccionados-nacionales.html",
-   "titulo": "Karate del Biobío cierra año dorado anotando 8 seleccionados nacionales",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/karate-Team-Dodero.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-24T14:00:30.921Z",
-   "visto": "2026-12-24T14:00:30.921Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/24/hay-optimismo-en-vial-con-esta-votacion-pospuesta-para-el-martes-29.html",
    "titulo": "¿Hay optimismo en Vial con esta votación pospuesta para el martes 29?",
    "resumen": "",
@@ -1533,6 +1589,20 @@
    "cats": [
     "deportes",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/24/karate-del-biobio-cierra-ano-dorado-anotando-8-seleccionados-nacionales.html",
+   "titulo": "Karate del Biobío cierra año dorado anotando 8 seleccionados nacionales",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/karate-Team-Dodero.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T14:00:30.921Z",
+   "visto": "2026-12-24T14:00:30.921Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -1880,62 +1950,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/23/veto-ley-incendios-agricultores-recursos-fondo.html",
-   "titulo": "Ley de Incendios: agricultores piden asegurar recursos para el fondo creado por veto presidencial",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/incendio-forestal.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T08:40:28.765Z",
-   "visto": "2026-12-23T08:40:28.765Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/23/libro-rescata-el-aporte-de-100-mujeres-a-la-historia-de-la-radio-chilena-y-destaca-participacion-penquista.html",
-   "titulo": "Libro rescata el aporte de 100 mujeres a la historia de la radio chilena y destaca participación penquista",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cr%C3%A9dito-@culturaucsc.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T08:40:28.765Z",
-   "visto": "2026-12-23T08:40:28.765Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/23/seminario-espacio-y-defensa-conecto-la-investigacion-universitaria-con-los-desafios-estrategicos-del-pais.html",
-   "titulo": "Seminario «Espacio y Defensa» conectó la investigación universitaria con los desafíos estratégicos del país",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Captura-de-Pantalla-2026-12-22-a-las-20.56.34.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T08:40:28.765Z",
-   "visto": "2026-12-23T08:40:28.765Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/23/banda-penquista-fantompass-estrenara-en-navidad-dos-versiones-de-estudio-de-gates-of-glory.html",
-   "titulo": "Banda penquista Fantompass estrenará en Navidad dos versiones de estudio de “Gates of Glory”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-secundaria-cedida-Fantompass.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-23T08:40:28.765Z",
-   "visto": "2026-12-23T08:40:28.765Z",
-   "cats": [
-    "cultura"
    ],
    "local": true
   }
