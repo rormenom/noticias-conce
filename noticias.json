@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T13:30:30.571Z",
+ "generado": "2026-12-28T13:40:42.070Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 163,
-    "leidas": 59,
+    "enlaces": 161,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/chofer-bus-ebrio-terminal-collao.html",
+   "titulo": "Chofer de bus detenido con 1,01 g/L en Terminal Collao",
+   "resumen": "Carabineros detuvo en Terminal Collao a un chofer de bus Talcahuano–Santiago con 1,01 g/L de alcohol: equivale a 3,37 veces el límite máximo de 0,3 g/L.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/chofer-bus-ebrio-terminal-collao.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T13:40:42.070Z",
+   "visto": "2026-12-28T13:40:42.070Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/28/indagan-homicidio-en-coronel-tras-hallazgo-de-hombre-muerto-con-heridas-de-bala-en-sector-patagual",
    "titulo": "Investigan asesinato en Patagual, Coronel, tras encontrar a un hombre con impactos de bala",
@@ -1398,20 +1412,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-25T14:22:25.000Z",
    "visto": "2026-12-25T14:30:28.885Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/inundaciones-parque-central-hualpen-rotonda-paicavi-lluvias.html",
-   "titulo": "Inundaciones en Hualpén y Rotonda Paicaví por lluvias en Biobío",
-   "resumen": "Lluvias de este 25 de diciembre inundaron viviendas en Parque Central de Hualpén y obligaron a cortar el tránsito en Rotonda Paicaví bajo alerta de Senapred.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/inundaciones-parque-central-hualpen-rotonda-paicavi-lluvias.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-25T14:20:23.377Z",
-   "visto": "2026-12-25T14:20:23.377Z",
    "cats": [
     "regional"
    ],
