@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T18:00:35.523Z",
+ "generado": "2026-12-28T18:20:24.263Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 55,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -47,7 +47,7 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 24,
+    "enlaces": 23,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 59,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 10,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/28/menor-de-9-anos-que-se-accidento-en-campos-deportivos-llacolen-sigue-grave-pero-con-evolucion-positiva",
+   "titulo": "Niño de 9 años accidentado en Llacolén continúa grave, aunque muestra una evolución favorable",
+   "resumen": "El niño continúa en estado grave, aunque muestra una evolución favorable, luego de ser rescatado el fin de semana mientras se ahogaba en la Laguna Chica, en los Campos Deportivos Llacolén, en San Pedro de la Paz, región del Bío Bío. Tras el accidente, la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/campos-deportivos-llacolen.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-28T18:20:24.263Z",
+   "visto": "2026-12-28T18:20:24.263Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/antuco-construccion-veredas-ruta-q45.html",
    "titulo": "Antuco: mejoran conectividad peatonal con nuevas veredas en Ruta Q-45",
@@ -1399,20 +1413,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-26T08:40:29.582Z",
    "visto": "2026-12-26T08:40:29.582Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/26/arresto-domiciliario-de-boris-chamorro-abre-debate-por-su-eventual-reemplazante-en-coronel",
-   "titulo": "El arresto domiciliario de Boris Chamorro reaviva la discusión sobre quién podría sucederlo en Coronel",
-   "resumen": "Los ediles de Coronel abordaron cómo se escogería a un alcalde suplente si Boris Chamorro acumula más de 45 días sin poder cumplir sus funciones. La situación se produce luego de que se decretara su arresto domiciliario total en la investigación del caso…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/arresto-domiciliario-de-boris-chamorro-abre-debate-por-eventual-reemplazante-en-coronel.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-26T07:30:32.135Z",
-   "visto": "2026-12-26T07:30:32.135Z",
    "cats": [
     "regional"
    ],
