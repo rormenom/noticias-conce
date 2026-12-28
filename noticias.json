@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-28T18:30:30.423Z",
+ "generado": "2026-12-28T18:40:28.863Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 161,
-    "leidas": 59,
+    "enlaces": 159,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 11,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/28/biobio-registra-83-homicidios-en-2026-cifra-disminuye-un-14-respecto-al-ano-anterior",
+   "titulo": "Biobío registra 83 homicidios en 2026: cifra disminuye un 14% respecto al año anterior",
+   "resumen": "Este lunes 28 de diciembre se realizó el último Comité Policial de 2026 en la Región del Biobío, instancia en la que las autoridades entregaron un balance en materia de seguridad pública, procedimientos policiales y fiscalizaciones durante el fin de semana…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-28-at-9.36.43-AM-e1798482923919.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-28T18:40:28.863Z",
+   "visto": "2026-12-28T18:40:28.863Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/28/menor-de-9-anos-que-se-accidento-en-campos-deportivos-llacolen-sigue-grave-pero-con-evolucion-positiva",
    "titulo": "Niño de 9 años accidentado en Llacolén continúa grave, aunque muestra una evolución favorable",
@@ -1406,20 +1419,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/26/zancudos-talcahuano-concepcion-penco-medidas.html",
-   "titulo": "Zancudos en el Gran Concepción: medidas y reclamos vecinales",
-   "resumen": "Vecinos de Talcahuano, Concepción y Penco reportan picaduras y encierro por zancudos. Revisa las medidas municipales y el llamado a una acción intercomunal.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-Zancudo-picazon-foto-freepik-e1798240560145.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-26T08:40:29.582Z",
-   "visto": "2026-12-26T08:40:29.582Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/25/nano-diaz-sigue-en-deportes-concepcion-club-confirmo-acuerdo-con-dt-que-los-hizo-renacer-en-liga",
    "titulo": "Nano Díaz continuará al mando de Deportes Concepción tras llegar a un acuerdo con el club que lo llevó a renacer en la Liga.",
    "resumen": "En la víspera de Navidad, Deportes Concepción entregó una buena noticia a sus hinchas al confirmar que Fernando ‘Nano’ Díaz continuará como entrenador del primer equipo durante toda la temporada 2027, tras extender su contrato por un año. “¡Seguimos juntos,…",
@@ -1805,21 +1804,6 @@
    "fecha": "2026-12-23T19:30:34.545Z",
    "visto": "2026-12-23T19:30:34.545Z",
    "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/23/ahora-por-el-vidrio-chile-abre-investigacion-por-dumping-contra-china-a-casi-tres-anos-de-huachipato",
-   "titulo": "Chile investiga posible dumping en importaciones de vidrio chino, casi tres años después del caso Huachipato",
-   "resumen": "Cuando están por cumplirse tres años desde que se anunció por primera vez el cierre de Siderúrgica Huachipato debido a la competencia del acero chino, una nueva acusación de posible dumping afecta a la región del Bío Bío. En esta ocasión, Vidrios Lirquén…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ahora-por-el-vidrio-chile-abre-investigacion-antidumping-contra-china-a-casi-tres-anos-de-huachipato.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-23T18:40:22.434Z",
-   "visto": "2026-12-23T18:40:22.434Z",
-   "cats": [
-    "regional",
     "deportes"
    ],
    "local": true
