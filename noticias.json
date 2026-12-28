@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-28T01:20:26.310Z",
+ "generado": "2026-12-28T01:30:39.688Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "HTTP 507",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -350,20 +349,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/27/el-ano-del-nano-los-hitos-de-un-tecnico-que-va-por-mas-2.html",
-   "titulo": "El año del “Nano”: los hitos de un técnico que va por más",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-Fernando-Diaz-DT-Deportes-Concepcion-foto-facebook-Deportes-Concepcion.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-27T14:40:21.470Z",
-   "visto": "2026-12-27T14:40:21.470Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/27/pdi-incauto-mas-de-2-500-dosis-de-droga-en-lota-que-se-vendian-cerca-de-un-cesfam-y-una-escuela",
    "titulo": "PDI incautó más de 2.500 dosis de droga en Lota que se vendían cerca de un Cesfam y una escuela",
    "resumen": "La Policía de Investigaciones (PDI) incautó más de 2.500 dosis de droga en Lota, que se vendían en las cercanías de un centro de salud y de una escuela. Hubo tres detenidos. El procedimiento fue realizado por la Brigada de Investigación Criminal de Lota, que,…",
@@ -374,6 +359,20 @@
    "visto": "2026-12-27T14:40:21.470Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/27/el-ano-del-nano-los-hitos-de-un-tecnico-que-va-por-mas-2.html",
+   "titulo": "El año del “Nano”: los hitos de un técnico que va por más",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-Fernando-Diaz-DT-Deportes-Concepcion-foto-facebook-Deportes-Concepcion.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-27T14:40:21.470Z",
+   "visto": "2026-12-27T14:40:21.470Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -1509,6 +1508,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/24/karate-del-biobio-cierra-ano-dorado-anotando-8-seleccionados-nacionales.html",
+   "titulo": "Karate del Biobío cierra año dorado anotando 8 seleccionados nacionales",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/karate-Team-Dodero.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-24T14:00:30.921Z",
+   "visto": "2026-12-24T14:00:30.921Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/24/hay-optimismo-en-vial-con-esta-votacion-pospuesta-para-el-martes-29.html",
    "titulo": "¿Hay optimismo en Vial con esta votación pospuesta para el martes 29?",
    "resumen": "",
@@ -1520,20 +1533,6 @@
    "cats": [
     "deportes",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/24/karate-del-biobio-cierra-ano-dorado-anotando-8-seleccionados-nacionales.html",
-   "titulo": "Karate del Biobío cierra año dorado anotando 8 seleccionados nacionales",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/karate-Team-Dodero.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-24T14:00:30.921Z",
-   "visto": "2026-12-24T14:00:30.921Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   },
