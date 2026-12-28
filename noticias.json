@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-28T04:00:30.969Z",
+ "generado": "2026-12-28T04:50:25.712Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -74,10 +75,9 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 10,
-    "errores": 1,
-    "robots": 0,
-    "ultimoError": "fetch failed (https://www.canal9.cl/episodios/2026/12/27/premier-league-palace-de-dario-osorio-lider-arsenal)"
+    "leidas": 11,
+    "errores": 0,
+    "robots": 0
    }
   }
  ],
