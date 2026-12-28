@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T03:50:38.267Z",
+ "generado": "2026-12-28T04:00:30.969Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -74,9 +74,10 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 11,
-    "errores": 0,
-    "robots": 0
+    "leidas": 10,
+    "errores": 1,
+    "robots": 0,
+    "ultimoError": "fetch failed (https://www.canal9.cl/episodios/2026/12/27/premier-league-palace-de-dario-osorio-lider-arsenal)"
    }
   }
  ],
@@ -1936,21 +1937,6 @@
    "visto": "2026-12-23T08:40:28.765Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/alcalde-s-de-coronel-por-ausencia-de-boris-chamorro-tenemos-que-dar-continuidad-al-municipio.shtml",
-   "titulo": "Alcalde (s) de Coronel por ausencia de Boris Chamorro: \"Tenemos que dar continuidad al municipio\"",
-   "resumen": "El alcalde subrogante (s) de la Municipalidad de Coronel, Javier Valencia, se refirió a los efectos que está teniendo...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7063699-a-1-muni-por-alcalde-s-de-coronel-por-ausencia-de-boris-chamorro_-_tenemos-que-dar-continuidad-al-municipio_.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-23T04:00:09.000Z",
-   "visto": "2026-12-23T04:00:32.539Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
