@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T09:30:29.841Z",
+ "generado": "2026-12-28T10:30:26.572Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 163,
-    "leidas": 59,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 11,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/28/iglesia-de-lota-arriesga-multa-de-unos-8-millones-por-ruidos-y-espera-el-fallo-de-la-autoridad",
+   "titulo": "Iglesia de Lota arriesga multa de unos $8 millones por ruidos y espera el fallo de la autoridad",
+   "resumen": "La Superintendencia del Medio Ambiente (SMA) entregaría en los próximos días su resolución sobre el proceso sancionatorio contra la iglesia evangélica Amor Sin Fronteras, del sector Barrio Arturo de Lota, denunciada por ruidos molestos. El castigo económico…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/06/exmiembros-iglesia-evangelica-denuncian-malversacion-millones.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-28T10:30:26.572Z",
+   "visto": "2026-12-28T10:30:26.572Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/28/malos-olores-industriales-diputados-del-biobio-respaldan-proyecto-que-busca-endurecer-su-regulacion.html",
    "titulo": "Malos olores industriales: diputados del Biobío respaldan proyecto que busca endurecer su regulación",
@@ -1500,20 +1514,6 @@
    "cats": [
     "cultura",
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/25/republicanos-sufren-dos-bajas-en-mesa-del-bio-bio-vicepresidenta-renuncio-y-tesorera-fue-destituida.shtml",
-   "titulo": "Republicanos sufren dos bajas en mesa del Bío Bío: vicepresidenta renunció y tesorera fue destituida",
-   "resumen": "Dos bajas tuvo la mesa del Partido Republicano en la región del Bío Bío, ante lo cual tanto el timonel...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066492-partido-republicano-bio-bio.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-25T03:48:21.000Z",
-   "visto": "2026-12-25T03:50:25.703Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
