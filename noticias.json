@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T21:00:52.061Z",
+ "generado": "2026-12-28T21:10:26.567Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 0,
+    "enlaces": 57,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 162,
-    "leidas": 60,
+    "enlaces": 160,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/hualpen-demuele-estructuras-irregulares-ramuntcho.html",
+   "titulo": "Playa Ramuntcho: Hualpén demuele estructuras irregulares",
+   "resumen": "La Municipalidad de Hualpén inició la demolición de estructuras irregulares en Playa Ramuntcho por falta de permisos. Revisa el reclamo de Los Ramunchinos.",
+   "imagen": "",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T21:10:26.567Z",
+   "visto": "2026-12-28T21:10:26.567Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/28/roban-tres-oficinas-publicas-en-concepcion-avaluo-de-especies-sustraidas-alcanza-los-8-millones",
    "titulo": "Roban tres oficinas públicas en Concepción: avalúo de especies sustraídas alcanza los $8 millones",
@@ -1368,20 +1382,6 @@
    "titulo": "¿Estrés, cansancio o algo más? La niebla mental, una sensación que llama a escuchar al cuerpo",
    "resumen": "",
    "imagen": "https://assets.tvu.cl/2026/12/pag-9-ciencia-estres-mental-foto-cc.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-26T19:50:23.138Z",
-   "visto": "2026-12-26T19:50:23.138Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/26/ife-o-reactivacion-el-debate-en-el-congreso-frente-a-los-mas-de-83-mil-desempleados-de-la-region.html",
-   "titulo": "¿IFE o reactivación?: El debate en el Congreso frente a los más de 83 mil desempleados de la Región",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-1-foto-portada-principal-Feria-laboral-capacitaci%C3%B3n-empleo-foto-isidoro.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-26T19:50:23.138Z",
