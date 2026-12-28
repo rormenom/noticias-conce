@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T17:20:26.293Z",
+ "generado": "2026-12-28T17:50:24.551Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 55,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 161,
-    "leidas": 59,
+    "enlaces": 159,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/28/menor-de-9-anos-que-se-accidento-en-campos-deportivos-llacolen-sigue-grave-pero-con-evolucion-positiva.shtml",
+   "titulo": "Menor de 9 años que se accidentó en Campos Deportivos Llacolén sigue grave pero con evolución positiva",
+   "resumen": "Aún grave, pero evolucionando positivamente, está el menor que el fin de semana fue rescatado cuando se ahogaba en...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7068439-campos-deportivos-llacolen.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-28T17:44:49.000Z",
+   "visto": "2026-12-28T17:50:24.551Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/28/constanza-mella-basquetbol-udec-2026-all-star.html",
    "titulo": "Constanza Mella UdeC: oro en Panamá y rumbo al All Star 2027",
@@ -1399,20 +1413,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-26T00:10:47.000Z",
    "visto": "2026-12-26T00:20:23.984Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/25/problema-con-zancudos-mas-de-200-consultas-se-han-presentado-servicios-de-salud",
-   "titulo": "Problema con zancudos: más de 200 consultas se han presentado servicios de salud",
-   "resumen": "Sólo en poco más de un mes los centros de salud como el SAR Los Cerros, SAR San Vicente, servicio de urgencias Sapu Leocan Portus y Medio Camino en Talcahuano han recibido cerca de 260 consultas de niños y adultos. Estos datos fueron confirmados por Hernán…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/zancudos-concepcion-talcahuano-plaga-1.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-25T22:20:24.945Z",
-   "visto": "2026-12-25T22:20:24.945Z",
    "cats": [
     "regional"
    ],
