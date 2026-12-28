@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T14:50:28.818Z",
+ "generado": "2026-12-28T15:00:33.323Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 24,
-    "leidas": 2,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 56,
+    "enlaces": 160,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -82,10 +82,10 @@
  ],
  "items": [
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/28/feriados-2027-revisa-los-festivos-que-tendra-el-proximo-ano.html",
-   "titulo": "Feriados 2027: revisa los festivos que tendrá el próximo año",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/feriado-calendario.jpg",
+   "url": "https://www.tvu.cl/prensa/2026/12/28/clima-ano-nuevo-biobio-dmc-tvu-altas-temperaturas.html",
+   "titulo": "Fin de año estable y con calor en el Biobío: proyectan hasta 27°C en la costa y 31°C en el interior",
+   "resumen": "Arnaldo Zúñiga (DMC) adelantó en TVU un fin de año estable en el Biobío, sin lluvias ni trombas, con hasta 27°C en la costa y 31°C en el interior.",
+   "imagen": "https://assets.tvu.cl/2026/12/Calor-temperatura-tiempo-clima.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-28T14:50:28.818Z",
@@ -96,10 +96,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/28/clima-ano-nuevo-biobio-dmc-tvu-altas-temperaturas.html",
-   "titulo": "Fin de año estable y con calor en el Biobío: proyectan hasta 27°C en la costa y 31°C en el interior",
-   "resumen": "Arnaldo Zúñiga (DMC) adelantó en TVU un fin de año estable en el Biobío, sin lluvias ni trombas, con hasta 27°C en la costa y 31°C en el interior.",
-   "imagen": "https://assets.tvu.cl/2026/12/Calor-temperatura-tiempo-clima.jpg",
+   "url": "https://www.tvu.cl/prensa/2026/12/28/feriados-2027-revisa-los-festivos-que-tendra-el-proximo-ano.html",
+   "titulo": "Feriados 2027: revisa los festivos que tendrá el próximo año",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/feriado-calendario.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-28T14:50:28.818Z",
