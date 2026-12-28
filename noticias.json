@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T15:10:28.364Z",
+ "generado": "2026-12-28T15:20:28.212Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 161,
-    "leidas": 57,
+    "enlaces": 163,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 12,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
@@ -1890,20 +1890,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-23T15:55:04.000Z",
    "visto": "2026-12-23T16:00:48.833Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/deportes/futbol-internacional/notas-futbol-internacional/2026/12/23/independiente-debe-millones-por-traspasos-a-huachipato-club-chileno-es-mayor-acreedor-de-argentinos.shtml",
-   "titulo": "Independiente debe millones por traspasos a Huachipato: club chileno es mayor acreedor de argentinos",
-   "resumen": "El club argentino Independiente de Avellaneda publicó su auditoría de este año, en la que Huachipato figura...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7064191-maximiliano-gutierrez-en-huachipato-e-independiente.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-23T15:18:27.000Z",
-   "visto": "2026-12-23T15:20:25.617Z",
    "cats": [
     "deportes"
    ],
