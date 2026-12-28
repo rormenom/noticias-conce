@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T16:10:26.042Z",
+ "generado": "2026-12-28T16:20:23.807Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 161,
-    "leidas": 60,
+    "enlaces": 160,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/os10-requisitos-seguridad-privada-eventos-masivos.html",
+   "titulo": "OS10 detalla requisitos de seguridad privada en eventos masivos",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/01/evento-fiesta-show-850x500.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T16:20:23.807Z",
+   "visto": "2026-12-28T16:20:23.807Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/28/los-angeles-registra-deficit-de-7-300-viviendas-exigencias-bancarias-dificultan-el-acceso-a-la-casa-propia",
    "titulo": "Los Ángeles registra déficit de 7.300 viviendas: exigencias bancarias dificultan el acceso a la casa propia",
@@ -1385,20 +1399,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-25T21:10:28.026Z",
    "visto": "2026-12-25T21:10:28.026Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/25/fragata-portuguesa-playa-blanca-en-coronel-permanecera-cerrada",
-   "titulo": "Fragata portuguesa: Playa Blanca en Coronel permanecerá cerrada",
-   "resumen": "Playa Blanca, el balneario que se emplaza en plena mitad de Chile continental y que une a las comunas de Coronel y Lota, nuevamente enfrenta un cierre por fragata portuguesa. Lo anterior, tras detectarse esta semana la varazón de un centenar de ejemplares y a…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/PLAYA-BLANCA-3.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-25T20:53:19.256Z",
-   "visto": "2026-12-25T20:53:19.256Z",
    "cats": [
     "regional"
    ],
