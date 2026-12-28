@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T14:40:24.478Z",
+ "generado": "2026-12-28T14:50:28.818Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 23,
-    "leidas": 0,
+    "enlaces": 24,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 58,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/28/feriados-2027-revisa-los-festivos-que-tendra-el-proximo-ano.html",
+   "titulo": "Feriados 2027: revisa los festivos que tendrá el próximo año",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/feriado-calendario.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-28T14:50:28.818Z",
+   "visto": "2026-12-28T14:50:28.818Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/28/clima-ano-nuevo-biobio-dmc-tvu-altas-temperaturas.html",
+   "titulo": "Fin de año estable y con calor en el Biobío: proyectan hasta 27°C en la costa y 31°C en el interior",
+   "resumen": "Arnaldo Zúñiga (DMC) adelantó en TVU un fin de año estable en el Biobío, sin lluvias ni trombas, con hasta 27°C en la costa y 31°C en el interior.",
+   "imagen": "https://assets.tvu.cl/2026/12/Calor-temperatura-tiempo-clima.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-28T14:50:28.818Z",
+   "visto": "2026-12-28T14:50:28.818Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/28/el-nino-golpea-a-la-pesca-del-biobio-200-mil-toneladas-de-jurel-quedaron-sin-capturar-en-2026",
    "titulo": "El Niño golpea a la pesca del Biobío: 200 mil toneladas de jurel quedaron sin capturar en 2026",
@@ -1370,34 +1398,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-25T16:40:25.893Z",
    "visto": "2026-12-25T16:40:25.893Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/seremi-salud-cierre-playas-seis-comunas-biobio-fragata-portuguesa.html",
-   "titulo": "Cierre preventivo de playas en seis comunas del Biobío",
-   "resumen": "La Seremi de Salud del Biobío prohibió el baño en seis comunas por fragata portuguesa: Tomé, Hualpén, Arauco, Lebu, Tirúa y Coronel. Revisa qué playas están afectadas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/prohiben-bano-playa-maule-coronel-fragata-portuguesa-e1798216302633.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-25T16:40:25.893Z",
-   "visto": "2026-12-25T16:40:25.893Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/tres-trombas-marinas-pingueral-puda-tome.html",
-   "titulo": "Tres trombas marinas entre Pingueral y Pudá en Tomé",
-   "resumen": "RedGeoChile reportó tres trombas marinas consecutivas durante la madrugada del 25 de diciembre entre Pingueral y Pudá, en zona deshabitada de Tomé.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/tres-trombas-marinas-pingueral-puda-tome.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-25T15:50:25.405Z",
-   "visto": "2026-12-25T15:50:25.405Z",
    "cats": [
     "regional"
    ],
