@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T00:00:47.424Z",
+ "generado": "2026-12-28T01:10:24.716Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 164,
+    "enlaces": 162,
     "leidas": 59,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/27/lactante-de-un-mes-fallece-en-lota-fue-encontrado-sin-signos-vitales-por-sus-padres.shtml",
+   "titulo": "Lactante de un mes fallece en Lota: fue encontrado sin signos vitales por sus padres",
+   "resumen": "Un lactante de un mes murió en la comuna de Lota, región del Bío Bío. \nSegún información...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7067666-lactante-de-un-mes-fallece-en-lota_-habria-sido-encontrado-sin-signos-vitales-por-sus-padres.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-28T01:08:11.000Z",
+   "visto": "2026-12-28T01:10:24.716Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/27/notificado-como-ocupante-ilegal-armada-prohibe-el-acceso-a-piscinas-de-los-campos-deportivos-llacolen",
    "titulo": "Notificado como ocupante ilegal: Armada prohíbe el acceso a piscinas de los Campos Deportivos Llacolén",
@@ -1428,20 +1442,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-24T20:50:26.000Z",
    "visto": "2026-12-24T21:00:32.477Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/toman-muestras-y-recaban-antecedentes-las-diligencias-para-esclarecer-que-tino-de-rojo-estero-en-tome.shtml",
-   "titulo": "Toman muestras y recaban antecedentes: las diligencias para esclarecer qué tiñó de rojo estero en Tomé",
-   "resumen": "La Brigada Investigadora de Delitos Contra el Medio Ambiente de la PDI realiza diligencias para esclarecer qué...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066251-estero-rojo-tome.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-24T20:37:44.000Z",
-   "visto": "2026-12-24T20:40:24.691Z",
    "cats": [
     "regional"
    ],
