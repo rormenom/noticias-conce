@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-29T15:00:33.586Z",
+ "generado": "2026-12-29T15:10:26.312Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 507",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -34,8 +35,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 1,
+    "enlaces": 57,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 163,
-    "leidas": 60,
+    "enlaces": 161,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +75,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 9,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/29/futuro-madera-balance-2026-desempleo-aserraderos.html",
+   "titulo": "Futuro Madera cierra 2026 con balance crítico: más de 200 aserraderos cerrados y caída del 98% en nuevas plantaciones",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-bosques-1-e1798556529251.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T15:10:26.312Z",
+   "visto": "2026-12-29T15:10:26.312Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/29/santo-tomas-recomendaciones-para-realizar-actividad-fisica-en-verano",
    "titulo": "Santo Tomás: Recomendaciones para realizar actividad física en verano",
@@ -1391,20 +1406,6 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/27/cuidado-de-animales-especialistas-advierten-sobre-parasitos-y-golpes-de-calor-en-temporada-estival.html",
-   "titulo": "Cuidado de animales: especialistas advierten sobre parásitos y golpes de calor en temporada estival",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-8-perro-toma-mucha-agua-foto-cc.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-27T22:50:24.165Z",
-   "visto": "2026-12-27T22:50:24.165Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/27/fosis-biobio-emprendimientos-incendios-forestales.html",
    "titulo": "Cien emprendimientos FOSIS afectados por incendios forestales se levantan con apoyo del Gobierno Regional",
    "resumen": "",
@@ -1776,21 +1777,6 @@
    "visto": "2026-12-24T15:30:34.717Z",
    "cats": [
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/24/gobierno-reporta-que-cerca-del-70-de-los-pagos-en-la-micro-se-realizan-con-tarjeta-en-gran-concepcion.shtml",
-   "titulo": "Gobierno reporta que cerca del 70% de los pagos en la micro se realizan con tarjeta en Gran Concepción",
-   "resumen": "Las autoridades confirmaron un aumento del uso de la tarjeta para pagar el pasaje de las micros en el Gran...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7065608-validadores-transporte-publico-pago-tarjetas.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-24T15:10:00.000Z",
-   "visto": "2026-12-24T15:10:25.324Z",
-   "cats": [
-    "regional",
-    "politica"
    ],
    "local": true
   }
