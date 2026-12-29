@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-29T15:40:26.855Z",
+ "generado": "2026-12-29T15:50:28.238Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
    "ok": false,
-   "error": "HTTP 507",
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 59,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -49,7 +49,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 20,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 164,
-    "leidas": 63,
+    "enlaces": 163,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -75,7 +75,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 6,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
@@ -1748,21 +1748,6 @@
     "regional",
     "cultura",
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/24/reparten-droga-bolsas-navidenas-concepcion.html",
-   "titulo": "Repartían droga en bolsas navideñas: desarticulan banda criminal en Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pdi-.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-24T15:50:28.755Z",
-   "visto": "2026-12-24T15:50:28.755Z",
-   "cats": [
-    "regional",
-    "cultura"
    ],
    "local": true
   }
