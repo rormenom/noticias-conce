@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-29T11:40:27.300Z",
+ "generado": "2026-12-29T11:50:25.028Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "HTTP 507",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -35,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 56,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 64,
+    "enlaces": 160,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 6,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/29/pdi-indica-que-bebe-de-un-mes-fallecido-en-lota-no-tiene-lesiones-atribuibles-a-terceras-personas",
+   "titulo": "PDI descarta lesiones provocadas por terceros en bebé de un mes fallecido en Lota",
+   "resumen": "La Policía de Investigaciones informó que el bebé de un mes que murió en Lota, región del Bío Bío, no presenta lesiones que puedan atribuirse a terceras personas. No obstante, el Servicio Médico Legal deberá establecer la causa de su fallecimiento. Por ahora,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bebe.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-29T11:50:25.028Z",
+   "visto": "2026-12-29T11:50:25.028Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/29/pdi-indica-que-bebe-de-un-mes-fallecido-en-lota-no-tiene-lesiones-atribuibles-a-terceras-personas.shtml",
    "titulo": "PDI indica que bebé de un mes fallecido en Lota no tiene lesiones atribuibles a terceras personas",
@@ -1347,20 +1360,6 @@
    "visto": "2026-12-27T14:40:21.470Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/27/casa-pencopolitana-denuncia-nuevo-robo-en-concepcion-acusan-danos-y-sustraccion-de-cinco-obras",
-   "titulo": "Casa Pencopolitana reporta otro robo en Concepción: denuncian daños y la desaparición de cinco obras",
-   "resumen": "La Casa Pencopolitana de Concepción, espacio cultural que acoge distintas disciplinas artísticas, informó que fue víctima de un robo este sábado, durante el cual se llevaron al menos cinco obras de arte. En un comunicado, el centro señaló: “Este 26 de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/casa-pencopolitana-denuncia-nuevo-robo-en-concepcion_-acusan-danos-y-sustraccion-de-cinco-obras.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-27T13:50:24.518Z",
-   "visto": "2026-12-27T13:50:24.518Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
