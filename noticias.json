@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T23:00:49.547Z",
+ "generado": "2026-12-29T23:10:38.238Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 61,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,28 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 9,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/29/gobierno-declara-de-alto-riesgo-funeral-de-mujer-que-fue-acribillada-en-antejardin-de-casa-en-coronel",
+   "titulo": "Gobierno califica como de alto riesgo el funeral de mujer asesinada a tiros en Coronel",
+   "resumen": "El Gobierno confirmó que el funeral de la mujer baleada en el antejardín de su vivienda en Coronel fue calificado de alto riesgo, en la región del Bío Bío. En cuanto al adolescente que también murió baleado y cuyo cuerpo fue encontrado en Patagual, la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/funeral-alto-riesgo-mujer-acribillada-antejardin-casa-coronel.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-29T23:10:38.238Z",
+   "visto": "2026-12-29T23:10:38.238Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/29/gobierno-declara-de-alto-riesgo-funeral-de-mujer-que-fue-acribillada-en-antejardin-de-casa-en-coronel.shtml",
    "titulo": "Gobierno declara de alto riesgo funeral de mujer que fue acribillada en antejardín de casa en Coronel",
@@ -1377,20 +1392,6 @@
    "visto": "2026-12-29T03:00:31.951Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/28/panaderias-concepcion-masa-madre-bolleria-artesanal.html",
-   "titulo": "El mapa dulce de Concepción: las historias y sabores detrás del auge bollero en la ciudad",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-foto-principal-pamederia-la-demetra-foto-isidoro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T15:00:00.000Z",
-   "visto": "2026-12-29T18:10:24.210Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
