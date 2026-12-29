@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T13:30:33.880Z",
+ "generado": "2026-12-29T13:40:26.588Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 0,
+    "enlaces": 57,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 161,
-    "leidas": 63,
+    "enlaces": 163,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,55 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 7,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/29/avance-de-reforma-ambiental-abre-debate-por-inversion-y-participacion-ciudadana.html",
+   "titulo": "Avance de reforma ambiental abre debate por inversión y participación ciudadana",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-ingreso-humedal-paicavi-foto-foto-cedida-municipalidad-de-concepci%C3%B3n-e1798551140532.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T13:40:26.588Z",
+   "visto": "2026-12-29T13:40:26.588Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/valmar-declaracion-fallo-brisa-del-sol-corte-suprema.html",
+   "titulo": "Valmar evalúa ir a la Corte Suprema por fallo Brisa del Sol",
+   "resumen": "Empresas Valmar respondió al fallo del Tercer Tribunal Ambiental sobre Brisa del Sol y anunció que evalúa presentar recursos ante la Corte Suprema.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-terreno-para-construccion-de-edificios-brisas-del-sol-foto-raphael-e1798551236306.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T13:40:26.588Z",
+   "visto": "2026-12-29T13:40:26.588Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/29/letrero-publicitario-en-abandono-mantiene-en-alerta-a-vecinos-de-pedro-de-valdivia-en-concepcion",
+   "titulo": "Concepción: letrero publicitario en abandono mantiene en alerta a vecinos de Pedro de Valdivia",
+   "resumen": "Un letrero publicitario en avanzado estado de deterioro y con planchas sueltas mantiene preocupados a vecinos y comerciantes del sector Pedro de Valdivia, en Concepción. La estructura se ubica sobre el techo de un inmueble en venta o arriendo, justo frente al…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-29-at-09.48.23-e1798551121919.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-29T13:40:26.588Z",
+   "visto": "2026-12-29T13:40:26.588Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/29/megaincendio-este-miercoles-se-colocara-primera-piedra-de-la-reconstruccion-de-rios-de-chile-en-penco.shtml",
    "titulo": "Megaincendio: este miércoles se colocará primera piedra de la reconstrucción de Ríos de Chile en Penco",
@@ -321,20 +363,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/29/programa-piloto-proyectos-investigacion.html",
-   "titulo": "Programa piloto financia 33 proyectos de investigación de nuevos académicos y académicas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-VRID-Instalacion-foto-Vrid.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-29T08:40:27.083Z",
-   "visto": "2026-12-29T08:40:27.083Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/mapa-interactivo-playas-habilitadas-inhabilitadas-biobio.html",
    "titulo": "Revisa en este mapa de Google Maps las playas habilitadas e inhabilitadas en el Biobío. Se actualiza según los reportes de la Seremi de Salud.",
    "resumen": "",
@@ -346,6 +374,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/29/programa-piloto-proyectos-investigacion.html",
+   "titulo": "Programa piloto financia 33 proyectos de investigación de nuevos académicos y académicas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-VRID-Instalacion-foto-Vrid.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T08:40:27.083Z",
+   "visto": "2026-12-29T08:40:27.083Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
@@ -1344,34 +1386,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-27T15:10:25.402Z",
    "visto": "2026-12-27T15:10:25.402Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/27/nuevo-colector-en-penco-busca-poner-fin-al-riesgo-sanitario-de-80-familias-de-lord-cochrane",
-   "titulo": "Nuevo colector en Penco busca poner fin al riesgo sanitario de 80 familias de Lord Cochrane",
-   "resumen": "Ochenta familias del condominio Lord Cochrane, en Penco, verán concretada la reposición de su red de alcantarillado después de 15 años de espera. El proyecto contempla una inversión de más de 100 millones de pesos. Los recursos vendrán de la Subdere, la…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-27-a-las-11.42.36%E2%80%AFa.-m.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-27T15:00:33.433Z",
-   "visto": "2026-12-27T15:00:33.433Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/27/investigan-crimen-de-mujer-baleada-desde-un-vehiculo-en-coronel-homicidio-82-en-el-bio-bio",
-   "titulo": "Investigan crimen de mujer baleada desde un vehículo en Coronel: homicidio 82 en el Bío Bío",
-   "resumen": "Una mujer de 36 años, identificada como Isabel Carrasco Poblete, murió tras ser baleada en el antejardín de su casa, en el sector La Obra de Coronel, región del Bío Bío. Según antecedentes recabados por Bío Bío, el ataque se hizo desde un vehículo y las…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/10/investigacion-por-crimen-organizado-permite-hallar-restos-humanos-en-una-toma-de-puente-alto.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-27T15:00:33.433Z",
-   "visto": "2026-12-27T15:00:33.433Z",
    "cats": [
     "regional"
    ],
