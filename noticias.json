@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T12:30:27.811Z",
+ "generado": "2026-12-29T12:40:30.130Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 6,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/29/video-incendio-forestal-en-caleta-cocholgue-afecta-a-vegetacion-liviana-en-tome-2",
+   "titulo": "Video | incendio forestal en Caleta Cocholgue afecta a vegetación liviana en Tomé",
+   "resumen": "Un incendio forestal se registró durante la madrugada de este martes en el sector Cocholgue, en la comuna de Tomé, emergencia que obligó al despliegue de equipos terrestres para evitar su propagación. El siniestro fue reportado cerca de las 02:00 horas y,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/51569400046_4b097bd6a0_b-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-29T12:40:30.130Z",
+   "visto": "2026-12-29T12:40:30.130Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/29/wollermann-la-unica-que-decide-si-te-va-a-ir-bien-en-la-vida-es-una-misma.html",
    "titulo": "Wollermann: “La única que decide si te va a ir bien en la vida es una misma”",
@@ -1358,20 +1372,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-27T15:00:00.000Z",
    "visto": "2026-12-29T10:30:29.749Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/27/nino-de-9-anos-en-riesgo-vital-tras-sumergirse-en-laguna-chica-de-san-pedro-de-la-paz.shtml",
-   "titulo": "Niño de 9 años en riesgo vital tras sumergirse en Laguna Chica de San Pedro de la Paz",
-   "resumen": "Un niño de 9 años sufrió un accidente por inmersión este domingo en la Laguna Chica de San Pedro de...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7067431-nino-de-9-anos-en-riesgo-vital-tras-sumergirse-en-laguna-chica-de-san-pedro-de-la-paz.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-27T14:47:16.000Z",
-   "visto": "2026-12-27T14:50:24.948Z",
    "cats": [
     "regional"
    ],
