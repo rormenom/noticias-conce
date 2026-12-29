@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-29T15:10:26.312Z",
+ "generado": "2026-12-29T15:20:27.044Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
    "ok": false,
-   "error": "HTTP 507",
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -35,7 +35,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 59,
     "leidas": 2,
     "errores": 0,
     "robots": 0
@@ -61,7 +61,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 161,
+    "enlaces": 162,
     "leidas": 61,
     "errores": 0,
     "robots": 0
@@ -74,7 +74,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 36,
+    "enlaces": 35,
     "leidas": 7,
     "errores": 0,
     "robots": 0
@@ -82,6 +82,48 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/llaman-a-donar-sangre-en-concepcion-hospitales-tienen-o-para-tres-dias.html",
+   "titulo": "Llaman a donar sangre O+ en Concepción por bajo stock",
+   "resumen": "Ante el bajo stock del grupo O+ tras Navidad, el Centro de Sangre Concepción llama a donar sangre. Revisa las reservas y el déficit diario en la zona.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/donacion-altrusista-sangre-850x500.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T15:20:27.044Z",
+   "visto": "2026-12-29T15:20:27.044Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/efe-realiza-piloto-logistico-internacional-que-conectara-el-sur-de-chile-y-argentina.html",
+   "titulo": "EFE realiza piloto logístico internacional que conectará el sur de Chile y Argentina",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/EFE-realiza-piloto-log%C3%ADstico-internacional-que-conectar%C3%A1-el-sur-de-Chile-y-Argentina-e1798557128626.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T15:20:27.044Z",
+   "visto": "2026-12-29T15:20:27.044Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/29/concurso-versluys-vecino-de-san-pedro-de-la-paz-se-convirtio-en-el-flamante-ganador-de-un-auto-0-kilometro",
+   "titulo": "Concurso Versluys: Vecino de San Pedro de la Paz se convirtió en el flamante ganador de un auto 0 kilómetro",
+   "resumen": "Nelson Benavente, vecino de San Pedro de la Paz, se convirtió en el ganador de un Suzuki Swift Hybrid 0 kilómetro, modelo 2027, en el tradicional sorteo organizado por Versluys. La actividad se realizó en el local de Brisas del Sol, en Talcahuano, y contó con…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ganador-auto-versluys.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-29T15:20:27.044Z",
+   "visto": "2026-12-29T15:20:27.044Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/29/futuro-madera-balance-2026-desempleo-aserraderos.html",
    "titulo": "Futuro Madera cierra 2026 con balance crítico: más de 200 aserraderos cerrados y caída del 98% en nuevas plantaciones",
@@ -97,10 +139,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/santo-tomas-recomendaciones-para-realizar-actividad-fisica-en-verano",
-   "titulo": "Santo Tomás: Recomendaciones para realizar actividad física en verano",
-   "resumen": "Mantener una rutina de actividad física desde temprana edad y durante todas las etapas de la vida es clave para mejorar la calidad de vida, favorecer un descanso efectivo y prevenir enfermedades. Así lo destacaron Paulina Silva, jefa de carrera de Técnico en…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/deporte-santo-tomas.jpg",
+   "url": "https://www.canal9.cl/episodios/2026/12/29/dos-nuevos-trenes-se-suman-al-biotren-y-refuerzan-la-flota-en-el-gran-concepcion",
+   "titulo": "Dos nuevos trenes se suman al Biotren y refuerzan la flota en el Gran Concepción",
+   "resumen": "Dos nuevos trenes se incorporan al servicio del Biotren y entran en operación esta semana en el Gran Concepción. La ceremonia de puesta en marcha se lleva a cabo en la Estación Intermodal de Concepción, instancia en la que se espera la presencia de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-29-at-11.51.47-scaled-e1798555979579.jpeg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-29T15:00:33.586Z",
@@ -111,10 +153,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/dos-nuevos-trenes-se-suman-al-biotren-y-refuerzan-la-flota-en-el-gran-concepcion",
-   "titulo": "Dos nuevos trenes se suman al Biotren y refuerzan la flota en el Gran Concepción",
-   "resumen": "Dos nuevos trenes se incorporan al servicio del Biotren y entran en operación esta semana en el Gran Concepción. La ceremonia de puesta en marcha se lleva a cabo en la Estación Intermodal de Concepción, instancia en la que se espera la presencia de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-29-at-11.51.47-scaled-e1798555979579.jpeg",
+   "url": "https://www.canal9.cl/episodios/2026/12/29/santo-tomas-recomendaciones-para-realizar-actividad-fisica-en-verano",
+   "titulo": "Santo Tomás: Recomendaciones para realizar actividad física en verano",
+   "resumen": "Mantener una rutina de actividad física desde temprana edad y durante todas las etapas de la vida es clave para mejorar la calidad de vida, favorecer un descanso efectivo y prevenir enfermedades. Así lo destacaron Paulina Silva, jefa de carrera de Técnico en…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/deporte-santo-tomas.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-29T15:00:33.586Z",
@@ -1358,48 +1400,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-27T23:30:27.391Z",
    "visto": "2026-12-27T23:30:27.391Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/27/notificado-como-ocupante-ilegal-armada-prohibe-el-acceso-a-piscinas-de-los-campos-deportivos-llacolen.shtml",
-   "titulo": "Notificado como ocupante ilegal: Armada prohíbe el acceso a piscinas de los Campos Deportivos Llacolén",
-   "resumen": "La Autoridad Marítima dispuso la prohibición de acceso a las piscinas del Campo Deportivo Llacolén emplazadas en la Laguna Chica...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7067618-notificado-como-ocupante-ilegal-armada-prohibe-el-acceso-a-piscinas-de-los-campos-deportivos-llacolen.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-27T23:09:33.000Z",
-   "visto": "2026-12-27T23:10:29.090Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/27/menor-de-edad-permanece-grave-tras-accidente-en-llacolen.html",
-   "titulo": "Menor de edad permanece grave tras accidente en Llacolén",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/Imagen-referencial-Cr%C3%A9ditos-Campos-Deportivos-Llacol%C3%A9n.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-27T22:50:24.165Z",
-   "visto": "2026-12-27T22:50:24.165Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/27/un-siglo-abriendo-puertas-al-conocimiento-bibliotecas-udec-como-pilar-del-desarrollo-universitario.html",
-   "titulo": "Un siglo abriendo puertas al conocimiento: Bibliotecas UdeC como pilar del desarrollo universitario",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-11-foto-breve-biblioteca-udec-foto-isidoro.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-27T22:50:24.165Z",
-   "visto": "2026-12-27T22:50:24.165Z",
    "cats": [
     "regional"
    ],
