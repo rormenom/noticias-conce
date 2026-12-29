@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-29T15:50:28.238Z",
+ "generado": "2026-12-29T16:10:27.442Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -35,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 59,
-    "leidas": 1,
+    "enlaces": 58,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -62,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 163,
-    "leidas": 62,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -75,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 7,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
@@ -574,20 +573,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/29/giro-de-ee-uu-hacia-cuba.html",
-   "titulo": "Giro de EE.UU. hacia Cuba y reconfiguración del orden global",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-portaviones-foto-armada-de-Chile.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-29T08:40:27.083Z",
-   "visto": "2026-12-29T08:40:27.083Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/mapa-interactivo-playas-habilitadas-inhabilitadas-biobio.html",
    "titulo": "Revisa en este mapa de Google Maps las playas habilitadas e inhabilitadas en el Biobío. Se actualiza según los reportes de la Seremi de Salud.",
    "resumen": "",
@@ -598,6 +583,20 @@
    "visto": "2026-12-29T08:40:27.083Z",
    "cats": [
     "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/29/giro-de-ee-uu-hacia-cuba.html",
+   "titulo": "Giro de EE.UU. hacia Cuba y reconfiguración del orden global",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-portaviones-foto-armada-de-Chile.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T08:40:27.083Z",
+   "visto": "2026-12-29T08:40:27.083Z",
+   "cats": [
     "politica"
    ],
    "local": true
