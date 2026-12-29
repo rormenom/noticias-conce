@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T13:10:24.976Z",
+ "generado": "2026-12-29T13:30:33.880Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 162,
+    "enlaces": 161,
     "leidas": 63,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/29/megaincendio-este-miercoles-se-colocara-primera-piedra-de-la-reconstruccion-de-rios-de-chile-en-penco.shtml",
+   "titulo": "Megaincendio: este miércoles se colocará primera piedra de la reconstrucción de Ríos de Chile en Penco",
+   "resumen": "Este miércoles se colocará la primera piedra de la reconstrucción de Ríos de Chile en Penco, región del Bío Bío,...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7069328-demolicion-rios-de-chile-penco.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-29T13:24:00.000Z",
+   "visto": "2026-12-29T13:30:33.880Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/29/video-incendio-forestal-en-caleta-cocholgue-afecta-a-vegetacion-liviana-en-tome-2",
    "titulo": "Video | incendio forestal en Caleta Cocholgue afecta a vegetación liviana en Tomé",
@@ -1358,20 +1372,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-27T15:00:33.433Z",
    "visto": "2026-12-27T15:00:33.433Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/27/udec-lidera-proyecto-que-busca-desarrollar-electromovilidad-industrial-sin-depender-de-tierras-raras.html",
-   "titulo": "UdeC lidera proyecto que busca desarrollar electromovilidad industrial sin depender de tierras raras",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-terras-raras-foto-cc.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-27T15:00:00.000Z",
-   "visto": "2026-12-29T10:30:29.749Z",
    "cats": [
     "regional"
    ],
