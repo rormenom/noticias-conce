@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T23:10:38.238Z",
+ "generado": "2026-12-29T23:20:21.972Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
-    "leidas": 0,
+    "enlaces": 57,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 11,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
@@ -717,20 +717,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/29/veto-ley-incendios-biobio.html",
-   "titulo": "Nuevas multas y financiamiento: los cambios a la Ley de Incendios que dividen a parlamentarios del Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-incendio-forestal-foto-archivo-diario-concepci%C3%B3n.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-29T12:10:24.867Z",
-   "visto": "2026-12-29T12:10:24.867Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/29/cesantia-empleo-biobio.html",
    "titulo": "83 mil desocupados: alto desempleo en el Biobío prolonga la cesantía y frena los cambios de trabajo",
    "resumen": "",
@@ -741,6 +727,20 @@
    "visto": "2026-12-29T12:10:24.867Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/29/veto-ley-incendios-biobio.html",
+   "titulo": "Nuevas multas y financiamiento: los cambios a la Ley de Incendios que dividen a parlamentarios del Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-incendio-forestal-foto-archivo-diario-concepci%C3%B3n.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T12:10:24.867Z",
+   "visto": "2026-12-29T12:10:24.867Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
