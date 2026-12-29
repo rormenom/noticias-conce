@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T13:40:26.588Z",
+ "generado": "2026-12-29T13:50:26.515Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 163,
-    "leidas": 60,
+    "enlaces": 162,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/29/presidente-de-limache-explico-los-contratos-de-montecinos-y-pacto-con-pinares-estamos-tranquilos",
+   "titulo": "Limache aclara los contratos de Montecinos y el acuerdo con Pinares: «Estamos tranquilos»",
+   "resumen": "El presidente de Deportes Limache, César Villegas, habló sobre las acusaciones contra su club, que podrían generar un importante impacto en el fútbol chileno. Cabe recordar que Universidad de Concepción y Unión La Calera denunciaron al ‘Tomate Mecánico’ y…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/presidente-limache-responde-denuncias-anfp-tribunal-explicaciones.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-29T13:50:26.515Z",
+   "visto": "2026-12-29T13:50:26.515Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/29/avance-de-reforma-ambiental-abre-debate-por-inversion-y-participacion-ciudadana.html",
    "titulo": "Avance de reforma ambiental abre debate por inversión y participación ciudadana",
@@ -1792,21 +1806,6 @@
    "visto": "2026-12-24T14:00:30.921Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/24/droga-en-bolsas-de-regalo-pdi-desarticula-banda-que-usaba-barberia-como-fachada-en-el-centro-de-concepcion",
-   "titulo": "Droga en bolsas de regalo: PDI desarticula banda que usaba barbería como fachada en el centro de Concepción",
-   "resumen": "Detectives de la Brigada Antinarcóticos y contra el Crimen Organizado (BRIANT) incautaron más de ocho kilos de sustancias ilícitas en distintos allanamientos realizados en la Región del Biobío. La droga era entregada en bolsas de regalo. Detectives de la…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/1200x633-36-1.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-24T13:50:25.643Z",
-   "visto": "2026-12-24T13:50:25.643Z",
-   "cats": [
-    "regional",
-    "cultura"
    ],
    "local": true
   }
