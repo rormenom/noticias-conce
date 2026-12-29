@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T22:50:25.450Z",
+ "generado": "2026-12-29T23:00:49.547Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
+    "enlaces": 158,
     "leidas": 61,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/29/gobierno-declara-de-alto-riesgo-funeral-de-mujer-que-fue-acribillada-en-antejardin-de-casa-en-coronel.shtml",
+   "titulo": "Gobierno declara de alto riesgo funeral de mujer que fue acribillada en antejardín de casa en Coronel",
+   "resumen": "El Gobierno confirmó que fue declarado de alto riesgo el funeral de la mujer que fue acribillada en el antejardín...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7070103-funeral-alto-riesgo-mujer-acribillada-antejardin-casa-coronel.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-29T22:59:19.000Z",
+   "visto": "2026-12-29T23:00:49.547Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/29/fernandez-vial-volvera-a-jugar-en-2027-anfa-levanto-castigo-de-dos-anos-tras-votacion-de-clubes",
    "titulo": "Fernández Vial podrá competir nuevamente en 2027 tras el fin de su sanción",
@@ -1374,20 +1389,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-28T15:00:00.000Z",
    "visto": "2026-12-29T18:10:24.210Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/28/feriados-2027-revisa-los-festivos-que-tendra-el-proximo-ano.html",
-   "titulo": "Feriados 2027: revisa los festivos que tendrá el próximo año",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/feriado-calendario.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-28T14:50:28.818Z",
-   "visto": "2026-12-28T14:50:28.818Z",
    "cats": [
     "regional"
    ],
