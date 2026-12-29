@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T20:10:24.759Z",
+ "generado": "2026-12-29T20:30:29.517Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 56,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
+    "enlaces": 159,
     "leidas": 65,
     "errores": 0,
     "robots": 0
@@ -913,20 +913,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/laguna-chica-llacolen-club-aleman-autorizaciones-maritimas.html",
-   "titulo": "Laguna Chica: aclaran situación de Llacolén y Club Alemán",
-   "resumen": "Gobernación Marítima aclara restricción en Llacolén, Club Alemán suspende uso de la Laguna Chica y el Balneario Municipal mantiene acceso gratuito.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/laguna-chica-de-san-pedro-de-la-paz-isidoro-e1798489530356.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T20:30:31.584Z",
-   "visto": "2026-12-28T20:30:31.584Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/28/roban-computadores-y-otros-articulos-desde-seremi-de-economia-en-bio-bio",
    "titulo": "Sustraen computadores y otros artículos desde oficinas de la Seremi de Economía en el Biobío",
    "resumen": "Este lunes se descubrió un robo en la Seremi de Economía del Bío Bío. Los responsables se llevaron computadores y otros dispositivos tecnológicos de las oficinas situadas en calle Lincoyán, en Concepción. El seremi de esa cartera en Bío Bío, Christian…",
@@ -938,6 +924,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/laguna-chica-llacolen-club-aleman-autorizaciones-maritimas.html",
+   "titulo": "Laguna Chica: aclaran situación de Llacolén y Club Alemán",
+   "resumen": "Gobernación Marítima aclara restricción en Llacolén, Club Alemán suspende uso de la Laguna Chica y el Balneario Municipal mantiene acceso gratuito.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/laguna-chica-de-san-pedro-de-la-paz-isidoro-e1798489530356.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T20:30:31.584Z",
+   "visto": "2026-12-28T20:30:31.584Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
