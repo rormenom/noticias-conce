@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T14:30:33.709Z",
+ "generado": "2026-12-29T14:50:27.249Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -36,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -49,7 +49,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 162,
-    "leidas": 60,
+    "enlaces": 164,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -76,13 +76,26 @@
     "paginas": 3,
     "enlaces": 35,
     "leidas": 7,
-    "errores": 1,
-    "robots": 0,
-    "ultimoError": "HTTP 404 (https://www.canal9.cl/episodios/2026/12/28/con-mensaje-y-video-diego-valdes-se-despide-de-velez-y-colo-colo-toma-fuerza-como-su-proximo-destino)"
+    "errores": 0,
+    "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/tesoreria-biobio-llama-deudores-cae-regularizar.html",
+   "titulo": "TGR: llaman a deudores del CAE a suscribir convenios",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/06/TGR-asegura-que-realiz%C3%B3-todas-las-gestiones_2-e1781123780738.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T14:50:27.249Z",
+   "visto": "2026-12-29T14:50:27.249Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/29/tgr-llama-a-deudores-del-cae-a-suscribir-convenios-y-a-adultos-mayores-a-solicitar-exencion-de-contribuciones.html",
    "titulo": "TGR llama a deudores del CAE a suscribir convenios y a adultos mayores a solicitar exención de contribuciones",
@@ -112,12 +125,12 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/llaman-a-deudores-del-cae-a-suscribir-convenios.html",
-   "titulo": "tesoreria-biobio-llama-deudores-cae-regularizar",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/06/TGR-asegura-que-realiz%C3%B3-todas-las-gestiones_2-e1781123780738.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
+   "url": "https://www.canal9.cl/episodios/2026/12/29/tras-mas-de-15-anos-de-espera-inauguran-el-nuevo-cesfam-ohiggins-en-concepcion",
+   "titulo": "Tras más de 10 años de espera: inauguran el nuevo Cesfam O’Higgins en Concepción",
+   "resumen": "Este martes 29 de diciembre comenzó la ceremonia de inauguración del nuevo Centro de Salud Familiar (Cesfam) O’Higgins en la comuna de Concepción, emplazado en la esquina de las calles Salas con Las Heras, en el terreno del ex Liceo Balmaceda. La apertura…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-29-at-10.58.33-e1798552834312.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
    "fecha": "2026-12-29T14:20:24.799Z",
    "visto": "2026-12-29T14:20:24.799Z",
    "cats": [
@@ -126,12 +139,12 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/tras-mas-de-15-anos-de-espera-inauguran-el-nuevo-cesfam-ohiggins-en-concepcion",
-   "titulo": "Tras más de 10 años de espera: inauguran el nuevo Cesfam O’Higgins en Concepción",
-   "resumen": "Este martes 29 de diciembre comenzó la ceremonia de inauguración del nuevo Centro de Salud Familiar (Cesfam) O’Higgins en la comuna de Concepción, emplazado en la esquina de las calles Salas con Las Heras, en el terreno del ex Liceo Balmaceda. La apertura…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-29-at-10.58.33-e1798552834312.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/llaman-a-deudores-del-cae-a-suscribir-convenios.html",
+   "titulo": "tesoreria-biobio-llama-deudores-cae-regularizar",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/06/TGR-asegura-que-realiz%C3%B3-todas-las-gestiones_2-e1781123780738.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-29T14:20:24.799Z",
    "visto": "2026-12-29T14:20:24.799Z",
    "cats": [
@@ -945,10 +958,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/28/clima-ano-nuevo-biobio-dmc-tvu-altas-temperaturas.html",
-   "titulo": "Fin de año estable y con calor en el Biobío: proyectan hasta 27°C en la costa y 31°C en el interior",
-   "resumen": "Arnaldo Zúñiga (DMC) adelantó en TVU un fin de año estable en el Biobío, sin lluvias ni trombas, con hasta 27°C en la costa y 31°C en el interior.",
-   "imagen": "https://assets.tvu.cl/2026/12/Calor-temperatura-tiempo-clima.jpg",
+   "url": "https://www.tvu.cl/prensa/2026/12/28/feriados-2027-revisa-los-festivos-que-tendra-el-proximo-ano.html",
+   "titulo": "Feriados 2027: revisa los festivos que tendrá el próximo año",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/feriado-calendario.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-28T14:50:28.818Z",
@@ -959,10 +972,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/28/feriados-2027-revisa-los-festivos-que-tendra-el-proximo-ano.html",
-   "titulo": "Feriados 2027: revisa los festivos que tendrá el próximo año",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/feriado-calendario.jpg",
+   "url": "https://www.tvu.cl/prensa/2026/12/28/clima-ano-nuevo-biobio-dmc-tvu-altas-temperaturas.html",
+   "titulo": "Fin de año estable y con calor en el Biobío: proyectan hasta 27°C en la costa y 31°C en el interior",
+   "resumen": "Arnaldo Zúñiga (DMC) adelantó en TVU un fin de año estable en el Biobío, sin lluvias ni trombas, con hasta 27°C en la costa y 31°C en el interior.",
+   "imagen": "https://assets.tvu.cl/2026/12/Calor-temperatura-tiempo-clima.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-28T14:50:28.818Z",
@@ -1387,20 +1400,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-27T21:50:24.772Z",
    "visto": "2026-12-27T21:50:24.772Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/menor-de-edad-permanece-grave-tras-accidente-en-llacolen.html",
-   "titulo": "Menor de edad permanece grave tras accidente en Llacolén",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2018/02/Deporte-Llacolen-Sociales-12-02-2018-.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-27T21:20:25.952Z",
-   "visto": "2026-12-27T21:20:25.952Z",
    "cats": [
     "regional"
    ],
