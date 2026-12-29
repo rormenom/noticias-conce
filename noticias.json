@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T21:20:24.237Z",
+ "generado": "2026-12-29T22:10:23.874Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 0,
+    "enlaces": 58,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 19,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 63,
+    "enlaces": 160,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 6,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/llaman-no-comprar-pirotecnia-ilegal-ano-nuevo-gran-concepcion.html",
+   "titulo": "Pirotecnia ilegal en Gran Concepción: llamado por Año Nuevo",
+   "resumen": "Municipios del Gran Concepción llaman a no comprar pirotecnia ilegal en Año Nuevo por su impacto en niños dentro del espectro autista y mascotas.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fuegos-artificiales-ilegales-850x500.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T22:10:23.874Z",
+   "visto": "2026-12-29T22:10:23.874Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/29/alza-peajes-biobio-enero-2027-nuevas-tarifas.html",
    "titulo": "Itata, Puente Industrial, Costa Arauco, Huinanco e Interportuaria: revisa las nuevas tarifas de peajes en el Biobío",
@@ -1327,20 +1341,6 @@
    "titulo": "Feriados 2027: revisa los festivos que tendrá el próximo año",
    "resumen": "",
    "imagen": "https://assets.tvu.cl/2026/12/feriado-calendario.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-28T14:50:28.818Z",
-   "visto": "2026-12-28T14:50:28.818Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/28/clima-ano-nuevo-biobio-dmc-tvu-altas-temperaturas.html",
-   "titulo": "Fin de año estable y con calor en el Biobío: proyectan hasta 27°C en la costa y 31°C en el interior",
-   "resumen": "Arnaldo Zúñiga (DMC) adelantó en TVU un fin de año estable en el Biobío, sin lluvias ni trombas, con hasta 27°C en la costa y 31°C en el interior.",
-   "imagen": "https://assets.tvu.cl/2026/12/Calor-temperatura-tiempo-clima.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2026-12-28T14:50:28.818Z",
