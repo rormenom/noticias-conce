@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-29T18:10:24.210Z",
+ "generado": "2026-12-29T18:20:29.538Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "HTTP 507",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 59,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
+    "enlaces": 161,
     "leidas": 67,
     "errores": 0,
     "robots": 0
@@ -75,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 2,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -107,6 +106,21 @@
    "visto": "2026-12-29T18:00:35.793Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/29/santa-barbara-200-deportistas-dieron-vida-al-2-triatlon-de-angostura/",
+   "titulo": "Santa Bárbara: 200 deportistas dieron vida al 2° Triatlón de Angostura",
+   "resumen": "Los penquistas Clemente Pastene y Matilde Muñoz lideraron el podio de la segunda versión de la competencia, organizada por el municipio local junto a Colbún y CMPC en el sector Los Notros.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/Triatlón-Santa-Bárbara-Podio-Mujeres-768x432.jpeg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-29T17:50:54.000Z",
+   "visto": "2026-12-29T18:20:29.538Z",
+   "cats": [
+    "regional",
+    "deportes"
    ],
    "local": true
   },
@@ -1154,20 +1168,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/28/gala-premio-56-deportistas-la-labor-de-grosser-y-a-wollermann-como-la-mejor.html",
-   "titulo": "Gala premió 56 deportistas, la labor de Grosser y a Wollermann como la mejor",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/08/%F0%9F%A5%87%F0%9F%87%A8%F0%9F%87%B1-%C2%A1KATHERINNE-WOLLERMANN-TRICAMPEONA-DEL-MUNDO-%F0%9F%8C%8E%F0%9F%9B%B6La-monarca-paral%C3%ADmpica-demostr%C3%B3-una-vez.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T15:00:00.000Z",
-   "visto": "2026-12-29T03:00:31.951Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/28/panaderias-concepcion-masa-madre-bolleria-artesanal.html",
    "titulo": "El mapa dulce de Concepción: las historias y sabores detrás del auge bollero en la ciudad",
    "resumen": "",
@@ -1178,6 +1178,20 @@
    "visto": "2026-12-29T18:10:24.210Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/28/gala-premio-56-deportistas-la-labor-de-grosser-y-a-wollermann-como-la-mejor.html",
+   "titulo": "Gala premió 56 deportistas, la labor de Grosser y a Wollermann como la mejor",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/08/%F0%9F%A5%87%F0%9F%87%A8%F0%9F%87%B1-%C2%A1KATHERINNE-WOLLERMANN-TRICAMPEONA-DEL-MUNDO-%F0%9F%8C%8E%F0%9F%9B%B6La-monarca-paral%C3%ADmpica-demostr%C3%B3-una-vez.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T15:00:00.000Z",
+   "visto": "2026-12-29T03:00:31.951Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -1326,20 +1340,6 @@
    "titulo": "Alertan por calor sobre 30°C en Biobío: comunas con historial de incendios refuerzan prevención",
    "resumen": "Las autoridades de la región del Biobío advierten por el riesgo de propagación de incendios forestales, ante un pronóstico de temperaturas que superarían los 30°C. A ese escenario se suman las lluvias de días anteriores. Frente a ello, municipios que ya han…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2025/02/altas-temperaturas-calor-hot-img-stock.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-28T10:50:26.070Z",
-   "visto": "2026-12-28T10:50:26.070Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/28/concepcion-inaugura-este-martes-el-cesfam-ohiggins-tras-mas-de-15-anos-de-espera",
-   "titulo": "Concepción inaugura este martes el CESFAM O’Higgins tras más de 15 años de espera",
-   "resumen": "Este martes 29 de diciembre se inaugurará el nuevo CESFAM O’Higgins, en Concepción, luego de meses de construcción. El recinto, que comenzará a funcionar ese mismo día, quedó en la esquina de las calles Salas con Heras. Según informó Bío Bío, el nuevo centro…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/08/foto-contexto-nota-bbcl-2026-08-19t160022-019.png",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-28T10:50:26.070Z",
