@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T14:00:35.431Z",
+ "generado": "2026-12-29T14:20:24.799Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 1,
+    "enlaces": 56,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,42 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 9,
-    "errores": 0,
-    "robots": 0
+    "leidas": 3,
+    "errores": 5,
+    "robots": 0,
+    "ultimoError": "This operation was aborted (https://www.canal9.cl/episodios/2026/12/28/con-mensaje-y-video-diego-valdes-se-despide-de-velez-y-colo-colo-toma-fuerza-como-su-proximo-destino)"
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/llaman-a-deudores-del-cae-a-suscribir-convenios.html",
+   "titulo": "tesoreria-biobio-llama-deudores-cae-regularizar",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/06/TGR-asegura-que-realiz%C3%B3-todas-las-gestiones_2-e1781123780738.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T14:20:24.799Z",
+   "visto": "2026-12-29T14:20:24.799Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/29/tras-mas-de-15-anos-de-espera-inauguran-el-nuevo-cesfam-ohiggins-en-concepcion",
+   "titulo": "Tras más de 10 años de espera: inauguran el nuevo Cesfam O’Higgins en Concepción",
+   "resumen": "Este martes 29 de diciembre comenzó la ceremonia de inauguración del nuevo Centro de Salud Familiar (Cesfam) O’Higgins en la comuna de Concepción, emplazado en la esquina de las calles Salas con Las Heras, en el terreno del ex Liceo Balmaceda. La apertura…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-29-at-10.58.33-e1798552834312.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-29T14:20:24.799Z",
+   "visto": "2026-12-29T14:20:24.799Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/29/tribunal-ambiental-revoca-permiso-de-proyecto-inmobiliario-de-valmar-en-brisas-del-sol",
    "titulo": "Tribunal Ambiental revoca permiso de proyecto inmobiliario de Valmar en Brisas del Sol",
@@ -124,20 +153,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/valmar-declaracion-fallo-brisa-del-sol-corte-suprema.html",
-   "titulo": "Valmar evalúa ir a la Corte Suprema por fallo Brisa del Sol",
-   "resumen": "Empresas Valmar respondió al fallo del Tercer Tribunal Ambiental sobre Brisa del Sol y anunció que evalúa presentar recursos ante la Corte Suprema.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-terreno-para-construccion-de-edificios-brisas-del-sol-foto-raphael-e1798551236306.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-29T13:40:26.588Z",
-   "visto": "2026-12-29T13:40:26.588Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/29/avance-de-reforma-ambiental-abre-debate-por-inversion-y-participacion-ciudadana.html",
    "titulo": "Avance de reforma ambiental abre debate por inversión y participación ciudadana",
    "resumen": "",
@@ -148,6 +163,20 @@
    "visto": "2026-12-29T13:40:26.588Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/valmar-declaracion-fallo-brisa-del-sol-corte-suprema.html",
+   "titulo": "Valmar evalúa ir a la Corte Suprema por fallo Brisa del Sol",
+   "resumen": "Empresas Valmar respondió al fallo del Tercer Tribunal Ambiental sobre Brisa del Sol y anunció que evalúa presentar recursos ante la Corte Suprema.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-terreno-para-construccion-de-edificios-brisas-del-sol-foto-raphael-e1798551236306.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T13:40:26.588Z",
+   "visto": "2026-12-29T13:40:26.588Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -377,20 +406,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/29/koyang-la-geometria-de-la-palabra.html",
-   "titulo": "“Koyang: La [Geo]metría de la Palabra”, una reflexión artística sobre memoria y resistencia mapuche",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-Koyang-La-Geometr%C3%ADa-de-la-Palabra-foto-instagram-udeconcepcion.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-29T08:40:27.083Z",
-   "visto": "2026-12-29T08:40:27.083Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/29/giro-de-ee-uu-hacia-cuba.html",
    "titulo": "Giro de EE.UU. hacia Cuba y reconfiguración del orden global",
    "resumen": "",
@@ -416,6 +431,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/29/koyang-la-geometria-de-la-palabra.html",
+   "titulo": "“Koyang: La [Geo]metría de la Palabra”, una reflexión artística sobre memoria y resistencia mapuche",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-Koyang-La-Geometr%C3%ADa-de-la-Palabra-foto-instagram-udeconcepcion.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T08:40:27.083Z",
+   "visto": "2026-12-29T08:40:27.083Z",
+   "cats": [
+    "cultura"
    ],
    "local": true
   },
@@ -1388,20 +1417,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/viviendas-reconstruccion-lirquen-villa-miramar-incendios.html",
-   "titulo": "Villa Miramar alcanza un 95% de avance en su reconstrucción con la entrega de 32 nuevas viviendas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/FOTO_08.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-27T16:00:43.615Z",
-   "visto": "2026-12-27T16:00:43.615Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
