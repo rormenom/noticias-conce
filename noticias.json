@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T18:50:28.802Z",
+ "generado": "2026-12-29T19:00:43.688Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 18,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,42 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 7,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/29/segundo-dia-demolicion-playa-ramuntcho-container-hualpen.html",
+   "titulo": "Playa Ramuntcho: municipio aclara por qué no retirará el container y arrendatario responde en vivo",
+   "resumen": "Revisa el despacho de TVU con la postura de la Municipalidad de Hualpén y la versión del arrendatario del container instalado en la playa.",
+   "imagen": "https://assets.tvu.cl/2026/12/pag-5-ramuncho-fiscalizacion-foto-municipalidad-de-hualpen-e1798569951494.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-29T19:00:43.688Z",
+   "visto": "2026-12-29T19:00:43.688Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/29/viaducto-chacabuco-concepcion-eliminara-parquimetros-para-mejorar-el-flujo-vehicular",
+   "titulo": "Viaducto Chacabuco: Concepción eliminará parquímetros para mejorar el flujo vehicular",
+   "resumen": "A una semana de la habilitación del viaducto Chacabuco, la Municipalidad de Concepción anunció modificaciones en los estacionamientos de superficie para facilitar el desplazamiento de los automovilistas que se trasladan desde San Pedro de la Paz hacia el…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/BBCL-RBB-Concepcion_202612211243_f192a1-e1797886423134-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-29T19:00:43.688Z",
+   "visto": "2026-12-29T19:00:43.688Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/29/conductor-ebrio-volco-y-choco-rejas-de-dos-viviendas-en-san-pedro-de-la-paz",
    "titulo": "Un automovilista en estado de ebriedad volcó y dañó las rejas de dos casas en San Pedro de la Paz",
@@ -914,10 +943,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/28/manifestacion-en-concepcion-en-apoyo-a-cuba-tras-ataque-militar-de-estados-unidos",
-   "titulo": "Manifestación en Concepción en apoyo a Cuba tras ataque militar de Estados Unidos",
-   "resumen": "Este lunes 28 de diciembre, diversas organizaciones sociales, políticas y culturales se congregaron en la Plaza de Tribunales de Concepción para manifestar su apoyo al pueblo cubano y rechazar el ataque militar de Estados Unidos contra La Habana. La…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-28-at-4.13.47-PM-scaled.jpeg",
+   "url": "https://www.canal9.cl/episodios/2026/12/28/caso-molino-grollmus-condenados-deponen-huelga-de-hambre-tras-fallo-de-la-corte-suprema",
+   "titulo": "Caso Molino Grollmus: condenados deponen huelga de hambre tras fallo de la Corte Suprema",
+   "resumen": "Este lunes 28 de diciembre, comuneros condenados por el ataque al Molino Grollmus, ocurrido en 2022 en la comuna de Contulmo, anunciaron el término de la huelga de hambre líquida que mantenían desde el pasado 23 de noviembre. La decisión fue comunicada…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/images-2-1-e1798487436620.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-28T20:00:44.873Z",
@@ -928,10 +957,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/28/caso-molino-grollmus-condenados-deponen-huelga-de-hambre-tras-fallo-de-la-corte-suprema",
-   "titulo": "Caso Molino Grollmus: condenados deponen huelga de hambre tras fallo de la Corte Suprema",
-   "resumen": "Este lunes 28 de diciembre, comuneros condenados por el ataque al Molino Grollmus, ocurrido en 2022 en la comuna de Contulmo, anunciaron el término de la huelga de hambre líquida que mantenían desde el pasado 23 de noviembre. La decisión fue comunicada…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/images-2-1-e1798487436620.jpg",
+   "url": "https://www.canal9.cl/episodios/2026/12/28/manifestacion-en-concepcion-en-apoyo-a-cuba-tras-ataque-militar-de-estados-unidos",
+   "titulo": "Manifestación en Concepción en apoyo a Cuba tras ataque militar de Estados Unidos",
+   "resumen": "Este lunes 28 de diciembre, diversas organizaciones sociales, políticas y culturales se congregaron en la Plaza de Tribunales de Concepción para manifestar su apoyo al pueblo cubano y rechazar el ataque militar de Estados Unidos contra La Habana. La…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-28-at-4.13.47-PM-scaled.jpeg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-28T20:00:44.873Z",
@@ -1316,34 +1345,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-28T13:50:26.337Z",
    "visto": "2026-12-28T13:50:26.337Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/28/nino-de-9-anos-permanece-grave-tras-accidente-en-llacolen-recinto-fue-clausurado/",
-   "titulo": "Niño de 9 años permanece grave tras accidente en Llacolén: recinto fue clausurado",
-   "resumen": "El menor permanece en estado grave en el Hospital Regional de Concepción luego de una emergencia registrada en la laguna del recinto. A través de un comunicado, el club aseguró haber activado los protocolos de RCP y uso de DEA, además de mantener comunicación…",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/Imagen-referencial-Créditos-Campos-Deportivos-Llacolén-850x400-1-768x361.jpg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-28T13:40:52.000Z",
-   "visto": "2026-12-28T13:50:26.337Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/chofer-bus-ebrio-terminal-collao.html",
-   "titulo": "Chofer de bus detenido con 1,01 g/L en Terminal Collao",
-   "resumen": "Carabineros detuvo en Terminal Collao a un chofer de bus Talcahuano–Santiago con 1,01 g/L de alcohol: equivale a 3,37 veces el límite máximo de 0,3 g/L.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/chofer-bus-ebrio-terminal-collao.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T13:40:42.070Z",
-   "visto": "2026-12-28T13:40:42.070Z",
    "cats": [
     "regional"
    ],
