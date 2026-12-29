@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T18:20:29.538Z",
+ "generado": "2026-12-29T18:40:24.324Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -47,7 +47,7 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 20,
+    "enlaces": 18,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 161,
-    "leidas": 67,
+    "enlaces": 159,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/29/conductor-ebrio-volco-y-choco-rejas-de-dos-viviendas-en-san-pedro-de-la-paz.shtml",
+   "titulo": "Conductor ebrio volcó y chocó rejas de dos viviendas en San Pedro de la Paz",
+   "resumen": "Un conductor que manejaba en estado de ebriedad protagonizó un accidente de tránsito durante la madrugada de este martes en...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7069879-foto-contexto-nota-bbcl-2026-12-29t153610-782.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-29T18:38:25.000Z",
+   "visto": "2026-12-29T18:40:24.324Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/29/tribunal-ambiental-revoca-luz-verde-a-proyecto-inmobiliario-en-brisas-del-sol-por-us-700-millones.shtml",
    "titulo": "Tribunal revoca luz verde a proyecto inmobiliario en Brisas del Sol por US$ 700 millones en Talcahuano",
@@ -1330,20 +1344,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-28T11:24:09.000Z",
    "visto": "2026-12-28T11:30:30.797Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/28/alertan-por-calor-sobre-30c-en-biobio-comunas-con-historial-de-incendios-refuerzan-prevencion",
-   "titulo": "Alertan por calor sobre 30°C en Biobío: comunas con historial de incendios refuerzan prevención",
-   "resumen": "Las autoridades de la región del Biobío advierten por el riesgo de propagación de incendios forestales, ante un pronóstico de temperaturas que superarían los 30°C. A ese escenario se suman las lluvias de días anteriores. Frente a ello, municipios que ya han…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2025/02/altas-temperaturas-calor-hot-img-stock.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-28T10:50:26.070Z",
-   "visto": "2026-12-28T10:50:26.070Z",
    "cats": [
     "regional"
    ],
