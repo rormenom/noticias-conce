@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-29T18:00:35.793Z",
+ "generado": "2026-12-29T18:10:24.210Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
    "ok": false,
-   "error": "fetch failed",
+   "error": "HTTP 507",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 59,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +75,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 3,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/29/tribunal-ambiental-revoca-luz-verde-a-proyecto-inmobiliario-en-brisas-del-sol-por-us-700-millones.shtml",
+   "titulo": "Tribunal revoca luz verde a proyecto inmobiliario en Brisas del Sol por US$ 700 millones en Talcahuano",
+   "resumen": "Un duro revés sufrió el proyecto inmobiliario de la empresa Valmar en el sector Brisas del Sol en Talcahuano, ...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7069831-valmar-brisas-del-mar.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-29T18:09:39.000Z",
+   "visto": "2026-12-29T18:10:24.210Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/29/inauguran-nuevo-cesfam-ohiggins-de-concepcion-tras-15-anos-de-espera-atendera-a-40-mil-usuarios.shtml",
    "titulo": "Inauguran nuevo Cesfam O’Higgins de Concepción tras 15 años de espera: atenderá a 40 mil usuarios",
@@ -1154,6 +1168,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/28/panaderias-concepcion-masa-madre-bolleria-artesanal.html",
+   "titulo": "El mapa dulce de Concepción: las historias y sabores detrás del auge bollero en la ciudad",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-foto-principal-pamederia-la-demetra-foto-isidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T15:00:00.000Z",
+   "visto": "2026-12-29T18:10:24.210Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.tvu.cl/prensa/2026/12/28/feriados-2027-revisa-los-festivos-que-tendra-el-proximo-ano.html",
    "titulo": "Feriados 2027: revisa los festivos que tendrá el próximo año",
    "resumen": "",
@@ -1316,34 +1344,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-28T10:50:26.070Z",
    "visto": "2026-12-28T10:50:26.070Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/28/asaltaron-una-farmacia-en-lota-con-un-cuchillo-y-terminaron-presos-uno-habia-salido-hace-semanas",
-   "titulo": "Asaltaron una farmacia en Lota con un cuchillo y terminaron presos; uno había salido hace semanas",
-   "resumen": "Dos hombres quedaron en prisión preventiva, la medida cautelar más severa, tras asaltar con un cuchillo una farmacia en el centro de Lota. Fueron formalizados por robo con intimidación. El hecho ocurrió en la Farmacia San Pablo, en calle Pedro Aguirre Cerda.…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/imputado-prision-preventiva-incendio-casa-pareja-durmiendo-fresia.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-28T10:40:27.394Z",
-   "visto": "2026-12-28T10:40:27.394Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/28/iglesia-de-lota-arriesga-multa-de-unos-8-millones-por-ruidos-y-espera-el-fallo-de-la-autoridad",
-   "titulo": "Iglesia de Lota arriesga multa de unos $8 millones por ruidos y espera el fallo de la autoridad",
-   "resumen": "La Superintendencia del Medio Ambiente (SMA) entregaría en los próximos días su resolución sobre el proceso sancionatorio contra la iglesia evangélica Amor Sin Fronteras, del sector Barrio Arturo de Lota, denunciada por ruidos molestos. El castigo económico…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/06/exmiembros-iglesia-evangelica-denuncian-malversacion-millones.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-28T10:30:26.572Z",
-   "visto": "2026-12-28T10:30:26.572Z",
    "cats": [
     "regional"
    ],
