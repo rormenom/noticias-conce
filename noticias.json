@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T23:40:39.860Z",
+ "generado": "2026-12-29T03:00:31.951Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -47,7 +47,7 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 22,
+    "enlaces": 21,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 162,
-    "leidas": 64,
+    "enlaces": 160,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/28/gobierno-confirma-fin-de-la-huelga-de-comuneros-mapuche-en-carcel-de-bio-bio-por-caso-grollmus.shtml",
+   "titulo": "Tras 1 mes: Gobierno confirma fin de huelga de comuneros mapuche en penal de Bío Bío por caso Grollmus",
+   "resumen": "A través de una declaración los comuneros condenados como responsables del ataque armado a la familia y al Molino Grollmus...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7069061-archiv-a-1-por-gobierno-confirma-fin-de-la-huelga-de-comuneros-mapuche-en-carcel-de-bio-bio-por-caso-grollmus.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-29T02:53:49.000Z",
+   "visto": "2026-12-29T03:00:31.951Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/28/operacion-piloto-de-carga-bimodal-busca-reactivar-conexion-de-puertos-del-bio-bio-con-neuquen",
    "titulo": "Prueba de transporte bimodal apunta a recuperar conexión entre puertos del Bío Bío y Neuquén",
@@ -502,6 +517,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/28/gala-premio-56-deportistas-la-labor-de-grosser-y-a-wollermann-como-la-mejor.html",
+   "titulo": "Gala premió 56 deportistas, la labor de Grosser y a Wollermann como la mejor",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/08/%F0%9F%A5%87%F0%9F%87%A8%F0%9F%87%B1-%C2%A1KATHERINNE-WOLLERMANN-TRICAMPEONA-DEL-MUNDO-%F0%9F%8C%8E%F0%9F%9B%B6La-monarca-paral%C3%ADmpica-demostr%C3%B3-una-vez.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T15:00:00.000Z",
+   "visto": "2026-12-29T03:00:31.951Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
@@ -1360,20 +1389,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/26/autoridad-sanitaria-decreta-cierre-preventivo-de-playas-en-ocho-comunas-del-biobio-por-presencia-de-fragata-portuguesa.html",
-   "titulo": "Autoridad Sanitaria decreta cierre preventivo de playas en ocho comunas del Biobío por presencia de Fragata Portuguesa",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/marina.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-26T20:50:22.813Z",
-   "visto": "2026-12-26T20:50:22.813Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
