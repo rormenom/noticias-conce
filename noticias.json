@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-29T15:20:27.044Z",
+ "generado": "2026-12-29T15:30:30.895Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 59,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 162,
-    "leidas": 61,
+    "enlaces": 163,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -83,10 +82,10 @@
  ],
  "items": [
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/llaman-a-donar-sangre-en-concepcion-hospitales-tienen-o-para-tres-dias.html",
-   "titulo": "Llaman a donar sangre O+ en Concepción por bajo stock",
-   "resumen": "Ante el bajo stock del grupo O+ tras Navidad, el Centro de Sangre Concepción llama a donar sangre. Revisa las reservas y el déficit diario en la zona.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/donacion-altrusista-sangre-850x500.jpg",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/efe-realiza-piloto-logistico-internacional-que-conectara-el-sur-de-chile-y-argentina.html",
+   "titulo": "EFE realiza piloto logístico internacional que conectará el sur de Chile y Argentina",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/EFE-realiza-piloto-log%C3%ADstico-internacional-que-conectar%C3%A1-el-sur-de-Chile-y-Argentina-e1798557128626.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-29T15:20:27.044Z",
@@ -97,10 +96,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/efe-realiza-piloto-logistico-internacional-que-conectara-el-sur-de-chile-y-argentina.html",
-   "titulo": "EFE realiza piloto logístico internacional que conectará el sur de Chile y Argentina",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/EFE-realiza-piloto-log%C3%ADstico-internacional-que-conectar%C3%A1-el-sur-de-Chile-y-Argentina-e1798557128626.jpg",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/llaman-a-donar-sangre-en-concepcion-hospitales-tienen-o-para-tres-dias.html",
+   "titulo": "Llaman a donar sangre O+ en Concepción por bajo stock",
+   "resumen": "Ante el bajo stock del grupo O+ tras Navidad, el Centro de Sangre Concepción llama a donar sangre. Revisa las reservas y el déficit diario en la zona.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/donacion-altrusista-sangre-850x500.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-29T15:20:27.044Z",
@@ -133,6 +132,20 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-29T15:10:26.312Z",
    "visto": "2026-12-29T15:10:26.312Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/29/fragata-portuguesa-alzan-prohibicion-en-8-playas-del-biobio-pero-19-siguen-cerradas/",
+   "titulo": "Fragata Portuguesa: alzan prohibición en 8 playas del Biobío, pero 19 siguen cerradas",
+   "resumen": "La Seremi de Salud levantó la restricción en sectores de Penco, Coronel y Tomé tras 24 horas sin presencia del hidrozoo. Sin embargo, el baño continúa prohibido en otros 19 puntos de la región.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/levantan-prohibicion-fragata-portuguesa-ocho-playas-biobio-850x500-2-768x452.png",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-29T15:08:30.000Z",
+   "visto": "2026-12-29T15:30:30.895Z",
    "cats": [
     "regional"
    ],
@@ -1392,20 +1405,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/27/notificado-como-ocupante-ilegal-armada-prohibe-el-acceso-a-piscinas-de-los-campos-deportivos-llacolen",
-   "titulo": "Notificado como ocupante ilegal: Armada prohíbe el acceso a piscinas de los Campos Deportivos Llacolén",
-   "resumen": "La Autoridad Marítima ordenó cerrar el acceso a las piscinas de Campos Deportivos Llacolén, ubicadas en la Laguna Chica de San Pedro de la Paz. La medida se tomó luego de que un niño de nueve años sufriera un accidente que lo mantiene en riesgo vital. Según…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/notificado-como-ocupante-ilegal-armada-prohibe-el-acceso-a-piscinas-de-los-campos-deportivos-llacolen.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-27T23:30:27.391Z",
-   "visto": "2026-12-27T23:30:27.391Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/27/fosis-biobio-emprendimientos-incendios-forestales.html",
    "titulo": "Cien emprendimientos FOSIS afectados por incendios forestales se levantan con apoyo del Gobierno Regional",
    "resumen": "",
@@ -1762,20 +1761,6 @@
    "visto": "2026-12-24T15:50:28.755Z",
    "cats": [
     "regional",
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/24/ganadores-biobio-historias-de-nuestra-tierra-2026-fucoa.html",
-   "titulo": "Biobío suma dos podios en Historias de Nuestra Tierra 2026",
-   "resumen": "Katherine Rivera (Poesía) y Pedro Rubilar (Cuento Menor) obtuvieron el 1° y 2° lugar nacional en el concurso Historias de Nuestra Tierra 2026 de FUCOA.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ganadores-biobio-historias-de-nuestra-tierra-2026-fucoa-1-e1798125502336.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-24T15:30:34.717Z",
-   "visto": "2026-12-24T15:30:34.717Z",
-   "cats": [
     "cultura"
    ],
    "local": true
