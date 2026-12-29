@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-29T15:30:30.895Z",
+ "generado": "2026-12-29T15:40:26.855Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 507",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -35,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 59,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -47,8 +48,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 21,
-    "leidas": 0,
+    "enlaces": 20,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 163,
-    "leidas": 62,
+    "enlaces": 164,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +75,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 7,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/29/cuidados-mascotas-ruidos-alimentos-fiestas-tvu.html",
+   "titulo": "Ruidos y cena en fiestas de fin de año: veterinaria explica cómo cuidar a las mascotas y qué alimentos evitar",
+   "resumen": "En conversación con el matinal Siempre Juntos de TVU, la veterinaria clínica de Fedeltà Mascotte, María Paz Cataldo, entregó recomendaciones para reducir el estrés auditivo en perros y gatos durante las celebraciones y advirtió sobre el riesgo de entregarles…",
+   "imagen": "https://assets.tvu.cl/2026/12/cuidados-mascotas-ruidos-alimentos-fiestas-tvu.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-29T15:40:26.855Z",
+   "visto": "2026-12-29T15:40:26.855Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/efe-realiza-piloto-logistico-internacional-que-conectara-el-sur-de-chile-y-argentina.html",
    "titulo": "EFE realiza piloto logístico internacional que conectará el sur de Chile y Argentina",
@@ -1385,20 +1400,6 @@
    "fuenteId": "conquistador",
    "fecha": "2026-12-28T07:08:49.000Z",
    "visto": "2026-12-28T13:20:25.621Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/27/lactante-de-un-mes-fallece-en-lota-fue-encontrado-sin-signos-vitales-por-sus-padres.shtml",
-   "titulo": "Lactante de un mes fallece en Lota: fue encontrado sin signos vitales por sus padres",
-   "resumen": "Un lactante de un mes murió en la comuna de Lota, región del Bío Bío. \nSegún información...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7067666-lactante-de-un-mes-fallece-en-lota_-habria-sido-encontrado-sin-signos-vitales-por-sus-padres.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-28T01:08:11.000Z",
-   "visto": "2026-12-28T01:10:24.716Z",
    "cats": [
     "regional"
    ],
