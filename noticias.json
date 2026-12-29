@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-29T08:30:33.284Z",
+ "generado": "2026-12-29T08:40:27.083Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -35,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
-    "leidas": 0,
+    "enlaces": 57,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -62,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 64,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +81,63 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/29/giro-de-ee-uu-hacia-cuba.html",
+   "titulo": "Giro de EE.UU. hacia Cuba y reconfiguración del orden global",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-portaviones-foto-armada-de-Chile.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T08:40:27.083Z",
+   "visto": "2026-12-29T08:40:27.083Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/29/koyang-la-geometria-de-la-palabra.html",
+   "titulo": "“Koyang: La [Geo]metría de la Palabra”, una reflexión artística sobre memoria y resistencia mapuche",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-Koyang-La-Geometr%C3%ADa-de-la-Palabra-foto-instagram-udeconcepcion.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T08:40:27.083Z",
+   "visto": "2026-12-29T08:40:27.083Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/29/programa-piloto-proyectos-investigacion.html",
+   "titulo": "Programa piloto financia 33 proyectos de investigación de nuevos académicos y académicas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-VRID-Instalacion-foto-Vrid.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T08:40:27.083Z",
+   "visto": "2026-12-29T08:40:27.083Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/mapa-interactivo-playas-habilitadas-inhabilitadas-biobio.html",
+   "titulo": "Revisa en este mapa de Google Maps las playas habilitadas e inhabilitadas en el Biobío. Se actualiza según los reportes de la Seremi de Salud.",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/mapa-interactivo-playas-habilitadas-inhabilitadas-biobio.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T08:40:27.083Z",
+   "visto": "2026-12-29T08:40:27.083Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/28/gobierno-confirma-fin-de-la-huelga-de-comuneros-mapuche-en-carcel-de-bio-bio-por-caso-grollmus.shtml",
    "titulo": "Tras 1 mes: Gobierno confirma fin de huelga de comuneros mapuche en penal de Bío Bío por caso Grollmus",
@@ -395,10 +451,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/juegos-agua-parque-ecuador-quinto-dia-cerrado.html",
-   "titulo": "Juegos de agua del Parque Ecuador llegan a quinto día consecutivo cerrados por trabajos de mantención",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-15-at-17.17.42-e1797368129503.jpeg",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/aviso-altas-temperaturas-biobio-31-diciembre-1-enero-2027.html",
+   "titulo": "Altas temperaturas en Biobío: hasta 36°C el 1 de enero",
+   "resumen": "DMC actualizó su aviso por altas temperaturas en el Biobío: hasta 31°C el jueves 31 y 36°C el viernes 1 de enero. Revisa las recomendaciones de Senapred.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-ola-de-calor-foto-cc-e1798475300637.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-28T16:40:28.351Z",
@@ -409,10 +465,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/aviso-altas-temperaturas-biobio-31-diciembre-1-enero-2027.html",
-   "titulo": "Altas temperaturas en Biobío: hasta 36°C el 1 de enero",
-   "resumen": "DMC actualizó su aviso por altas temperaturas en el Biobío: hasta 31°C el jueves 31 y 36°C el viernes 1 de enero. Revisa las recomendaciones de Senapred.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-ola-de-calor-foto-cc-e1798475300637.jpg",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/juegos-agua-parque-ecuador-quinto-dia-cerrado.html",
+   "titulo": "Juegos de agua del Parque Ecuador llegan a quinto día consecutivo cerrados por trabajos de mantención",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-15-at-17.17.42-e1797368129503.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-28T16:40:28.351Z",
@@ -732,6 +788,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/28/malos-olores-industriales-diputados-del-biobio-respaldan-proyecto-que-busca-endurecer-su-regulacion.html",
+   "titulo": "Malos olores industriales: diputados del Biobío respaldan proyecto que busca endurecer su regulación",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-vista-aerea-de-enap-foto-archivo-diario-concepci%C3%B3n.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T08:40:25.115Z",
+   "visto": "2026-12-28T08:40:25.115Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/28/panaderias-concepcion-masa-madre-bolleria-artesanal.html",
    "titulo": "El mapa dulce de Concepción: las historias y sabores detrás del auge bollero en la ciudad",
    "resumen": "",
@@ -760,48 +830,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/28/malos-olores-industriales-diputados-del-biobio-respaldan-proyecto-que-busca-endurecer-su-regulacion.html",
-   "titulo": "Malos olores industriales: diputados del Biobío respaldan proyecto que busca endurecer su regulación",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-vista-aerea-de-enap-foto-archivo-diario-concepci%C3%B3n.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T08:40:25.115Z",
-   "visto": "2026-12-28T08:40:25.115Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/mas-de-643-mil-toneladas-anualesbiobio-genera-el-8-de-los-residuos-solidos-domiciliarios-del-pais.html",
-   "titulo": "Más de 643 mil toneladas anuales:Biobío genera el 8% de los residuos sólidos domiciliarios del país",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-cobros-de-derecho-a-basura-foto-isidoro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T08:40:25.115Z",
-   "visto": "2026-12-28T08:40:25.115Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/28/centros-de-investigacion-udec-avanzan-hacia-una-red-de-colaboracion-interdisciplinaria.html",
-   "titulo": "Centros de investigación UdeC avanzan hacia una red de colaboración interdisciplinaria",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/vrid-UdeC.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T08:40:25.115Z",
-   "visto": "2026-12-28T08:40:25.115Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/28/cedeus-y-asociacion-chilena-de-municipalidades-compartieron-propuestas-sobre-resiliencia-y-densificacion-urbana.html",
    "titulo": "CEDEUS y Asociación Chilena de Municipalidades compartieron propuestas sobre resiliencia y densificación urbana",
    "resumen": "",
@@ -826,6 +854,34 @@
    "visto": "2026-12-28T08:40:25.115Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/28/centros-de-investigacion-udec-avanzan-hacia-una-red-de-colaboracion-interdisciplinaria.html",
+   "titulo": "Centros de investigación UdeC avanzan hacia una red de colaboración interdisciplinaria",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/vrid-UdeC.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T08:40:25.115Z",
+   "visto": "2026-12-28T08:40:25.115Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/mas-de-643-mil-toneladas-anualesbiobio-genera-el-8-de-los-residuos-solidos-domiciliarios-del-pais.html",
+   "titulo": "Más de 643 mil toneladas anuales:Biobío genera el 8% de los residuos sólidos domiciliarios del país",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-cobros-de-derecho-a-basura-foto-isidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T08:40:25.115Z",
+   "visto": "2026-12-28T08:40:25.115Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1709,92 +1765,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/24/festival-rec-licitacion-evaluacion-produccion.html",
-   "titulo": "Festival REC: baja evaluación en licitación instala debate por la producción del evento",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/aerea-rec.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-24T08:38:40.227Z",
-   "visto": "2026-12-24T08:38:40.227Z",
-   "cats": [
-    "politica",
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/24/antidistorsiones-dumping-vidrios-lirquen-penco.html",
-   "titulo": "El fantasma de Huachipato vuelve al Biobío: investigan eventual dumping que afecta a Vidrios Lirquén",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-Vidrios-Lirquen-foto-carolina.JPG.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-24T08:38:40.227Z",
-   "visto": "2026-12-24T08:38:40.227Z",
-   "cats": [
-    "regional",
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/24/teatro-la-obra-celebrara-25-anos-amplia-programacion-tras-adjudicarse-fondo-nacional.html",
-   "titulo": "Teatro La Obra celebrará 25 años con amplia programación tras adjudicarse fondo nacional",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-cultura-cedida-Teatro-La-Obra-e1798072718608.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-24T08:38:40.227Z",
-   "visto": "2026-12-24T08:38:40.227Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/24/natalia-montenegro-llegara-por-partida-doble-a-concepcion-en-el-marco-de-su-gira-ciudad-nocturna-2027.html",
-   "titulo": "Natalia Montenegro llegará por partida doble a Concepción en el marco de su gira “Ciudad Nocturna 2027”",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/foto-secundaria-cedida-Natalia-Montenegro-e1798071404141.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-24T08:38:40.227Z",
-   "visto": "2026-12-24T08:38:40.227Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/24/proyecto-tejiendo-historias-cerro-ejecucion-con-muestra-en-biblioteca-publica-sampedrina.html",
-   "titulo": "Proyecto “Tejiendo Historias” cerró ejecución con muestra en biblioteca pública sampedrina",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal-cedida.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-24T08:38:40.227Z",
-   "visto": "2026-12-24T08:38:40.227Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/24/explora-biobio-cerro-su-ciclo-2025-2026-con-el-impacto-a-mas-de-4-mil-escolares-en-las-33-comunas.html",
-   "titulo": "Explora Biobío cerró su ciclo 2025-2026 con el impacto a más de 4 mil escolares en las 33 comunas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-10-explora-biobio-cerro-su-ciclo-2025-2026-foto-cedida-Explora-Biobi%CC%81o.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-24T08:38:40.227Z",
-   "visto": "2026-12-24T08:38:40.227Z",
-   "cats": [
-    "tecnologia"
    ],
    "local": true
   }
