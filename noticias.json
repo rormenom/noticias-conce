@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T17:40:23.917Z",
+ "generado": "2026-12-29T17:50:26.620Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 59,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 161,
-    "leidas": 67,
+    "leidas": 66,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/nuevo-cesfam-ohiggins-inauguracion.html",
+   "titulo": "Nuevo Cesfam O’Higgins abrió sus puertas para la atención a usuarios de Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/CESFAM-OHIGGINS.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T17:50:26.620Z",
+   "visto": "2026-12-29T17:50:26.620Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/29/talcahuano-anulan-aprobacion-ambiental-de-megaproyecto-en-brisas-del-sol/",
+   "titulo": "Talcahuano: anulan aprobación ambiental de megaproyecto en Brisas del Sol",
+   "resumen": "El Tercer Tribunal Ambiental de Valdivia acogió la reclamación de 207 familias contra la iniciativa de Inmobiliaria Valmar —que contemplaba 15 edificios y 1.684 viviendas—, restableciendo el rechazo dictado en 2024.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/pag-8-vista-de-brisas-del-sol-foto-isidoro-850x500-1-768x452.jpg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-29T17:45:31.000Z",
+   "visto": "2026-12-29T17:50:26.620Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/deportes/futbol/colo-colo/2026/12/29/matias-fernandez-a-dos-decadas-de-ser-escogido-el-rey-de-america-no-le-tome-el-valor-que-tenia.shtml",
    "titulo": "Matías Fernández, a dos décadas de ser escogido el Rey de América: \"No le tomé el valor que tenía\"",
@@ -1387,34 +1415,6 @@
    "visto": "2026-12-28T08:40:25.115Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/mas-de-643-mil-toneladas-anualesbiobio-genera-el-8-de-los-residuos-solidos-domiciliarios-del-pais.html",
-   "titulo": "Más de 643 mil toneladas anuales:Biobío genera el 8% de los residuos sólidos domiciliarios del país",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-cobros-de-derecho-a-basura-foto-isidoro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T08:40:25.115Z",
-   "visto": "2026-12-28T08:40:25.115Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/28/lactante-de-un-mes-fallece-en-lota-fue-encontrado-sin-signos-vitales-por-sus-padres",
-   "titulo": "Lactante de un mes fallece en Lota: fue encontrado sin signos vitales por sus padres",
-   "resumen": "Un bebé de un mes falleció en la comuna de Lota. De acuerdo con lo informado por Carabineros, sus padres acudieron con el lactante al hospital comunal, donde llegó sin signos vitales. Funcionarios de la Tercera Comisaría de Lota reportaron el procedimiento…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/lactante-de-un-mes-fallece-en-lota_-habria-sido-encontrado-sin-signos-vitales-por-sus-padres.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-28T07:40:25.210Z",
-   "visto": "2026-12-28T07:40:25.210Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
