@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T16:10:27.442Z",
+ "generado": "2026-12-29T16:30:14.896Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
-    "leidas": 0,
+    "enlaces": 59,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 6,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/escuela-de-seguridad-municipal-concepcion.html",
+   "titulo": "Escuela de Seguridad Municipal capacitará a inspectores de todo el país en Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2025/12/WhatsApp-Image-2025-12-09-at-19.04.16-e1765318925389.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T16:30:14.896Z",
+   "visto": "2026-12-29T16:30:14.896Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/29/cuidados-mascotas-ruidos-alimentos-fiestas-tvu.html",
    "titulo": "Ruidos y cena en fiestas de fin de año: veterinaria explica cómo cuidar a las mascotas y qué alimentos evitar",
@@ -404,20 +418,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/29/cesantia-empleo-biobio.html",
-   "titulo": "83 mil desocupados: alto desempleo en el Biobío prolonga la cesantía y frena los cambios de trabajo",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-trabajador-de-retail-foto-carolina.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-29T12:10:24.867Z",
-   "visto": "2026-12-29T12:10:24.867Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/29/veto-ley-incendios-biobio.html",
    "titulo": "Nuevas multas y financiamiento: los cambios a la Ley de Incendios que dividen a parlamentarios del Biobío",
    "resumen": "",
@@ -428,6 +428,20 @@
    "visto": "2026-12-29T12:10:24.867Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/29/cesantia-empleo-biobio.html",
+   "titulo": "83 mil desocupados: alto desempleo en el Biobío prolonga la cesantía y frena los cambios de trabajo",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-trabajador-de-retail-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T12:10:24.867Z",
+   "visto": "2026-12-29T12:10:24.867Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1385,20 +1399,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-28T07:40:25.210Z",
    "visto": "2026-12-28T07:40:25.210Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/28/tag-supera-el-80-de-uso-en-nuble-durante-fin-de-semana-largo/",
-   "titulo": "TAG supera el 80% de uso en Ñuble durante fin de semana largo",
-   "resumen": "Una Navidad marcada por el alto movimiento vehicular, sin víctimas fatales en las carreteras concesionadas y con un histórico aumento en el uso del TAG es lo que ha dejado hasta ahora este fin de semana largo en Ñuble. Así lo informó el seremi de Obras…",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/tag-uso-en-chillan--768x507.png",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-28T07:08:49.000Z",
-   "visto": "2026-12-28T13:20:25.621Z",
    "cats": [
     "regional"
    ],
