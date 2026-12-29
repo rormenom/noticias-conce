@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T22:20:25.202Z",
+ "generado": "2026-12-29T22:40:26.346Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 9,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/29/fernandez-vial-volvera-a-jugar-en-2027-anfa-levanto-castigo-de-dos-anos-tras-votacion-de-clubes",
+   "titulo": "Fernández Vial podrá competir nuevamente en 2027 tras el fin de su sanción",
+   "resumen": "El aurinegro vuelve a tener motivos para ilusionarse. Tras varias semanas de incertidumbre y disputa, Arturo Fernández Vial consiguió revertir la severa sanción de un año —que originalmente era de dos— sin actividad, aplicada por la Asociación Nacional de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/fernandez-vial-foto-de-contexto.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-29T22:40:26.346Z",
+   "visto": "2026-12-29T22:40:26.346Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/29/vial-juega-en-2027-tercera-division-b.html",
    "titulo": "Hay fútbol para el Vial en 2027: aurinegros consiguen votos a favor y disputarán la Tercera División B",
