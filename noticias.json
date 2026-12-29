@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T12:10:24.867Z",
+ "generado": "2026-12-29T12:30:27.811Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 161,
-    "leidas": 62,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/29/wollermann-la-unica-que-decide-si-te-va-a-ir-bien-en-la-vida-es-una-misma.html",
+   "titulo": "Wollermann: “La única que decide si te va a ir bien en la vida es una misma”",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Wollermann-La-%C3%BAnica-que-decide-si-te-va-a-ir-bien-en-la-vida-es-una-misma.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T12:30:27.811Z",
+   "visto": "2026-12-29T12:30:27.811Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/29/cesantia-empleo-biobio.html",
    "titulo": "83 mil desocupados: alto desempleo en el Biobío prolonga la cesantía y frena los cambios de trabajo",
@@ -279,6 +293,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/29/programa-piloto-proyectos-investigacion.html",
+   "titulo": "Programa piloto financia 33 proyectos de investigación de nuevos académicos y académicas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-VRID-Instalacion-foto-Vrid.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T08:40:27.083Z",
+   "visto": "2026-12-29T08:40:27.083Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/mapa-interactivo-playas-habilitadas-inhabilitadas-biobio.html",
    "titulo": "Revisa en este mapa de Google Maps las playas habilitadas e inhabilitadas en el Biobío. Se actualiza según los reportes de la Seremi de Salud.",
    "resumen": "",
@@ -290,20 +318,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/29/programa-piloto-proyectos-investigacion.html",
-   "titulo": "Programa piloto financia 33 proyectos de investigación de nuevos académicos y académicas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-VRID-Instalacion-foto-Vrid.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-29T08:40:27.083Z",
-   "visto": "2026-12-29T08:40:27.083Z",
-   "cats": [
-    "tecnologia"
    ],
    "local": true
   },
