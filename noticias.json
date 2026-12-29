@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T22:40:26.346Z",
+ "generado": "2026-12-29T22:50:25.450Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 60,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 10,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
@@ -1352,20 +1352,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/28/panaderias-concepcion-masa-madre-bolleria-artesanal.html",
-   "titulo": "El mapa dulce de Concepción: las historias y sabores detrás del auge bollero en la ciudad",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-foto-principal-pamederia-la-demetra-foto-isidoro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T15:00:00.000Z",
-   "visto": "2026-12-29T18:10:24.210Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/28/gala-premio-56-deportistas-la-labor-de-grosser-y-a-wollermann-como-la-mejor.html",
    "titulo": "Gala premió 56 deportistas, la labor de Grosser y a Wollermann como la mejor",
    "resumen": "",
@@ -1376,6 +1362,20 @@
    "visto": "2026-12-29T03:00:31.951Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/28/panaderias-concepcion-masa-madre-bolleria-artesanal.html",
+   "titulo": "El mapa dulce de Concepción: las historias y sabores detrás del auge bollero en la ciudad",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-foto-principal-pamederia-la-demetra-foto-isidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T15:00:00.000Z",
+   "visto": "2026-12-29T18:10:24.210Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
