@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-29T17:50:26.620Z",
+ "generado": "2026-12-29T18:00:35.793Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -35,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 59,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 161,
-    "leidas": 66,
+    "enlaces": 160,
+    "leidas": 67,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +82,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/29/inauguran-nuevo-cesfam-ohiggins-de-concepcion-tras-15-anos-de-espera-atendera-a-40-mil-usuarios.shtml",
+   "titulo": "Inauguran nuevo Cesfam O’Higgins de Concepción tras 15 años de espera: atenderá a 40 mil usuarios",
+   "resumen": "Después de 15 años de espera, los cerca de 40 mil usuarios del Cesfam O’Higgins de Concepción ya cuentan con...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7069828-foto-contexto-nota-bbcl-2026-12-29t144813-142.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-29T17:55:50.000Z",
+   "visto": "2026-12-29T18:00:35.793Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/nuevo-cesfam-ohiggins-inauguracion.html",
    "titulo": "Nuevo Cesfam O’Higgins abrió sus puertas para la atención a usuarios de Concepción",
@@ -1359,20 +1374,6 @@
    "visto": "2026-12-28T08:40:25.115Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/28/panaderias-concepcion-masa-madre-bolleria-artesanal.html",
-   "titulo": "El mapa dulce de Concepción: las historias y sabores detrás del auge bollero en la ciudad",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-foto-principal-pamederia-la-demetra-foto-isidoro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T08:40:25.115Z",
-   "visto": "2026-12-28T08:40:25.115Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
