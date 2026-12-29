@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T20:30:29.517Z",
+ "generado": "2026-12-29T20:40:28.230Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 0,
+    "enlaces": 57,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 65,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/parque-eolico-viento-lomas-los-angeles-eia-biobio.html",
+   "titulo": "Parque Eólico Viento Lomas: US$ 450 millones en Los Ángeles",
+   "resumen": "Parque Eólico Viento Lomas ingresa su EIA en Los Ángeles: US$ 450 millones, 39 aerogeneradores, unos 312 MW, sistema BESS y línea de unos 28 km a Duqueco.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/parque-eolico-viento-lomas-eia-los-angeles-arauco.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T20:40:28.230Z",
+   "visto": "2026-12-29T20:40:28.230Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/29/juegos-suramericanos-biobio-2030-conforman-equipo-tecnico-que-definira-infraestructura-deportiva",
    "titulo": "Juegos Suramericanos Biobío 2030: conforman equipo técnico que definirá infraestructura deportiva",
@@ -1331,20 +1345,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-28T14:30:41.189Z",
    "visto": "2026-12-28T14:30:41.189Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/28/roban-3-millones-de-la-casa-pencopolitana-en-concepcion-delincuentes-dejaron-televisores-y-se-llevaron-5-cuadros",
-   "titulo": "Roban $3 millones de la Casa Pencopolitana en Concepción: delincuentes dejaron televisores y se llevaron 5 cuadros",
-   "resumen": "La Casa Pencopolitana, ubicada en pleno centro de Concepción, a menos de media cuadra de la Diagonal y a dos cuadras de Tribunales, sufrió un nuevo robo avaluado en cerca de $3 millones. Pese a las medidas de seguridad implementadas por la corporación, como…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-27-at-12.44.17-e1798466759175.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-28T14:10:28.684Z",
-   "visto": "2026-12-28T14:10:28.684Z",
    "cats": [
     "regional"
    ],
