@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-29T14:50:27.249Z",
+ "generado": "2026-12-29T15:00:33.586Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 164,
-    "leidas": 61,
+    "enlaces": 163,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,14 +73,42 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 35,
-    "leidas": 7,
+    "enlaces": 36,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/29/santo-tomas-recomendaciones-para-realizar-actividad-fisica-en-verano",
+   "titulo": "Santo Tomás: Recomendaciones para realizar actividad física en verano",
+   "resumen": "Mantener una rutina de actividad física desde temprana edad y durante todas las etapas de la vida es clave para mejorar la calidad de vida, favorecer un descanso efectivo y prevenir enfermedades. Así lo destacaron Paulina Silva, jefa de carrera de Técnico en…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/deporte-santo-tomas.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-29T15:00:33.586Z",
+   "visto": "2026-12-29T15:00:33.586Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/29/dos-nuevos-trenes-se-suman-al-biotren-y-refuerzan-la-flota-en-el-gran-concepcion",
+   "titulo": "Dos nuevos trenes se suman al Biotren y refuerzan la flota en el Gran Concepción",
+   "resumen": "Dos nuevos trenes se incorporan al servicio del Biotren y entran en operación esta semana en el Gran Concepción. La ceremonia de puesta en marcha se lleva a cabo en la Estación Intermodal de Concepción, instancia en la que se espera la presencia de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-29-at-11.51.47-scaled-e1798555979579.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-29T15:00:33.586Z",
+   "visto": "2026-12-29T15:00:33.586Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/tesoreria-biobio-llama-deudores-cae-regularizar.html",
    "titulo": "TGR: llaman a deudores del CAE a suscribir convenios",
@@ -119,6 +146,20 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-29T14:30:33.709Z",
    "visto": "2026-12-29T14:30:33.709Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/29/crisis-de-natalidad-biobio-entrega-propuestas-para-el-plan-chile-renace/",
+   "titulo": "Crisis de natalidad: Biobío entrega propuestas para el Plan Chile Renace",
+   "resumen": "Con una tasa de fecundidad histórica de 0,99 hijos por mujer en 2025, la Seremi de Desarrollo Social cerró la última sesión de la mesa regional, elevando entre 3 y 5 medidas concretas al Gobierno",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-10.56.37-768x576.jpeg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-29T14:23:12.000Z",
+   "visto": "2026-12-29T15:00:33.586Z",
    "cats": [
     "regional"
    ],
@@ -1358,48 +1399,6 @@
    "fuenteId": "tvu",
    "fecha": "2026-12-27T22:50:24.165Z",
    "visto": "2026-12-27T22:50:24.165Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/27/udec-lidera-proyecto-que-busca-desarrollar-electromovilidad-industrial-sin-depender-de-tierras-raras.html",
-   "titulo": "UdeC lidera proyecto que busca desarrollar electromovilidad industrial sin depender de tierras raras",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-1-foto-portada-chica-ARRIBA-terras-raras-foto-cc.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-27T22:50:24.165Z",
-   "visto": "2026-12-27T22:50:24.165Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/27/a-pocos-dias-de-ano-nuevo-delegacion-regional-no-registra-peticiones-de-permisos-para-eventos-masivos.html",
-   "titulo": "A pocos días de Año Nuevo: Delegación Regional no registra peticiones de permisos para eventos masivos",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-6-fiesta-tematica.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-27T22:40:23.543Z",
-   "visto": "2026-12-27T22:40:23.543Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/27/en-mas-de-3-millones-avaluan-robo-a-casa-pencopolitana.html",
-   "titulo": "En más de $3 millones avalúan robo a Casa Pencopolitana",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2022/12/Casa-Pencopolitana-inauguraci%C3%B3n.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-27T21:50:24.772Z",
-   "visto": "2026-12-27T21:50:24.772Z",
    "cats": [
     "regional"
    ],
