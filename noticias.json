@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T20:40:28.230Z",
+ "generado": "2026-12-29T21:20:24.237Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 18,
-    "leidas": 0,
+    "enlaces": 19,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 64,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 5,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/29/alza-peajes-biobio-enero-2027-nuevas-tarifas.html",
+   "titulo": "Itata, Puente Industrial, Costa Arauco, Huinanco e Interportuaria: revisa las nuevas tarifas de peajes en el Biobío",
+   "resumen": "Desde el 1 de enero de 2027 suben los peajes en el Biobío. Revisa los nuevos valores de Itata, Puente Industrial, Costa Arauco, Huinanco e Interportuaria.",
+   "imagen": "https://assets.tvu.cl/2026/12/mop-confirma-negociaciones-ruta-interportuaria-2-e1798578742427.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-29T21:20:24.237Z",
+   "visto": "2026-12-29T21:20:24.237Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/parque-eolico-viento-lomas-los-angeles-eia-biobio.html",
    "titulo": "Parque Eólico Viento Lomas: US$ 450 millones en Los Ángeles",
@@ -1331,20 +1345,6 @@
    "fuenteId": "tvu",
    "fecha": "2026-12-28T14:50:28.818Z",
    "visto": "2026-12-28T14:50:28.818Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/28/el-nino-golpea-a-la-pesca-del-biobio-200-mil-toneladas-de-jurel-quedaron-sin-capturar-en-2026",
-   "titulo": "El Niño golpea a la pesca del Biobío: 200 mil toneladas de jurel quedaron sin capturar en 2026",
-   "resumen": "Un complejo cierre de 2026 enfrenta el sector pesquero industrial de la Región del Biobío, debido a las alteraciones oceanográficas provocadas por el fenómeno de El Niño, cuyos efectos han incidido en la disponibilidad de recursos pesqueros, los ingresos y el…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Pesca-Industrial-Foto-e1798467846629.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-28T14:30:41.189Z",
-   "visto": "2026-12-28T14:30:41.189Z",
    "cats": [
     "regional"
    ],
