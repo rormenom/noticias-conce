@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T00:10:29.009Z",
+ "generado": "2026-12-30T00:30:37.749Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 157,
-    "leidas": 58,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 11,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
@@ -501,6 +501,20 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-29T15:00:33.586Z",
    "visto": "2026-12-29T15:00:33.586Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/29/alerta-por-calor-extremo-hasta-37-c-entre-coquimbo-y-los-lagos-y-piden-evitar-globos-de-los-deseos",
+   "titulo": "Advierten temperaturas de hasta 37 °C entre Coquimbo y Los Lagos y llaman a no lanzar globos de los deseos",
+   "resumen": "La Dirección Meteorológica de Chile (DMC) modificó la Alerta AA217-1/2026 ante un episodio de temperaturas extremadamente altas que afectará desde la región de Coquimbo hasta la región de Los Lagos. Se espera que las condiciones se presenten este miércoles 30…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/alerta-calor-extremo.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-29T15:00:00.000Z",
+   "visto": "2026-12-30T00:30:37.749Z",
    "cats": [
     "regional"
    ],
