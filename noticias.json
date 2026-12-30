@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T17:50:25.527Z",
+ "generado": "2026-12-30T18:20:24.289Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 21,
-    "leidas": 1,
+    "enlaces": 20,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 65,
+    "enlaces": 157,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 4,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/30/nublense-asegura-que-fifa-le-levanto-prohibicion-de-inscribir-jugadores-club-podra-sumar-refuerzos",
+   "titulo": "Ñublense anuncia que FIFA levantó la sanción y podrá inscribir nuevos jugadores",
+   "resumen": "Ñublense puede respirar tranquilo. En un comunicado, el club de Chillán informó que la FIFA le notificó “oficialmente el levantamiento definitivo de la prohibición de inscribir nuevos jugadores, con lo que quedó formalmente concluido el procedimiento que…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/nublense-celebrando-foto-de-contexto.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-30T18:20:24.289Z",
+   "visto": "2026-12-30T18:20:24.289Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/30/primera-piedra-rios-de-chile.html",
    "titulo": "A casi un año de megaincendio: inician reconstrucción de viviendas en Ríos de Chile",
