@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T19:20:25.148Z",
+ "generado": "2026-12-30T19:40:25.771Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 2,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 61,
+    "enlaces": 156,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/30/cchc-concepcion-propuestas-desempleo-biobio.html",
+   "titulo": "CChC Concepción: 6 propuestas de empleo en el Biobío",
+   "resumen": "Ante la desocupación de 10,8%, CChC Concepción presentó 6 propuestas de empleo en el Biobío: proyectan hasta 11.000 puestos mensuales a corto plazo.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-4-2-e1798659473882.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T19:40:25.771Z",
+   "visto": "2026-12-30T19:40:25.771Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/nuevos-vehiculos-carabineros-biobio.html",
    "titulo": "Plan Verano Seguro en Biobío: entregan 18 nuevos vehículos a Carabineros",
@@ -1456,20 +1470,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-29T12:10:24.867Z",
    "visto": "2026-12-29T12:10:24.867Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/pdi-indica-que-bebe-de-un-mes-fallecido-en-lota-no-tiene-lesiones-atribuibles-a-terceras-personas",
-   "titulo": "PDI descarta lesiones provocadas por terceros en bebé de un mes fallecido en Lota",
-   "resumen": "La Policía de Investigaciones informó que el bebé de un mes que murió en Lota, región del Bío Bío, no presenta lesiones que puedan atribuirse a terceras personas. No obstante, el Servicio Médico Legal deberá establecer la causa de su fallecimiento. Por ahora,…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/bebe.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-29T11:50:25.028Z",
-   "visto": "2026-12-29T11:50:25.028Z",
    "cats": [
     "regional"
    ],
