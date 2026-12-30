@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T14:30:36.311Z",
+ "generado": "2026-12-30T14:40:30.148Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 19,
-    "leidas": 0,
+    "enlaces": 20,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
+    "enlaces": 159,
     "leidas": 60,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,62 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/30/llamado-urgente-donar-sangre-o-positivo-concepcion.html",
+   "titulo": "Así es el proceso para donar sangre: Centro de Sangre Concepción explica el paso a paso ante baja de reservas O+",
+   "resumen": "Diciembre promedia 55 donaciones menos al día entre Curicó y Victoria. Conoce cómo es el paso a paso, los requisitos y los puntos habilitados en Concepción.",
+   "imagen": "https://assets.tvu.cl/2026/12/llamado-urgente-donar-sangre-o-positivo-concepcion-e1798640185469.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-30T14:40:30.148Z",
+   "visto": "2026-12-30T14:40:30.148Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/30/a-casi-un-ano-de-los-incendios-forestales-se-inicio-la-reconstruccion-de-la-poblacion-rios-de-chile-en-penco",
+   "titulo": "A casi un año de los incendios forestales : Se inició la reconstrucción de la población Ríos de Chile en Penco",
+   "resumen": "Con la colocación de la primera piedra se dio inicio a la reconstrucción de la población Ríos de Chile que fue destruida por los incendios forestales, una tragedia que, en este sector, dejó 12 víctimas fatales. En medio de la emoción de los vecinos comenzó la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-30-at-11.33.57-e1798641550541.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-30T14:40:30.148Z",
+   "visto": "2026-12-30T14:40:30.148Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/30/comercio-penquista-ventas-navidenas-repuntan-pero-desempleo-y-comercio-ilegal-preocupan-al-sector",
+   "titulo": "Comercio penquista: ventas navideñas repuntan, pero desempleo y comercio ilegal preocupan al sector",
+   "resumen": "La presidenta de la Cámara de Comercio de Concepción, Sara Cepeda, hizo un balance preliminar de las ventas navideñas en el centro penquista, en medio de cifras de desempleo que en la región del Biobío llegan a 10,8%. La dirigente planteó los desafíos del…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2023/12/comercio-ambulante-en-concepcion.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-30T14:40:30.148Z",
+   "visto": "2026-12-30T14:40:30.148Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/30/cuatro-sujetos-son-detenidos-en-distintos-puntos-de-los-angeles-en-operativo-de-carabineros.shtml",
+   "titulo": "Cuatro sujetos son detenidos en distintos puntos de Los Ángeles en operativo de Carabineros",
+   "resumen": "Una masiva intervención de Carabineros de la sección Centauro en distintos puntos en Los Ángeles, ...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7070824-operativos-de-carabineros-dejan-multiples-detenidos-en-los-angeles.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-30T14:35:11.000Z",
+   "visto": "2026-12-30T14:40:30.148Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/30/balneario-municipal-laguna-chica-de-san-pedro-de-la-paz-abrio-sus-puertas-con-gran-afluencia-de-publico-y-entrada-gratuita",
    "titulo": "Balneario municipal Laguna Chica de San Pedro de la Paz abrió sus puertas con gran afluencia de público y entrada gratuita",
@@ -1403,62 +1459,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-28T23:30:27.658Z",
    "visto": "2026-12-28T23:30:27.658Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/brisas-del-sol-anulan-megaproyecto-inmobiliario.html",
-   "titulo": "Talcahuano: anulan aprobación ambiental para megaproyecto inmobiliario en Brisas del Sol",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-vista-de-brisas-del-sol-foto-isidoro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T23:20:34.729Z",
-   "visto": "2026-12-28T23:20:34.729Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/reportaje-pobreza-energetica-finalista.html",
-   "titulo": "Bruno Rozas, finalista en Pobre el que no Cambia de Mirada",
-   "resumen": "Bruno Rozas, periodista de Diario Concepción, es finalista de 'Pobre el que no Cambia de Mirada 2026' con una nota sobre pobreza energética en el Biobío.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Pobreza-energ%C3%A9tica-en-el-Biob%C3%ADo-el-fr%C3%ADo-que-profundiza-la-desigualdad-e1798493868142.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T21:50:23.313Z",
-   "visto": "2026-12-28T21:50:23.313Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/hualpen-demuele-estructuras-irregulares-ramuntcho.html",
-   "titulo": "Playa Ramuntcho: Hualpén demuele estructuras irregulares",
-   "resumen": "La Municipalidad de Hualpén inició la demolición de estructuras irregulares en Playa Ramuntcho por falta de permisos. Revisa el reclamo de Los Ramunchinos.",
-   "imagen": "",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T21:10:26.567Z",
-   "visto": "2026-12-28T21:10:26.567Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/28/roban-tres-oficinas-publicas-en-concepcion-avaluo-de-especies-sustraidas-alcanza-los-8-millones",
-   "titulo": "Roban tres oficinas públicas en Concepción: avalúo de especies sustraídas alcanza los $8 millones",
-   "resumen": "Durante el fin de semana largo de Navidad, desconocidos ingresaron a las dependencias del Servicio Nacional de la Mujer y la Equidad de Género (SernamEG), Mejor Niñez y la Seremi de Economía de la región del Biobío. Los tres inmuebles afectados se encuentran…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-28-at-5.31.57-PM-e1798491494990.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-28T21:00:52.061Z",
-   "visto": "2026-12-28T21:00:52.061Z",
    "cats": [
     "regional"
    ],
