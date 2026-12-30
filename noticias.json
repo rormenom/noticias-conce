@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-30T21:00:32.317Z",
+ "generado": "2026-12-30T21:10:23.186Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -81,6 +82,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/30/entregan-plazos-para-biotren-en-lota-y-penco-gore-bio-bio-dispondria-recursos-para-acelerar-proyecto.shtml",
+   "titulo": "Entregan plazos para Biotren en Lota y Penco: Gore Bío Bío dispondría recursos para acelerar proyecto",
+   "resumen": "El proyecto para llevar el Biotren a Lota lleva años en carpeta y según indicaron desde EFE este recién se...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7071507-entregan-plazos-para-biotren-en-lota-y-penco-gore-bio-bio-dispondria-recursos-para-acelerar-proyecto.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-30T21:08:47.000Z",
+   "visto": "2026-12-30T21:10:23.186Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/30/no-perdio-tiempo-nublense-anuncio-a-su-primer-refuerzo-tras-recibir-luz-verde-de-fifa-para-fichar.shtml",
    "titulo": "No perdió tiempo: Ñublense anunció a su primer refuerzo tras recibir luz verde de FIFA para fichar",
@@ -1456,20 +1472,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-29T14:20:24.799Z",
    "visto": "2026-12-29T14:20:24.799Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/tribunal-ambiental-revoca-permiso-de-proyecto-inmobiliario-de-valmar-en-brisas-del-sol",
-   "titulo": "Tribunal Ambiental revoca permiso de proyecto inmobiliario de Valmar en Brisas del Sol",
-   "resumen": "El Tribunal Ambiental de Valdivia dictó un fallo que revoca la Resolución de Calificación Ambiental (RCA) del proyecto inmobiliario de Valmar en Brisas del Sol, comuna de Talcahuano, iniciativa que contempla la construcción de 1.684 departamentos y una…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-29-at-10.43.03-e1798552055875.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-29T14:00:35.431Z",
-   "visto": "2026-12-29T14:00:35.431Z",
    "cats": [
     "regional"
    ],
