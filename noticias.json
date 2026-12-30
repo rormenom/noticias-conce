@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T20:30:30.854Z",
+ "generado": "2026-12-30T20:40:23.861Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 0,
+    "enlaces": 56,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 60,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 10,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/vecinos-brisas-del-sol-denuncian-obras-valmar-talcahuano.html",
+   "titulo": "Brisas del Sol: denuncian obras tras fallo y Valmar responde",
+   "resumen": "Vecinos de Brisas del Sol denuncian obras tras fallo ambiental y anuncian recurso de protección. Valmar asegura que opera bajo la RCA de 2007 vigente.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/IMG_6535-e1798662422606.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T20:40:23.861Z",
+   "visto": "2026-12-30T20:40:23.861Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/30/carabineros-refuerza-plan-verano-seguro-en-el-biobio-con-18-nuevos-vehiculos-y-patrullajes-en-bicicleta",
    "titulo": "Carabineros recibe 18 nuevos vehículos para reforzar la seguridad durante el verano en el Biobío",
@@ -1438,20 +1452,6 @@
    "titulo": "Tribunal Ambiental revoca permiso de proyecto inmobiliario de Valmar en Brisas del Sol",
    "resumen": "El Tribunal Ambiental de Valdivia dictó un fallo que revoca la Resolución de Calificación Ambiental (RCA) del proyecto inmobiliario de Valmar en Brisas del Sol, comuna de Talcahuano, iniciativa que contempla la construcción de 1.684 departamentos y una…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-29-at-10.43.03-e1798552055875.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-29T14:00:35.431Z",
-   "visto": "2026-12-29T14:00:35.431Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/paes-2027-como-acceder-a-los-cupos-para-mujeres-en-carreras-stem-de-universidades-en-concepcion",
-   "titulo": "PAES 2027: cómo acceder a los cupos para mujeres en carreras STEM de universidades en Concepción",
-   "resumen": "A pocos días de que se conozcan los resultados de la Prueba de Acceso a la Educación Superior (PAES), la Universidad de Concepción (UdeC) y la Universidad del Bío-Bío (UBB) disponen de cupos adicionales para mujeres interesadas en estudiar carreras vinculadas…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/pexels-mikhail-nilov-8851790-scaled-e1798552183249.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-29T14:00:35.431Z",
