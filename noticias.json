@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T16:50:26.172Z",
+ "generado": "2026-12-30T17:50:25.527Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 20,
-    "leidas": 0,
+    "enlaces": 21,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 64,
+    "enlaces": 158,
+    "leidas": 65,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 5,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/30/primera-piedra-rios-de-chile.html",
+   "titulo": "A casi un año de megaincendio: inician reconstrucción de viviendas en Ríos de Chile",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/WhatsApp-Image-2026-12-30-at-1.36.23-PM.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-30T17:50:25.527Z",
+   "visto": "2026-12-30T17:50:25.527Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/30/presidente-de-vial-es-una-tremenda-alegria-y-ya-estamos-planificando-el-2027.html",
    "titulo": "Fernández Vial revirtió sanción en Anfa: habla César Torres",
@@ -1438,20 +1452,6 @@
    "titulo": "Carabineros detiene en Los Ángeles a conductor de un auto robado en 2025 que usaba patentes falsas",
    "resumen": "Carabineros de la Patrulla Foco de Los Ángeles recuperó un vehículo con encargo vigente por robo desde 2025 y detuvo a su conductor, un hombre mayor de edad. El procedimiento ocurrió durante patrullajes preventivos en la comuna, según informó Carabineros de…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/detenido-secuestro-empresario-rancagua.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-29T10:20:28.346Z",
-   "visto": "2026-12-29T10:20:28.346Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/navidad-sin-mayores-delitos-en-la-provincia-de-bio-bio-y-un-llamado-a-cuidarse-antes-de-ano-nuevo",
-   "titulo": "Navidad sin mayores delitos en la provincia de Bío Bío y un llamado a cuidarse antes de Año Nuevo",
-   "resumen": "El delegado presidencial provincial de Bío Bío, Francisco Lagos, afirmó que el feriado de Navidad transcurrió sin mayores hechos delictivos en la zona. La autoridad, que representa al Gobierno en la provincia, destacó que no hubo incidentes relevantes en…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/carabineros-contexto.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-29T10:20:28.346Z",
