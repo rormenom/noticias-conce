@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T08:40:25.471Z",
+ "generado": "2026-12-30T08:50:27.961Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 9,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 160,
-    "leidas": 50,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -106,6 +106,20 @@
    "visto": "2026-12-30T08:40:25.471Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/30/brindis-riesgos-beber-alcohol-exceso.html",
+   "titulo": "Que el brindis no termine mal: de los riesgos de beber en exceso hasta las mezclas peligrosas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-foto-portada-chica-lado-ciencia-alcohol-celebracion-foto-cc.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T08:40:25.471Z",
+   "visto": "2026-12-30T08:40:25.471Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
@@ -162,20 +176,6 @@
    "visto": "2026-12-30T08:40:25.471Z",
    "cats": [
     "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/30/brindis-riesgos-beber-alcohol-exceso.html",
-   "titulo": "Que el brindis no termine mal: de los riesgos de beber en exceso hasta las mezclas peligrosas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-foto-portada-chica-lado-ciencia-alcohol-celebracion-foto-cc.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T08:40:25.471Z",
-   "visto": "2026-12-30T08:40:25.471Z",
-   "cats": [
-    "tecnologia"
    ],
    "local": true
   },
