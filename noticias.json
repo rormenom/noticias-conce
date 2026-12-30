@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T09:00:44.081Z",
+ "generado": "2026-12-30T09:20:37.846Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
-    "leidas": 56,
+    "enlaces": 159,
+    "leidas": 55,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,43 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 12,
+    "leidas": 13,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/30/detienen-a-un-joven-venezolano-y-a-un-menor-de-15-anos-por-asaltos-con-escopeta-artesanal-en-lota",
+   "titulo": "Detienen a un joven venezolano y a un menor de 15 años por asaltos con escopeta artesanal en Lota",
+   "resumen": "Carabineros detuvo a dos sujetos acusados de robar celulares con intimidación a tres personas cerca de las ruinas de la desaparecida Empresa Nacional del Carbón (Enacar), en Lota, según informó Bío Bío. Los detenidos son un adulto venezolano de 20 años y un…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-30-a-las-6.17.30%E2%80%AFa.-m.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-30T09:20:37.846Z",
+   "visto": "2026-12-30T09:20:37.846Z",
+   "cats": [
+    "regional",
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/30/peajes-y-tag-subiran-48-desde-el-1-de-enero-y-diputados-del-pdg-acusan-un-impuesto-encubierto",
+   "titulo": "Peajes y TAG subirán 4,8% desde el 1 de enero y diputados del PDG acusan un impuesto encubierto",
+   "resumen": "Los peajes y el TAG, el dispositivo electrónico que cobra el paso por las autopistas, subirán 4,8% a partir del 1 de enero de 2027. Se trata del reajuste anual del sector, que sigue el IPC, es decir, el índice que mide cómo varían los precios y que se usa…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/peaje-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-30T09:20:37.846Z",
+   "visto": "2026-12-30T09:20:37.846Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/30/levantan-prohibicion-de-bano-en-playa-blanca-de-coronel-tras-dejar-de-detectarse-fragata-portuguesa",
    "titulo": "Playa Blanca de Coronel reabre al baño tras no detectarse más fragata portuguesa",
@@ -1391,34 +1421,6 @@
    "visto": "2026-12-28T17:20:26.293Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/aviso-altas-temperaturas-biobio-31-diciembre-1-enero-2027.html",
-   "titulo": "Altas temperaturas en Biobío: hasta 36°C el 1 de enero",
-   "resumen": "DMC actualizó su aviso por altas temperaturas en el Biobío: hasta 31°C el jueves 31 y 36°C el viernes 1 de enero. Revisa las recomendaciones de Senapred.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-ola-de-calor-foto-cc-e1798475300637.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T16:40:28.351Z",
-   "visto": "2026-12-28T16:40:28.351Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/juegos-agua-parque-ecuador-quinto-dia-cerrado.html",
-   "titulo": "Juegos de agua del Parque Ecuador llegan a quinto día consecutivo cerrados por trabajos de mantención",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-15-at-17.17.42-e1797368129503.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T16:40:28.351Z",
-   "visto": "2026-12-28T16:40:28.351Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
