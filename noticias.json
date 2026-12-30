@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T20:10:24.152Z",
+ "generado": "2026-12-30T20:30:30.854Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 3,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
+    "enlaces": 155,
     "leidas": 60,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/30/carabineros-refuerza-plan-verano-seguro-en-el-biobio-con-18-nuevos-vehiculos-y-patrullajes-en-bicicleta",
+   "titulo": "Carabineros recibe 18 nuevos vehículos para reforzar la seguridad durante el verano en el Biobío",
+   "resumen": "Este miércoles 30 de diciembre, Carabineros recibió 18 nuevos vehículos policiales e indumentaria especializada para funcionarios que realizarán patrullajes en bicicleta, en el marco del Plan Verano Seguro en la región del Biobío. La iniciativa busca reforzar…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-30-at-5.23.23-PM-e1798662240652.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-30T20:30:30.854Z",
+   "visto": "2026-12-30T20:30:30.854Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/30/expresidente-de-anfp-propone-a-pellegrini-en-la-roja-pero-no-como-dt-es-ahora-o-nunca",
+   "titulo": "Histórico presidente de la ANFP plantea sumar a Pellegrini a La Roja, aunque no como técnico: «Es ahora o nunca»",
+   "resumen": "Ricardo Abumohor, quien presidió la ANFP y la Federación de Fútbol de Chile durante los años 90′, habló con Bio Bío Deportes sobre la situación actual del fútbol nacional y La Roja, especialmente ante la eventual incorporación de Manuel Pellegrini como…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/manuel-pellegrini-y-ricardo-abumohor-foto-de-contexto.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-30T20:30:30.854Z",
+   "visto": "2026-12-30T20:30:30.854Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/30/team-directorio-campeon-liga-golf-bellavista-2026.html",
    "titulo": "Liga de Golf Bellavista 2026: Team Directorio fue campeón",
@@ -1458,20 +1486,6 @@
    "visto": "2026-12-29T13:40:26.588Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/letrero-publicitario-en-abandono-mantiene-en-alerta-a-vecinos-de-pedro-de-valdivia-en-concepcion",
-   "titulo": "Concepción: letrero publicitario en abandono mantiene en alerta a vecinos de Pedro de Valdivia",
-   "resumen": "Un letrero publicitario en avanzado estado de deterioro y con planchas sueltas mantiene preocupados a vecinos y comerciantes del sector Pedro de Valdivia, en Concepción. La estructura se ubica sobre el techo de un inmueble en venta o arriendo, justo frente al…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-29-at-09.48.23-e1798551121919.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-29T13:40:26.588Z",
-   "visto": "2026-12-29T13:40:26.588Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
