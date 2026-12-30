@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T19:00:33.931Z",
+ "generado": "2026-12-30T19:20:25.148Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 0,
+    "enlaces": 57,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 62,
+    "enlaces": 158,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/nuevos-vehiculos-carabineros-biobio.html",
+   "titulo": "Plan Verano Seguro en Biobío: entregan 18 nuevos vehículos a Carabineros",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-30-at-3.43.20-PM.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T19:20:25.148Z",
+   "visto": "2026-12-30T19:20:25.148Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/alzan-prohibicion-bano-playas-biobio-fragata-portuguesa.html",
+   "titulo": "Alzan prohibición de baño en playas del Biobío por fragata",
+   "resumen": "La Autoridad Sanitaria alzó la prohibición de baño en las playas del Biobío tras descartar fragata portuguesa. Conoce el detalle y las recomendaciones.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-playa-Penco-foto-municipalidad-de-Penco.jpg-e1798657940578.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T19:20:25.148Z",
+   "visto": "2026-12-30T19:20:25.148Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/30/gran-concepcion-incorpora-ocho-nuevos-buses-de-alto-estandar-conectaran-chiguayante-y-talcahuano",
    "titulo": "Gran Concepción incorpora nuevos buses de alto estándar: conectarán Chiguayante y Talcahuano",
@@ -1442,34 +1470,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-29T11:50:25.028Z",
    "visto": "2026-12-29T11:50:25.028Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/29/pdi-indica-que-bebe-de-un-mes-fallecido-en-lota-no-tiene-lesiones-atribuibles-a-terceras-personas.shtml",
-   "titulo": "PDI indica que bebé de un mes fallecido en Lota no tiene lesiones atribuibles a terceras personas",
-   "resumen": "La Policía de Investigaciones confirmó que el bebé de un mes fallecido en Lota, región del Bío Bío, no tiene...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7069136-bebe.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-29T10:43:31.000Z",
-   "visto": "2026-12-29T10:50:29.878Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/detienen-a-un-hombre-escondido-en-escuela-de-los-angeles-y-lo-vinculan-a-un-robo-anterior",
-   "titulo": "Detienen a un hombre escondido en escuela de Los Ángeles y lo vinculan a un robo anterior",
-   "resumen": "Un hombre de 30 años fue detenido por Carabineros dentro de la Escuela Arturo Alessandri Palma, en avenida Oriente, en la comuna de Los Ángeles. Según informó Bío Bío, el colegio ya había sido víctima de un robo anterior, y los antecedentes reunidos apuntan a…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ESCUELA-ARTURO-ALESSANDRI-LOS-ANGELES.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-29T10:30:29.749Z",
-   "visto": "2026-12-29T10:30:29.749Z",
    "cats": [
     "regional"
    ],
