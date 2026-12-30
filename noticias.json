@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T13:30:28.500Z",
+ "generado": "2026-12-30T13:40:25.575Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 56,
     "leidas": 2,
     "errores": 0,
     "robots": 0
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 20,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 58,
+    "enlaces": 160,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -322,6 +322,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/30/odesur-2030-biobio-equipo-infraestructura-inversion.html",
+   "titulo": "Odesur 2030: presentan equipo de infraestructura y proyectan inversión de US$130 millones para recintos",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-foto-principal-podr%C3%ADa-quedar-todo-lo-de-Odesur-2030-en-madera-foto-cedida.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T08:40:25.471Z",
+   "visto": "2026-12-30T08:40:25.471Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/biobio-registro-social-hogares-cobertura-actualizacion.html",
    "titulo": "El 96% de la población del Biobío cuenta con el Registro Social de Hogares",
    "resumen": "",
@@ -340,20 +354,6 @@
    "titulo": "Universidades de Concepción y de Talca aúnan criterios ante convenio de colaboración",
    "resumen": "",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-foto-portada-chica-arriba-rectora-jacqueline-sepulvedad-y-rector-de-talca-foto-manuel-flores.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T08:40:25.471Z",
-   "visto": "2026-12-30T08:40:25.471Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/30/odesur-2030-biobio-equipo-infraestructura-inversion.html",
-   "titulo": "Odesur 2030: presentan equipo de infraestructura y proyectan inversión de US$130 millones para recintos",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-foto-principal-podr%C3%ADa-quedar-todo-lo-de-Odesur-2030-en-madera-foto-cedida.jpg.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-30T08:40:25.471Z",
@@ -1013,12 +1013,12 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/valmar-declaracion-fallo-brisa-del-sol-corte-suprema.html",
-   "titulo": "Valmar evalúa ir a la Corte Suprema por fallo Brisa del Sol",
-   "resumen": "Empresas Valmar respondió al fallo del Tercer Tribunal Ambiental sobre Brisa del Sol y anunció que evalúa presentar recursos ante la Corte Suprema.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-terreno-para-construccion-de-edificios-brisas-del-sol-foto-raphael-e1798551236306.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
+   "url": "https://www.canal9.cl/episodios/2026/12/29/letrero-publicitario-en-abandono-mantiene-en-alerta-a-vecinos-de-pedro-de-valdivia-en-concepcion",
+   "titulo": "Concepción: letrero publicitario en abandono mantiene en alerta a vecinos de Pedro de Valdivia",
+   "resumen": "Un letrero publicitario en avanzado estado de deterioro y con planchas sueltas mantiene preocupados a vecinos y comerciantes del sector Pedro de Valdivia, en Concepción. La estructura se ubica sobre el techo de un inmueble en venta o arriendo, justo frente al…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-29-at-09.48.23-e1798551121919.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
    "fecha": "2026-12-29T13:40:26.588Z",
    "visto": "2026-12-29T13:40:26.588Z",
    "cats": [
@@ -1027,12 +1027,12 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/letrero-publicitario-en-abandono-mantiene-en-alerta-a-vecinos-de-pedro-de-valdivia-en-concepcion",
-   "titulo": "Concepción: letrero publicitario en abandono mantiene en alerta a vecinos de Pedro de Valdivia",
-   "resumen": "Un letrero publicitario en avanzado estado de deterioro y con planchas sueltas mantiene preocupados a vecinos y comerciantes del sector Pedro de Valdivia, en Concepción. La estructura se ubica sobre el techo de un inmueble en venta o arriendo, justo frente al…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-29-at-09.48.23-e1798551121919.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/valmar-declaracion-fallo-brisa-del-sol-corte-suprema.html",
+   "titulo": "Valmar evalúa ir a la Corte Suprema por fallo Brisa del Sol",
+   "resumen": "Empresas Valmar respondió al fallo del Tercer Tribunal Ambiental sobre Brisa del Sol y anunció que evalúa presentar recursos ante la Corte Suprema.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-9-terreno-para-construccion-de-edificios-brisas-del-sol-foto-raphael-e1798551236306.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-29T13:40:26.588Z",
    "visto": "2026-12-29T13:40:26.588Z",
    "cats": [
