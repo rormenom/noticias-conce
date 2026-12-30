@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-30T13:50:27.373Z",
+ "generado": "2026-12-30T14:00:39.907Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -35,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
-    "leidas": 59,
+    "enlaces": 160,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +74,43 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 35,
-    "leidas": 9,
+    "enlaces": 34,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/30/delegado-presidencial-tras-cifras-de-desempleo-en-el-biobio-asegura-que-medidas-se-reflejaran-en-2027-y-evita-hablar-de-recesion",
+   "titulo": "Delegado presidencial tras cifras de desempleo en el Biobío: asegura que medidas se reflejarán en 2027 y evita hablar de recesión",
+   "resumen": "La Región del Biobío registró la tasa de desocupación más alta del país, alcanzando un 10,8% en el trimestre móvil septiembre-noviembre de 2026. Así lo reveló el Instituto Nacional de Estadísticas (INE), en un informe donde la cifra nacional se situó en un…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/cedida-9.webp",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-30T14:00:39.907Z",
+   "visto": "2026-12-30T14:00:39.907Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/30/biobio-registra-la-tasa-de-desempleo-mas-alta-de-chile-tras-alcanzar-un-108",
+   "titulo": "Biobío registra la tasa de desempleo más alta de Chile tras alcanzar un 10,8%",
+   "resumen": "La región lidera el desempleo a nivel nacional, superando en 1,1 puntos porcentuales el promedio del país. El deterioro del mercado laboral está marcado por la pérdida de 8.713 puestos de trabajo en doce meses, la caída del empleo industrial y el aumento de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Blue-toned-woman-with-folder-at-Independence-Square.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-30T14:00:39.907Z",
+   "visto": "2026-12-30T14:00:39.907Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.elconquistadorconcepcion.cl/2026/12/30/nuevo-cesfam-ohiggins-abre-sus-puertas-con-mas-de-10-mil-millones-de-inversion/",
    "titulo": "Nuevo Cesfam O’Higgins abre sus puertas con más de $10 mil millones de inversión",
@@ -1448,20 +1478,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/28/caso-molino-grollmus-condenados-deponen-huelga-de-hambre-tras-fallo-de-la-corte-suprema",
-   "titulo": "Caso Molino Grollmus: condenados deponen huelga de hambre tras fallo de la Corte Suprema",
-   "resumen": "Este lunes 28 de diciembre, comuneros condenados por el ataque al Molino Grollmus, ocurrido en 2022 en la comuna de Contulmo, anunciaron el término de la huelga de hambre líquida que mantenían desde el pasado 23 de noviembre. La decisión fue comunicada…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/images-2-1-e1798487436620.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-28T20:00:44.873Z",
-   "visto": "2026-12-28T20:00:44.873Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
