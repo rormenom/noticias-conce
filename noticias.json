@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-30T14:00:39.907Z",
+ "generado": "2026-12-30T14:10:25.236Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -61,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
-    "leidas": 60,
+    "enlaces": 161,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -75,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 10,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
@@ -1822,21 +1821,6 @@
    "visto": "2026-12-25T15:00:28.533Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/25/feriado-por-navidad-como-funcionara-el-comercio-este-viernes.html",
-   "titulo": "Feriado por Navidad: ¿cómo funcionará el comercio este viernes?",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2024/11/mall-cerrados-abiertos-segunda-vuelta-feriado-domingo-e1734644733574.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-25T14:10:24.349Z",
-   "visto": "2026-12-25T14:10:24.349Z",
-   "cats": [
-    "regional",
-    "cultura"
    ],
    "local": true
   }
