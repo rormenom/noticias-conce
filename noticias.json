@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T20:40:23.861Z",
+ "generado": "2026-12-30T21:00:32.317Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 61,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/30/no-perdio-tiempo-nublense-anuncio-a-su-primer-refuerzo-tras-recibir-luz-verde-de-fifa-para-fichar.shtml",
+   "titulo": "No perdió tiempo: Ñublense anunció a su primer refuerzo tras recibir luz verde de FIFA para fichar",
+   "resumen": "Ñublense no quiso perder tiempo. Apenas consiguió la habilitación de la FIFA para inscribir jugadores, el elenco de Chillán comenzó...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7071561-nublense-primer-refuerzo.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-30T20:54:47.000Z",
+   "visto": "2026-12-30T21:00:32.317Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/vecinos-brisas-del-sol-denuncian-obras-valmar-talcahuano.html",
    "titulo": "Brisas del Sol: denuncian obras tras fallo y Valmar responde",
