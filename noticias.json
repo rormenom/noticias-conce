@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T14:40:30.148Z",
+ "generado": "2026-12-30T15:00:37.852Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 20,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
+    "enlaces": 160,
     "leidas": 60,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,48 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/30/henriquez-seguira-moviendo-hilos-lilas-y-chavez-es-segundo-refuerzo-acerero.html",
+   "titulo": "Henríquez seguirá moviendo hilos lilas y Chávez es segundo refuerzo acerero",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/09/jorge-henriquez-e1790816800230.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T15:00:37.852Z",
+   "visto": "2026-12-30T15:00:37.852Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/30/pdi-concepcion-no-publicar-nuestro-viaje-es-clave-contra-robos-en-vacaciones",
+   "titulo": "PDI Concepción: \"No publicar nuestro viaje\" es clave contra robos en vacaciones",
+   "resumen": "En vísperas del cierre de año y de la temporada de vacaciones, aumenta la preocupación por los delitos contra la propiedad. El subprefecto Cristián Iribarra, jefe de la Brigada Investigadora de Robos (BIRO) de la Policía de Investigaciones (PDI) de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/robo-la-florida-dolares.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-30T15:00:37.852Z",
+   "visto": "2026-12-30T15:00:37.852Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/30/locatarios-del-mercado-mayorista-de-empresas-vega-monumental-llaman-a-comprar-con-confianza-para-ano-nuevo",
+   "titulo": "Locatarios del mercado mayorista de Empresas Vega Monumental llaman a comprar con confianza para Año Nuevo",
+   "resumen": "En la antesala de las celebraciones de Año Nuevo, visitamos el Mercado Mayorista de Empresas Vega Monumental, para revisar todos los productos que tienen disponibles para quienes estén organizando una cena especial. En medio de la preocupación generada por la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/restore-VEGA-MONUMENTAL-VERDURAS-2.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-30T15:00:37.852Z",
+   "visto": "2026-12-30T15:00:37.852Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2026/12/30/llamado-urgente-donar-sangre-o-positivo-concepcion.html",
    "titulo": "Así es el proceso para donar sangre: Centro de Sangre Concepción explica el paso a paso ante baja de reservas O+",
@@ -477,20 +519,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/universidad-de-concepcion-talca-colaboracion.html",
-   "titulo": "Universidades de Concepción y de Talca aúnan criterios ante convenio de colaboración",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-foto-portada-chica-arriba-rectora-jacqueline-sepulvedad-y-rector-de-talca-foto-manuel-flores.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T08:40:25.471Z",
-   "visto": "2026-12-30T08:40:25.471Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/30/biobio-crimen-organizado-agenda-seguridad-gobierno.html",
    "titulo": "Biobío frente al crimen organizado: las herramientas pendientes de la agenda del Gobierno",
    "resumen": "",
@@ -509,6 +537,20 @@
    "titulo": "Balance navideño en Concepción: refuerzo de seguridad convive con un escenario desigual en el comercio",
    "resumen": "",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-seguridad-carabineros-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T08:40:25.471Z",
+   "visto": "2026-12-30T08:40:25.471Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/universidad-de-concepcion-talca-colaboracion.html",
+   "titulo": "Universidades de Concepción y de Talca aúnan criterios ante convenio de colaboración",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-foto-portada-chica-arriba-rectora-jacqueline-sepulvedad-y-rector-de-talca-foto-manuel-flores.png",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-30T08:40:25.471Z",
@@ -1451,20 +1493,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/28/operacion-piloto-de-carga-bimodal-busca-reactivar-conexion-de-puertos-del-bio-bio-con-neuquen",
-   "titulo": "Prueba de transporte bimodal apunta a recuperar conexión entre puertos del Bío Bío y Neuquén",
-   "resumen": "En la estación ferroviaria de Victoria se llevó a cabo una prueba piloto de transporte bimodal, que integra trenes y camiones, en la región de La Araucanía. El proyecto pretende restablecer el vínculo logístico entre los puertos de la región del Bío Bío, en…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/conexion-puertos-biobio-neuquen.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-28T23:30:27.658Z",
-   "visto": "2026-12-28T23:30:27.658Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/28/roban-computadores-y-otros-articulos-desde-seremi-de-economia-en-bio-bio",
    "titulo": "Sustraen computadores y otros artículos desde oficinas de la Seremi de Economía en el Biobío",
    "resumen": "Este lunes se descubrió un robo en la Seremi de Economía del Bío Bío. Los responsables se llevaron computadores y otros dispositivos tecnológicos de las oficinas situadas en calle Lincoyán, en Concepción. El seremi de esa cartera en Bío Bío, Christian…",
@@ -1821,20 +1849,6 @@
    "visto": "2026-12-26T08:40:29.582Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/25/nano-diaz-sigue-en-deportes-concepcion-club-confirmo-acuerdo-con-dt-que-los-hizo-renacer-en-liga",
-   "titulo": "Nano Díaz continuará al mando de Deportes Concepción tras llegar a un acuerdo con el club que lo llevó a renacer en la Liga.",
-   "resumen": "En la víspera de Navidad, Deportes Concepción entregó una buena noticia a sus hinchas al confirmar que Fernando ‘Nano’ Díaz continuará como entrenador del primer equipo durante toda la temporada 2027, tras extender su contrato por un año. “¡Seguimos juntos,…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/nano-diaz-en-deportes-concepcion.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-25T15:00:28.533Z",
-   "visto": "2026-12-25T15:00:28.533Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
