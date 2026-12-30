@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T18:40:24.583Z",
+ "generado": "2026-12-30T19:00:33.931Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -36,9 +36,8 @@
     "paginas": 7,
     "enlaces": 56,
     "leidas": 0,
-    "errores": 1,
-    "robots": 0,
-    "ultimoError": "HTTP 404 (https://www.diarioconcepcion.cl/ciudad/2026/12/30/buses-alto-estandar-via-lactea-chiguayante.html)"
+    "errores": 0,
+    "robots": 0
    }
   },
   {
@@ -75,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/30/gran-concepcion-incorpora-ocho-nuevos-buses-de-alto-estandar-conectaran-chiguayante-y-talcahuano",
+   "titulo": "Gran Concepción incorpora nuevos buses de alto estándar: conectarán Chiguayante y Talcahuano",
+   "resumen": "Este miércoles 30 de diciembre fueron presentados ocho nuevos buses diésel de alto estándar que se incorporarán al transporte público del Gran Concepción, específicamente a la línea Vía Láctea (10), que conecta las comunas de Chiguayante, Concepción y…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-30-at-3.42.42-PM.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-30T19:00:33.931Z",
+   "visto": "2026-12-30T19:00:33.931Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/buses-alto-estandar-via-lactea-chiguayante.html",
    "titulo": "Operativos desde enero: 11 nuevos buses de alto estándar conectarán Chiguayante y Talcahuano",
@@ -1457,20 +1470,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-29T10:30:29.749Z",
    "visto": "2026-12-29T10:30:29.749Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/san-rosendo-detienen-a-joven-por-llevarse-la-camara-de-un-pub-y-a-un-menor-que-incumplia-una-medida",
-   "titulo": "San Rosendo: detienen a joven por llevarse la cámara de un pub y a un menor que incumplía una medida",
-   "resumen": "Carabineros detuvo a dos personas, una de ellas menor de edad, durante un operativo de control y fiscalización en la comuna de San Rosendo. Ambas quedaron a disposición de la justicia. El primer caso involucra a un joven de 19 años, arrestado en la zona…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/3-detenidos-en-plena-venta-de-droga-y-un-arma-incautada-deja-patrullaje-de-carabineros-en-rio-bueno-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-29T10:20:28.346Z",
-   "visto": "2026-12-29T10:20:28.346Z",
    "cats": [
     "regional"
    ],
