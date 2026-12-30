@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T13:40:25.575Z",
+ "generado": "2026-12-30T13:50:27.373Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
+    "enlaces": 159,
     "leidas": 59,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/30/nuevo-cesfam-ohiggins-abre-sus-puertas-con-mas-de-10-mil-millones-de-inversion/",
+   "titulo": "Nuevo Cesfam O’Higgins abre sus puertas con más de $10 mil millones de inversión",
+   "resumen": "El recinto, emplazado en calle Salas 971, duplica la superficie de las antiguas dependencias con tres pisos y cerca de 40 boxes para atender a más de 39 mil usuarios.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/CESFAM-OHIGGINS-850x500-1-768x452.png",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-30T13:49:42.000Z",
+   "visto": "2026-12-30T13:50:27.373Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/30/tasa-desocupacion-biobio-108-septiembre-noviembre-2026-ine.html",
    "titulo": "Desocupación en el Biobío sube a 10,8% en sept.-nov. 2026",
@@ -1452,20 +1466,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/levantan-prohibicion-fragata-portuguesa-ocho-playas-biobio.html",
-   "titulo": "Fragata Portuguesa en Biobío: alzan prohibición en 8 playas",
-   "resumen": "La Seremi de Salud del Biobío levantó la prohibición de baño en ocho playas de Penco, Coronel y Tomé, pero la mantiene en 19 sectores costeros de la región.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/levantan-prohibicion-fragata-portuguesa-ocho-playas-biobio.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T20:00:44.873Z",
-   "visto": "2026-12-28T20:00:44.873Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/robo-seremi-economia-biobio.html",
    "titulo": "Concepción: investigan robo en oficinas de la seremi de Economía Biobío",
    "resumen": "",
@@ -1821,20 +1821,6 @@
    "cats": [
     "regional",
     "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/25/nano-diaz-sigue-en-deportes-concepcion-club-confirmo-acuerdo-con-dt-que-los-hizo-renacer-en-liga.shtml",
-   "titulo": "Nano Díaz sigue en Deportes Concepción: club confirmó acuerdo con DT que los hizo ’renacer’ en Liga",
-   "resumen": "En la antesala de Navidad, Deportes Concepción dio la mejor de las noticias a sau gente tras ratifica ratificar que...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7066614-nano-diaz-en-deportes-concepcion.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-25T13:49:53.000Z",
-   "visto": "2026-12-25T14:20:23.377Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
