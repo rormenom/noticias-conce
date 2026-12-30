@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T15:30:31.369Z",
+ "generado": "2026-12-30T16:40:26.340Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 160,
-    "leidas": 62,
+    "leidas": 64,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 8,
+    "leidas": 5,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/advertencia-agrometeorologica-altas-temperaturas-biobio.html",
+   "titulo": "Altas temperaturas en el Biobío: hasta 36 °C en Año Nuevo",
+   "resumen": "La DMC emitió una advertencia por altas temperaturas en el Biobío: pronostican hasta 36 °C en valles y precordillera este 1 de enero. Revisa el detalle.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-obra-de-mano-femenina-en-muindo-agricola-foto-contexto-e1798648434953.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T16:40:26.340Z",
+   "visto": "2026-12-30T16:40:26.340Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/30/aclara-asegura-que-su-proyecto-de-tierras-raras-en-el-biobio-no-vierte-agua-ni-genera-relaves",
    "titulo": "Aclara asegura que su proyecto de tierras raras en el Biobío no vierte agua ni genera relaves",
@@ -1414,20 +1428,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-29T10:20:28.346Z",
    "visto": "2026-12-29T10:20:28.346Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/pdi-descarta-lesiones-de-terceros-en-la-muerte-de-un-bebe-de-un-mes-en-lota-sml-definira-la-causa",
-   "titulo": "PDI descarta lesiones de terceros en la muerte de un bebé de un mes en Lota: SML definirá la causa",
-   "resumen": "La Policía de Investigaciones (PDI) informó que el bebé de un mes y 11 días que murió en Lota no presenta lesiones externas atribuibles a terceras personas. Con todo, la causa precisa de su muerte aún no se conoce y la deberá establecer el Servicio Médico…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2019/07/contexto-lactante.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-29T09:20:26.548Z",
-   "visto": "2026-12-29T09:20:26.548Z",
    "cats": [
     "regional"
    ],
