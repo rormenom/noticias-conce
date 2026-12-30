@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T08:50:27.961Z",
+ "generado": "2026-12-30T09:00:44.081Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 160,
-    "leidas": 57,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 11,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/30/levantan-prohibicion-de-bano-en-playa-blanca-de-coronel-tras-dejar-de-detectarse-fragata-portuguesa",
+   "titulo": "Playa Blanca de Coronel reabre al baño tras no detectarse más fragata portuguesa",
+   "resumen": "La Seremi de Salud dejó sin efecto la prohibición de baño en Playa Blanca, luego de que ya no se detectara la presencia de fragata portuguesa en el balneario ubicado en Coronel, región del Bío Bío. Playa Blanca, situada en el límite con Lota, contará con 10…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/a-1-cntxt-por-levantan-prohibicion-de-bano-en-playa-blanca-de-coronel-tras-dejar-de-detectarse-fragata-portuguesa.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-30T09:00:44.081Z",
+   "visto": "2026-12-30T09:00:44.081Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/biobio-registro-social-hogares-cobertura-actualizacion.html",
    "titulo": "El 96% de la población del Biobío cuenta con el Registro Social de Hogares",
@@ -1403,20 +1417,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-28T16:40:28.351Z",
    "visto": "2026-12-28T16:40:28.351Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/os10-requisitos-seguridad-privada-eventos-masivos.html",
-   "titulo": "OS10 detalla requisitos de seguridad privada en eventos masivos",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/01/evento-fiesta-show-850x500.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T16:20:23.807Z",
-   "visto": "2026-12-28T16:20:23.807Z",
    "cats": [
     "regional"
    ],
