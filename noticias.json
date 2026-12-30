@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-30T08:20:22.801Z",
+ "generado": "2026-12-30T08:30:44.179Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "HTTP 507",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -1778,35 +1777,6 @@
    "visto": "2026-12-25T08:40:26.013Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/25/magdalena-munoz-y-otro-ano-de-medallas-y-suenos.html",
-   "titulo": "Magdalena Muñoz y otro año de medallas y sueños",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Magdalena-Mun%CC%83oz-y-otro-an%CC%83o-de-medallas-y-suen%CC%83os.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-25T08:30:28.879Z",
-   "visto": "2026-12-25T08:30:28.879Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/25/clasico-trasciende-generaciones-el-cascanueces-llegara-teatro-biobio-talentos-locales.html",
-   "titulo": "Un clásico que trasciende generaciones: “El Cascanueces” llegará al Teatro Biobío con talentos locales",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-principal.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-25T08:30:28.879Z",
-   "visto": "2026-12-25T08:30:28.879Z",
-   "cats": [
-    "cultura",
-    "deportes"
    ],
    "local": true
   }
