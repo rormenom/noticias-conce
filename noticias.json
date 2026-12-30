@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T08:30:44.179Z",
+ "generado": "2026-12-30T08:40:25.471Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 2,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 160,
-    "leidas": 57,
+    "leidas": 50,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,104 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/biobio-registro-social-hogares-cobertura-actualizacion.html",
+   "titulo": "El 96% de la población del Biobío cuenta con el Registro Social de Hogares",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-registro-social-de-hogares-foto-isidoro.JPG.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T08:40:25.471Z",
+   "visto": "2026-12-30T08:40:25.471Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/universidad-de-concepcion-talca-colaboracion.html",
+   "titulo": "Universidades de Concepción y de Talca aúnan criterios ante convenio de colaboración",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-foto-portada-chica-arriba-rectora-jacqueline-sepulvedad-y-rector-de-talca-foto-manuel-flores.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T08:40:25.471Z",
+   "visto": "2026-12-30T08:40:25.471Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/30/congreso-internacional-artes-escenicas-udec.html",
+   "titulo": "Abren convocatoria para el I Congreso Internacional de Artes Escénicas en la Universidad de Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-foto-portada-chica-abajo-UdeC-convoca-a-investigadores-y-artistas-a-participar-en-el-I-Congreso-Internacional-de-Artes-Escenicas-foto-udec-1.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T08:40:25.471Z",
+   "visto": "2026-12-30T08:40:25.471Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/30/odesur-2030-biobio-equipo-infraestructura-inversion.html",
+   "titulo": "Odesur 2030: presentan equipo de infraestructura y proyectan inversión de US$130 millones para recintos",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-foto-principal-podr%C3%ADa-quedar-todo-lo-de-Odesur-2030-en-madera-foto-cedida.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T08:40:25.471Z",
+   "visto": "2026-12-30T08:40:25.471Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/30/biobio-crimen-organizado-agenda-seguridad-gobierno.html",
+   "titulo": "Biobío frente al crimen organizado: las herramientas pendientes de la agenda del Gobierno",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/ministro-seguridad-martin-arrau.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T08:40:25.471Z",
+   "visto": "2026-12-30T08:40:25.471Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/30/concepcion-comercio-seguridad-ventas-navidad.html",
+   "titulo": "Balance navideño en Concepción: refuerzo de seguridad convive con un escenario desigual en el comercio",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-seguridad-carabineros-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T08:40:25.471Z",
+   "visto": "2026-12-30T08:40:25.471Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/30/brindis-riesgos-beber-alcohol-exceso.html",
+   "titulo": "Que el brindis no termine mal: de los riesgos de beber en exceso hasta las mezclas peligrosas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-foto-portada-chica-lado-ciencia-alcohol-celebracion-foto-cc.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T08:40:25.471Z",
+   "visto": "2026-12-30T08:40:25.471Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/29/levantan-prohibicion-de-bano-en-playa-blanca-de-coronel-tras-dejar-de-detectarse-fragata-portuguesa.shtml",
    "titulo": "Levantan prohibición de baño en Playa Blanca de Coronel tras dejar de detectarse fragata portuguesa",
@@ -437,12 +535,12 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/llaman-a-donar-sangre-en-concepcion-hospitales-tienen-o-para-tres-dias.html",
-   "titulo": "Llaman a donar sangre O+ en Concepción por bajo stock",
-   "resumen": "Ante el bajo stock del grupo O+ tras Navidad, el Centro de Sangre Concepción llama a donar sangre. Revisa las reservas y el déficit diario en la zona.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/donacion-altrusista-sangre-850x500.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
+   "url": "https://www.canal9.cl/episodios/2026/12/29/concurso-versluys-vecino-de-san-pedro-de-la-paz-se-convirtio-en-el-flamante-ganador-de-un-auto-0-kilometro",
+   "titulo": "Concurso Versluys: Vecino de San Pedro de la Paz se convirtió en el flamante ganador de un auto 0 kilómetro",
+   "resumen": "Nelson Benavente, vecino de San Pedro de la Paz, se convirtió en el ganador de un Suzuki Swift Hybrid 0 kilómetro, modelo 2027, en el tradicional sorteo organizado por Versluys. La actividad se realizó en el local de Brisas del Sol, en Talcahuano, y contó con…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ganador-auto-versluys.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
    "fecha": "2026-12-29T15:20:27.044Z",
    "visto": "2026-12-29T15:20:27.044Z",
    "cats": [
@@ -451,12 +549,12 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/concurso-versluys-vecino-de-san-pedro-de-la-paz-se-convirtio-en-el-flamante-ganador-de-un-auto-0-kilometro",
-   "titulo": "Concurso Versluys: Vecino de San Pedro de la Paz se convirtió en el flamante ganador de un auto 0 kilómetro",
-   "resumen": "Nelson Benavente, vecino de San Pedro de la Paz, se convirtió en el ganador de un Suzuki Swift Hybrid 0 kilómetro, modelo 2027, en el tradicional sorteo organizado por Versluys. La actividad se realizó en el local de Brisas del Sol, en Talcahuano, y contó con…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ganador-auto-versluys.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/llaman-a-donar-sangre-en-concepcion-hospitales-tienen-o-para-tres-dias.html",
+   "titulo": "Llaman a donar sangre O+ en Concepción por bajo stock",
+   "resumen": "Ante el bajo stock del grupo O+ tras Navidad, el Centro de Sangre Concepción llama a donar sangre. Revisa las reservas y el déficit diario en la zona.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/donacion-altrusista-sangre-850x500.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-29T15:20:27.044Z",
    "visto": "2026-12-29T15:20:27.044Z",
    "cats": [
@@ -914,21 +1012,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/mapa-interactivo-playas-habilitadas-inhabilitadas-biobio.html",
-   "titulo": "Revisa en este mapa de Google Maps las playas habilitadas e inhabilitadas en el Biobío. Se actualiza según los reportes de la Seremi de Salud.",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/mapa-interactivo-playas-habilitadas-inhabilitadas-biobio.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-29T08:40:27.083Z",
-   "visto": "2026-12-29T08:40:27.083Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/29/giro-de-ee-uu-hacia-cuba.html",
    "titulo": "Giro de EE.UU. hacia Cuba y reconfiguración del orden global",
    "resumen": "",
@@ -967,6 +1050,21 @@
    "visto": "2026-12-29T08:40:27.083Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/mapa-interactivo-playas-habilitadas-inhabilitadas-biobio.html",
+   "titulo": "Revisa en este mapa de Google Maps las playas habilitadas e inhabilitadas en el Biobío. Se actualiza según los reportes de la Seremi de Salud.",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/mapa-interactivo-playas-habilitadas-inhabilitadas-biobio.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T08:40:27.083Z",
+   "visto": "2026-12-29T08:40:27.083Z",
+   "cats": [
+    "regional",
+    "politica"
    ],
    "local": true
   },
@@ -1325,62 +1423,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/28/los-angeles-registra-deficit-de-7-300-viviendas-exigencias-bancarias-dificultan-el-acceso-a-la-casa-propia",
-   "titulo": "Los Ángeles registra déficit de 7.300 viviendas: exigencias bancarias dificultan el acceso a la casa propia",
-   "resumen": "Pese a la existencia de viviendas disponibles para la venta, miles de familias de la provincia de Biobío continúan enfrentando dificultades para acceder a la casa propia. Solo en la comuna de Los Ángeles existe un déficit de 7.300 viviendas, equivalente al…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/casa-propia.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-28T15:50:25.858Z",
-   "visto": "2026-12-28T15:50:25.858Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/28/altas-temperaturas-en-el-biobio-agricultores-advierten-riesgos-para-cultivos-de-frutas-y-hortalizas",
-   "titulo": "Altas temperaturas en el Biobío: agricultores advierten riesgos para cultivos de frutas y hortalizas",
-   "resumen": "Preocupación existe entre agricultores y crianceros de la provincia de Biobío ante las altas temperaturas pronosticadas para los próximos días, que podrían superar los 33 °C y afectar tanto la producción agrícola como la actividad ganadera. Entre los cultivos…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ejecucion-presupuesto-indap-biobio-2.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-28T15:50:25.858Z",
-   "visto": "2026-12-28T15:50:25.858Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/28/comercio-de-concepcion-y-ventas-de-navidad-fuertes-bajas-en-algunos-rubros",
-   "titulo": "Comercio de Concepción y ventas de Navidad: fuertes bajas en algunos rubros",
-   "resumen": "Aunque a nivel general el volumen de ventas se mantuvo en niveles similares a los del año pasado, distintos rubros, especialmente vestuario y bisutería, registraron caídas importantes. Así lo dio a conocer la presidenta de la Cámara de Comercio de Concepción,…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/mg-rbb-por-comerciantes-concepcion-ante-alza-de-combustibles-bencinazo.webp",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-28T15:40:28.093Z",
-   "visto": "2026-12-28T15:40:28.093Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/28/parque-natural-las-canteras-de-saltos-del-laja-reabrira-este-1-de-enero-tras-problemas-de-seguridad",
-   "titulo": "Parque Natural Las Canteras de Saltos del Laja reabrirá este 1 de enero tras problemas de seguridad",
-   "resumen": "El Parque Natural Las Canteras de Saltos del Laja, administrado por la Municipalidad de Los Ángeles y la Cámara de Turismo de Saltos del Laja, reabrirá sus puertas este viernes 1 de enero de 2027, tras permanecer con restricciones de acceso debido a problemas…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/aehENj0fkXgNPtAI2gbw-7Kf64AqJh58ilvugOfBAEX67vLY7DNrXlL2Op_BFKqz4dISWzNk680fzaclQG4HwFOXIz58IHHC-5vE3JDRXGhzOI7upuuR7ebQq_ZfL-2rRqMRJWpr_RlwBipSfi6ZVrisY61acSZHSN5ZpM48f8TFhBG1hFh1ysqUBHYq6qW.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-28T15:40:28.093Z",
-   "visto": "2026-12-28T15:40:28.093Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/28/alcalde-de-san-pedro-de-la-paz-realiza-balance-de-2026-y-proyecta-prioridades-para-2027",
    "titulo": "Alcalde de San Pedro de la Paz realiza balance de 2026 y proyecta prioridades para 2027",
    "resumen": "El alcalde de San Pedro de la Paz, Juan Pablo Spoerer, realizó en Matinal Nuestra Casa un balance de la gestión municipal durante 2026, abordando los avances en seguridad, salud, conectividad, inversiones y deporte, además de los principales desafíos para el…",
@@ -1721,62 +1763,6 @@
    "visto": "2026-12-25T14:20:23.377Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/25/reforma-mk4-brechas-ley-empleo-biobio.html",
-   "titulo": "Reforma MK4: gremios advierten brechas para que la ley se traduzca en inversión y empleo en Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-4-pymes-foto-carolina.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-25T08:40:26.013Z",
-   "visto": "2026-12-25T08:40:26.013Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/25/voleibolista-camila-corrales-deportista-mas-destacada-entre-los-mejores-del-cd-aleman.html",
-   "titulo": "Voleibolista Camila Corrales: deportista más destacada entre los Mejores del CD Alemán",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-17-mejores-deportistas-del-an%CC%83o-foto-CD-Alema%CC%81n.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-25T08:40:26.013Z",
-   "visto": "2026-12-25T08:40:26.013Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/25/lanzan-la-primera-guia-pedagogica-para-fortalecer-la-cultura-oceanica-en-la-educacion-parvularia.html",
-   "titulo": "Lanzan la primera guía pedagógica para fortalecer la cultura oceánica en la educación parvularia",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/PRIMERA-P%C3%81GINA-e1798143677749.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-25T08:40:26.013Z",
-   "visto": "2026-12-25T08:40:26.013Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/25/congreso-biobio-activo-reunio-a-actores-educativos-para-preparar-aplicacion-de-la-ley-de-60-minutos.html",
-   "titulo": "Congreso Biobío Activo reunió a actores educativos para preparar aplicación de la Ley de 60 minutos",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-preparar-aplicacio%CC%81n-de-la-Ley-de-60-minutos-foto-rafael-zapata.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-25T08:40:26.013Z",
-   "visto": "2026-12-25T08:40:26.013Z",
-   "cats": [
-    "tecnologia"
    ],
    "local": true
   }
