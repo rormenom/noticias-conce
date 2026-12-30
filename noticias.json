@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T15:00:37.852Z",
+ "generado": "2026-12-30T15:10:26.520Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
+    "enlaces": 57,
     "leidas": 1,
     "errores": 0,
     "robots": 0
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
-    "leidas": 60,
+    "enlaces": 161,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 9,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/senapred-declara-alerta-temprana-preventiva-incendios-biobio.html",
+   "titulo": "Senapred declara Alerta Temprana Preventiva en el Biobío",
+   "resumen": "Senapred declaró Alerta Temprana Preventiva en el Biobío por amenaza de incendios forestales ante vientos de hasta 60 km/h y máximas de hasta 36 °C.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-incendios-forestales-1-e1798643018696.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T15:10:26.520Z",
+   "visto": "2026-12-30T15:10:26.520Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/30/henriquez-seguira-moviendo-hilos-lilas-y-chavez-es-segundo-refuerzo-acerero.html",
    "titulo": "Henríquez seguirá moviendo hilos lilas y Chávez es segundo refuerzo acerero",
@@ -505,20 +519,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/biobio-registro-social-hogares-cobertura-actualizacion.html",
-   "titulo": "El 96% de la población del Biobío cuenta con el Registro Social de Hogares",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-registro-social-de-hogares-foto-isidoro.JPG.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T08:40:25.471Z",
-   "visto": "2026-12-30T08:40:25.471Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/30/biobio-crimen-organizado-agenda-seguridad-gobierno.html",
    "titulo": "Biobío frente al crimen organizado: las herramientas pendientes de la agenda del Gobierno",
    "resumen": "",
@@ -537,6 +537,20 @@
    "titulo": "Balance navideño en Concepción: refuerzo de seguridad convive con un escenario desigual en el comercio",
    "resumen": "",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-seguridad-carabineros-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T08:40:25.471Z",
+   "visto": "2026-12-30T08:40:25.471Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/biobio-registro-social-hogares-cobertura-actualizacion.html",
+   "titulo": "El 96% de la población del Biobío cuenta con el Registro Social de Hogares",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-registro-social-de-hogares-foto-isidoro.JPG.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-30T08:40:25.471Z",
