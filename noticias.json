@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T16:40:26.340Z",
+ "generado": "2026-12-30T16:50:26.172Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
+    "enlaces": 159,
     "leidas": 64,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/30/presidente-de-vial-es-una-tremenda-alegria-y-ya-estamos-planificando-el-2027.html",
+   "titulo": "Fernández Vial revirtió sanción en Anfa: habla César Torres",
+   "resumen": "El presidente de Fernández Vial, César Torres, relató cómo revirtieron la sanción de Anfa por 15 votos contra 4 y adelantó los pasos para 2027.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-hinchas-fernandez-vial-foto-archivo-carolina-e1798648932202.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T16:50:26.172Z",
+   "visto": "2026-12-30T16:50:26.172Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/30/nublense-asegura-que-fifa-le-levanto-prohibicion-de-inscribir-jugadores-club-podra-sumar-refuerzos.shtml",
+   "titulo": "Ñublense asegura que FIFA le levantó prohibición de inscribir jugadores: club podrá sumar refuerzos",
+   "resumen": "Respira Ñublense. A través de un comunicado, el elenco de Chillán confirmó que fue notificado “oficialmente por la FIFA del...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7071046-nublense-celebrando-foto-de-contexto.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-30T16:41:42.000Z",
+   "visto": "2026-12-30T16:50:26.172Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/advertencia-agrometeorologica-altas-temperaturas-biobio.html",
    "titulo": "Altas temperaturas en el Biobío: hasta 36 °C en Año Nuevo",
@@ -321,20 +349,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/30/tasa-desocupacion-biobio-108-septiembre-noviembre-2026-ine.html",
-   "titulo": "Desocupación en el Biobío sube a 10,8% en sept.-nov. 2026",
-   "resumen": "La tasa de desocupación en el Biobío llegó a 10,8% en septiembre-noviembre de 2026, según el INE. Revisa los datos de empleo, informalidad y género",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/tasa-desempleo-biobio-sube-trimestre-julio-septiembre-contexto-e1798636350294.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T13:30:28.500Z",
-   "visto": "2026-12-30T13:30:28.500Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/30/vienes-a-estudiar-a-concepcion-conoce-las-opciones-seguras-para-tu-arriendo.html",
    "titulo": "¿Vienes a estudiar a Concepción?: conoce las opciones seguras para tu arriendo",
    "resumen": "",
@@ -345,6 +359,20 @@
    "visto": "2026-12-30T13:30:28.500Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/30/tasa-desocupacion-biobio-108-septiembre-noviembre-2026-ine.html",
+   "titulo": "Desocupación en el Biobío sube a 10,8% en sept.-nov. 2026",
+   "resumen": "La tasa de desocupación en el Biobío llegó a 10,8% en septiembre-noviembre de 2026, según el INE. Revisa los datos de empleo, informalidad y género",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/tasa-desempleo-biobio-sube-trimestre-julio-septiembre-contexto-e1798636350294.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T13:30:28.500Z",
+   "visto": "2026-12-30T13:30:28.500Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
