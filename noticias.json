@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T11:10:27.241Z",
+ "generado": "2026-12-30T12:10:23.909Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 57,
+    "enlaces": 155,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -73,14 +73,28 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 36,
-    "leidas": 11,
+    "enlaces": 35,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/30/montecinos-evalua-acciones-contra-limache-por-audio-filtrado-abogado-lo-exculpa-de-lio-con-anfp.shtml",
+   "titulo": "Montecinos evalúa acciones contra Limache por audio filtrado: abogado lo exculpa de lío con ANFP",
+   "resumen": "En entrevista con Bío Bío Deportes, el abogado de Joaquín Montecinos, Jonathan Valenzuela, se refirió a la filtración de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7070534-joaquin-montecinos-en-un-limache-ohiggins.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-30T12:07:22.000Z",
+   "visto": "2026-12-30T12:10:23.909Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/30/team-parachile-cierra-2026-con-101-medallas-en-valledupar-y-un-tercer-mundial-seguido-de-wollermann",
    "titulo": "Team ParaChile cierra 2026 con 101 medallas en Valledupar y un tercer mundial seguido de Wollermann",
@@ -1013,20 +1027,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/29/cesantia-empleo-biobio.html",
-   "titulo": "83 mil desocupados: alto desempleo en el Biobío prolonga la cesantía y frena los cambios de trabajo",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-trabajador-de-retail-foto-carolina.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-29T12:10:24.867Z",
-   "visto": "2026-12-29T12:10:24.867Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/29/veto-ley-incendios-biobio.html",
    "titulo": "Nuevas multas y financiamiento: los cambios a la Ley de Incendios que dividen a parlamentarios del Biobío",
    "resumen": "",
@@ -1037,6 +1037,20 @@
    "visto": "2026-12-29T12:10:24.867Z",
    "cats": [
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/29/cesantia-empleo-biobio.html",
+   "titulo": "83 mil desocupados: alto desempleo en el Biobío prolonga la cesantía y frena los cambios de trabajo",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-trabajador-de-retail-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-29T12:10:24.867Z",
+   "visto": "2026-12-29T12:10:24.867Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
