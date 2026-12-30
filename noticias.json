@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T22:20:26.264Z",
+ "generado": "2026-12-30T22:50:22.812Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
+    "enlaces": 154,
     "leidas": 62,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/30/tres-lesionados-deja-choque-de-automovil-contra-senaletica-al-sur-de-canete.shtml",
+   "titulo": "Tres lesionados deja choque de automóvil contra señalética al sur de Cañete",
+   "resumen": "Tres personas resultaron lesionadas tras el choque de un automóvil contra una señalética vial ubicada a un costado de la...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7071712-tres-lesionados-choque-auto-senaletica.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-30T22:41:05.000Z",
+   "visto": "2026-12-30T22:50:22.812Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/biobio-sexta-reunificacion-familiar-internacional.html",
    "titulo": "Reunificación familiar internacional: sexto caso en Biobío",
@@ -1472,20 +1486,6 @@
    "fuenteId": "tvu",
    "fecha": "2026-12-29T14:30:33.709Z",
    "visto": "2026-12-29T14:30:33.709Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/29/crisis-de-natalidad-biobio-entrega-propuestas-para-el-plan-chile-renace/",
-   "titulo": "Crisis de natalidad: Biobío entrega propuestas para el Plan Chile Renace",
-   "resumen": "Con una tasa de fecundidad histórica de 0,99 hijos por mujer en 2025, la Seremi de Desarrollo Social cerró la última sesión de la mesa regional, elevando entre 3 y 5 medidas concretas al Gobierno",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-10.56.37-768x576.jpeg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-29T14:23:12.000Z",
-   "visto": "2026-12-29T15:00:33.586Z",
    "cats": [
     "regional"
    ],
