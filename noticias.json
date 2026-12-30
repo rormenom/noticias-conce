@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-30T21:10:23.186Z",
+ "generado": "2026-12-30T21:20:27.424Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -62,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 62,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +74,56 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 8,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/biobio-sexta-reunificacion-familiar-internacional.html",
+   "titulo": "Reunificación familiar internacional: sexto caso en Biobío",
+   "resumen": "El Servicio de Protección concretó su sexta reunificación familiar internacional desde el Biobío: un adolescente de 14 años viajó a Venezuela.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/biobio-sexta-reunificacion-familiar-internacional.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T21:20:27.424Z",
+   "visto": "2026-12-30T21:20:27.424Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/30/entregan-plazos-para-biotren-en-lota-y-penco-gore-bio-bio-dispondria-recursos-para-acelerar-proyecto",
+   "titulo": "Gore del Bío Bío dispondría recursos para acelerar el Biotren hacia Lota y Penco, con plazos definidos",
+   "resumen": "La iniciativa para extender el Biotren hasta Lota lleva años en planificación y, de acuerdo con EFE, su concreción podría darse recién en 2032, según informó el presidente de EFE Sur, Jorge Sabag. “Calculamos que faltan seis años desde ahora para llegar a…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/entregan-plazos-para-biotren-en-lota-y-penco-gore-bio-bio-dispondria-recursos-para-acelerar-proyecto.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-30T21:20:27.424Z",
+   "visto": "2026-12-30T21:20:27.424Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/30/no-perdio-tiempo-nublense-anuncio-a-su-primer-refuerzo-tras-recibir-luz-verde-de-fifa-para-fichar",
+   "titulo": "Ñublense confirmó su primer fichaje tras obtener la autorización de la FIFA para incorporar jugadores",
+   "resumen": "Ñublense actuó rápidamente. Tras recibir la autorización de la FIFA para inscribir futbolistas, el conjunto de Chillán empezó a preparar la temporada 2027 y confirmó a su primera incorporación. Los Diablos Rojos anunciaron el fichaje del volante ofensivo…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/nublense-primer-refuerzo.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-30T21:20:27.424Z",
+   "visto": "2026-12-30T21:20:27.424Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/30/entregan-plazos-para-biotren-en-lota-y-penco-gore-bio-bio-dispondria-recursos-para-acelerar-proyecto.shtml",
    "titulo": "Entregan plazos para Biotren en Lota y Penco: Gore Bío Bío dispondría recursos para acelerar proyecto",
@@ -1444,34 +1486,6 @@
    "fuenteId": "conquistador",
    "fecha": "2026-12-29T14:23:12.000Z",
    "visto": "2026-12-29T15:00:33.586Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/tras-mas-de-15-anos-de-espera-inauguran-el-nuevo-cesfam-ohiggins-en-concepcion",
-   "titulo": "Tras más de 10 años de espera: inauguran el nuevo Cesfam O’Higgins en Concepción",
-   "resumen": "Este martes 29 de diciembre comenzó la ceremonia de inauguración del nuevo Centro de Salud Familiar (Cesfam) O’Higgins en la comuna de Concepción, emplazado en la esquina de las calles Salas con Las Heras, en el terreno del ex Liceo Balmaceda. La apertura…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-29-at-10.58.33-e1798552834312.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-29T14:20:24.799Z",
-   "visto": "2026-12-29T14:20:24.799Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/llaman-a-deudores-del-cae-a-suscribir-convenios.html",
-   "titulo": "tesoreria-biobio-llama-deudores-cae-regularizar",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/06/TGR-asegura-que-realiz%C3%B3-todas-las-gestiones_2-e1781123780738.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-29T14:20:24.799Z",
-   "visto": "2026-12-29T14:20:24.799Z",
    "cats": [
     "regional"
    ],
