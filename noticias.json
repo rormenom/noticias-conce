@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T00:30:37.749Z",
+ "generado": "2026-12-30T00:40:25.469Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 157,
-    "leidas": 57,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 36,
-    "leidas": 12,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/29/levantan-prohibicion-de-bano-en-playa-blanca-de-coronel-tras-dejar-de-detectarse-fragata-portuguesa.shtml",
+   "titulo": "Levantan prohibición de baño en Playa Blanca de Coronel tras dejar de detectarse fragata portuguesa",
+   "resumen": "La Seremi de Salud levantó la prohibición de baño en Playa Blanca, tras dejar de detectarse la presencia de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7070317-a-1-cntxt-por-levantan-prohibicion-de-bano-en-playa-blanca-de-coronel-tras-dejar-de-detectarse-fragata-portuguesa.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-30T00:32:37.000Z",
+   "visto": "2026-12-30T00:40:25.469Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/29/gobierno-declara-de-alto-riesgo-funeral-de-mujer-que-fue-acribillada-en-antejardin-de-casa-en-coronel",
    "titulo": "Gobierno califica como de alto riesgo el funeral de mujer asesinada a tiros en Coronel",
@@ -1361,20 +1375,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-28T15:40:28.093Z",
    "visto": "2026-12-28T15:40:28.093Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/28/el-nino-pesca-biobio-cuota-jurel-ayudas-artesanales.html",
-   "titulo": "Pesca en Biobío: impacto de El Niño y 73% de cuota de jurel",
-   "resumen": "Gremio industrial reporta 73% de cuota de jurel en Biobío por El Niño, baja en conservas y región fuera de zona de catástrofe artesanal.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Pesca-Industrial-Foto-e1798470336365.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T15:10:28.364Z",
-   "visto": "2026-12-28T15:10:28.364Z",
    "cats": [
     "regional"
    ],
