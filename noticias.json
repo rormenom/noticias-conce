@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T15:10:26.520Z",
+ "generado": "2026-12-30T15:20:26.166Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,8 +34,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 1,
+    "enlaces": 56,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 161,
-    "leidas": 62,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/30/cuatro-sujetos-son-detenidos-en-distintos-puntos-de-los-angeles-en-operativo-de-carabineros",
+   "titulo": "Carabineros detiene a cuatro personas en distintos sectores de Los Ángeles tras operativo",
+   "resumen": "Un amplio operativo de la sección Centauro de Carabineros en varios sectores de Los Ángeles, región de Bío Bío, terminó con varias personas detenidas. El primer procedimiento tuvo lugar en la población Domingo Contreras Gómez, donde un joven escapó al…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/operativos-de-carabineros-dejan-multiples-detenidos-en-los-angeles.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-30T15:20:26.166Z",
+   "visto": "2026-12-30T15:20:26.166Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/30/a-casi-un-ano-de-los-incendios-forestales-inicia-reconstruccion-de-poblacion-rios-de-chile-en-penco.shtml",
+   "titulo": "A casi un año de los incendios forestales: Inicia reconstrucción de población Ríos de Chile en Penco",
+   "resumen": "Con la colocación de la primera piedra comenzó la reconstrucción de la población Ríos de Chile, en Penco, que fue...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7070929-cedida-26.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-30T15:15:03.000Z",
+   "visto": "2026-12-30T15:20:26.166Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/senapred-declara-alerta-temprana-preventiva-incendios-biobio.html",
    "titulo": "Senapred declara Alerta Temprana Preventiva en el Biobío",
@@ -519,6 +547,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/universidad-de-concepcion-talca-colaboracion.html",
+   "titulo": "Universidades de Concepción y de Talca aúnan criterios ante convenio de colaboración",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-foto-portada-chica-arriba-rectora-jacqueline-sepulvedad-y-rector-de-talca-foto-manuel-flores.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T08:40:25.471Z",
+   "visto": "2026-12-30T08:40:25.471Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/30/biobio-crimen-organizado-agenda-seguridad-gobierno.html",
    "titulo": "Biobío frente al crimen organizado: las herramientas pendientes de la agenda del Gobierno",
    "resumen": "",
@@ -551,20 +593,6 @@
    "titulo": "El 96% de la población del Biobío cuenta con el Registro Social de Hogares",
    "resumen": "",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-registro-social-de-hogares-foto-isidoro.JPG.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T08:40:25.471Z",
-   "visto": "2026-12-30T08:40:25.471Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/universidad-de-concepcion-talca-colaboracion.html",
-   "titulo": "Universidades de Concepción y de Talca aúnan criterios ante convenio de colaboración",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-foto-portada-chica-arriba-rectora-jacqueline-sepulvedad-y-rector-de-talca-foto-manuel-flores.png",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-30T08:40:25.471Z",
@@ -1396,20 +1424,6 @@
    "titulo": "Penco inicia la reconstrucción de Ríos de Chile con inversión de más de US$108 millones",
    "resumen": "Penco dará el primer paso concreto en la reconstrucción del sector Ríos de Chile, arrasado por los incendios forestales de hace casi un año. Según informa Bío Bío, este miércoles se colocará la primera piedra del proyecto, con la presencia del ministro de…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/reconstruccion-rios-de-chile-penco.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-29T09:20:26.548Z",
-   "visto": "2026-12-29T09:20:26.548Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/piden-mas-fondos-para-investigacion-pesquera-tras-una-temporada-de-jurel-afectada-por-el-nino",
-   "titulo": "Piden más fondos para investigación pesquera tras una temporada de jurel afectada por El Niño",
-   "resumen": "Los pescadores industriales del Biobío cierran el año con una temporada complicada. Sus empresas socias no han logrado completar la cuota de pesca de jurel, un efecto que atribuyen al fenómeno de El Niño, según informó el gremio a Bío Bío. Al 14 de diciembre,…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/05/pescadores-industriales-advierten-baja-pesca-del-jurel-2.png",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-29T09:20:26.548Z",
