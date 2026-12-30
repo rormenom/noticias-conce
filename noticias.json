@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T19:40:25.771Z",
+ "generado": "2026-12-30T19:50:27.853Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 20,
-    "leidas": 0,
+    "enlaces": 21,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
+    "enlaces": 155,
     "leidas": 62,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/30/como-funcionara-el-comercio-este-jueves-31-de-diciembre.html",
+   "titulo": "¿Cómo funcionará el comercio este jueves 31 de diciembre?",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2025/10/pag-10-supermercado-foto-isidoro-1024x683.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-30T19:50:27.853Z",
+   "visto": "2026-12-30T19:50:27.853Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/30/cchc-concepcion-propuestas-desempleo-biobio.html",
    "titulo": "CChC Concepción: 6 propuestas de empleo en el Biobío",
@@ -447,20 +461,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/30/vienes-a-estudiar-a-concepcion-conoce-las-opciones-seguras-para-tu-arriendo.html",
-   "titulo": "¿Vienes a estudiar a Concepción?: conoce las opciones seguras para tu arriendo",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/UdeC.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T13:30:28.500Z",
-   "visto": "2026-12-30T13:30:28.500Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/30/tasa-desocupacion-biobio-108-septiembre-noviembre-2026-ine.html",
    "titulo": "Desocupación en el Biobío sube a 10,8% en sept.-nov. 2026",
    "resumen": "La tasa de desocupación en el Biobío llegó a 10,8% en septiembre-noviembre de 2026, según el INE. Revisa los datos de empleo, informalidad y género",
@@ -471,6 +471,20 @@
    "visto": "2026-12-30T13:30:28.500Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/30/vienes-a-estudiar-a-concepcion-conoce-las-opciones-seguras-para-tu-arriendo.html",
+   "titulo": "¿Vienes a estudiar a Concepción?: conoce las opciones seguras para tu arriendo",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/UdeC.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T13:30:28.500Z",
+   "visto": "2026-12-30T13:30:28.500Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
@@ -757,20 +771,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/30/brindis-riesgos-beber-alcohol-exceso.html",
-   "titulo": "Que el brindis no termine mal: de los riesgos de beber en exceso hasta las mezclas peligrosas",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-foto-portada-chica-lado-ciencia-alcohol-celebracion-foto-cc.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T08:40:25.471Z",
-   "visto": "2026-12-30T08:40:25.471Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/30/congreso-internacional-artes-escenicas-udec.html",
    "titulo": "Abren convocatoria para el I Congreso Internacional de Artes Escénicas en la Universidad de Concepción",
    "resumen": "",
@@ -781,6 +781,20 @@
    "visto": "2026-12-30T08:40:25.471Z",
    "cats": [
     "cultura"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/30/brindis-riesgos-beber-alcohol-exceso.html",
+   "titulo": "Que el brindis no termine mal: de los riesgos de beber en exceso hasta las mezclas peligrosas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-foto-portada-chica-lado-ciencia-alcohol-celebracion-foto-cc.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T08:40:25.471Z",
+   "visto": "2026-12-30T08:40:25.471Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
@@ -1458,20 +1472,6 @@
    "visto": "2026-12-29T12:10:24.867Z",
    "cats": [
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/29/cesantia-empleo-biobio.html",
-   "titulo": "83 mil desocupados: alto desempleo en el Biobío prolonga la cesantía y frena los cambios de trabajo",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-12-trabajador-de-retail-foto-carolina.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-29T12:10:24.867Z",
-   "visto": "2026-12-29T12:10:24.867Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
