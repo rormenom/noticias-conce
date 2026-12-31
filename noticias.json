@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T14:20:21.197Z",
+ "generado": "2026-12-31T14:40:22.195Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 59,
+    "enlaces": 160,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -73,7 +73,7 @@
    "ok": true,
    "diag": {
     "paginas": 3,
-    "enlaces": 35,
+    "enlaces": 34,
     "leidas": 10,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/31/balance-2026-en-el-biobio-reconstruccion-tras-incendios-obras-paralizadas-desempleo-de-108-y-recaudo-electronico",
+   "titulo": "Balance 2026 en el Biobío: reconstrucción tras incendios, obras paralizadas, desempleo y recaudo electrónico",
+   "resumen": "En un repaso de fin de año en Matinal Nuestra Casa, el editor de Radio Bío Bío Óscar Valenzuela analizó los principales hitos de la región, marcados por la emergencia en Penco, el debate por licitaciones y la presión laboral. INCENDIOS FORESTALES Y EMERGENCIA…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/gran_concepcion_chile_opt.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-31T14:40:22.195Z",
+   "visto": "2026-12-31T14:40:22.195Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/31/volcamiento-de-camion-cargado-con-cervezas-mantiene-bloqueada-la-cuesta-caracol-en-tome.shtml",
    "titulo": "Volcamiento de camión cargado con cervezas mantiene bloqueada la Cuesta Caracol en Tomé",
@@ -1495,20 +1509,6 @@
    "titulo": "Un automovilista en estado de ebriedad volcó y dañó las rejas de dos casas en San Pedro de la Paz",
    "resumen": "Un automovilista que conducía bajo los efectos del alcohol sufrió un accidente durante la madrugada de este martes en San Pedro de la Paz, región del Bío Bío, cuando volcó su camioneta y golpeó las rejas perimetrales de dos viviendas. El siniestro tuvo lugar…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-2026-12-29t153610-782.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-29T18:50:28.802Z",
-   "visto": "2026-12-29T18:50:28.802Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/detienen-a-pasajero-de-bus-con-182-ovoides-de-ketamina-en-ruta-5-sur-quedo-en-prision-preventiva",
-   "titulo": "Destino Concepción: pasajero queda en prisión preventiva tras ser detenido con 182 ovoides de ketamina en la Ruta 5",
-   "resumen": "Un hombre de 39 años fue arrestado luego de que lo encontraran trasladando cerca de 200 ovoides con ketamina en un bus que viajaba desde la Región Metropolitana hacia el Biobío. El hallazgo se produjo en el marco de controles de fin de año efectuados por…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-2026-12-29t141139-863.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-29T18:50:28.802Z",
