@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T19:50:21.667Z",
+ "generado": "2026-12-31T20:00:30.958Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 60,
+    "enlaces": 159,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 10,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/31/homicidio-cristobal-miranda-justicia-rebaja-cautelar-a-acusado-y-cumplira-arresto-parcial-en-su-casa",
+   "titulo": "Asesinato de Cristóbal Miranda: acusado cumplirá arresto domiciliario parcial tras rebaja de cautelares",
+   "resumen": "La justicia volvió a rebajar la intensidad de las medidas cautelares de uno de los imputados por el caso de Cristóbal Miranda, quien falleció luego de ser brutalmente golpeado durante la madrugada del 1 de enero de 2026, hace exactamente un año este viernes.…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/pancarta-caso-cristobal-miranda.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-31T20:00:30.958Z",
+   "visto": "2026-12-31T20:00:30.958Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/alerta-peligro-lamparas-deseos-fin-de-ano.html",
    "titulo": "Peligro de lámparas de los deseos: alerta Senapred Biobío",
@@ -1437,20 +1451,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-30T10:40:27.313Z",
    "visto": "2026-12-30T10:40:27.313Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/30/ano-nuevo-con-calor-en-el-bio-bio-hasta-36-grados-segun-el-aviso-de-la-direccion-meteorologica",
-   "titulo": "Año nuevo con calor en el Bío Bío: hasta 36 grados, según el aviso de la Dirección Meteorológica",
-   "resumen": "Quienes vivan en el interior de la región del Bío Bío tendrán un inicio de año muy caluroso. Según informó la Dirección Meteorológica de Chile, rige un aviso por altas temperaturas para los sectores interiores, con el 1 de enero como el día más cálido y…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/declaran-alerta-amarilla-por-calor-intenso-en-las-provincias-de-san-felipe-y-los-andes.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-30T10:30:30.447Z",
-   "visto": "2026-12-30T10:30:30.447Z",
    "cats": [
     "regional"
    ],
