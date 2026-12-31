@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T21:10:33.160Z",
+ "generado": "2026-12-31T21:40:18.272Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 59,
+    "enlaces": 156,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/hasta-36-c-pronosticados-pero-hasta-10-c-mas-bajo-el-sol-el-impacto-real-del-calor-en-el-biobio.html",
+   "titulo": "Calor en Biobío: sensación térmica subiría hasta 10 °C",
+   "resumen": "Senapred Biobío y RedGeoChile advierten por calor de hasta 36 °C este 1 de enero, mayor sensación térmica al sol y alto riesgo de incendios forestales.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/calor-sol-altas-temperaturas-contexto-e1798752879436.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-31T21:40:18.272Z",
+   "visto": "2026-12-31T21:40:18.272Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/31/liga-de-primera-2027-ya-tiene-fecha-de-inicio-anfp-oficializo-programacion-con-superclasico-incluido",
    "titulo": "La ANFP confirmó el inicio de la Liga de Primera 2027: Deportes Concepción comienza con Católica en Collao",
@@ -698,20 +712,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/biobio-sexta-reunificacion-familiar-internacional.html",
-   "titulo": "Reunificación familiar internacional: sexto caso en Biobío",
-   "resumen": "El Servicio de Protección concretó su sexta reunificación familiar internacional desde el Biobío: un adolescente de 14 años viajó a Venezuela.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/biobio-sexta-reunificacion-familiar-internacional.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T21:20:27.424Z",
-   "visto": "2026-12-30T21:20:27.424Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/30/entregan-plazos-para-biotren-en-lota-y-penco-gore-bio-bio-dispondria-recursos-para-acelerar-proyecto",
    "titulo": "Gore del Bío Bío dispondría recursos para acelerar el Biotren hacia Lota y Penco, con plazos definidos",
    "resumen": "La iniciativa para extender el Biotren hasta Lota lleva años en planificación y, de acuerdo con EFE, su concreción podría darse recién en 2032, según informó el presidente de EFE Sur, Jorge Sabag. “Calculamos que faltan seis años desde ahora para llegar a…",
@@ -723,6 +723,20 @@
    "cats": [
     "regional",
     "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/biobio-sexta-reunificacion-familiar-internacional.html",
+   "titulo": "Reunificación familiar internacional: sexto caso en Biobío",
+   "resumen": "El Servicio de Protección concretó su sexta reunificación familiar internacional desde el Biobío: un adolescente de 14 años viajó a Venezuela.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/biobio-sexta-reunificacion-familiar-internacional.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T21:20:27.424Z",
+   "visto": "2026-12-30T21:20:27.424Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1451,20 +1465,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-30T10:47:20.000Z",
    "visto": "2026-12-30T10:50:26.448Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/30/los-angeles-estrena-tero-una-app-gratuita-para-avisar-de-humo-e-incendios-forestales-con-una-foto",
-   "titulo": "Los Ángeles estrena TERO, una app gratuita para avisar de humo e incendios forestales con una foto",
-   "resumen": "La municipalidad de Los Ángeles, en la región del Bío Bío, ya cuenta con TERO, una aplicación gratuita con la que los vecinos pueden avisar de humo, focos de incendio forestal y otras emergencias. La herramienta fue presentada a los medios locales y se puede…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-30-a-las-7.30.21%E2%80%AFa.-m.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-30T10:40:27.313Z",
-   "visto": "2026-12-30T10:40:27.313Z",
    "cats": [
     "regional"
    ],
