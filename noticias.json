@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T00:10:23.210Z",
+ "generado": "2026-12-31T00:30:31.024Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 60,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 8,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/30/adolescente-de-17-anos-muere-tras-ser-arrastrado-por-el-rio-bio-bio-en-santa-juana.shtml",
+   "titulo": "Adolescente de 17 años muere tras ser arrastrado por el río Bío Bío en Santa Juana",
+   "resumen": "Un adolescente murió ahogado este martes en el río Bío Bío en la comuna de Santa Juana.\nSegún información de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7071816-ahora-288.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-31T00:20:46.000Z",
+   "visto": "2026-12-31T00:30:31.024Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/30/tres-lesionados-deja-choque-de-automovil-contra-senaletica-al-sur-de-canete",
    "titulo": "Choque de automóvil contra señalética al sur de Cañete deja tres personas lesionadas",
@@ -1468,20 +1482,6 @@
    "titulo": "Dos nuevos trenes se suman al Biotren y refuerzan la flota en el Gran Concepción",
    "resumen": "Dos nuevos trenes se incorporan al servicio del Biotren y entran en operación esta semana en el Gran Concepción. La ceremonia de puesta en marcha se lleva a cabo en la Estación Intermodal de Concepción, instancia en la que se espera la presencia de…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-29-at-11.51.47-scaled-e1798555979579.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-29T15:00:33.586Z",
-   "visto": "2026-12-29T15:00:33.586Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/santo-tomas-recomendaciones-para-realizar-actividad-fisica-en-verano",
-   "titulo": "Santo Tomás: Recomendaciones para realizar actividad física en verano",
-   "resumen": "Mantener una rutina de actividad física desde temprana edad y durante todas las etapas de la vida es clave para mejorar la calidad de vida, favorecer un descanso efectivo y prevenir enfermedades. Así lo destacaron Paulina Silva, jefa de carrera de Técnico en…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/deporte-santo-tomas.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-29T15:00:33.586Z",
