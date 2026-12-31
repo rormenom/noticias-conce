@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T15:00:32.489Z",
+ "generado": "2026-12-31T15:10:18.662Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 56,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
+    "enlaces": 159,
     "leidas": 60,
     "errores": 0,
     "robots": 0
@@ -320,6 +320,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/cinco-slep-biobio-traspaso.html",
+   "titulo": "Cinco SLEP del Biobío están en etapas previas al traspaso del servicio educativo",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-jovenes-alumnos-colegio-estudiantes-foto-archivo-diario.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-31T08:40:28.062Z",
+   "visto": "2026-12-31T08:40:28.062Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/31/rios-chile-reconstruccion-primeras-viviendas-2028.html",
    "titulo": "Reconstrucción de Ríos de Chile: entrega de primeras viviendas está proyectada para 2028",
    "resumen": "",
@@ -344,20 +358,6 @@
    "visto": "2026-12-31T08:40:28.062Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/cinco-slep-biobio-traspaso.html",
-   "titulo": "Cinco SLEP del Biobío están en etapas previas al traspaso del servicio educativo",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-jovenes-alumnos-colegio-estudiantes-foto-archivo-diario.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-31T08:40:28.062Z",
-   "visto": "2026-12-31T08:40:28.062Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
