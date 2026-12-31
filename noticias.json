@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T14:50:19.283Z",
+ "generado": "2026-12-31T15:00:32.489Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 2,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 7,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
@@ -96,20 +96,6 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2026/12/31/estudia-en-la-udec-sin-importar-de-donde-vienes-conoce-las-becas-y-beneficios-de-residencia.html",
-   "titulo": "Estudia en la UdeC sin importar de donde vienes: conoce las becas y beneficios de residencia",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/intercambio-internacional-movilidad-pregrado-udec-dri.png",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-31T14:50:19.283Z",
-   "visto": "2026-12-31T14:50:19.283Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/31/estudia-en-la-udec-sin-importar-de-donde-vengas-conoce-las-becas-y-beneficios-de-residencia.html",
    "titulo": "Estudia en la UdeC sin importar de donde vengas: conoce las becas y beneficios de residencia",
    "resumen": "",
@@ -120,6 +106,20 @@
    "visto": "2026-12-31T14:50:19.283Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/31/estudia-en-la-udec-sin-importar-de-donde-vienes-conoce-las-becas-y-beneficios-de-residencia.html",
+   "titulo": "Estudia en la UdeC sin importar de donde vienes: conoce las becas y beneficios de residencia",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/intercambio-internacional-movilidad-pregrado-udec-dri.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-31T14:50:19.283Z",
+   "visto": "2026-12-31T14:50:19.283Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
