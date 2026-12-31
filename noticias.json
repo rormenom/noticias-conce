@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T15:50:25.925Z",
+ "generado": "2026-12-31T16:00:45.518Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
+    "enlaces": 159,
     "leidas": 61,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 9,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/juegos-de-agua-hualpen-horarios-ubicacion-verano.html",
+   "titulo": "Abren juegos de agua en Hualpén: horarios y ubicación",
+   "resumen": "Hualpén inauguró sus juegos de agua en el sector del Anfiteatro para combatir el calor. Conoce los horarios, días de apertura y medidas de seguridad.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Captura-de-pantalla-2026-12-31-124633-e1798732242708.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-31T16:00:45.518Z",
+   "visto": "2026-12-31T16:00:45.518Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/31/ano-nuevo-2027-fiscalizan-alimentos-y-medidas-de-seguridad-en-recintos-del-biobio",
    "titulo": "Año Nuevo 2027: fiscalizan alimentos y medidas de seguridad en recintos del Biobío",
@@ -1526,20 +1540,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-29T20:40:28.230Z",
    "visto": "2026-12-29T20:40:28.230Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/juegos-suramericanos-biobio-2030-conforman-equipo-tecnico-que-definira-infraestructura-deportiva",
-   "titulo": "Juegos Suramericanos Biobío 2030: conforman equipo técnico que definirá infraestructura deportiva",
-   "resumen": "El Gobierno Regional del Biobío conformó el equipo técnico encargado de liderar el diseño, construcción y habilitación de la infraestructura necesaria para los Juegos Suramericanos 2030, cuya planificación tendrá como año clave el 2027. Los profesionales…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/chile-odesur-1-e1798572770187.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-29T19:40:26.395Z",
-   "visto": "2026-12-29T19:40:26.395Z",
    "cats": [
     "regional"
    ],
