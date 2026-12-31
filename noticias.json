@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T11:00:36.599Z",
+ "generado": "2026-12-31T12:00:31.877Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 57,
+    "enlaces": 154,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 10,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/31/caida-de-rama-de-gran-tamano-en-el-parque-ecuador-moviliza-a-equipos-municipales-en-concepcion",
+   "titulo": "Caída de rama de gran tamaño en Parque Ecuador moviliza a equipos municipales en Concepción",
+   "resumen": "El desprendimiento ocurrió entre las calles Rengo y Caupolicán, sin dejar personas lesionadas. Desde el Departamento Forestal atribuyeron el hecho a la antigüedad del ejemplar. Una rama de grandes dimensiones, de entre 10 y 15 metros de longitud y con un…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-31-at-08.46.01.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-31T12:00:31.877Z",
+   "visto": "2026-12-31T12:00:31.877Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/31/region-del-bio-bio-lidera-indices-de-desempleo-a-nivel-nacional-con-un-108.shtml",
    "titulo": "Región del Bío Bío lidera índices de desempleo a nivel nacional con un 10,8%",
@@ -1502,20 +1516,6 @@
    "cats": [
     "regional",
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/nuevo-cesfam-ohiggins-inauguracion.html",
-   "titulo": "Nuevo Cesfam O’Higgins abrió sus puertas para la atención a usuarios de Concepción",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/CESFAM-OHIGGINS.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-29T17:50:26.620Z",
-   "visto": "2026-12-29T17:50:26.620Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
