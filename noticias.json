@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T16:10:20.862Z",
+ "generado": "2026-12-31T16:20:26.138Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
+    "enlaces": 58,
     "leidas": 1,
     "errores": 0,
     "robots": 0
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
+    "enlaces": 158,
     "leidas": 61,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/fragata-portuguesa-en-caleta-lenga-levantan-restriccion-en-biobio.html",
+   "titulo": "Fragata portuguesa en Caleta Lenga: levantan restricción en Biobío",
+   "resumen": "Presencia de fragata portuguesa afectó a restaurantes y operadores náuticos de Caleta Lenga. Autoridad Sanitaria levantó restricción y llaman a visitar con precaución.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/pag-12-aerea-de-Lenga-foto-carolina.jpg-e1795568719671.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-31T16:20:26.138Z",
+   "visto": "2026-12-31T16:20:26.138Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/31/cchc-y-reves-de-proyecto-inmobiliario-en-talcahuano-vecinos-y-empresas-necesitan-reglas-claras.shtml",
+   "titulo": "CChC y revés de proyecto inmobiliario en Talcahuano: \"Vecinos y empresas necesitan reglas claras\"",
+   "resumen": "La Cámara Chilena de la Construcción (CChC) se refirió al revés sufrió el proyecto inmobiliario de la empresa ...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7072429-camara-chilena-construccion.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-31T16:15:02.000Z",
+   "visto": "2026-12-31T16:20:26.138Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/seguridad-escolar-impulso-lector-y-reconstruccion-los-ejes-que-proyectan-en-educacion-para-el-biobio-de-cara-al-2027.html",
    "titulo": "Educación Biobío cierra 2026: seguridad escolar e Impulso Lector",
@@ -1514,34 +1542,6 @@
    "cats": [
     "deportes",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/llaman-no-comprar-pirotecnia-ilegal-ano-nuevo-gran-concepcion.html",
-   "titulo": "Pirotecnia ilegal en Gran Concepción: llamado por Año Nuevo",
-   "resumen": "Municipios del Gran Concepción llaman a no comprar pirotecnia ilegal en Año Nuevo por su impacto en niños dentro del espectro autista y mascotas.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fuegos-artificiales-ilegales-850x500.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-29T22:10:23.874Z",
-   "visto": "2026-12-29T22:10:23.874Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/29/alza-peajes-biobio-enero-2027-nuevas-tarifas.html",
-   "titulo": "Itata, Puente Industrial, Costa Arauco, Huinanco e Interportuaria: revisa las nuevas tarifas de peajes en el Biobío",
-   "resumen": "Desde el 1 de enero de 2027 suben los peajes en el Biobío. Revisa los nuevos valores de Itata, Puente Industrial, Costa Arauco, Huinanco e Interportuaria.",
-   "imagen": "https://assets.tvu.cl/2026/12/mop-confirma-negociaciones-ruta-interportuaria-2-e1798578742427.jpeg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-29T21:20:24.237Z",
-   "visto": "2026-12-29T21:20:24.237Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
