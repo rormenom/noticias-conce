@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T15:10:18.662Z",
+ "generado": "2026-12-31T15:20:22.826Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,10 +34,11 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
+    "enlaces": 57,
     "leidas": 0,
-    "errores": 0,
-    "robots": 0
+    "errores": 1,
+    "robots": 0,
+    "ultimoError": "HTTP 404 (https://www.diarioconcepcion.cl/ciudad/2026/12/31/incendio-los-cerros-talcahuano.html)"
    }
   },
   {
@@ -60,7 +61,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
+    "enlaces": 158,
     "leidas": 60,
     "errores": 0,
     "robots": 0
@@ -74,13 +75,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 10,
+    "leidas": 9,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/incendio-los-cerros-talcahuano.html",
+   "titulo": "Sin lesionados: incendio en Los Cerros de Talcahuano dejó cuatro viviendas afectadas",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/984567451_28944244188588085_2052532160013321345_n-420x290.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-31T15:20:22.826Z",
+   "visto": "2026-12-31T15:20:22.826Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/31/aquiles-gomez-presidente-deportes-concepcion.html",
    "titulo": "Deportes Concepción anuncia a Aquiles Gómez como presidente",
@@ -1529,20 +1544,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/viaducto-chacabuco-concepcion-eliminara-parquimetros-para-mejorar-el-flujo-vehicular",
-   "titulo": "Viaducto Chacabuco: Concepción eliminará parquímetros para mejorar el flujo vehicular",
-   "resumen": "A una semana de la habilitación del viaducto Chacabuco, la Municipalidad de Concepción anunció modificaciones en los estacionamientos de superficie para facilitar el desplazamiento de los automovilistas que se trasladan desde San Pedro de la Paz hacia el…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/BBCL-RBB-Concepcion_202612211243_f192a1-e1797886423134-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-29T19:00:43.688Z",
-   "visto": "2026-12-29T19:00:43.688Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
