@@ -1,12 +1,11 @@
 {
- "generado": "2026-12-31T09:00:32.596Z",
+ "generado": "2026-12-31T09:20:26.915Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "fetch failed",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -62,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 58,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +74,55 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 11,
+    "leidas": 12,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/31/crimen-en-coronel-la-pdi-arresto-a-dos-venezolanos-con-situacion-migratoria-irregular",
+   "titulo": "Crimen en Coronel: la PDI arrestó a dos venezolanos con situación migratoria irregular",
+   "resumen": "La PDI detuvo a dos hombres venezolanos, de 30 y 20 años, por su presunta responsabilidad en el homicidio con arma de fuego de un hombre de 46 años, ocurrido el 26 de julio en la Toma Nuevo Horizonte, en Coronel. Ambos tienen situación migratoria irregular,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/detenido-violancion-pdi-1200x633-1.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-31T09:20:26.915Z",
+   "visto": "2026-12-31T09:20:26.915Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/31/coronel-rechaza-el-plan-regulador-metropolitano-de-concepcion-por-riesgo-a-sus-avances-ambientales",
+   "titulo": "Coronel rechaza el Plan Regulador Metropolitano de Concepción por riesgo a sus avances ambientales",
+   "resumen": "La Municipalidad de Coronel y organizaciones sociales de la comuna presentaron su rechazo al Plan Regulador Metropolitano de Concepción (PRMC), un instrumento que define qué se puede construir y dónde en el territorio. Según informó Bío Bío, consideran que el…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-31-a-las-6.11.43%E2%80%AFa.-m.png",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-31T09:20:26.915Z",
+   "visto": "2026-12-31T09:20:26.915Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/31/robos-a-casas-suben-53-en-el-biobio-y-ya-suman-mas-de-4-mil-este-ano-segun-carabineros",
+   "titulo": "Robos a casas suben 5,3% en el Biobío y ya suman más de 4 mil este año, según Carabineros",
+   "resumen": "El robo en lugar habitado aumentó un 5,3% en la región del Biobío y este año se registraron más de 4 mil casos, según cifras del sistema STOP de Carabineros de Chile, una plataforma de estadísticas delictuales de la institución. Con la salida masiva de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2019/06/robos-en-casas.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-31T09:20:26.915Z",
+   "visto": "2026-12-31T09:20:26.915Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/31/de-los-900-a-casi-7-mil-por-pasada-cuanto-costaran-los-peajes-y-el-tag-desde-enero-del-2027",
    "titulo": "Peajes y TAG desde enero de 2027: tarifas irán de $900 a casi $7 mil por pasada",
@@ -673,10 +714,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/30/iglesia-de-lota-arriesga-multa-de-8-millones-por-ruidos-molestos-sma-prepara-resolucion",
-   "titulo": "SMA alista sanción de hasta $8 millones a iglesia de Lota por ruidos molestos",
-   "resumen": "La Superintendencia de Medio Ambiente (SMA) podría emitir en los próximos días una resolución respecto del procedimiento sancionatorio contra una iglesia de Lota, denunciada por ruidos molestos, que se expone a una multa cercana a los 8 millones de pesos.…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/cedida-sma.jpg",
+   "url": "https://www.canal9.cl/episodios/2026/12/30/tras-mas-de-4-anos-de-despliegue-armada-se-retira-de-las-provincias-de-arauco-y-bio-bio",
+   "titulo": "Tras más de cuatro años de despliegue, la Armada deja las provincias de Arauco y Bío Bío",
+   "resumen": "El Ministerio de Defensa Nacional comunicó que desde este jueves 31 de diciembre el Ejército se hará cargo de todas las tareas de resguardo militar en la Macrozona Sur, luego de que los efectivos de Infantería de Marina desplegados en las provincias de Arauco…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/marcozona-sur.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-30T15:00:00.000Z",
@@ -687,10 +728,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/30/tras-mas-de-4-anos-de-despliegue-armada-se-retira-de-las-provincias-de-arauco-y-bio-bio",
-   "titulo": "Tras más de cuatro años de despliegue, la Armada deja las provincias de Arauco y Bío Bío",
-   "resumen": "El Ministerio de Defensa Nacional comunicó que desde este jueves 31 de diciembre el Ejército se hará cargo de todas las tareas de resguardo militar en la Macrozona Sur, luego de que los efectivos de Infantería de Marina desplegados en las provincias de Arauco…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/marcozona-sur.jpg",
+   "url": "https://www.canal9.cl/episodios/2026/12/30/iglesia-de-lota-arriesga-multa-de-8-millones-por-ruidos-molestos-sma-prepara-resolucion",
+   "titulo": "SMA alista sanción de hasta $8 millones a iglesia de Lota por ruidos molestos",
+   "resumen": "La Superintendencia de Medio Ambiente (SMA) podría emitir en los próximos días una resolución respecto del procedimiento sancionatorio contra una iglesia de Lota, denunciada por ruidos molestos, que se expone a una multa cercana a los 8 millones de pesos.…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/cedida-sma.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-30T15:00:00.000Z",
@@ -1487,48 +1528,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-29T16:30:14.896Z",
    "visto": "2026-12-29T16:30:14.896Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/29/cuidados-mascotas-ruidos-alimentos-fiestas-tvu.html",
-   "titulo": "Ruidos y cena en fiestas de fin de año: veterinaria explica cómo cuidar a las mascotas y qué alimentos evitar",
-   "resumen": "En conversación con el matinal Siempre Juntos de TVU, la veterinaria clínica de Fedeltà Mascotte, María Paz Cataldo, entregó recomendaciones para reducir el estrés auditivo en perros y gatos durante las celebraciones y advirtió sobre el riesgo de entregarles…",
-   "imagen": "https://assets.tvu.cl/2026/12/cuidados-mascotas-ruidos-alimentos-fiestas-tvu.png",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-29T15:40:26.855Z",
-   "visto": "2026-12-29T15:40:26.855Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/efe-realiza-piloto-logistico-internacional-que-conectara-el-sur-de-chile-y-argentina.html",
-   "titulo": "EFE realiza piloto logístico internacional que conectará el sur de Chile y Argentina",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/EFE-realiza-piloto-log%C3%ADstico-internacional-que-conectar%C3%A1-el-sur-de-Chile-y-Argentina-e1798557128626.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-29T15:20:27.044Z",
-   "visto": "2026-12-29T15:20:27.044Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/concurso-versluys-vecino-de-san-pedro-de-la-paz-se-convirtio-en-el-flamante-ganador-de-un-auto-0-kilometro",
-   "titulo": "Concurso Versluys: Vecino de San Pedro de la Paz se convirtió en el flamante ganador de un auto 0 kilómetro",
-   "resumen": "Nelson Benavente, vecino de San Pedro de la Paz, se convirtió en el ganador de un Suzuki Swift Hybrid 0 kilómetro, modelo 2027, en el tradicional sorteo organizado por Versluys. La actividad se realizó en el local de Brisas del Sol, en Talcahuano, y contó con…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/ganador-auto-versluys.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-29T15:20:27.044Z",
-   "visto": "2026-12-29T15:20:27.044Z",
    "cats": [
     "regional"
    ],
