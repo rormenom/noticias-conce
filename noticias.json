@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T16:20:26.138Z",
+ "generado": "2026-12-31T16:30:45.353Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 61,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 8,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/31/iconica-plaza-penquista-lleva-su-nombre-el-piloto-que-murio-en-el-rio-bio-bio-frente-a-una-multitud",
+   "titulo": "Plaza penquista lleva su nombre: El piloto que murió en el río Bío Bío frente a una multitud",
+   "resumen": "Mucho antes de que los vuelos comerciales unieran de manera habitual las principales ciudades chilenas, un aviador de San Pedro de la Paz (región del Bío Bío) se propuso conectar Concepción y Santiago por aire, una empresa que a comienzos del siglo XX parecía…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/sin-nombre-33.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-31T16:30:45.353Z",
+   "visto": "2026-12-31T16:30:45.353Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/fragata-portuguesa-en-caleta-lenga-levantan-restriccion-en-biobio.html",
    "titulo": "Fragata portuguesa en Caleta Lenga: levantan restricción en Biobío",
