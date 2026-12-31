@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T10:30:38.856Z",
+ "generado": "2026-12-31T11:00:36.599Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
+    "enlaces": 155,
     "leidas": 57,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/31/region-del-bio-bio-lidera-indices-de-desempleo-a-nivel-nacional-con-un-108.shtml",
+   "titulo": "Región del Bío Bío lidera índices de desempleo a nivel nacional con un 10,8%",
+   "resumen": "La región del Bío Bío presentó los índices más altos de desempleo con un 10,8%, lo que la deja...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7071976-hombre-sosteniendo-carpeta.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-31T10:53:04.000Z",
+   "visto": "2026-12-31T11:00:36.599Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/31/detienen-en-los-angeles-a-dos-delincuentes-por-drogas-y-por-quebrantar-una-medida-cautelar",
    "titulo": "Detienen en Los Ángeles a dos delincuentes por drogas y por quebrantar una medida cautelar",
@@ -1499,20 +1513,6 @@
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-29T17:50:26.620Z",
-   "visto": "2026-12-29T17:50:26.620Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/29/talcahuano-anulan-aprobacion-ambiental-de-megaproyecto-en-brisas-del-sol/",
-   "titulo": "Talcahuano: anulan aprobación ambiental de megaproyecto en Brisas del Sol",
-   "resumen": "El Tercer Tribunal Ambiental de Valdivia acogió la reclamación de 207 familias contra la iniciativa de Inmobiliaria Valmar —que contemplaba 15 edificios y 1.684 viviendas—, restableciendo el rechazo dictado en 2024.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/pag-8-vista-de-brisas-del-sol-foto-isidoro-850x500-1-768x452.jpg",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-29T17:45:31.000Z",
    "visto": "2026-12-29T17:50:26.620Z",
    "cats": [
     "regional"
