@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T18:20:34.181Z",
+ "generado": "2026-12-31T18:30:27.645Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 0,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 12,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
@@ -82,10 +82,10 @@
  ],
  "items": [
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/31/ejercito-toma-el-relevo-de-la-armada-en-arauco-y-bio-bio-aseguran-mantener-capacidades-operativas",
-   "titulo": "El Ejército asume las operaciones de la Armada en Arauco y Bío Bío y promete mantener sus capacidades",
-   "resumen": "Este jueves 31 de diciembre, el Ejército de Chile quedó a cargo de todo el resguardo militar de las provincias de Arauco y Bío Bío, luego de que la Armada concluyera su despliegue ininterrumpido, que se prolongó por más de cuatro años y medio. La Jefatura de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/destacada-165.jpg",
+   "url": "https://www.canal9.cl/episodios/2026/12/31/servicio-de-evaluacion-ambiental-declara-admisible-proyecto-eolico-viento-lomas-en-los-angeles",
+   "titulo": "SEA admite a trámite el proyecto eólico Viento Lomas en comuna de Los Ángeles",
+   "resumen": "En Santa Fe, localidad perteneciente a la comuna de Los Ángeles, se proyecta desarrollar un parque eólico de gran escala. La iniciativa, denominada “Viento Lomas”, busca producir electricidad para incorporarla al Sistema Eléctrico Nacional. Para ello,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/servicio-de-evaluacion-ambiental-declara-admisible-proyecto-eolico-_viento-lomas_-en-los-angeles.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-31T18:20:34.181Z",
@@ -96,10 +96,10 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/31/servicio-de-evaluacion-ambiental-declara-admisible-proyecto-eolico-viento-lomas-en-los-angeles",
-   "titulo": "SEA admite a trámite el proyecto eólico Viento Lomas en comuna de Los Ángeles",
-   "resumen": "En Santa Fe, localidad perteneciente a la comuna de Los Ángeles, se proyecta desarrollar un parque eólico de gran escala. La iniciativa, denominada “Viento Lomas”, busca producir electricidad para incorporarla al Sistema Eléctrico Nacional. Para ello,…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/servicio-de-evaluacion-ambiental-declara-admisible-proyecto-eolico-_viento-lomas_-en-los-angeles.jpg",
+   "url": "https://www.canal9.cl/episodios/2026/12/31/ejercito-toma-el-relevo-de-la-armada-en-arauco-y-bio-bio-aseguran-mantener-capacidades-operativas",
+   "titulo": "El Ejército asume las operaciones de la Armada en Arauco y Bío Bío y promete mantener sus capacidades",
+   "resumen": "Este jueves 31 de diciembre, el Ejército de Chile quedó a cargo de todo el resguardo militar de las provincias de Arauco y Bío Bío, luego de que la Armada concluyera su despliegue ininterrumpido, que se prolongó por más de cuatro años y medio. La Jefatura de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/destacada-165.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-31T18:20:34.181Z",
@@ -1092,6 +1092,34 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/30/concepcion-comercio-seguridad-ventas-navidad.html",
+   "titulo": "Balance navideño en Concepción: refuerzo de seguridad convive con un escenario desigual en el comercio",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-seguridad-carabineros-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T15:00:00.000Z",
+   "visto": "2026-12-31T18:30:27.645Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/30/odesur-2030-biobio-equipo-infraestructura-inversion.html",
+   "titulo": "Odesur 2030: presentan equipo de infraestructura y proyectan inversión de US$130 millones para recintos",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-foto-principal-podr%C3%ADa-quedar-todo-lo-de-Odesur-2030-en-madera-foto-cedida.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T15:00:00.000Z",
+   "visto": "2026-12-31T18:30:27.645Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.tvu.cl/prensa/2026/12/30/llamado-urgente-donar-sangre-o-positivo-concepcion.html",
    "titulo": "Así es el proceso para donar sangre: Centro de Sangre Concepción explica el paso a paso ante baja de reservas O+",
    "resumen": "Diciembre promedia 55 donaciones menos al día entre Curicó y Victoria. Conoce cómo es el paso a paso, los requisitos y los puntos habilitados en Concepción.",
@@ -1441,20 +1469,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/30/levantan-prohibicion-de-bano-en-playa-blanca-de-coronel-tras-dejar-de-detectarse-fragata-portuguesa",
-   "titulo": "Playa Blanca de Coronel reabre al baño tras no detectarse más fragata portuguesa",
-   "resumen": "La Seremi de Salud dejó sin efecto la prohibición de baño en Playa Blanca, luego de que ya no se detectara la presencia de fragata portuguesa en el balneario ubicado en Coronel, región del Bío Bío. Playa Blanca, situada en el límite con Lota, contará con 10…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/a-1-cntxt-por-levantan-prohibicion-de-bano-en-playa-blanca-de-coronel-tras-dejar-de-detectarse-fragata-portuguesa.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-30T09:00:44.081Z",
-   "visto": "2026-12-30T09:00:44.081Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
