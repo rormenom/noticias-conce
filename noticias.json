@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T17:00:27.155Z",
+ "generado": "2026-12-31T17:20:22.503Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 61,
+    "enlaces": 159,
+    "leidas": 63,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 8,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/31/ejercito-toma-el-relevo-de-la-armada-en-arauco-y-bio-bio-aseguran-mantener-capacidades-operativas.shtml",
+   "titulo": "Ejército toma el relevo de la Armada en Arauco y Bío Bío: aseguran mantener capacidades operativas",
+   "resumen": "El Ejército de Chile asumió este jueves 31 de diciembre la totalidad del resguardo militar de las provincias de Arauco...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7072657-destacada-165.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-31T17:19:22.000Z",
+   "visto": "2026-12-31T17:20:22.503Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/aclara-cronograma-modulo-penco-obras-2027-operaciones-2029.html",
    "titulo": "Módulo Penco: Aclara fija obras en 2027 y operación en 2029",
@@ -1477,20 +1491,6 @@
    "titulo": "Universidades de Concepción y de Talca aúnan criterios ante convenio de colaboración",
    "resumen": "",
    "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-1-foto-portada-chica-arriba-rectora-jacqueline-sepulvedad-y-rector-de-talca-foto-manuel-flores.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T08:40:25.471Z",
-   "visto": "2026-12-30T08:40:25.471Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/biobio-registro-social-hogares-cobertura-actualizacion.html",
-   "titulo": "El 96% de la población del Biobío cuenta con el Registro Social de Hogares",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-6-registro-social-de-hogares-foto-isidoro.JPG.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-30T08:40:25.471Z",
