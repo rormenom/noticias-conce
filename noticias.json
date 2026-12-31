@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T20:00:30.958Z",
+ "generado": "2026-12-31T20:10:22.905Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -34,7 +34,7 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
+    "enlaces": 57,
     "leidas": 0,
     "errores": 0,
     "robots": 0
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
+    "enlaces": 158,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/31/liga-de-primera-2027-ya-tiene-fecha-de-inicio-anfp-oficializo-programacion-con-superclasico-incluido",
+   "titulo": "La ANFP confirmó el inicio de la Liga de Primera 2027: Deportes Concepción comienza con Católica en Collao",
+   "resumen": "La programación íntegra de la Liga de Primera 2027, certamen de la máxima categoría del fútbol chileno, fue anunciada este jueves. La competencia comenzará el próximo 31 de enero. En la fecha inaugural, que dará inicio a un calendario de treinta jornadas,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/la-u-y-colo-colo-en-superclasico-por-foto-de-contexto-de-liga-de-primera.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-31T20:10:22.905Z",
+   "visto": "2026-12-31T20:10:22.905Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/31/homicidio-cristobal-miranda-justicia-rebaja-cautelar-a-acusado-y-cumplira-arresto-parcial-en-su-casa",
    "titulo": "Asesinato de Cristóbal Miranda: acusado cumplirá arresto domiciliario parcial tras rebaja de cautelares",
@@ -798,20 +812,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/postales-nuble-biobio-13-fotos-calendario-2027.html",
-   "titulo": "Calendario 2027: las 13 fotos de Postales de Ñuble y Biobío",
-   "resumen": "Conoce las 13 fotografías seleccionadas para el Calendario 2027 de La Discusión y Diario Concepción bajo la temática “Postales de Ñuble y Biobío”.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/1-e1798658317333.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T20:10:24.152Z",
-   "visto": "2026-12-30T20:10:24.152Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/30/team-directorio-campeon-liga-golf-bellavista-2026.html",
    "titulo": "Liga de Golf Bellavista 2026: Team Directorio fue campeón",
    "resumen": "Team Directorio remontó desde el séptimo puesto y ganó la Liga de Golf Bellavista 2026 por un golpe. Revisa a los ganadores por equipo e individuales.",
@@ -836,6 +836,20 @@
    "visto": "2026-12-30T20:10:24.152Z",
    "cats": [
     "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/postales-nuble-biobio-13-fotos-calendario-2027.html",
+   "titulo": "Calendario 2027: las 13 fotos de Postales de Ñuble y Biobío",
+   "resumen": "Conoce las 13 fotografías seleccionadas para el Calendario 2027 de La Discusión y Diario Concepción bajo la temática “Postales de Ñuble y Biobío”.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/1-e1798658317333.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T20:10:24.152Z",
+   "visto": "2026-12-30T20:10:24.152Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
