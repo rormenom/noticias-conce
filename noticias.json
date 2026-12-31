@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T14:40:22.195Z",
+ "generado": "2026-12-31T14:50:19.283Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,55 @@
    "diag": {
     "paginas": 3,
     "enlaces": 34,
-    "leidas": 10,
+    "leidas": 7,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/31/aquiles-gomez-presidente-deportes-concepcion.html",
+   "titulo": "Deportes Concepción anuncia a Aquiles Gómez como presidente",
+   "resumen": "Deportes Concepción presentó a su nuevo presidente interino, tras la salida de Diego Livingstone a la ANFP.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fotos-para-web-29.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-31T14:50:19.283Z",
+   "visto": "2026-12-31T14:50:19.283Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2026/12/31/estudia-en-la-udec-sin-importar-de-donde-vienes-conoce-las-becas-y-beneficios-de-residencia.html",
+   "titulo": "Estudia en la UdeC sin importar de donde vienes: conoce las becas y beneficios de residencia",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/intercambio-internacional-movilidad-pregrado-udec-dri.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2026-12-31T14:50:19.283Z",
+   "visto": "2026-12-31T14:50:19.283Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/31/estudia-en-la-udec-sin-importar-de-donde-vengas-conoce-las-becas-y-beneficios-de-residencia.html",
+   "titulo": "Estudia en la UdeC sin importar de donde vengas: conoce las becas y beneficios de residencia",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/intercambio-internacional-movilidad-pregrado-udec-dri.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-31T14:50:19.283Z",
+   "visto": "2026-12-31T14:50:19.283Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/31/balance-2026-en-el-biobio-reconstruccion-tras-incendios-obras-paralizadas-desempleo-de-108-y-recaudo-electronico",
    "titulo": "Balance 2026 en el Biobío: reconstrucción tras incendios, obras paralizadas, desempleo y recaudo electrónico",
@@ -1505,20 +1547,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/29/conductor-ebrio-volco-y-choco-rejas-de-dos-viviendas-en-san-pedro-de-la-paz",
-   "titulo": "Un automovilista en estado de ebriedad volcó y dañó las rejas de dos casas en San Pedro de la Paz",
-   "resumen": "Un automovilista que conducía bajo los efectos del alcohol sufrió un accidente durante la madrugada de este martes en San Pedro de la Paz, región del Bío Bío, cuando volcó su camioneta y golpeó las rejas perimetrales de dos viviendas. El siniestro tuvo lugar…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/foto-contexto-nota-bbcl-2026-12-29t153610-782.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-29T18:50:28.802Z",
-   "visto": "2026-12-29T18:50:28.802Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.elconquistadorconcepcion.cl/2026/12/29/santa-barbara-200-deportistas-dieron-vida-al-2-triatlon-de-angostura/",
    "titulo": "Santa Bárbara: 200 deportistas dieron vida al 2° Triatlón de Angostura",
    "resumen": "Los penquistas Clemente Pastene y Matilde Muñoz lideraron el podio de la segunda versión de la competencia, organizada por el municipio local junto a Colbún y CMPC en el sector Los Notros.",
@@ -1793,20 +1821,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/28/este-martes-se-confirma-si-vial-jugara-o-no-el-2027.html",
-   "titulo": "Este martes se confirma si Vial jugará o no el 2027",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-barra-fernandez-vial-foto-isidoro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T08:40:25.115Z",
-   "visto": "2026-12-28T08:40:25.115Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/28/udec-escuela-persona-mayor-balance-proyecciones-2027.html",
    "titulo": "Finaliza ciclo 2026 con un centenar de alumnos y proyecciones de crecimiento",
    "resumen": "",
@@ -1845,6 +1859,20 @@
    "visto": "2026-12-28T08:40:25.115Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/28/este-martes-se-confirma-si-vial-jugara-o-no-el-2027.html",
+   "titulo": "Este martes se confirma si Vial jugará o no el 2027",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-barra-fernandez-vial-foto-isidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-28T08:40:25.115Z",
+   "visto": "2026-12-28T08:40:25.115Z",
+   "cats": [
+    "deportes"
    ],
    "local": true
   },
