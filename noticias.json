@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T18:40:24.612Z",
+ "generado": "2026-12-31T19:05:43.130Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -18,7 +18,8 @@
    "id": "radioudec",
    "nombre": "Radio UdeC",
    "url": "https://www.radioudec.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "This operation was aborted",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -34,8 +35,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 58,
-    "leidas": 0,
+    "enlaces": 57,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
-    "leidas": 60,
+    "enlaces": 155,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +82,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/ejercito-resguardo-militar-arauco-biobio-retiro-armada.html",
+   "titulo": "Ejército asume resguardo en Arauco y Biobío tras relevo",
+   "resumen": "El Ejército asumió el resguardo militar en Arauco y Biobío tras el retiro de la Armada. Lee las citas del general Manuel Provis y Daniel Pacheco.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/macrozona-foto-twitter-jedena-biobio-e1798742842103.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-31T19:05:43.130Z",
+   "visto": "2026-12-31T19:05:43.130Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/31/homicidio-cristobal-miranda-justicia-rebaja-cautelar-a-acusado-y-cumplira-arresto-parcial-en-su-casa.shtml",
    "titulo": "Homicidio Cristóbal Miranda: justicia rebaja cautelar a acusado y cumplirá arresto parcial en su casa",
@@ -1437,20 +1452,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-30T10:27:16.802Z",
    "visto": "2026-12-30T10:27:16.802Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/30/dirigente-del-frente-patriotico-manuel-rodriguez-autonomo-culpa-a-estados-unidos-de-la-crisis-en-cuba",
-   "titulo": "Dirigente del Frente Patriótico Manuel Rodríguez autónomo culpa a Estados Unidos de la crisis en Cuba",
-   "resumen": "Jorge Jara, miembro del Frente Patriótico Manuel Rodríguez autónomo, calificó como un acto cobarde de Estados Unidos el ataque contra Cuba, según dijo en conversación con Bío Bío. El dirigente sostuvo que el país norteamericano actúa por intereses…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/FPMR.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-30T09:30:27.577Z",
-   "visto": "2026-12-30T09:30:27.577Z",
    "cats": [
     "regional"
    ],
