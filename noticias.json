@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T12:00:31.877Z",
+ "generado": "2026-12-31T12:20:20.037Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
-    "leidas": 56,
+    "enlaces": 155,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,7 +74,7 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 11,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
@@ -194,20 +194,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/31/rios-chile-reconstruccion-primeras-viviendas-2028.html",
-   "titulo": "Reconstrucción de Ríos de Chile: entrega de primeras viviendas está proyectada para 2028",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/rios-de-chile-lirquen.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-31T08:40:28.062Z",
-   "visto": "2026-12-31T08:40:28.062Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/31/economia-biobio-proyeccion-consumo-exportaciones.html",
    "titulo": "PIB del Biobío crece 5% en tercer trimestre: especialista advierte que no es una recuperación generalizada",
    "resumen": "",
@@ -218,6 +204,20 @@
    "visto": "2026-12-31T08:40:28.062Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2026/12/31/rios-chile-reconstruccion-primeras-viviendas-2028.html",
+   "titulo": "Reconstrucción de Ríos de Chile: entrega de primeras viviendas está proyectada para 2028",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/rios-de-chile-lirquen.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-31T08:40:28.062Z",
+   "visto": "2026-12-31T08:40:28.062Z",
+   "cats": [
+    "politica"
    ],
    "local": true
   },
@@ -911,20 +911,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/30/vienes-a-estudiar-a-concepcion-conoce-las-opciones-seguras-para-tu-arriendo.html",
-   "titulo": "¿Vienes a estudiar a Concepción?: conoce las opciones seguras para tu arriendo",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/UdeC.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T13:30:28.500Z",
-   "visto": "2026-12-30T13:30:28.500Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/30/tasa-desocupacion-biobio-108-septiembre-noviembre-2026-ine.html",
    "titulo": "Desocupación en el Biobío sube a 10,8% en sept.-nov. 2026",
    "resumen": "La tasa de desocupación en el Biobío llegó a 10,8% en septiembre-noviembre de 2026, según el INE. Revisa los datos de empleo, informalidad y género",
@@ -935,6 +921,20 @@
    "visto": "2026-12-30T13:30:28.500Z",
    "cats": [
     "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/30/vienes-a-estudiar-a-concepcion-conoce-las-opciones-seguras-para-tu-arriendo.html",
+   "titulo": "¿Vienes a estudiar a Concepción?: conoce las opciones seguras para tu arriendo",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/UdeC.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T13:30:28.500Z",
+   "visto": "2026-12-30T13:30:28.500Z",
+   "cats": [
+    "tecnologia"
    ],
    "local": true
   },
