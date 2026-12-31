@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T19:40:19.359Z",
+ "generado": "2026-12-31T19:50:21.667Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -18,8 +18,7 @@
    "id": "radioudec",
    "nombre": "Radio UdeC",
    "url": "https://www.radioudec.cl/",
-   "ok": false,
-   "error": "This operation was aborted",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 58,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -62,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 59,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -2071,35 +2070,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-26T21:10:25.664Z",
    "visto": "2026-12-26T21:10:25.664Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/26/puerto-coronel-vivio-vispera-navidena-al-ritmo-de-clasicos-villancicos-en-clave-sincopada.html",
-   "titulo": "Puerto Coronel vivió víspera navideña al ritmo de clásicos villancicos en clave sincopada",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/2.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-26T19:50:23.138Z",
-   "visto": "2026-12-26T19:50:23.138Z",
-   "cats": [
-    "cultura"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/26/denuncian-tala-ilegal-de-arboles-en-humedal-de-san-pedro-de-la-paz-municipio-hara-despliegue-en-terreno.html",
-   "titulo": "Denuncian tala ilegal de árboles en humedal de San Pedro de la Paz: municipio hará despliegue en terreno",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/pag-6-tala-de-arboles-foto-cedida-1.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-26T19:50:23.138Z",
-   "visto": "2026-12-26T19:50:23.138Z",
    "cats": [
     "regional",
     "politica"
