@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T13:30:41.767Z",
+ "generado": "2026-12-31T13:50:20.451Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
-    "leidas": 56,
+    "enlaces": 157,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/31/intensifican-fiscalizaciones-en-el-terminal-collao-de-concepcion-en-el-ultimo-fin-de-semana-largo-del-ano",
+   "titulo": "Intensifican fiscalizaciones en el Terminal Collao de Concepción en vísperas de fiestas de año nuevo",
+   "resumen": "Desde el 18 de diciembre se han realizado más de mil controles a buses interurbanos y rurales en el Biobío, dejando más de un centenar de citaciones a juzgados de policía local y un conductor detenido por alcotest positivo. Fiscalizadores del Ministerio de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-31-at-09.42.28-1.jpeg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-31T13:50:20.451Z",
+   "visto": "2026-12-31T13:50:20.451Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/31/inician-plan-de-reposicion-de-veredas-en-barrio-norte-inversion-supera-los-243-millones-en-mas-de-60-puntos",
    "titulo": "Inician plan de reposición de veredas en Barrio Norte: inversión supera los $243 millones en más de 60 puntos",
@@ -1499,20 +1513,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-29T18:09:39.000Z",
    "visto": "2026-12-29T18:10:24.210Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/29/inauguran-nuevo-cesfam-ohiggins-de-concepcion-tras-15-anos-de-espera-atendera-a-40-mil-usuarios.shtml",
-   "titulo": "Inauguran nuevo Cesfam O’Higgins de Concepción tras 15 años de espera: atenderá a 40 mil usuarios",
-   "resumen": "Después de 15 años de espera, los cerca de 40 mil usuarios del Cesfam O’Higgins de Concepción ya cuentan con...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7069828-foto-contexto-nota-bbcl-2026-12-29t144813-142.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-29T17:55:50.000Z",
-   "visto": "2026-12-29T18:00:35.793Z",
    "cats": [
     "regional"
    ],
