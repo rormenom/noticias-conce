@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T14:10:23.973Z",
+ "generado": "2026-12-31T14:20:21.197Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 159,
+    "enlaces": 158,
     "leidas": 59,
     "errores": 0,
     "robots": 0
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 11,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/31/volcamiento-de-camion-cargado-con-cervezas-mantiene-bloqueada-la-cuesta-caracol-en-tome.shtml",
+   "titulo": "Volcamiento de camión cargado con cervezas mantiene bloqueada la Cuesta Caracol en Tomé",
+   "resumen": "Un accidente de tránsito se registró en la Cuesta Caracol de Tomé, región del Bío Bío, luego de que un...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7072266-foto-contexto-nota-bbcl-2026-12-31t111208-884.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2026-12-31T14:15:56.000Z",
+   "visto": "2026-12-31T14:20:21.197Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2026/12/31/camion-volcado-bloquea-ambas-pistas-en-la-cuesta-caracol-de-tome",
    "titulo": "Camión volcado en la Cuesta Caracol de Tomé",
@@ -1499,20 +1513,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-29T18:50:28.802Z",
    "visto": "2026-12-29T18:50:28.802Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/29/conductor-ebrio-volco-y-choco-rejas-de-dos-viviendas-en-san-pedro-de-la-paz.shtml",
-   "titulo": "Conductor ebrio volcó y chocó rejas de dos viviendas en San Pedro de la Paz",
-   "resumen": "Un conductor que manejaba en estado de ebriedad protagonizó un accidente de tránsito durante la madrugada de este martes en...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7069879-foto-contexto-nota-bbcl-2026-12-29t153610-782.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-29T18:38:25.000Z",
-   "visto": "2026-12-29T18:40:24.324Z",
    "cats": [
     "regional"
    ],
