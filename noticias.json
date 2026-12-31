@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T22:00:27.599Z",
+ "generado": "2026-12-31T23:30:25.152Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -18,7 +18,8 @@
    "id": "radioudec",
    "nombre": "Radio UdeC",
    "url": "https://www.radioudec.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "This operation was aborted",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -60,7 +61,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
+    "enlaces": 157,
     "leidas": 59,
     "errores": 0,
     "robots": 0
@@ -2043,20 +2044,6 @@
    "visto": "2026-12-27T08:40:22.943Z",
    "cats": [
     "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/26/manuel-no-dejara-europa-fantasma-figueroa-sepulta-opcion-de-pellegrini-en-la-roja-y-dispara-a-anfp",
-   "titulo": "Fantasma Figueroa descarta a Pellegrini para La Roja y asegura que seguirá en Europa",
-   "resumen": "El entrenador chileno Marco Antonio Figueroa, actualmente al mando del Real Estelí de Nicaragua, analizó los obstáculos que podrían impedir que Manuel Pellegrini llegue a dirigir a La Roja. En diálogo con Bío Bío Deportes, el ‘Fantasma’ se refirió al título…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/manuel-no-dejara-europa__-fantasma-figueroa-sepulta-opcion-de-pellegrini-en-la-roja-y-dispara-a-anfp.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-26T23:30:44.125Z",
-   "visto": "2026-12-26T23:30:44.125Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
