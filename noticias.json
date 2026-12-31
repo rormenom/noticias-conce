@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-31T08:50:35.598Z",
+ "generado": "2026-12-31T09:00:32.596Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -61,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 60,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +75,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 9,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/31/de-los-900-a-casi-7-mil-por-pasada-cuanto-costaran-los-peajes-y-el-tag-desde-enero-del-2027",
+   "titulo": "Peajes y TAG desde enero de 2027: tarifas irán de $900 a casi $7 mil por pasada",
+   "resumen": "Los conductores deberán pagar desde $900 por algunos accesos laterales de la Ruta 5 Sur y hasta $6.699 por transitar en hora punta por el sector oriente de la Autopista Nororiente. Estos son algunos de los nuevos precios de peajes y TAG que comenzarán a regir…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/peajes-tag.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-31T09:00:32.596Z",
+   "visto": "2026-12-31T09:00:32.596Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2026/12/31/adolescente-de-17-anos-muere-tras-ser-arrastrado-por-el-rio-bio-bio-en-santa-juana",
+   "titulo": "Joven de 17 años fallece por inmersión tras ser arrastrado por el río Bío Bío en Santa Juana",
+   "resumen": "Un joven de 17 años falleció ahogado este miércoles en el río Bío Bío, en la comuna de Santa Juana. De acuerdo con información de La Radio, el accidente ocurrió cerca de las 18:00 horas, mientras el adolescente compartía con su familia en la ribera del río.…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/cedida-a-rbb-por-adolescente-de-17-anos-muere-ahogado-tras-ser-arrastrado-por-el-rio-bio-bio-en-santa-juana.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2026-12-31T09:00:32.596Z",
+   "visto": "2026-12-31T09:00:32.596Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/31/rios-chile-reconstruccion-primeras-viviendas-2028.html",
    "titulo": "Reconstrucción de Ríos de Chile: entrega de primeras viviendas está proyectada para 2028",
@@ -1500,34 +1529,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-29T15:20:27.044Z",
    "visto": "2026-12-29T15:20:27.044Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/29/llaman-a-donar-sangre-en-concepcion-hospitales-tienen-o-para-tres-dias.html",
-   "titulo": "Llaman a donar sangre O+ en Concepción por bajo stock",
-   "resumen": "Ante el bajo stock del grupo O+ tras Navidad, el Centro de Sangre Concepción llama a donar sangre. Revisa las reservas y el déficit diario en la zona.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/donacion-altrusista-sangre-850x500.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-29T15:20:27.044Z",
-   "visto": "2026-12-29T15:20:27.044Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/29/futuro-madera-balance-2026-desempleo-aserraderos.html",
-   "titulo": "Futuro Madera cierra 2026 con balance crítico: más de 200 aserraderos cerrados y caída del 98% en nuevas plantaciones",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Foto-bosques-1-e1798556529251.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-29T15:10:26.312Z",
-   "visto": "2026-12-29T15:10:26.312Z",
    "cats": [
     "regional"
    ],
