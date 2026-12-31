@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T21:40:18.272Z",
+ "generado": "2026-12-31T21:50:18.177Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
+    "enlaces": 157,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/calor-extremo-biobio-sensacion-termica-riesgo-incendios.html",
+   "titulo": "Calor en Biobío: sensación térmica subiría hasta 10 °C",
+   "resumen": "Senapred Biobío y RedGeoChile advierten por calor de hasta 36 °C este 1 de enero, mayor sensación térmica al sol y alto riesgo de incendios forestales.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/calor-sol-altas-temperaturas-contexto-e1798752879436.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-31T21:50:18.177Z",
+   "visto": "2026-12-31T21:50:18.177Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/hasta-36-c-pronosticados-pero-hasta-10-c-mas-bajo-el-sol-el-impacto-real-del-calor-en-el-biobio.html",
    "titulo": "Calor en Biobío: sensación térmica subiría hasta 10 °C",
@@ -1450,20 +1464,6 @@
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-30T10:50:26.448Z",
-   "visto": "2026-12-30T10:50:26.448Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/30/incorporan-dos-nuevos-trenes-a-servicio-de-biotren-se-duplicara-capacidad-de-pasajeros-en-la-linea-2.shtml",
-   "titulo": "Incorporan dos nuevos trenes a servicio de Biotren: se duplicará capacidad de pasajeros en la línea 2",
-   "resumen": "Se incorporaron dos nuevos trenes al servicio del Biotren y a partir del próximo año utilizarán trenes dobles en las...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7070460-trenes-biotren.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-30T10:47:20.000Z",
    "visto": "2026-12-30T10:50:26.448Z",
    "cats": [
     "regional"
