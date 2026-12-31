@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T08:40:28.062Z",
+ "generado": "2026-12-31T08:50:35.598Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 6,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 55,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -82,20 +82,6 @@
  ],
  "items": [
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/31/economia-biobio-proyeccion-consumo-exportaciones.html",
-   "titulo": "PIB del Biobío crece 5% en tercer trimestre: especialista advierte que no es una recuperación generalizada",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/fachada-banco-central-foto-carolina.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-31T08:40:28.062Z",
-   "visto": "2026-12-31T08:40:28.062Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/politica/2026/12/31/rios-chile-reconstruccion-primeras-viviendas-2028.html",
    "titulo": "Reconstrucción de Ríos de Chile: entrega de primeras viviendas está proyectada para 2028",
    "resumen": "",
@@ -110,10 +96,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/cinco-slep-biobio-traspaso.html",
-   "titulo": "Cinco SLEP del Biobío están en etapas previas al traspaso del servicio educativo",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/31/economia-biobio-proyeccion-consumo-exportaciones.html",
+   "titulo": "PIB del Biobío crece 5% en tercer trimestre: especialista advierte que no es una recuperación generalizada",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-jovenes-alumnos-colegio-estudiantes-foto-archivo-diario.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/fachada-banco-central-foto-carolina.jpg.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-31T08:40:28.062Z",
@@ -134,6 +120,20 @@
    "visto": "2026-12-31T08:40:28.062Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/cinco-slep-biobio-traspaso.html",
+   "titulo": "Cinco SLEP del Biobío están en etapas previas al traspaso del servicio educativo",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-jovenes-alumnos-colegio-estudiantes-foto-archivo-diario.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-31T08:40:28.062Z",
+   "visto": "2026-12-31T08:40:28.062Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
