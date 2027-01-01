@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T05:40:21.097Z",
+ "generado": "2027-01-01T05:50:22.576Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -18,8 +18,7 @@
    "id": "radioudec",
    "nombre": "Radio UdeC",
    "url": "https://www.radioudec.cl/",
-   "ok": false,
-   "error": "HTTP 522",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
