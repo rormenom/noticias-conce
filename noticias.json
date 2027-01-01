@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T20:50:21.413Z",
+ "generado": "2027-01-01T21:30:25.383Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -62,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 162,
-    "leidas": 57,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +75,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 12,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2027/01/01/robo-cobre-corte-luz-hualqui-yumbel-san-rosendo.html",
+   "titulo": "Presunto robo de cables afecta suministro eléctrico en tres comunas del Biobío",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2027/01/PDI-ROBO-CABLES-EL%C3%89CTRICOS-850x500.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2027-01-01T21:30:25.383Z",
+   "visto": "2027-01-01T21:30:25.383Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2027/01/01/detienen-a-dos-hombres-tras-ser-sorprendidos-con-57-envoltorios-de-cocaina-base-en-los-angeles",
    "titulo": "Dos hombres son detenidos en Los Ángeles con 57 envoltorios de cocaína base",
@@ -1412,20 +1426,6 @@
    "visto": "2026-12-30T16:50:26.172Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/advertencia-agrometeorologica-altas-temperaturas-biobio.html",
-   "titulo": "Altas temperaturas en el Biobío: hasta 36 °C en Año Nuevo",
-   "resumen": "La DMC emitió una advertencia por altas temperaturas en el Biobío: pronostican hasta 36 °C en valles y precordillera este 1 de enero. Revisa el detalle.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-obra-de-mano-femenina-en-muindo-agricola-foto-contexto-e1798648434953.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T16:40:26.340Z",
-   "visto": "2026-12-30T16:40:26.340Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
