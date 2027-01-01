@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T08:50:18.687Z",
+ "generado": "2027-01-01T09:00:26.481Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 2,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 57,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -1247,6 +1247,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/30/tasa-desocupacion-biobio-108-septiembre-noviembre-2026-ine.html",
+   "titulo": "Desocupación en el Biobío sube a 10,8% en sept.-nov. 2026",
+   "resumen": "La tasa de desocupación en el Biobío llegó a 10,8% en septiembre-noviembre de 2026, según el INE. Revisa los datos de empleo, informalidad y género",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/tasa-desempleo-biobio-sube-trimestre-julio-septiembre-contexto-e1798636350294.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T15:00:00.000Z",
+   "visto": "2027-01-01T08:50:18.687Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/economia/2026/12/30/odesur-2030-biobio-equipo-infraestructura-inversion.html",
    "titulo": "Odesur 2030: presentan equipo de infraestructura y proyectan inversión de US$130 millones para recintos",
    "resumen": "",
@@ -1297,20 +1311,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-30T15:00:00.000Z",
    "visto": "2026-12-31T00:00:32.341Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/30/tasa-desocupacion-biobio-108-septiembre-noviembre-2026-ine.html",
-   "titulo": "Desocupación en el Biobío sube a 10,8% en sept.-nov. 2026",
-   "resumen": "La tasa de desocupación en el Biobío llegó a 10,8% en septiembre-noviembre de 2026, según el INE. Revisa los datos de empleo, informalidad y género",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/tasa-desempleo-biobio-sube-trimestre-julio-septiembre-contexto-e1798636350294.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T15:00:00.000Z",
-   "visto": "2027-01-01T08:50:18.687Z",
    "cats": [
     "regional"
    ],
