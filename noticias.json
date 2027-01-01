@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T14:20:20.881Z",
+ "generado": "2027-01-01T14:40:19.157Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,8 +35,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 0,
+    "enlaces": 57,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 58,
+    "enlaces": 157,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +82,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2027/01/01/concepcion-repara-calzadas-y-aceras-en-barrio-norte-y-centro.html",
+   "titulo": "Concepción repara calzadas y aceras en Barrio Norte y centro",
+   "resumen": "Municipio inició reparaciones de emergencia por $246 millones en Barrio Norte y el centro de Concepción para mejorar la seguridad vial y peatonal. Revisa los puntos intervenidos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Comienza-reparaci%C3%B3n-de-emergencia-en-veredas-y-calles-de-Barrio-Norte.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2027-01-01T14:40:19.157Z",
+   "visto": "2027-01-01T14:40:19.157Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2027/01/01/primer-bebe-de-2027-en-concepcion-samuel-nacio-en-el-hggb.html",
    "titulo": "Primer bebé de 2027 en Concepción: Samuel nació en el HGGB",
@@ -1416,20 +1430,6 @@
    "local": true
   },
   {
-   "url": "https://www.canal9.cl/episodios/2026/12/30/tras-mas-de-4-anos-de-despliegue-armada-se-retira-de-las-provincias-de-arauco-y-bio-bio",
-   "titulo": "Tras más de cuatro años de despliegue, la Armada deja las provincias de Arauco y Bío Bío",
-   "resumen": "El Ministerio de Defensa Nacional comunicó que desde este jueves 31 de diciembre el Ejército se hará cargo de todas las tareas de resguardo militar en la Macrozona Sur, luego de que los efectivos de Infantería de Marina desplegados en las provincias de Arauco…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/marcozona-sur.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-30T15:00:00.000Z",
-   "visto": "2026-12-31T00:00:32.341Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/30/delegado-presidencial-tras-cifras-de-desempleo-en-el-biobio-asegura-que-medidas-se-reflejaran-en-2027-y-evita-hablar-de-recesion",
    "titulo": "Delegado presidencial tras cifras de desempleo en el Biobío: asegura que medidas se reflejarán en 2027 y evita hablar de recesión",
    "resumen": "La Región del Biobío registró la tasa de desocupación más alta del país, alcanzando un 10,8% en el trimestre móvil septiembre-noviembre de 2026. Así lo reveló el Instituto Nacional de Estadísticas (INE), en un informe donde la cifra nacional se situó en un…",
@@ -2002,20 +2002,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/27/el-ano-del-nano-los-hitos-de-un-tecnico-que-va-por-mas-2.html",
-   "titulo": "El año del “Nano”: los hitos de un técnico que va por más",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-Fernando-Diaz-DT-Deportes-Concepcion-foto-facebook-Deportes-Concepcion.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-27T14:40:21.470Z",
-   "visto": "2026-12-27T14:40:21.470Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
