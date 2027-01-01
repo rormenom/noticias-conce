@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T15:20:22.966Z",
+ "generado": "2027-01-01T15:50:19.961Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,8 +35,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 56,
-    "leidas": 3,
+    "enlaces": 57,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -62,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 56,
+    "leidas": 55,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +82,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2027/01/01/multas-y-hasta-carcel-el-despliegue-contra-los-fuegos-artificiales-ilegales-en-el-gran-concepcion.html",
+   "titulo": "Multas y hasta cárcel: el despliegue contra los fuegos artificiales ilegales en el Gran Concepción",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/Fuegos-artificiales-ilegales-850x500.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2027-01-01T15:50:19.961Z",
+   "visto": "2027-01-01T15:50:19.961Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2027/01/01/244149.html",
    "titulo": "Inician reparación de emergencia en veredas y calles de Barrio Norte",
@@ -1406,20 +1420,6 @@
    "titulo": "PDI Concepción: \"No publicar nuestro viaje\" es clave contra robos en vacaciones",
    "resumen": "En vísperas del cierre de año y de la temporada de vacaciones, aumenta la preocupación por los delitos contra la propiedad. El subprefecto Cristián Iribarra, jefe de la Brigada Investigadora de Robos (BIRO) de la Policía de Investigaciones (PDI) de…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/robo-la-florida-dolares.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-30T15:00:37.852Z",
-   "visto": "2026-12-30T15:00:37.852Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/30/locatarios-del-mercado-mayorista-de-empresas-vega-monumental-llaman-a-comprar-con-confianza-para-ano-nuevo",
-   "titulo": "Locatarios del mercado mayorista de Empresas Vega Monumental llaman a comprar con confianza para Año Nuevo",
-   "resumen": "En la antesala de las celebraciones de Año Nuevo, visitamos el Mercado Mayorista de Empresas Vega Monumental, para revisar todos los productos que tienen disponibles para quienes estén organizando una cena especial. En medio de la preocupación generada por la…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/restore-VEGA-MONUMENTAL-VERDURAS-2.jpg",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-30T15:00:37.852Z",
