@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T08:40:21.933Z",
+ "generado": "2027-01-01T08:50:18.687Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 156,
-    "leidas": 58,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,21 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2027/01/01/festival-luciernagas-gran-concepcion-2027.html",
+   "titulo": "Con avistamientos y charlas se realizará el Festival Luciérnagas en el Gran Concepción 2027",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pexels-marclyc-li-2160558161-38188604.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2027-01-01T08:50:18.687Z",
+   "visto": "2027-01-01T08:50:18.687Z",
+   "cats": [
+    "tecnologia",
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2027/01/01/boletas-de-honorarios-retencion-2027.html",
    "titulo": "Boletas de honorarios: conoce el porcentaje de retención para 2027",
@@ -1288,6 +1303,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/30/tasa-desocupacion-biobio-108-septiembre-noviembre-2026-ine.html",
+   "titulo": "Desocupación en el Biobío sube a 10,8% en sept.-nov. 2026",
+   "resumen": "La tasa de desocupación en el Biobío llegó a 10,8% en septiembre-noviembre de 2026, según el INE. Revisa los datos de empleo, informalidad y género",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/tasa-desempleo-biobio-sube-trimestre-julio-septiembre-contexto-e1798636350294.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-30T15:00:00.000Z",
+   "visto": "2027-01-01T08:50:18.687Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.tvu.cl/prensa/2026/12/30/llamado-urgente-donar-sangre-o-positivo-concepcion.html",
    "titulo": "Así es el proceso para donar sangre: Centro de Sangre Concepción explica el paso a paso ante baja de reservas O+",
    "resumen": "Diciembre promedia 55 donaciones menos al día entre Curicó y Victoria. Conoce cómo es el paso a paso, los requisitos y los puntos habilitados en Concepción.",
@@ -1395,20 +1424,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-30T14:00:39.907Z",
    "visto": "2026-12-30T14:00:39.907Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.elconquistadorconcepcion.cl/2026/12/30/nuevo-cesfam-ohiggins-abre-sus-puertas-con-mas-de-10-mil-millones-de-inversion/",
-   "titulo": "Nuevo Cesfam O’Higgins abre sus puertas con más de $10 mil millones de inversión",
-   "resumen": "El recinto, emplazado en calle Salas 971, duplica la superficie de las antiguas dependencias con tres pisos y cerca de 40 boxes para atender a más de 39 mil usuarios.",
-   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/CESFAM-OHIGGINS-850x500-1-768x452.png",
-   "fuente": "El Conquistador",
-   "fuenteId": "conquistador",
-   "fecha": "2026-12-30T13:49:42.000Z",
-   "visto": "2026-12-30T13:50:27.373Z",
    "cats": [
     "regional"
    ],
