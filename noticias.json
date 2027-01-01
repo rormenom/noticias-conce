@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T15:10:17.993Z",
+ "generado": "2027-01-01T15:20:22.966Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,8 +35,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 57,
-    "leidas": 1,
+    "enlaces": 56,
+    "leidas": 3,
     "errores": 0,
     "robots": 0
    }
@@ -49,7 +49,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 2,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
+    "enlaces": 158,
     "leidas": 56,
     "errores": 0,
     "robots": 0
@@ -83,10 +83,10 @@
  ],
  "items": [
   {
-   "url": "https://www.tvu.cl/prensa/2027/01/01/resultados-paes-2027-donde-y-cuando-revisar-los-puntajes.html",
-   "titulo": "Resultados PAES 2027: ¿dónde y cuándo revisar los puntajes?",
+   "url": "https://www.tvu.cl/prensa/2027/01/01/244149.html",
+   "titulo": "Inician reparación de emergencia en veredas y calles de Barrio Norte",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2024/10/trabajo-computadores.jpg",
+   "imagen": "https://assets.tvu.cl/2026/12/Comienza-reparaci%C3%B3n-de-emergencia-en-veredas-y-calles-de-Barrio-Norte.jpeg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2027-01-01T15:10:17.993Z",
@@ -97,10 +97,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2027/01/01/244149.html",
-   "titulo": "Inician reparación de emergencia en veredas y calles de Barrio Norte",
+   "url": "https://www.tvu.cl/prensa/2027/01/01/resultados-paes-2027-donde-y-cuando-revisar-los-puntajes.html",
+   "titulo": "Resultados PAES 2027: ¿dónde y cuándo revisar los puntajes?",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/Comienza-reparaci%C3%B3n-de-emergencia-en-veredas-y-calles-de-Barrio-Norte.jpeg",
+   "imagen": "https://assets.tvu.cl/2024/10/trabajo-computadores.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2027-01-01T15:10:17.993Z",
