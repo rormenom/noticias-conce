@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T14:10:39.791Z",
+ "generado": "2027-01-01T14:20:20.881Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -36,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -62,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 155,
-    "leidas": 57,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -83,12 +83,12 @@
  ],
  "items": [
   {
-   "url": "https://www.tvu.cl/prensa/2027/01/01/en-concepcion-a-las-0553-horas-nacio-el-primer-bebe-del-biobio-en-2027.html",
-   "titulo": "En Concepción a las 05:53 horas nació el primer bebé del Biobío en 2027",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2027/01/primer-nacido-2027.png",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2027/01/01/primer-bebe-de-2027-en-concepcion-samuel-nacio-en-el-hggb.html",
+   "titulo": "Primer bebé de 2027 en Concepción: Samuel nació en el HGGB",
+   "resumen": "Samuel nació a las 05:53 del 1 de enero en el Hospital Guillermo Grant Benavente. Pesó 2.800 gramos, midió 49 cm y está en buen estado junto a su madre.",
+   "imagen": "https://assets.diarioconcepcion.cl/2027/01/primer-nacido-2027.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
    "fecha": "2027-01-01T14:10:39.791Z",
    "visto": "2027-01-01T14:10:39.791Z",
    "cats": [
@@ -97,12 +97,12 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2027/01/01/primer-bebe-de-2027-en-concepcion-samuel-nacio-en-el-hggb.html",
-   "titulo": "Primer bebé de 2027 en Concepción: Samuel nació en el HGGB",
-   "resumen": "Samuel nació a las 05:53 del 1 de enero en el Hospital Guillermo Grant Benavente. Pesó 2.800 gramos, midió 49 cm y está en buen estado junto a su madre.",
-   "imagen": "https://assets.diarioconcepcion.cl/2027/01/primer-nacido-2027.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
+   "url": "https://www.tvu.cl/prensa/2027/01/01/en-concepcion-a-las-0553-horas-nacio-el-primer-bebe-del-biobio-en-2027.html",
+   "titulo": "En Concepción a las 05:53 horas nació el primer bebé del Biobío en 2027",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2027/01/primer-nacido-2027.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
    "fecha": "2027-01-01T14:10:39.791Z",
    "visto": "2027-01-01T14:10:39.791Z",
    "cats": [
