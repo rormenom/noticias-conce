@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T03:40:20.907Z",
+ "generado": "2027-01-01T04:00:36.821Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -18,7 +18,8 @@
    "id": "radioudec",
    "nombre": "Radio UdeC",
    "url": "https://www.radioudec.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "This operation was aborted",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -656,10 +657,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/cinco-slep-biobio-traspaso.html",
-   "titulo": "Cinco SLEP del Biobío están en etapas previas al traspaso del servicio educativo",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/31/economia-biobio-proyeccion-consumo-exportaciones.html",
+   "titulo": "PIB del Biobío crece 5% en tercer trimestre: especialista advierte que no es una recuperación generalizada",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-jovenes-alumnos-colegio-estudiantes-foto-archivo-diario.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/fachada-banco-central-foto-carolina.jpg.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-31T08:40:28.062Z",
@@ -670,10 +671,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/31/economia-biobio-proyeccion-consumo-exportaciones.html",
-   "titulo": "PIB del Biobío crece 5% en tercer trimestre: especialista advierte que no es una recuperación generalizada",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/cinco-slep-biobio-traspaso.html",
+   "titulo": "Cinco SLEP del Biobío están en etapas previas al traspaso del servicio educativo",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/fachada-banco-central-foto-carolina.jpg.jpeg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-jovenes-alumnos-colegio-estudiantes-foto-archivo-diario.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-31T08:40:28.062Z",
