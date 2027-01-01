@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T13:10:19.685Z",
+ "generado": "2027-01-01T14:10:39.791Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -36,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 21,
+    "enlaces": 22,
     "leidas": 1,
     "errores": 0,
     "robots": 0
@@ -61,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 154,
-    "leidas": 58,
+    "enlaces": 155,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +82,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2027/01/01/en-concepcion-a-las-0553-horas-nacio-el-primer-bebe-del-biobio-en-2027.html",
+   "titulo": "En Concepción a las 05:53 horas nació el primer bebé del Biobío en 2027",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2027/01/primer-nacido-2027.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2027-01-01T14:10:39.791Z",
+   "visto": "2027-01-01T14:10:39.791Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2027/01/01/primer-bebe-de-2027-en-concepcion-samuel-nacio-en-el-hggb.html",
+   "titulo": "Primer bebé de 2027 en Concepción: Samuel nació en el HGGB",
+   "resumen": "Samuel nació a las 05:53 del 1 de enero en el Hospital Guillermo Grant Benavente. Pesó 2.800 gramos, midió 49 cm y está en buen estado junto a su madre.",
+   "imagen": "https://assets.diarioconcepcion.cl/2027/01/primer-nacido-2027.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2027-01-01T14:10:39.791Z",
+   "visto": "2027-01-01T14:10:39.791Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.tvu.cl/prensa/2027/01/01/verano-como-se-deben-contar-los-15-dias-habiles-por-vacaciones.html",
    "titulo": "Verano: ¿cómo se deben contar los 15 días hábiles por vacaciones?",
@@ -812,20 +840,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/cinco-slep-biobio-traspaso.html",
-   "titulo": "Cinco SLEP del Biobío están en etapas previas al traspaso del servicio educativo",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-jovenes-alumnos-colegio-estudiantes-foto-archivo-diario.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-31T08:40:28.062Z",
-   "visto": "2026-12-31T08:40:28.062Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.diarioconcepcion.cl/cultura/2026/12/31/feria-artes-visuales-manufactura-escuela-verano.html",
    "titulo": "Veinte expositores darán vida a la Feria de Artes Visuales y Manufactura de la Escuela de Verano 2027",
    "resumen": "",
@@ -850,6 +864,20 @@
    "visto": "2026-12-31T08:40:28.062Z",
    "cats": [
     "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/cinco-slep-biobio-traspaso.html",
+   "titulo": "Cinco SLEP del Biobío están en etapas previas al traspaso del servicio educativo",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-jovenes-alumnos-colegio-estudiantes-foto-archivo-diario.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-31T08:40:28.062Z",
+   "visto": "2026-12-31T08:40:28.062Z",
+   "cats": [
+    "regional"
    ],
    "local": true
   },
@@ -1396,34 +1424,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-30T15:00:00.000Z",
    "visto": "2026-12-31T00:00:32.341Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/30/iglesia-de-lota-arriesga-multa-de-8-millones-por-ruidos-molestos-sma-prepara-resolucion",
-   "titulo": "SMA alista sanción de hasta $8 millones a iglesia de Lota por ruidos molestos",
-   "resumen": "La Superintendencia de Medio Ambiente (SMA) podría emitir en los próximos días una resolución respecto del procedimiento sancionatorio contra una iglesia de Lota, denunciada por ruidos molestos, que se expone a una multa cercana a los 8 millones de pesos.…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/cedida-sma.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-30T15:00:00.000Z",
-   "visto": "2026-12-31T00:00:32.341Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/30/llamado-urgente-donar-sangre-o-positivo-concepcion.html",
-   "titulo": "Así es el proceso para donar sangre: Centro de Sangre Concepción explica el paso a paso ante baja de reservas O+",
-   "resumen": "Diciembre promedia 55 donaciones menos al día entre Curicó y Victoria. Conoce cómo es el paso a paso, los requisitos y los puntos habilitados en Concepción.",
-   "imagen": "https://assets.tvu.cl/2026/12/llamado-urgente-donar-sangre-o-positivo-concepcion-e1798640185469.jpeg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-30T14:40:30.148Z",
-   "visto": "2026-12-30T14:40:30.148Z",
    "cats": [
     "regional"
    ],
