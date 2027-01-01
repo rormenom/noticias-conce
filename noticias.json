@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T15:00:27.346Z",
+ "generado": "2027-01-01T15:10:17.993Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -36,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -48,8 +48,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 22,
-    "leidas": 1,
+    "enlaces": 21,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
+    "enlaces": 157,
     "leidas": 56,
     "errores": 0,
     "robots": 0
@@ -75,13 +75,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 13,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2027/01/01/resultados-paes-2027-donde-y-cuando-revisar-los-puntajes.html",
+   "titulo": "Resultados PAES 2027: ¿dónde y cuándo revisar los puntajes?",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2024/10/trabajo-computadores.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2027-01-01T15:10:17.993Z",
+   "visto": "2027-01-01T15:10:17.993Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2027/01/01/244149.html",
+   "titulo": "Inician reparación de emergencia en veredas y calles de Barrio Norte",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/Comienza-reparaci%C3%B3n-de-emergencia-en-veredas-y-calles-de-Barrio-Norte.jpeg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2027-01-01T15:10:17.993Z",
+   "visto": "2027-01-01T15:10:17.993Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2027/01/01/corte-de-luz-afecta-a-mas-de-7-mil-clientes-en-sector-lomas-coloradas-de-san-pedro-de-la-paz",
    "titulo": "Apagón deja a más de 7 mil clientes sin electricidad en Lomas Coloradas, San Pedro de la Paz",
@@ -1396,34 +1424,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-30T15:00:37.852Z",
    "visto": "2026-12-30T15:00:37.852Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/30/concepcion-comercio-seguridad-ventas-navidad.html",
-   "titulo": "Balance navideño en Concepción: refuerzo de seguridad convive con un escenario desigual en el comercio",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-11-seguridad-carabineros-foto-carolina.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T15:00:00.000Z",
-   "visto": "2026-12-31T18:30:27.645Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/30/tasa-desocupacion-biobio-108-septiembre-noviembre-2026-ine.html",
-   "titulo": "Desocupación en el Biobío sube a 10,8% en sept.-nov. 2026",
-   "resumen": "La tasa de desocupación en el Biobío llegó a 10,8% en septiembre-noviembre de 2026, según el INE. Revisa los datos de empleo, informalidad y género",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/tasa-desempleo-biobio-sube-trimestre-julio-septiembre-contexto-e1798636350294.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T15:00:00.000Z",
-   "visto": "2027-01-01T08:50:18.687Z",
    "cats": [
     "regional"
    ],
