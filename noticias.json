@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T18:50:19.792Z",
+ "generado": "2027-01-01T20:10:21.066Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -36,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 3,
+    "leidas": 4,
     "errores": 0,
     "robots": 0
    }
@@ -62,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 160,
-    "leidas": 56,
+    "leidas": 55,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +82,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2027/01/01/tome-en-alto-riesgo-de-incendios-lanzan-campana-anticipate-al-fuego.html",
+   "titulo": "Tomé en alto riesgo de incendios: lanzan campaña Anticípate al Fuego",
+   "resumen": "Tomé ocupa el cuarto lugar nacional en riesgo muy alto de incendios. Crustasur impulsa prevención con vecinos, charlas, simulacro y limpieza de sectores expuestos.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Incendios-Carbono-Negro-1-1.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2027-01-01T20:10:21.066Z",
+   "visto": "2027-01-01T20:10:21.066Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2027/01/01/detienen-a-dos-hombres-tras-ser-sorprendidos-con-57-envoltorios-de-cocaina-base-en-los-angeles.shtml",
    "titulo": "Detienen a dos hombres tras ser sorprendidos con 57 envoltorios de cocaína base en Los Ángeles",
@@ -1410,20 +1424,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-30T15:30:31.369Z",
    "visto": "2026-12-30T15:30:31.369Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/30/cuatro-sujetos-son-detenidos-en-distintos-puntos-de-los-angeles-en-operativo-de-carabineros",
-   "titulo": "Carabineros detiene a cuatro personas en distintos sectores de Los Ángeles tras operativo",
-   "resumen": "Un amplio operativo de la sección Centauro de Carabineros en varios sectores de Los Ángeles, región de Bío Bío, terminó con varias personas detenidas. El primer procedimiento tuvo lugar en la población Domingo Contreras Gómez, donde un joven escapó al…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/operativos-de-carabineros-dejan-multiples-detenidos-en-los-angeles.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-30T15:20:26.166Z",
-   "visto": "2026-12-30T15:20:26.166Z",
    "cats": [
     "regional"
    ],
