@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T14:40:19.157Z",
+ "generado": "2027-01-01T15:00:27.346Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -36,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 57,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 57,
+    "enlaces": 158,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +75,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 11,
+    "leidas": 13,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2027/01/01/corte-de-luz-afecta-a-mas-de-7-mil-clientes-en-sector-lomas-coloradas-de-san-pedro-de-la-paz",
+   "titulo": "Apagón deja a más de 7 mil clientes sin electricidad en Lomas Coloradas, San Pedro de la Paz",
+   "resumen": "Este viernes por la mañana, 7.524 clientes del sector Lomas Coloradas, en la comuna de San Pedro de la Paz, región del Bío Bío, se encuentran afectados por un corte de electricidad, informó la Compañía General de Electricidad (CGE). La empresa indicó que la…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2027/01/bbcl-1-2.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2027-01-01T15:00:27.346Z",
+   "visto": "2027-01-01T15:00:27.346Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2027/01/01/lucas-y-samuel-los-primeros-nacimientos-que-dejo-la-llegada-del-ano-nuevo-2027-en-chile",
+   "titulo": "Lucas y Samuel, los primeros bebés nacidos en Chile durante el Año Nuevo 2027",
+   "resumen": "Cuando las celebraciones de Año Nuevo empezaban a concluir en diferentes lugares del país, los equipos de salud atendían a los primeros bebés nacidos en 2027. Lucas y Samuel están entre los recién nacidos que llegaron al mundo durante las primeras horas de…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2027/01/destacada-5.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2027-01-01T15:00:27.346Z",
+   "visto": "2027-01-01T15:00:27.346Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2027/01/01/concepcion-repara-calzadas-y-aceras-en-barrio-norte-y-centro.html",
    "titulo": "Concepción repara calzadas y aceras en Barrio Norte y centro",
@@ -1396,34 +1424,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-30T15:00:00.000Z",
    "visto": "2027-01-01T08:50:18.687Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/30/odesur-2030-biobio-equipo-infraestructura-inversion.html",
-   "titulo": "Odesur 2030: presentan equipo de infraestructura y proyectan inversión de US$130 millones para recintos",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-foto-principal-podr%C3%ADa-quedar-todo-lo-de-Odesur-2030-en-madera-foto-cedida.jpg.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T15:00:00.000Z",
-   "visto": "2026-12-31T18:30:27.645Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/30/adolescente-de-14-anos-se-reune-con-su-familia-en-venezuela-tras-3-anos-en-residencia-del-bio-bio",
-   "titulo": "Joven de 14 años vuelve a reunirse con su familia en Venezuela tras vivir tres años en un hogar del Biobío",
-   "resumen": "Un joven de 14 años viajó a Venezuela para reunirse con su familia, después de vivir por tres años en una residencia del Servicio Nacional de Protección Especializada a la Niñez y Adolescencia en la región del Bío Bío. Este es el sexto proceso de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/adolescente-de-14-anos-se-reune-con-su-familia-en-venezuela-tras-3-anos-en-residencia-del-bio-bio.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-30T15:00:00.000Z",
-   "visto": "2026-12-31T00:00:32.341Z",
    "cats": [
     "regional"
    ],
