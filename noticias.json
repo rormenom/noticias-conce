@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T16:00:29.552Z",
+ "generado": "2027-01-01T16:02:57.960Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -49,7 +49,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -62,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 56,
+    "leidas": 55,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +82,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2027/01/01/impulsan-campana-de-prevencion-de-incendios-en-tome-junto-a-trabajadores-vecinos-e-instituciones.html",
+   "titulo": "Impulsan campaña de prevención de incendios en Tomé junto a trabajadores, vecinos e instituciones",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/02/pag-12-incendios-forestales-e1771953979650.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2027-01-01T16:02:57.960Z",
+   "visto": "2027-01-01T16:02:57.960Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2027/01/01/multas-y-hasta-carcel-el-despliegue-contra-los-fuegos-artificiales-ilegales-en-el-gran-concepcion.html",
    "titulo": "Multas y hasta cárcel: el despliegue contra los fuegos artificiales ilegales en el Gran Concepción",
@@ -1412,20 +1426,6 @@
    "visto": "2026-12-30T15:00:37.852Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/30/pdi-concepcion-no-publicar-nuestro-viaje-es-clave-contra-robos-en-vacaciones",
-   "titulo": "PDI Concepción: \"No publicar nuestro viaje\" es clave contra robos en vacaciones",
-   "resumen": "En vísperas del cierre de año y de la temporada de vacaciones, aumenta la preocupación por los delitos contra la propiedad. El subprefecto Cristián Iribarra, jefe de la Brigada Investigadora de Robos (BIRO) de la Policía de Investigaciones (PDI) de…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/robo-la-florida-dolares.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-30T15:00:37.852Z",
-   "visto": "2026-12-30T15:00:37.852Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
