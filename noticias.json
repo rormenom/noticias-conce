@@ -1,11 +1,12 @@
 {
- "generado": "2027-01-01T12:50:24.006Z",
+ "generado": "2027-01-01T13:00:31.900Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": true,
+   "ok": false,
+   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -81,6 +82,34 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2027/01/01/hasta-36c-y-viento-puelche-comunas-del-bio-bio-se-refuerzan-ante-dias-de-alto-riesgo-de-incendios",
+   "titulo": "Comunas del Bío Bío se preparan para alto riesgo de incendios con hasta 36°C y viento puelche",
+   "resumen": "La región del Bío Bío se prepara para días con condiciones meteorológicas que elevan el peligro de incendios forestales. Frente a esta amenaza, asociada a las altas temperaturas y al viento puelche, Senapred declaró una Alerta Temprana Preventiva. El director…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2027/01/bbcl-1.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2027-01-01T13:00:31.900Z",
+   "visto": "2027-01-01T13:00:31.900Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2027/01/01/sin-salvavidas-y-con-fuertes-corrientes-alertan-por-riesgos-del-rio-bio-bio-tras-muerte-de-joven",
+   "titulo": "Advierten sobre los peligros del río Bío Bío, sin salvavidas y con fuertes corrientes, tras muerte de joven",
+   "resumen": "Luego de que un joven de 17 años muriera tras ser llevado por la corriente del río Bío Bío en Santa Juana, autoridades municipales expresaron sus condolencias y reiteraron que no se debe nadar en lugares que no están habilitados. Al municipio le inquieta que,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2027/01/rio-bio-bio.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2027-01-01T13:00:31.900Z",
+   "visto": "2027-01-01T13:00:31.900Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2027/01/01/decretan-cierre-preventivo-de-dos-playas-de-penco-por-presencia-de-fragata-portuguesa",
    "titulo": "Penco clausura preventivamente dos playas tras detectar ejemplares de fragata portuguesa",
@@ -1395,34 +1424,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-30T14:40:30.148Z",
    "visto": "2026-12-30T14:40:30.148Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/30/cuatro-sujetos-son-detenidos-en-distintos-puntos-de-los-angeles-en-operativo-de-carabineros.shtml",
-   "titulo": "Cuatro sujetos son detenidos en distintos puntos de Los Ángeles en operativo de Carabineros",
-   "resumen": "Una masiva intervención de Carabineros de la sección Centauro en distintos puntos en Los Ángeles, ...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7070824-operativos-de-carabineros-dejan-multiples-detenidos-en-los-angeles.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-30T14:35:11.000Z",
-   "visto": "2026-12-30T14:40:30.148Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/30/balneario-municipal-laguna-chica-de-san-pedro-de-la-paz-abrio-sus-puertas-con-gran-afluencia-de-publico-y-entrada-gratuita",
-   "titulo": "Balneario municipal Laguna Chica de San Pedro de la Paz abrió sus puertas con gran afluencia de público y entrada gratuita",
-   "resumen": "El balneario municipal Laguna Chica de San Pedro de la Paz abrió sus puertas para recibir a vecinos y visitantes durante la temporada de verano, convirtiéndose en una alternativa gratuita para disfrutar de los días de calor en la región del Biobío. El…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/BALNEARIO-LAGUNA-CHICA.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-30T14:20:27.417Z",
-   "visto": "2026-12-30T14:20:27.417Z",
    "cats": [
     "regional"
    ],
