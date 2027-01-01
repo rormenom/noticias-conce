@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T00:00:29.921Z",
+ "generado": "2027-01-01T00:10:21.810Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
+    "enlaces": 156,
     "leidas": 59,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/31/mujer-formalizada-por-fraude-de-120-millones-en-centro-de-padres-del-ihc-queda-con-firma-y-arraigo.shtml",
+   "titulo": "Mujer formalizada por fraude de $120 millones en centro de padres del IHC queda con firma y arraigo",
+   "resumen": "Fue formalizada la ex presidenta del Centro de Padres y Apoderados del Instituto Humanidades, a quien la Fiscalía formuló...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2027/01/social-7073085-arhciv-canal9-por-mujer-formalizada-por-fraude-de-120-millones-del-centro-de-padres-del-ihc-queda-con-firma-y-arraigo.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2027-01-01T00:04:34.000Z",
+   "visto": "2027-01-01T00:10:21.810Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/calor-extremo-biobio-sensacion-termica-riesgo-incendios.html",
    "titulo": "Calor en Biobío: sensación térmica subiría hasta 10 °C",
@@ -600,10 +614,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/economia/2026/12/31/economia-biobio-proyeccion-consumo-exportaciones.html",
-   "titulo": "PIB del Biobío crece 5% en tercer trimestre: especialista advierte que no es una recuperación generalizada",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/cinco-slep-biobio-traspaso.html",
+   "titulo": "Cinco SLEP del Biobío están en etapas previas al traspaso del servicio educativo",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/fachada-banco-central-foto-carolina.jpg.jpeg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-jovenes-alumnos-colegio-estudiantes-foto-archivo-diario.jpg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-31T08:40:28.062Z",
@@ -614,10 +628,10 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/cinco-slep-biobio-traspaso.html",
-   "titulo": "Cinco SLEP del Biobío están en etapas previas al traspaso del servicio educativo",
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/31/economia-biobio-proyeccion-consumo-exportaciones.html",
+   "titulo": "PIB del Biobío crece 5% en tercer trimestre: especialista advierte que no es una recuperación generalizada",
    "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-jovenes-alumnos-colegio-estudiantes-foto-archivo-diario.jpg",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/fachada-banco-central-foto-carolina.jpg.jpeg",
    "fuente": "Diario Concepción",
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-31T08:40:28.062Z",
@@ -1447,20 +1461,6 @@
    "titulo": "Carabineros detuvo a cuatro personas en Los Ángeles, entre ellas un joven con una pistola modificada",
    "resumen": "Cuatro personas fueron detenidas en Los Ángeles durante una intervención de la sección Centauro de Carabineros de Chile, una unidad policial que realiza patrullajes y fiscalizaciones en la ciudad. Entre los arrestados hay un joven de 18 años con un arma…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/09/detenidos-robo-penco.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-30T10:50:26.448Z",
-   "visto": "2026-12-30T10:50:26.448Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/30/carabineros-y-transportes-fiscalizan-rutas-y-terminales-de-los-angeles-ante-el-exodo-de-fin-de-ano",
-   "titulo": "Carabineros y Transportes fiscalizan rutas y terminales de Los Ángeles ante el éxodo de fin de año",
-   "resumen": "Carabineros y la Seremi de Transportes del Bío Bío realizan fiscalizaciones en rutas y terminales de Los Ángeles y su provincia durante los días de fin de año. El objetivo es prevenir siniestros viales y verificar que nadie conduzca bajo los efectos del…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/06/cortes-de-transito.png",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-30T10:50:26.448Z",
