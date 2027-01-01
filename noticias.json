@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T22:10:19.431Z",
+ "generado": "2027-01-01T23:10:22.749Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -62,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 162,
-    "leidas": 58,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +75,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 11,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2027/01/01/despliegue-emergencia-caida-persona-saltos-laja.html",
+   "titulo": "Intensa búsqueda en Saltos del Laja: un hombre joven cae desde la cascada principal",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2027/01/WEB-salto-el-laja-por-caida-de-hombre-foto-cedida.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2027-01-01T23:10:22.749Z",
+   "visto": "2027-01-01T23:10:22.749Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.canal9.cl/episodios/2027/01/01/mujer-cae-desde-la-cascada-principal-en-saltos-del-laja-bomberos-encabeza-intensa-busqueda",
+   "titulo": "Bomberos lidera la búsqueda de un hombre que cayó desde la cascada principal de Saltos del Laja",
+   "resumen": "Un amplio operativo de búsqueda se desarrolla en las aguas del sector turístico Saltos del Laja, en la región del Bío Bío, para dar con una persona desaparecida. De acuerdo con información de La Radio, la persona cayó hace más de una hora desde la cascada…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2027/01/mujer-cayo-desde-la-cascada-principal-en-saltos-del-laja_-bomberos-encabeza-intensa-busqueda.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2027-01-01T23:10:22.749Z",
+   "visto": "2027-01-01T23:10:22.749Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2027/01/01/maximiliano-y-samuel-abren-el-2027-las-historias-de-los-primeros-nacimientos-en-talcahuano-y-concepcion.html",
    "titulo": "Maximiliano y Samuel abren el 2027: las historias de los primeros nacimientos en Talcahuano y Concepción",
@@ -1354,34 +1382,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-30T19:40:25.771Z",
    "visto": "2026-12-30T19:40:25.771Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/alzan-prohibicion-bano-playas-biobio-fragata-portuguesa.html",
-   "titulo": "Alzan prohibición de baño en playas del Biobío por fragata",
-   "resumen": "La Autoridad Sanitaria alzó la prohibición de baño en las playas del Biobío tras descartar fragata portuguesa. Conoce el detalle y las recomendaciones.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-13-playa-Penco-foto-municipalidad-de-Penco.jpg-e1798657940578.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T19:20:25.148Z",
-   "visto": "2026-12-30T19:20:25.148Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/nuevos-vehiculos-carabineros-biobio.html",
-   "titulo": "Plan Verano Seguro en Biobío: entregan 18 nuevos vehículos a Carabineros",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/WhatsApp-Image-2026-12-30-at-3.43.20-PM.jpeg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T19:20:25.148Z",
-   "visto": "2026-12-30T19:20:25.148Z",
    "cats": [
     "regional"
    ],
