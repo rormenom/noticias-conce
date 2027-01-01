@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T00:10:21.810Z",
+ "generado": "2027-01-01T00:50:31.387Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -60,7 +60,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 156,
+    "enlaces": 157,
     "leidas": 59,
     "errores": 0,
     "robots": 0
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/31/biobio-slep-los-copihues-posterga-su-traspaso-a-julio-de-2027/",
+   "titulo": "Biobío: SLEP Los Copihues posterga su traspaso a julio de 2027",
+   "resumen": "Cinco de los ocho Servicios Locales de Educación Pública de la región están en etapas previas al traspaso. Mientras Los Copihues aplazó su fecha bajo la Ley Corta, los demás mantienen sus plazos entre 2028 y 2029.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/pag-8-jovenes-alumnos-colegio-estudiantes-foto-archivo-diario-850x500-1-768x452.jpg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2027-01-01T00:42:35.000Z",
+   "visto": "2027-01-01T00:50:31.387Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/31/mujer-formalizada-por-fraude-de-120-millones-en-centro-de-padres-del-ihc-queda-con-firma-y-arraigo.shtml",
    "titulo": "Mujer formalizada por fraude de $120 millones en centro de padres del IHC queda con firma y arraigo",
@@ -286,6 +300,20 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-31T16:30:45.353Z",
    "visto": "2026-12-31T16:30:45.353Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.elconquistadorconcepcion.cl/2026/12/31/calor-extremo-en-el-biobio-sensacion-termica-subiria-hasta-10-c-mas-bajo-el-sol/",
+   "titulo": "Calor extremo en el Biobío: sensación térmica subiría hasta 10 °C más bajo el sol",
+   "resumen": "La DMC pronostica entre 34 y 36 °C en valles y precordillera para este viernes 1 de enero. Autoridades y especialistas advierten por islas de calor urbanas, golpes de calor y una “tormenta perfecta” para incendios forestales por el viento puelche.",
+   "imagen": "https://www.elconquistadorconcepcion.cl/wp-content/uploads/2026/12/calor-sol-altas-temperaturas-contexto-850x500-1-768x452.jpg",
+   "fuente": "El Conquistador",
+   "fuenteId": "conquistador",
+   "fecha": "2026-12-31T16:30:07.000Z",
+   "visto": "2027-01-01T00:50:31.387Z",
    "cats": [
     "regional"
    ],
@@ -1439,34 +1467,6 @@
    "visto": "2026-12-30T11:10:27.241Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/30/saavedra-dice-que-el-modelo-de-estado-pequeno-fracaso-y-apunta-al-bencinazo-por-el-costo-de-la-vida",
-   "titulo": "Saavedra dice que el modelo de Estado pequeño fracasó y apunta al bencinazo por el costo de la vida",
-   "resumen": "El senador por la región del Bío Bío, Gastón Saavedra, calificó de “crítica” la situación del empleo en la zona al cierre del año. Según sus cifras, la desocupación llega a 10,7%, es decir, ese es el porcentaje de personas que buscan trabajo y no lo…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/03/gaston-saavedra.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-30T11:00:38.503Z",
-   "visto": "2026-12-30T11:00:38.503Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/30/carabineros-detuvo-a-cuatro-personas-en-los-angeles-entre-ellas-un-joven-con-una-pistola-modificada",
-   "titulo": "Carabineros detuvo a cuatro personas en Los Ángeles, entre ellas un joven con una pistola modificada",
-   "resumen": "Cuatro personas fueron detenidas en Los Ángeles durante una intervención de la sección Centauro de Carabineros de Chile, una unidad policial que realiza patrullajes y fiscalizaciones en la ciudad. Entre los arrestados hay un joven de 18 años con un arma…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/09/detenidos-robo-penco.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-30T10:50:26.448Z",
-   "visto": "2026-12-30T10:50:26.448Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
