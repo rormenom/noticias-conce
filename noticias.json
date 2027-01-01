@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T13:00:31.900Z",
+ "generado": "2027-01-01T13:10:19.685Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -49,7 +49,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 21,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 155,
-    "leidas": 57,
+    "enlaces": 154,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +75,41 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 13,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2027/01/01/verano-como-se-deben-contar-los-15-dias-habiles-por-vacaciones.html",
+   "titulo": "Verano: ¿cómo se deben contar los 15 días hábiles por vacaciones?",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2026/12/verano-vacaciones-e1798485560338.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2027-01-01T13:10:19.685Z",
+   "visto": "2027-01-01T13:10:19.685Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2027/01/01/corte-de-luz-afecta-a-mas-de-7-mil-clientes-en-sector-lomas-coloradas-de-san-pedro-de-la-paz.shtml",
+   "titulo": "Corte de luz afecta a más de 7 mil clientes en sector Lomas Coloradas de San Pedro de la Paz",
+   "resumen": "Esta mañana de viernes, un corte de suministro eléctrico afecta a 7.524 clientes del sector Lomas Coloradas, en la comuna...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2027/01/social-7073263-noticia-en-desarrollo-47.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2027-01-01T13:07:24.000Z",
+   "visto": "2027-01-01T13:10:19.685Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2027/01/01/hasta-36c-y-viento-puelche-comunas-del-bio-bio-se-refuerzan-ante-dias-de-alto-riesgo-de-incendios",
    "titulo": "Comunas del Bío Bío se preparan para alto riesgo de incendios con hasta 36°C y viento puelche",
@@ -1394,34 +1422,6 @@
    "imagen": "https://assets.tvu.cl/2026/12/llamado-urgente-donar-sangre-o-positivo-concepcion-e1798640185469.jpeg",
    "fuente": "TVU",
    "fuenteId": "tvu",
-   "fecha": "2026-12-30T14:40:30.148Z",
-   "visto": "2026-12-30T14:40:30.148Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/30/a-casi-un-ano-de-los-incendios-forestales-se-inicio-la-reconstruccion-de-la-poblacion-rios-de-chile-en-penco",
-   "titulo": "A casi un año de los incendios forestales : Se inició la reconstrucción de la población Ríos de Chile en Penco",
-   "resumen": "Con la colocación de la primera piedra se dio inicio a la reconstrucción de la población Ríos de Chile que fue destruida por los incendios forestales, una tragedia que, en este sector, dejó 12 víctimas fatales. En medio de la emoción de los vecinos comenzó la…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/WhatsApp-Image-2026-12-30-at-11.33.57-e1798641550541.jpeg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-30T14:40:30.148Z",
-   "visto": "2026-12-30T14:40:30.148Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/30/comercio-penquista-ventas-navidenas-repuntan-pero-desempleo-y-comercio-ilegal-preocupan-al-sector",
-   "titulo": "Comercio penquista: ventas navideñas repuntan, pero desempleo y comercio ilegal preocupan al sector",
-   "resumen": "La presidenta de la Cámara de Comercio de Concepción, Sara Cepeda, hizo un balance preliminar de las ventas navideñas en el centro penquista, en medio de cifras de desempleo que en la región del Biobío llegan a 10,8%. La dirigente planteó los desafíos del…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2023/12/comercio-ambulante-en-concepcion.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
    "fecha": "2026-12-30T14:40:30.148Z",
    "visto": "2026-12-30T14:40:30.148Z",
    "cats": [
