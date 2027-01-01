@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T21:40:22.222Z",
+ "generado": "2027-01-01T22:00:32.588Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 161,
+    "enlaces": 162,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -82,6 +82,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2027/01/01/caso-cristobal-miranda-a-un-ano-del-homicidio-se-rebajo-cautelar-para-uno-de-los-imputados-y-existe-nueva-demanda-civil.html",
+   "titulo": "Caso Cristóbal Miranda: A un año del homicidio se rebajó cautelar para uno de los imputados y existe nueva demanda civil",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/10/caso-cristobal-miranda-imputados-arresto-domiciliario.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2027-01-01T22:00:32.588Z",
+   "visto": "2027-01-01T22:00:32.588Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2027/01/01/mujer-cae-desde-la-cascada-principal-en-saltos-del-laja-bomberos-encabeza-intensa-busqueda.shtml",
    "titulo": "Mujer cae desde la cascada principal en Saltos del Laja: Bomberos encabeza intensa búsqueda",
@@ -1368,20 +1382,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-30T19:00:33.931Z",
    "visto": "2026-12-30T19:00:33.931Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/buses-alto-estandar-via-lactea-chiguayante.html",
-   "titulo": "Operativos desde enero: 11 nuevos buses de alto estándar conectarán Chiguayante y Talcahuano",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/970121775_1536535321686623_6979254346394459826_n-560x330.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T18:40:24.583Z",
-   "visto": "2026-12-30T18:40:24.583Z",
    "cats": [
     "regional"
    ],
