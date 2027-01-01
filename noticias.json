@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T21:30:25.383Z",
+ "generado": "2027-01-01T21:40:22.222Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 162,
+    "enlaces": 161,
     "leidas": 58,
     "errores": 0,
     "robots": 0
@@ -82,6 +82,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2027/01/01/mujer-cae-desde-la-cascada-principal-en-saltos-del-laja-bomberos-encabeza-intensa-busqueda.shtml",
+   "titulo": "Mujer cae desde la cascada principal en Saltos del Laja: Bomberos encabeza intensa búsqueda",
+   "resumen": "Una intensa búsqueda de una persona desaparecida se lleva a cabo en las aguas del sector turístico Saltos del Laja,...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2027/01/social-7073448-mujer-cayo-desde-la-cascada-principal-en-saltos-del-laja_-bomberos-encabeza-intensa-busqueda-1200x633.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2027-01-01T21:32:22.000Z",
+   "visto": "2027-01-01T21:40:22.222Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2027/01/01/robo-cobre-corte-luz-hualqui-yumbel-san-rosendo.html",
    "titulo": "Presunto robo de cables afecta suministro eléctrico en tres comunas del Biobío",
@@ -1384,20 +1398,6 @@
    "visto": "2026-12-30T18:20:24.289Z",
    "cats": [
     "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/30/primera-piedra-rios-de-chile.html",
-   "titulo": "A casi un año de megaincendio: inician reconstrucción de viviendas en Ríos de Chile",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2026/12/WhatsApp-Image-2026-12-30-at-1.36.23-PM.jpeg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-30T17:50:25.527Z",
-   "visto": "2026-12-30T17:50:25.527Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
