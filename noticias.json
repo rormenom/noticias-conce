@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T17:30:33.101Z",
+ "generado": "2027-01-02T17:40:20.876Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -48,7 +48,7 @@
    "diag": {
     "paginas": 5,
     "enlaces": 22,
-    "leidas": 3,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 160,
-    "leidas": 55,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -96,10 +96,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2027/01/02/la-nueva-vida-de-paulo-garces-a-los-42-anos-el-inter-y-su-podcast.html",
-   "titulo": "La nueva vida de Paulo Garcés a los 42 años: el Inter y su podcast",
+   "url": "https://www.tvu.cl/prensa/2027/01/02/lenga-inicia-el-ano-con-variada-oferta-gastronomica-precios-y-paseos-costeros-para-el-fin-de-semana.html",
+   "titulo": "Lenga inicia el año con variada oferta gastronómica, precios y paseos costeros para el fin de semana",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2027/01/pag-17-Paulo-Garces-Inter-Concepci%C3%B3n-foto-instagram-paulogarces_halcon.jpg",
+   "imagen": "https://assets.tvu.cl/2027/01/pag-8-variedad-de-platos-de-mariscos-en-La-Barca-foto-carolina.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2027-01-02T17:30:33.101Z",
@@ -110,10 +110,10 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2027/01/02/lenga-inicia-el-ano-con-variada-oferta-gastronomica-precios-y-paseos-costeros-para-el-fin-de-semana.html",
-   "titulo": "Lenga inicia el año con variada oferta gastronómica, precios y paseos costeros para el fin de semana",
+   "url": "https://www.tvu.cl/prensa/2027/01/02/la-nueva-vida-de-paulo-garces-a-los-42-anos-el-inter-y-su-podcast.html",
+   "titulo": "La nueva vida de Paulo Garcés a los 42 años: el Inter y su podcast",
    "resumen": "",
-   "imagen": "https://assets.tvu.cl/2027/01/pag-8-variedad-de-platos-de-mariscos-en-La-Barca-foto-carolina.jpg",
+   "imagen": "https://assets.tvu.cl/2027/01/pag-17-Paulo-Garces-Inter-Concepci%C3%B3n-foto-instagram-paulogarces_halcon.jpg",
    "fuente": "TVU",
    "fuenteId": "tvu",
    "fecha": "2027-01-02T17:30:33.101Z",
@@ -1148,6 +1148,20 @@
    "local": true
   },
   {
+   "url": "https://www.diarioconcepcion.cl/economia/2026/12/31/economia-biobio-proyeccion-consumo-exportaciones.html",
+   "titulo": "PIB del Biobío crece 5% en tercer trimestre: especialista advierte que no es una recuperación generalizada",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/fachada-banco-central-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2026-12-31T15:00:00.000Z",
+   "visto": "2027-01-02T17:40:20.876Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
    "url": "https://www.diarioconcepcion.cl/deportes/2026/12/31/aquiles-gomez-presidente-deportes-concepcion.html",
    "titulo": "Deportes Concepción anuncia a Aquiles Gómez como presidente",
    "resumen": "Deportes Concepción presentó a su nuevo presidente interino, tras la salida de Diego Livingstone a la ANFP.",
@@ -1320,20 +1334,6 @@
    "titulo": "Crimen en Coronel: la PDI arrestó a dos venezolanos con situación migratoria irregular",
    "resumen": "La PDI detuvo a dos hombres venezolanos, de 30 y 20 años, por su presunta responsabilidad en el homicidio con arma de fuego de un hombre de 46 años, ocurrido el 26 de julio en la Toma Nuevo Horizonte, en Coronel. Ambos tienen situación migratoria irregular,…",
    "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/detenido-violancion-pdi-1200x633-1.png",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-31T09:20:26.915Z",
-   "visto": "2026-12-31T09:20:26.915Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/31/coronel-rechaza-el-plan-regulador-metropolitano-de-concepcion-por-riesgo-a-sus-avances-ambientales",
-   "titulo": "Coronel rechaza el Plan Regulador Metropolitano de Concepción por riesgo a sus avances ambientales",
-   "resumen": "La Municipalidad de Coronel y organizaciones sociales de la comuna presentaron su rechazo al Plan Regulador Metropolitano de Concepción (PRMC), un instrumento que define qué se puede construir y dónde en el territorio. Según informó Bío Bío, consideran que el…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/Captura-de-pantalla-2026-12-31-a-las-6.11.43%E2%80%AFa.-m.png",
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-31T09:20:26.915Z",
