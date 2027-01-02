@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T17:10:32.600Z",
+ "generado": "2027-01-02T17:20:23.259Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -47,8 +47,8 @@
    "ok": true,
    "diag": {
     "paginas": 5,
-    "enlaces": 21,
-    "leidas": 0,
+    "enlaces": 22,
+    "leidas": 2,
     "errores": 0,
     "robots": 0
    }
@@ -60,8 +60,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 160,
-    "leidas": 58,
+    "enlaces": 161,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,35 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.tvu.cl/prensa/2027/01/02/tras-perder-300-empleos-barrio-gastronomico-de-plaza-peru-apuesta-por-reactivarse-durante-el-verano.html",
+   "titulo": "Tras perder 300 empleos: barrio gastronómico de Plaza Perú apuesta por reactivarse durante el verano",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2027/01/pag-12-plaza-peru-modernizada-foto-isidoro.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2027-01-02T17:20:23.259Z",
+   "visto": "2027-01-02T17:20:23.259Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.tvu.cl/prensa/2027/01/02/parlamentarias-piden-ajustar-politicas-de-empleo-femenino-ante-alza-de-la-desocupacion-en-la-region.html",
+   "titulo": "Parlamentarias piden ajustar políticas de empleo femenino ante alza de la desocupación en la Región",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2027/01/pag-4-mujer-en-rubro-textil-foto-carolina.jpg",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
+   "fecha": "2027-01-02T17:20:23.259Z",
+   "visto": "2027-01-02T17:20:23.259Z",
+   "cats": [
+    "regional",
+    "politica"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2027/01/02/retoman-la-busqueda-de-hombre-que-cayo-desde-los-saltos-del-laja-se-suma-equipo-gersa-de-bomberos",
    "titulo": "Bomberos retoma la búsqueda del hombre caído en los Saltos del Laja con apoyo del equipo Gersa",
@@ -1357,34 +1386,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/31/cinco-slep-biobio-traspaso.html",
-   "titulo": "Cinco SLEP del Biobío están en etapas previas al traspaso del servicio educativo",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-jovenes-alumnos-colegio-estudiantes-foto-archivo-diario.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-31T08:40:28.062Z",
-   "visto": "2026-12-31T08:40:28.062Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/30/adolescente-de-17-anos-muere-tras-ser-arrastrado-por-el-rio-bio-bio-en-santa-juana.shtml",
-   "titulo": "Adolescente de 17 años muere tras ser arrastrado por el río Bío Bío en Santa Juana",
-   "resumen": "Un adolescente murió ahogado este martes en el río Bío Bío en la comuna de Santa Juana.\nSegún información de...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7071816-ahora-288.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-31T00:20:46.000Z",
-   "visto": "2026-12-31T00:30:31.024Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/30/entregan-plazos-para-biotren-en-lota-y-penco-gore-bio-bio-dispondria-recursos-para-acelerar-proyecto",
    "titulo": "Gore del Bío Bío dispondría recursos para acelerar el Biotren hacia Lota y Penco, con plazos definidos",
    "resumen": "La iniciativa para extender el Biotren hasta Lota lleva años en planificación y, de acuerdo con EFE, su concreción podría darse recién en 2032, según informó el presidente de EFE Sur, Jorge Sabag. “Calculamos que faltan seis años desde ahora para llegar a…",
@@ -1985,20 +1986,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/28/constanza-mella-basquetbol-udec-2026-all-star.html",
-   "titulo": "Constanza Mella UdeC: oro en Panamá y rumbo al All Star 2027",
-   "resumen": "Con 17 años, la jugadora de Huépil Constanza Mella vivió un gran 2026 en básquetbol UdeC: oro en Panamá, Senegal, Singapur y citación al All Star 2027.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-15-Constanza-Mella-basquetbolista-foto-instagram-basquetudec-e1798477942754.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T17:20:26.293Z",
-   "visto": "2026-12-28T17:20:26.293Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
