@@ -1,12 +1,11 @@
 {
- "generado": "2027-01-02T15:30:25.917Z",
+ "generado": "2027-01-02T15:50:17.701Z",
  "fuentes": [
   {
    "id": "conquistador",
    "nombre": "El Conquistador",
    "url": "https://www.elconquistadorconcepcion.cl/",
-   "ok": false,
-   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "ok": true,
    "diag": {
     "paginas": 0,
     "enlaces": 0,
@@ -36,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -62,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 61,
+    "leidas": 59,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 8,
+    "leidas": 11,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2027/01/02/detienen-a-dos-venezolanos-por-homicidio-ocurrido-hace-cinco-meses-en-toma-de-coronel",
+   "titulo": "Prisión preventiva para dos venezolanos  por un homicidio ocurrido hace cinco meses en una toma de Coronel",
+   "resumen": "Dos ciudadanos venezolanos quedaron en prisión preventiva luego de ser formalizados por el homicidio de un hombre ocurrido en la toma Nuevo Horizonte de Coronel. El crimen se registró hace cinco meses, durante la madrugada del 26 de julio pasado. La víctima,…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2027/01/destacada-32.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2027-01-02T15:50:17.701Z",
+   "visto": "2027-01-02T15:50:17.701Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/deportes/2027/01/02/el-calendario-completo-de-la-primera-rueda-de-huachipato-y-deportes-concepcion-para-la-liga-de-primera-2027.html",
    "titulo": "El calendario completo de la primera rueda de Huachipato y Deportes Concepción para la Liga de Primera 2027",
@@ -1365,20 +1378,6 @@
    "fuente": "Canal 9",
    "fuenteId": "canal9",
    "fecha": "2026-12-30T23:00:34.039Z",
-   "visto": "2026-12-30T23:00:34.039Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/30/iglesia-de-lota-arriesga-multa-de-8-millones-por-ruidos-molestos-sma-prepara-resolucion.shtml",
-   "titulo": "Iglesia de Lota arriesga multa de $8 millones por ruidos molestos: SMA prepara resolución",
-   "resumen": "Se espera que en los próximos días la Superintendencia de Medio Ambiente (SMA) entregue una resolución sobre...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7071723-cedida-sma.png",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-30T22:55:01.000Z",
    "visto": "2026-12-30T23:00:34.039Z",
    "cats": [
     "regional"
