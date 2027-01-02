@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T00:10:21.538Z",
+ "generado": "2027-01-02T02:40:18.639Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -36,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 55,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -62,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 161,
-    "leidas": 58,
+    "leidas": 60,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +75,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 11,
+    "leidas": 10,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2027/01/01/peritajes-consignan-que-prendas-de-bebe-de-un-mes-muerto-en-lota-tenian-sangre.shtml",
+   "titulo": "Peritajes consignan que prendas de bebé de un mes muerto en Lota tenían sangre",
+   "resumen": "Contradicciones en los testimonios de los padres y la apertura de una causa penal son parte de las novedades en...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2027/01/social-7073573-bebe.png",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2027-01-02T02:32:44.000Z",
+   "visto": "2027-01-02T02:40:18.639Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/economia/2027/01/01/estas-son-las-nuevas-tarifas-de-peajes-en-el-biobio-alzas-promedian-un-48-desde-este-1-de-enero.html",
    "titulo": "Estas son las nuevas tarifas de peajes en el Biobío: alzas promedian un 4,8% desde este 1 de enero",
@@ -1368,20 +1382,6 @@
    "fuenteId": "canal9",
    "fecha": "2026-12-30T20:00:35.471Z",
    "visto": "2026-12-30T20:00:35.471Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.tvu.cl/prensa/2026/12/30/como-funcionara-el-comercio-este-jueves-31-de-diciembre.html",
-   "titulo": "¿Cómo funcionará el comercio este jueves 31 de diciembre?",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2025/10/pag-10-supermercado-foto-isidoro-1024x683.jpg",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
-   "fecha": "2026-12-30T19:50:27.853Z",
-   "visto": "2026-12-30T19:50:27.853Z",
    "cats": [
     "regional"
    ],
