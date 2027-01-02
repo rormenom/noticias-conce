@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T18:10:20.424Z",
+ "generado": "2027-01-02T18:20:19.725Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 160,
-    "leidas": 57,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -81,6 +81,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2027/01/02/chofer-de-micro-dio-positivo-a-cocaina-controles-en-el-bio-bio-sacan-de-circulacion-a-5-conductores.shtml",
+   "titulo": "Chofer de micro dio positivo a cocaína: controles en el Bío Bío sacan de circulación a 5 conductores",
+   "resumen": "En lo que va de las festividades de Año Nuevo, cinco conductores de la región del Bío Bío fueron sacados...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2027/01/social-7073836-destacada-43.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2027-01-02T18:11:33.000Z",
+   "visto": "2027-01-02T18:20:19.725Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2027/01/02/cierran-playa-penco-y-playa-negra-por-fragata-portuguesa-prohiben-el-bano.html",
    "titulo": "Cierran Playa Penco y Playa Negra por fragata portuguesa",
@@ -1324,20 +1338,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-31T10:53:04.000Z",
    "visto": "2026-12-31T11:00:36.599Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/31/detienen-en-los-angeles-a-dos-delincuentes-por-drogas-y-por-quebrantar-una-medida-cautelar",
-   "titulo": "Detienen en Los Ángeles a dos delincuentes por drogas y por quebrantar una medida cautelar",
-   "resumen": "Dos hombres con antecedentes fueron detenidos nuevamente en la comuna de Los Ángeles, tras ser sorprendidos por Carabineros de la Sección Centauro en una cancha de la villa Departamental. Uno portaba droga y el otro incumplía una medida cautelar. Según…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/detenido.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-31T10:30:38.856Z",
-   "visto": "2026-12-31T10:30:38.856Z",
    "cats": [
     "regional"
    ],
