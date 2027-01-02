@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T14:10:19.479Z",
+ "generado": "2027-01-02T15:00:28.469Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -36,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 157,
-    "leidas": 62,
+    "enlaces": 158,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +82,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2027/01/02/pdi-detuvo-a-tres-imputados-por-homicidios-registrados-en-talcahuano-y-coronel.html",
+   "titulo": "PDI detuvo a tres imputados por homicidios registrados en Talcahuano y Coronel",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/12/PDI.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2027-01-02T15:00:28.469Z",
+   "visto": "2027-01-02T15:00:28.469Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2027/01/02/retoman-la-busqueda-de-hombre-que-cayo-desde-los-saltos-del-laja-se-suma-equipo-gersa-de-bomberos.shtml",
    "titulo": "Retoman la búsqueda de hombre que cayó desde los Saltos del Laja: se suma equipo Gersa de Bomberos",
@@ -517,12 +531,12 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2027/01/01/primer-bebe-de-2027-en-concepcion-samuel-nacio-en-el-hggb.html",
-   "titulo": "Primer bebé de 2027 en Concepción: Samuel nació en el HGGB",
-   "resumen": "Samuel nació a las 05:53 del 1 de enero en el Hospital Guillermo Grant Benavente. Pesó 2.800 gramos, midió 49 cm y está en buen estado junto a su madre.",
-   "imagen": "https://assets.diarioconcepcion.cl/2027/01/primer-nacido-2027.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
+   "url": "https://www.tvu.cl/prensa/2027/01/01/en-concepcion-a-las-0553-horas-nacio-el-primer-bebe-del-biobio-en-2027.html",
+   "titulo": "En Concepción a las 05:53 horas nació el primer bebé del Biobío en 2027",
+   "resumen": "",
+   "imagen": "https://assets.tvu.cl/2027/01/primer-nacido-2027.png",
+   "fuente": "TVU",
+   "fuenteId": "tvu",
    "fecha": "2027-01-01T14:10:39.791Z",
    "visto": "2027-01-01T14:10:39.791Z",
    "cats": [
@@ -531,12 +545,12 @@
    "local": true
   },
   {
-   "url": "https://www.tvu.cl/prensa/2027/01/01/en-concepcion-a-las-0553-horas-nacio-el-primer-bebe-del-biobio-en-2027.html",
-   "titulo": "En Concepción a las 05:53 horas nació el primer bebé del Biobío en 2027",
-   "resumen": "",
-   "imagen": "https://assets.tvu.cl/2027/01/primer-nacido-2027.png",
-   "fuente": "TVU",
-   "fuenteId": "tvu",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2027/01/01/primer-bebe-de-2027-en-concepcion-samuel-nacio-en-el-hggb.html",
+   "titulo": "Primer bebé de 2027 en Concepción: Samuel nació en el HGGB",
+   "resumen": "Samuel nació a las 05:53 del 1 de enero en el Hospital Guillermo Grant Benavente. Pesó 2.800 gramos, midió 49 cm y está en buen estado junto a su madre.",
+   "imagen": "https://assets.diarioconcepcion.cl/2027/01/primer-nacido-2027.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
    "fecha": "2027-01-01T14:10:39.791Z",
    "visto": "2027-01-01T14:10:39.791Z",
    "cats": [
@@ -1358,20 +1372,6 @@
    "local": true
   },
   {
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/30/tres-lesionados-deja-choque-de-automovil-contra-senaletica-al-sur-de-canete.shtml",
-   "titulo": "Tres lesionados deja choque de automóvil contra señalética al sur de Cañete",
-   "resumen": "Tres personas resultaron lesionadas tras el choque de un automóvil contra una señalética vial ubicada a un costado de la...",
-   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7071712-tres-lesionados-choque-auto-senaletica.jpg",
-   "fuente": "BioBioChile",
-   "fuenteId": "biobiochile",
-   "fecha": "2026-12-30T22:41:05.000Z",
-   "visto": "2026-12-30T22:50:22.812Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/30/entregan-plazos-para-biotren-en-lota-y-penco-gore-bio-bio-dispondria-recursos-para-acelerar-proyecto",
    "titulo": "Gore del Bío Bío dispondría recursos para acelerar el Biotren hacia Lota y Penco, con plazos definidos",
    "resumen": "La iniciativa para extender el Biotren hasta Lota lleva años en planificación y, de acuerdo con EFE, su concreción podría darse recién en 2032, según informó el presidente de EFE Sur, Jorge Sabag. “Calculamos que faltan seis años desde ahora para llegar a…",
@@ -2001,20 +2001,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/28/gala-premio-56-deportistas-la-labor-de-grosser-y-a-wollermann-como-la-mejor.html",
-   "titulo": "Gala premió 56 deportistas, la labor de Grosser y a Wollermann como la mejor",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/08/%F0%9F%A5%87%F0%9F%87%A8%F0%9F%87%B1-%C2%A1KATHERINNE-WOLLERMANN-TRICAMPEONA-DEL-MUNDO-%F0%9F%8C%8E%F0%9F%9B%B6La-monarca-paral%C3%ADmpica-demostr%C3%B3-una-vez.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T15:00:00.000Z",
-   "visto": "2026-12-29T03:00:31.951Z",
-   "cats": [
-    "deportes"
    ],
    "local": true
   }
