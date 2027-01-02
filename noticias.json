@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T19:10:24.701Z",
+ "generado": "2027-01-02T19:20:22.959Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,7 +35,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 160,
-    "leidas": 57,
+    "leidas": 58,
     "errores": 0,
     "robots": 0
    }
@@ -1968,21 +1968,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-28T20:06:47.000Z",
    "visto": "2026-12-28T20:10:27.248Z",
-   "cats": [
-    "regional",
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/28/robo-seremi-economia-biobio.html",
-   "titulo": "Concepción: investigan robo en oficinas de la seremi de Economía Biobío",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/seremi-economia-biobio.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T19:20:45.573Z",
-   "visto": "2026-12-28T19:20:45.573Z",
    "cats": [
     "regional",
     "politica"
