@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T15:10:21.896Z",
+ "generado": "2027-01-02T15:30:25.917Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -36,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -61,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 62,
+    "enlaces": 159,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +82,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2027/01/02/el-calendario-completo-de-la-primera-rueda-de-huachipato-y-deportes-concepcion-para-la-liga-de-primera-2027.html",
+   "titulo": "El calendario completo de la primera rueda de Huachipato y Deportes Concepción para la Liga de Primera 2027",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/conce-huachipato-e1795458378706.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2027-01-02T15:30:25.917Z",
+   "visto": "2027-01-02T15:30:25.917Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2027/01/02/pdi-detuvo-a-tres-imputados-por-homicidios-registrados-en-talcahuano-y-coronel.html",
    "titulo": "PDI detuvo a tres imputados por homicidios registrados en Talcahuano y Coronel",
