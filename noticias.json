@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T12:10:18.751Z",
+ "generado": "2027-01-02T13:20:19.909Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -36,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 0,
+    "leidas": 1,
     "errores": 0,
     "robots": 0
    }
@@ -62,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 158,
-    "leidas": 62,
+    "leidas": 61,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +82,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/ciudad/2027/01/02/proempleo-culmina-encuentros-con-casi-mil-trabajadores-que-se-acogen-al-plan-de-egreso-2026.html",
+   "titulo": "ProEmpleo culmina encuentros con casi mil trabajadores que se acogen al Plan de Egreso 2026",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2027/01/plan-de-egreso.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2027-01-02T13:20:19.909Z",
+   "visto": "2027-01-02T13:20:19.909Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2027/01/02/detienen-a-dos-venezolanos-por-homicidio-ocurrido-hace-cinco-meses-en-toma-de-coronel.shtml",
    "titulo": "Detienen a dos venezolanos por homicidio ocurrido hace cinco meses en toma de Coronel",
@@ -1355,20 +1369,6 @@
    "cats": [
     "regional",
     "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/biobio-sexta-reunificacion-familiar-internacional.html",
-   "titulo": "Reunificación familiar internacional: sexto caso en Biobío",
-   "resumen": "El Servicio de Protección concretó su sexta reunificación familiar internacional desde el Biobío: un adolescente de 14 años viajó a Venezuela.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/biobio-sexta-reunificacion-familiar-internacional.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T21:20:27.424Z",
-   "visto": "2026-12-30T21:20:27.424Z",
-   "cats": [
-    "regional"
    ],
    "local": true
   },
