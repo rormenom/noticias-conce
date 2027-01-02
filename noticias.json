@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T13:20:19.909Z",
+ "generado": "2027-01-02T13:40:19.335Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -36,7 +36,7 @@
    "diag": {
     "paginas": 7,
     "enlaces": 56,
-    "leidas": 1,
+    "leidas": 0,
     "errores": 0,
     "robots": 0
    }
@@ -61,8 +61,8 @@
    "ok": true,
    "diag": {
     "paginas": 4,
-    "enlaces": 158,
-    "leidas": 61,
+    "enlaces": 157,
+    "leidas": 62,
     "errores": 0,
     "robots": 0
    }
@@ -82,6 +82,20 @@
   }
  ],
  "items": [
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2027/01/02/retoman-la-busqueda-de-hombre-que-cayo-desde-los-saltos-del-laja-se-suma-equipo-gersa-de-bomberos.shtml",
+   "titulo": "Retoman la búsqueda de hombre que cayó desde los Saltos del Laja: se suma equipo Gersa de Bomberos",
+   "resumen": "Este sábado se retomó la búsqueda de un hombre que cayó desde la parte alta de la cascada principal de...",
+   "imagen": "https://media.biobiochile.cl/wp-content/uploads/2027/01/social-7073720-destacada-35.jpg",
+   "fuente": "BioBioChile",
+   "fuenteId": "biobiochile",
+   "fecha": "2027-01-02T13:38:42.000Z",
+   "visto": "2027-01-02T13:40:19.335Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.diarioconcepcion.cl/ciudad/2027/01/02/proempleo-culmina-encuentros-con-casi-mil-trabajadores-que-se-acogen-al-plan-de-egreso-2026.html",
    "titulo": "ProEmpleo culmina encuentros con casi mil trabajadores que se acogen al Plan de Egreso 2026",
