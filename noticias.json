@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T02:40:18.639Z",
+ "generado": "2027-01-02T08:40:34.125Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -35,8 +35,8 @@
    "ok": true,
    "diag": {
     "paginas": 7,
-    "enlaces": 55,
-    "leidas": 0,
+    "enlaces": 56,
+    "leidas": 6,
     "errores": 0,
     "robots": 0
    }
@@ -62,7 +62,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 161,
-    "leidas": 60,
+    "leidas": 56,
     "errores": 0,
     "robots": 0
    }
@@ -75,13 +75,97 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 10,
+    "leidas": 8,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2027/01/02/tras-perder-300-empleos-barrio-gastronomico-de-plaza-peru-apuesta-por-su-reactivacion-durante-el-verano.html",
+   "titulo": "Tras perder 300 empleos: barrio gastronómico de Plaza Perú apuesta por su reactivación durante el verano",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2027/01/pag-12-plaza-peru-modernizada-foto-isidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2027-01-02T08:40:34.125Z",
+   "visto": "2027-01-02T08:40:34.125Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/politica/2027/01/02/biobio-alza-desempleo-femenino-politicas-empleo.html",
+   "titulo": "Desempleo femenino es de 10,8% en Biobío: piden revisar políticas",
+   "resumen": "La desocupación femenina subió 1,6 puntos en un año y la informalidad alcanzó el 24,4%. Diputadas alertan brechas en cuidados y coordinación ministerial.",
+   "imagen": "https://assets.diarioconcepcion.cl/2027/01/mujer-trabajadora-industria-textil-empleo-femenino-biobio.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2027-01-02T08:40:34.125Z",
+   "visto": "2027-01-02T08:40:34.125Z",
+   "cats": [
+    "politica"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/economia/2027/01/02/caleta-lenga-turismo-gastronomia-fragata-portuguesa.html",
+   "titulo": "Lenga inicia el 2027 con variada oferta gastronómica, precios y paseos costeros para el fin de semana",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2027/01/pag-8-variedad-de-platos-de-mariscos-en-La-Barca-foto-carolina.jpg.jpeg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2027-01-02T08:40:34.125Z",
+   "visto": "2027-01-02T08:40:34.125Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2027/01/02/ley-60-minutos-actividad-fisica-colegios-2027.html",
+   "titulo": "Ley de 60 minutos de actividad física: la misión vital y desafiante que llega a los colegios en 2027",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2027/01/pag-10-ejercicios-con-nin%CC%83os-foto-isidoro.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2027-01-02T08:40:34.125Z",
+   "visto": "2027-01-02T08:40:34.125Z",
+   "cats": [
+    "tecnologia"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/deportes/2027/01/02/la-nueva-vida-de-paulo-garces-el-inter-y-su-podcast-a-los-42-anos.html",
+   "titulo": "La nueva vida de Paulo Garcés: el Inter y su podcast a los 42 años",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2027/01/pag-17-Paulo-Garces-Inter-Concepcio%CC%81n-foto-instagram-paulogarces_halcon-e1798847635204.jpg",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2027-01-02T08:40:34.125Z",
+   "visto": "2027-01-02T08:40:34.125Z",
+   "cats": [
+    "deportes"
+   ],
+   "local": true
+  },
+  {
+   "url": "https://www.diarioconcepcion.cl/cultura/2027/01/02/une-alto-biobio-e-irlanda-dos-pueblos-marcados-por-la-defensa-de-la-tierra-y-el-vinculo-con-sus-ancestros.html",
+   "titulo": "Une Alto Biobío e Irlanda: dos pueblos marcados por la defensa de la tierra y el vínculo con sus ancestros",
+   "resumen": "",
+   "imagen": "https://assets.diarioconcepcion.cl/2027/01/Monse-Montiel-Casanuev.png",
+   "fuente": "Diario Concepción",
+   "fuenteId": "diarioconcepcion",
+   "fecha": "2027-01-02T08:40:34.125Z",
+   "visto": "2027-01-02T08:40:34.125Z",
+   "cats": [
+    "cultura"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2027/01/01/peritajes-consignan-que-prendas-de-bebe-de-un-mes-muerto-en-lota-tenian-sangre.shtml",
    "titulo": "Peritajes consignan que prendas de bebé de un mes muerto en Lota tenían sangre",
@@ -1360,34 +1444,6 @@
    "local": true
   },
   {
-   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/30/postales-nuble-biobio-13-fotos-calendario-2027.html",
-   "titulo": "Calendario 2027: las 13 fotos de Postales de Ñuble y Biobío",
-   "resumen": "Conoce las 13 fotografías seleccionadas para el Calendario 2027 de La Discusión y Diario Concepción bajo la temática “Postales de Ñuble y Biobío”.",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/1-e1798658317333.png",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-30T20:10:24.152Z",
-   "visto": "2026-12-30T20:10:24.152Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/30/concepcion-inicia-reparacion-de-calles-y-veredas-en-barrio-norte-con-inversion-de-246-millones",
-   "titulo": "Concepción inicia reparación de calles y veredas en Barrio Norte: conoce los sectores intervenidos",
-   "resumen": "La Municipalidad de Concepción inició las obras de mejoramiento de calles y veredas en Barrio Norte, donde algunos sectores presentan deterioros que se arrastran desde hace décadas, dificultando el desplazamiento de peatones y automovilistas. La iniciativa…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/images-5-1.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-30T20:00:35.471Z",
-   "visto": "2026-12-30T20:00:35.471Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
    "url": "https://www.canal9.cl/episodios/2026/12/30/nublense-asegura-que-fifa-le-levanto-prohibicion-de-inscribir-jugadores-club-podra-sumar-refuerzos",
    "titulo": "Ñublense anuncia que FIFA levantó la sanción y podrá inscribir nuevos jugadores",
    "resumen": "Ñublense puede respirar tranquilo. En un comunicado, el club de Chillán informó que la FIFA le notificó “oficialmente el levantamiento definitivo de la prohibición de inscribir nuevos jugadores, con lo que quedó formalmente concluido el procedimiento que…",
@@ -1929,76 +1985,6 @@
    "fuenteId": "diarioconcepcion",
    "fecha": "2026-12-28T15:00:00.000Z",
    "visto": "2026-12-29T03:00:31.951Z",
-   "cats": [
-    "deportes"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/politica/2026/12/28/malos-olores-industriales-diputados-del-biobio-respaldan-proyecto-que-busca-endurecer-su-regulacion.html",
-   "titulo": "Malos olores industriales: diputados del Biobío respaldan proyecto que busca endurecer su regulación",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-5-vista-aerea-de-enap-foto-archivo-diario-concepci%C3%B3n.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T08:40:25.115Z",
-   "visto": "2026-12-28T08:40:25.115Z",
-   "cats": [
-    "politica"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/28/udec-escuela-persona-mayor-balance-proyecciones-2027.html",
-   "titulo": "Finaliza ciclo 2026 con un centenar de alumnos y proyecciones de crecimiento",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-8-tercera-edad-foto-udec.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T08:40:25.115Z",
-   "visto": "2026-12-28T08:40:25.115Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/28/centros-de-investigacion-udec-avanzan-hacia-una-red-de-colaboracion-interdisciplinaria.html",
-   "titulo": "Centros de investigación UdeC avanzan hacia una red de colaboración interdisciplinaria",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/vrid-UdeC.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T08:40:25.115Z",
-   "visto": "2026-12-28T08:40:25.115Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/ciencia-y-sociedad/2026/12/28/cedeus-y-asociacion-chilena-de-municipalidades-compartieron-propuestas-sobre-resiliencia-y-densificacion-urbana.html",
-   "titulo": "CEDEUS y Asociación Chilena de Municipalidades compartieron propuestas sobre resiliencia y densificación urbana",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/CEDEUS.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T08:40:25.115Z",
-   "visto": "2026-12-28T08:40:25.115Z",
-   "cats": [
-    "tecnologia"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.diarioconcepcion.cl/deportes/2026/12/28/este-martes-se-confirma-si-vial-jugara-o-no-el-2027.html",
-   "titulo": "Este martes se confirma si Vial jugará o no el 2027",
-   "resumen": "",
-   "imagen": "https://assets.diarioconcepcion.cl/2026/12/pag-14-barra-fernandez-vial-foto-isidoro.jpg",
-   "fuente": "Diario Concepción",
-   "fuenteId": "diarioconcepcion",
-   "fecha": "2026-12-28T08:40:25.115Z",
-   "visto": "2026-12-28T08:40:25.115Z",
    "cats": [
     "deportes"
    ],
