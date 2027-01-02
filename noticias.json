@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T15:50:17.701Z",
+ "generado": "2027-01-02T16:00:30.872Z",
  "fuentes": [
   {
    "id": "conquistador",
@@ -61,7 +61,7 @@
    "diag": {
     "paginas": 4,
     "enlaces": 159,
-    "leidas": 59,
+    "leidas": 57,
     "errores": 0,
     "robots": 0
    }
@@ -74,13 +74,27 @@
    "diag": {
     "paginas": 3,
     "enlaces": 35,
-    "leidas": 11,
+    "leidas": 13,
     "errores": 0,
     "robots": 0
    }
   }
  ],
  "items": [
+  {
+   "url": "https://www.canal9.cl/episodios/2027/01/02/retoman-la-busqueda-de-hombre-que-cayo-desde-los-saltos-del-laja-se-suma-equipo-gersa-de-bomberos",
+   "titulo": "Bomberos retoma la búsqueda del hombre caído en los Saltos del Laja con apoyo del equipo Gersa",
+   "resumen": "Este sábado se reanudó el operativo para encontrar a un hombre que cayó desde la parte superior de la cascada principal de los Saltos del Laja. La búsqueda iniciada la tarde del viernes no había dado resultados. En las labores de esta jornada se incorporó el…",
+   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2027/01/destacada-35.jpg",
+   "fuente": "Canal 9",
+   "fuenteId": "canal9",
+   "fecha": "2027-01-02T16:00:30.872Z",
+   "visto": "2027-01-02T16:00:30.872Z",
+   "cats": [
+    "regional"
+   ],
+   "local": true
+  },
   {
    "url": "https://www.canal9.cl/episodios/2027/01/02/detienen-a-dos-venezolanos-por-homicidio-ocurrido-hace-cinco-meses-en-toma-de-coronel",
    "titulo": "Prisión preventiva para dos venezolanos  por un homicidio ocurrido hace cinco meses en una toma de Coronel",
@@ -1365,20 +1379,6 @@
    "fuenteId": "biobiochile",
    "fecha": "2026-12-31T00:20:46.000Z",
    "visto": "2026-12-31T00:30:31.024Z",
-   "cats": [
-    "regional"
-   ],
-   "local": true
-  },
-  {
-   "url": "https://www.canal9.cl/episodios/2026/12/30/tres-lesionados-deja-choque-de-automovil-contra-senaletica-al-sur-de-canete",
-   "titulo": "Choque de automóvil contra señalética al sur de Cañete deja tres personas lesionadas",
-   "resumen": "Tres personas quedaron heridas luego de que un automóvil chocara contra una señal de tránsito situada junto a la ruta P60R, cerca del cruce de Peleco, al sur de Cañete, en la provincia de Arauco. El siniestro ocurrió a aproximadamente 7 kilómetros del área…",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/12/tres-lesionados-choque-auto-senaletica.jpg",
-   "fuente": "Canal 9",
-   "fuenteId": "canal9",
-   "fecha": "2026-12-30T23:00:34.039Z",
-   "visto": "2026-12-30T23:00:34.039Z",
    "cats": [
     "regional"
    ],
